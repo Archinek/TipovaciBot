@@ -1,1 +1,104 @@
-[]
+[
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Al Hilal Omdurman",
+  "away": "Horoya",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Simba SC",
+  "away": "Orlando Pirates",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Petro de Luanda",
+  "away": "Nouadhibou",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "FC Porto",
+  "away": "Sporting CP",
+  "kod_ligy": "P1",
+  "chybi": [
+   "Sporting CP"
+  ]
+ },
+ {
+  "turnaj": "1. Řecko",
+  "home": "OFI Kreta",
+  "away": "APO Levadiakos",
+  "kod_ligy": "G1",
+  "chybi": [
+   "OFI Kreta"
+  ]
+ },
+ {
+  "turnaj": "1. Belgie",
+  "home": "Truidense",
+  "away": "Genk",
+  "kod_ligy": "B1",
+  "chybi": [
+   "Truidense"
+  ]
+ },
+ {
+  "turnaj": "1. Belgie",
+  "home": "St.Liege",
+  "away": "Club Brugge",
+  "kod_ligy": "B1",
+  "chybi": [
+   "St.Liege"
+  ]
+ },
+ {
+  "turnaj": "1. Nizozemsko",
+  "home": "Sittard",
+  "away": "Heerenveen",
+  "kod_ligy": "N1",
+  "chybi": [
+   "Sittard"
+  ]
+ },
+ {
+  "turnaj": "2. Německo",
+  "home": "Fürth",
+  "away": "Bielefeld",
+  "kod_ligy": "D2",
+  "chybi": [
+   "Fürth"
+  ]
+ },
+ {
+  "turnaj": "1. Turecko",
+  "home": "Eyupspor",
+  "away": "Istanbul Basaksehir",
+  "kod_ligy": "T1",
+  "chybi": [
+   "Istanbul Basaksehir"
+  ]
+ },
+ {
+  "turnaj": "2. Španělsko",
+  "home": "Almeria",
+  "away": "Sporting Gijón",
+  "kod_ligy": "SP2",
+  "chybi": [
+   "Sporting Gijón"
+  ]
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "Casa Pia",
+  "away": "SC Braga",
+  "kod_ligy": "P1",
+  "chybi": [
+   "SC Braga"
+  ]
+ }
+]
