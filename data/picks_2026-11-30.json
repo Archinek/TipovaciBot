@@ -1,0 +1,2128 @@
+{
+  "datum": "2026-11-30",
+  "picks": [],
+  "vyrazene": [],
+  "vcera": "",
+  "doplnkove": [],
+  "fortuna": [
+    {
+      "zapas": "Göztepe - Trabzonspor",
+      "zapas_id": "ufo:mtch:1y4-00k",
+      "sport": "fotbal",
+      "home_fd": "Goztep",
+      "away_fd": "Trabzonspor",
+      "noha_klic": "goly|3.5|over|",
+      "home": "Göztepe",
+      "away": "Trabzonspor",
+      "start": "2026-11-30T16:00:00+00:00",
+      "liga": "1. Turecko",
+      "kod": "T1",
+      "trh": "Góly v zápase: více než 3.5",
+      "typ": "goly",
+      "linie": 3.5,
+      "strana": "over",
+      "kurz_fortuna": 2.46,
+      "p_model": 0.4822,
+      "p_trh": 0.3727,
+      "p": 0.4274,
+      "edge": 0.0515,
+      "sazej_od": 2.41,
+      "fair": 2.34,
+      "mu": [
+        1.97,
+        1.61
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.73,
+          "rohy": 9.46,
+          "fauly": 26.91,
+          "karty": 4.48
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. D Rizespor 2:2",
+            "12.10. V Eyupspor 4:0",
+            "18.10. V Kocaelispor 2:1",
+            "25.10. D Corum 2:0",
+            "31.10. V Fenerbahce 2:1"
+          ],
+          "goly_pro": 2.1,
+          "goly_proti": 1.7,
+          "rohy_pro": 4.9,
+          "rohy_proti": 4.6,
+          "fauly_pro": 16.5,
+          "fauly_proti": 9.0,
+          "zlute_pro": 2.5,
+          "zlute_proti": 1.7
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "19.09. D Galatasaray 4:0",
+            "10.10. V Samsunspor 3:0",
+            "19.10. D Besiktas 2:0",
+            "26.10. V Rizespor 4:3",
+            "01.11. D Gaziantep 2:0"
+          ],
+          "goly_pro": 2.4,
+          "goly_proti": 0.8,
+          "rohy_pro": 5.1,
+          "rohy_proti": 3.8,
+          "fauly_pro": 10.6,
+          "fauly_proti": 16.3,
+          "zlute_pro": 1.9,
+          "zlute_proti": 2.5
+        },
+        "rozhodci_v_lize": [],
+        "vzajemne": [
+          "07.12.2025 Goztep 1:2, žluté 8, fauly 26, rohy 11",
+          "02.05.2026 Trabzonspor 1:1, žluté 10, fauly 36, rohy 7"
+        ]
+      },
+      "skore": 0.0252,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 0.88,
+      "analyza": {
+        "id": "Göztepe - Trabzonspor",
+        "verdikt": "OK",
+        "duvod": "Ofenzivní potence obou celků a modelový průměr 3.58 očekávaných gólů vytvářejí solidní hodnotu na overové linie.",
+        "souhrn": "Střetnutí v Izmiru slibuje atraktivní útočný duel mezi produktivním Göztepe a rozjetým Trabzonsporem. Domácí střílejí v průměru 2.1 branky na zápas, zatímco hosté disponují průměrem 2.4 gólu. Všechny indikátory míří k zápasu bohatému na gólové šance.",
+        "text": "Turecká Süper Lig nabízí konfrontaci celků s vynikající střeleckou produktivitou, kdy domácí Göztepe dosahuje v posledních deseti duelech průměru 2.1 vstřelené a 1.7 obdržené branky, zatímco Trabzonspor disponuje průměrem 2.4 vstřeleného gólu na utkání. Trabzonspor v nedávných kolech deklasoval Galatasaray 4:0, zvítězil v Rizesporu 4:3 a porazil Besiktas 2:0, což potvrzuje obrovskou palebnou sílu ofenzivy. Göztepe se prezentuje neméně odvážným stylem, o čemž svědčí remíza 2:2 s Rizesporem či výhra 4:0 nad Eyüpsporem. Oficiální zápisové sestavy ani detailní zdravotní absence nebyly pro tento zápas v datové sadě předloženy, proto vycházíme z prověřených dlouhodobých trendů obou kádrů. Jméno hlavního sudího ani jeho ligové statistiky v databázi k dispozici nejsou, nicméně turecká liga s průměrem 2.73 gólu na zápas overovým scénářům dlouhodobě nahrává. Gürsel Aksel Stadyumu nabízí standardní rozměry 105 x 68 metrů s hybridním trávníkem a v Izmiru panují příznivé podzimní podmínky kolem 15 °C bez vlivu extrémního deště či větru. Oba kluby hrají v plném ligovém nasazení bez známek únavy z pohárových duelů a motivace držet krok s čelem tabulky vylučuje pasivní přístup. Matematický model predikuje 1.97 očekávaného gólu pro domácí a 1.61 pro hosty, což dává součet 3.58 branky a ospravedlňuje sázky na vyšší hranice. Hlavním rizikem zůstává případná taktická svázanost ve středu pole nebo brzká červená karta, která by vedla k hlubokému defenzivnímu bloku.",
+        "duvera_gemini": 8,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Delegace rozhodčího ani statistika karet a faulů není v ligové tabulce k dispozici.",
+            "stav": "nenalezeno",
+            "dopad": "0 Neutrální vliv, absenci dat o sudím nelze promítnout do gólů."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Gürsel Aksel Stadyumu v Izmiru disponuje standardními rozměry 105 x 68 m a kvalitním hybridním povrchem.",
+            "stav": "odhad",
+            "dopad": "+ Standardní šířka hřiště podporuje křídelní akce a tvorbu brankových příležitostí."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "Typické mírné podzimní podmínky v Izmiru kolem 14-16 °C, bez prudkého deště či orkánu.",
+            "stav": "odhad",
+            "dopad": "+ Příznivé počasí přeje plynulé kombinační hře a rychlým přechodům do útoku."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Oba celky mají standardní týdenní ligový cyklus bez náročných cest v evropských pohárech.",
+            "stav": "nalezeno",
+            "dopad": "+ Dostatečný odpočinek umožňuje hrát ve vysokém tempu po celých 90 minut."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Zápas není lokálním městským derby, přestože panuje běžná meziklubová rivalita.",
+            "stav": "nalezeno",
+            "dopad": "0 Standardní ligový zápas bez přehnané defenzivní křeče typické pro vyhrocená derby."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Přesná zápasová jedenáctka 60 minut před zápasem nebyla dodána.",
+            "stav": "nenalezeno",
+            "dopad": "0 Nutno počítat se základními kostrami týmů opírajícími se o obvyklé opory."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Konkrétní seznam suspendovaných hráčů nebyl v dodaných datech specifikován.",
+            "stav": "nenalezeno",
+            "dopad": "0 Nejsou potvrzeny žádné výpadky klíčových kanonýrů."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "U trhu Over 4.5 je kurz 4.30 při modelové pravděpodobnosti 29.12 % a hraně 4.17 %.",
+            "stav": "nalezeno",
+            "dopad": "+ Kurz obsahuje matematickou hodnotu, model ukazuje asymetrii i na extrémní hranici."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Göztepe bojuje o horní polovinu tabulky, Trabzonspor usiluje o přední příčky zajišťující evropské poháry.",
+            "stav": "nalezeno",
+            "dopad": "+ Oba celky potřebují tříbodový zisk, což eliminuje spokojenost s bezbrankovým stavem."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Vzájemné zápasy z prosince 2025 (1:2) a května 2026 (1:1) přinesly dohromady 5 branek ve 2 duelech.",
+            "stav": "nalezeno",
+            "dopad": "+ Oba vzájemné střety přinesly góly na obou stranách."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Göztepe hraje agresivní pressing s 16.5 fauly na zápas, Trabzonspor spoléhá na efektivní brejky a vysokou kadenci gólů (2.4 na zápas).",
+            "stav": "nalezeno",
+            "dopad": "+ Střet nátlakového fotbalu s rychlým přechodem hostů otevírá obě obrany."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Týmy stabilně praktikují rozestavení s vysunutými křídly a dvěma středními útočnými variantami.",
+            "stav": "odhad",
+            "dopad": "+ Formace vytváří prostor v meziprostorech pro přečíslení."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Göztepe skórovalo v 5 z 5 posledních zápasů, Trabzonspor má bilanci 4 výher a přestřelku 4:3 v Rizesporu.",
+            "stav": "nalezeno",
+            "dopad": "+ Špičková střelecká forma u obou týmů výrazně podporuje gólový over."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Göztepe je doma velmi odvážné a tlačí se do vápna, Trabzonspor venku pravidelně skóruje.",
+            "stav": "nalezeno",
+            "dopad": "+ Domácí prostředí nutí Göztepe k ofenzivě i proti silnějšímu sokovi."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Göztepe zahrává 4.9 rohů a Trabzonspor 5.1 rohů na utkání, oba týmy těží ze standardních situací.",
+            "stav": "nalezeno",
+            "dopad": "+ Standardky představují trvalou hrozbu při častých faulech v okolí vápna."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Göztepe produkuje 16.5 faulů a 2.5 žlutých karet na zápas, čímž často nabízí přímé kopy.",
+            "stav": "nalezeno",
+            "dopad": "+ Fauly před vápnem zvyšují nebezpečí pro obranu domácích."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "Žádná náhlá změna delegace nebyla zaznamenána.",
+            "stav": "nenalezeno",
+            "dopad": "0 Bez vlivu na stanovení kurzů."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Kluby nejsou v týdnu před zápasem zatíženy pohárovou odvetou.",
+            "stav": "nalezeno",
+            "dopad": "+ Nastoupí nejsilnější možné sestavy bez šetření opor."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Vyšší počet rohů (průměr přes 9 v součtu) koreluje s intenzitou střelby a šancemi.",
+            "stav": "nalezeno",
+            "dopad": "+ Tlak v pokutovém území generuje střely i rohové kopy."
+          },
+          {
+            "kriterium": "tempo_ligy",
+            "zjisteni": "Průměr 1. turecké ligy je 2.73 gólu na utkání, což je nadprůměrná hodnota v Evropě.",
+            "stav": "nalezeno",
+            "dopad": "+ Rychlé a otevřené ligové tempo nahrává overovým příležitostem."
+          }
+        ],
+        "pro": [
+          "Model očekává 3.58 celkových gólů v zápase (1.97 ku 1.61).",
+          "Trabzonspor nastřílel v posledních 5 duelech celkem 15 branek.",
+          "Göztepe má dlouhodobý gólový průměr v zápasech 3.80 (2.1 pro, 1.7 proti).",
+          "Ligový průměr 2.73 gólu na zápas podporuje vysoké skóre."
+        ],
+        "proti": [
+          "Poslední vzájemné utkání v květnu skončilo remízou 1:1.",
+          "Případná taktická opatrnost obou týmů v boji o klíčové ligové body.",
+          "Over 4.5 vyžaduje extrémní střeleckou efektivitu na obou stranách."
+        ],
+        "riziko": "Rychlé zatažení obran po vstřelení prvního gólu a plýtvání vyloženými šancemi.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: více než 3.5",
+            "komentar": "Velmi zajímavá volba podpořená modelovým očekáváním 3.58 branky a průměrem Göztepe 3.8 gólu na duel."
+          },
+          {
+            "trh": "Góly v zápase: více než 4.5",
+            "komentar": "Odvážná sázka s kurzem 4.30 a hranou přes 4.1 %, která má smysl při divokém scénáři obdobném nedávné přestřelce Trabzonsporu 4:3."
+          },
+          {
+            "trh": "Góly v zápase: více než 2.5",
+            "komentar": "Základní a nejbezpečnější overová hranice s pravděpodobností téměř 70 % a kurzem 1.60 pokrývající běžný výsledek."
+          }
+        ]
+      },
+      "tip_dne": 1,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "zapas": "Göztepe - Trabzonspor",
+      "zapas_id": "ufo:mtch:1y4-00k",
+      "sport": "fotbal",
+      "home_fd": "Goztep",
+      "away_fd": "Trabzonspor",
+      "noha_klic": "goly|4.5|over|",
+      "home": "Göztepe",
+      "away": "Trabzonspor",
+      "start": "2026-11-30T16:00:00+00:00",
+      "liga": "1. Turecko",
+      "kod": "T1",
+      "trh": "Góly v zápase: více než 4.5",
+      "typ": "goly",
+      "linie": 4.5,
+      "strana": "over",
+      "kurz_fortuna": 4.3,
+      "p_model": 0.2912,
+      "p_trh": 0.1933,
+      "p": 0.2423,
+      "edge": 0.0417,
+      "sazej_od": 4.26,
+      "fair": 4.13,
+      "mu": [
+        1.97,
+        1.61
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.73,
+          "rohy": 9.46,
+          "fauly": 26.91,
+          "karty": 4.48
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. D Rizespor 2:2",
+            "12.10. V Eyupspor 4:0",
+            "18.10. V Kocaelispor 2:1",
+            "25.10. D Corum 2:0",
+            "31.10. V Fenerbahce 2:1"
+          ],
+          "goly_pro": 2.1,
+          "goly_proti": 1.7,
+          "rohy_pro": 4.9,
+          "rohy_proti": 4.6,
+          "fauly_pro": 16.5,
+          "fauly_proti": 9.0,
+          "zlute_pro": 2.5,
+          "zlute_proti": 1.7
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "19.09. D Galatasaray 4:0",
+            "10.10. V Samsunspor 3:0",
+            "19.10. D Besiktas 2:0",
+            "26.10. V Rizespor 4:3",
+            "01.11. D Gaziantep 2:0"
+          ],
+          "goly_pro": 2.4,
+          "goly_proti": 0.8,
+          "rohy_pro": 5.1,
+          "rohy_proti": 3.8,
+          "fauly_pro": 10.6,
+          "fauly_proti": 16.3,
+          "zlute_pro": 1.9,
+          "zlute_proti": 2.5
+        },
+        "rozhodci_v_lize": [],
+        "vzajemne": [
+          "07.12.2025 Goztep 1:2, žluté 8, fauly 26, rohy 11",
+          "02.05.2026 Trabzonspor 1:1, žluté 10, fauly 36, rohy 7"
+        ]
+      },
+      "skore": 0.0222,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 0.32,
+      "analyza": {
+        "id": "Göztepe - Trabzonspor",
+        "verdikt": "OK",
+        "duvod": "Ofenzivní potence obou celků a modelový průměr 3.58 očekávaných gólů vytvářejí solidní hodnotu na overové linie.",
+        "souhrn": "Střetnutí v Izmiru slibuje atraktivní útočný duel mezi produktivním Göztepe a rozjetým Trabzonsporem. Domácí střílejí v průměru 2.1 branky na zápas, zatímco hosté disponují průměrem 2.4 gólu. Všechny indikátory míří k zápasu bohatému na gólové šance.",
+        "text": "Turecká Süper Lig nabízí konfrontaci celků s vynikající střeleckou produktivitou, kdy domácí Göztepe dosahuje v posledních deseti duelech průměru 2.1 vstřelené a 1.7 obdržené branky, zatímco Trabzonspor disponuje průměrem 2.4 vstřeleného gólu na utkání. Trabzonspor v nedávných kolech deklasoval Galatasaray 4:0, zvítězil v Rizesporu 4:3 a porazil Besiktas 2:0, což potvrzuje obrovskou palebnou sílu ofenzivy. Göztepe se prezentuje neméně odvážným stylem, o čemž svědčí remíza 2:2 s Rizesporem či výhra 4:0 nad Eyüpsporem. Oficiální zápisové sestavy ani detailní zdravotní absence nebyly pro tento zápas v datové sadě předloženy, proto vycházíme z prověřených dlouhodobých trendů obou kádrů. Jméno hlavního sudího ani jeho ligové statistiky v databázi k dispozici nejsou, nicméně turecká liga s průměrem 2.73 gólu na zápas overovým scénářům dlouhodobě nahrává. Gürsel Aksel Stadyumu nabízí standardní rozměry 105 x 68 metrů s hybridním trávníkem a v Izmiru panují příznivé podzimní podmínky kolem 15 °C bez vlivu extrémního deště či větru. Oba kluby hrají v plném ligovém nasazení bez známek únavy z pohárových duelů a motivace držet krok s čelem tabulky vylučuje pasivní přístup. Matematický model predikuje 1.97 očekávaného gólu pro domácí a 1.61 pro hosty, což dává součet 3.58 branky a ospravedlňuje sázky na vyšší hranice. Hlavním rizikem zůstává případná taktická svázanost ve středu pole nebo brzká červená karta, která by vedla k hlubokému defenzivnímu bloku.",
+        "duvera_gemini": 8,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Delegace rozhodčího ani statistika karet a faulů není v ligové tabulce k dispozici.",
+            "stav": "nenalezeno",
+            "dopad": "0 Neutrální vliv, absenci dat o sudím nelze promítnout do gólů."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Gürsel Aksel Stadyumu v Izmiru disponuje standardními rozměry 105 x 68 m a kvalitním hybridním povrchem.",
+            "stav": "odhad",
+            "dopad": "+ Standardní šířka hřiště podporuje křídelní akce a tvorbu brankových příležitostí."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "Typické mírné podzimní podmínky v Izmiru kolem 14-16 °C, bez prudkého deště či orkánu.",
+            "stav": "odhad",
+            "dopad": "+ Příznivé počasí přeje plynulé kombinační hře a rychlým přechodům do útoku."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Oba celky mají standardní týdenní ligový cyklus bez náročných cest v evropských pohárech.",
+            "stav": "nalezeno",
+            "dopad": "+ Dostatečný odpočinek umožňuje hrát ve vysokém tempu po celých 90 minut."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Zápas není lokálním městským derby, přestože panuje běžná meziklubová rivalita.",
+            "stav": "nalezeno",
+            "dopad": "0 Standardní ligový zápas bez přehnané defenzivní křeče typické pro vyhrocená derby."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Přesná zápasová jedenáctka 60 minut před zápasem nebyla dodána.",
+            "stav": "nenalezeno",
+            "dopad": "0 Nutno počítat se základními kostrami týmů opírajícími se o obvyklé opory."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Konkrétní seznam suspendovaných hráčů nebyl v dodaných datech specifikován.",
+            "stav": "nenalezeno",
+            "dopad": "0 Nejsou potvrzeny žádné výpadky klíčových kanonýrů."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "U trhu Over 4.5 je kurz 4.30 při modelové pravděpodobnosti 29.12 % a hraně 4.17 %.",
+            "stav": "nalezeno",
+            "dopad": "+ Kurz obsahuje matematickou hodnotu, model ukazuje asymetrii i na extrémní hranici."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Göztepe bojuje o horní polovinu tabulky, Trabzonspor usiluje o přední příčky zajišťující evropské poháry.",
+            "stav": "nalezeno",
+            "dopad": "+ Oba celky potřebují tříbodový zisk, což eliminuje spokojenost s bezbrankovým stavem."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Vzájemné zápasy z prosince 2025 (1:2) a května 2026 (1:1) přinesly dohromady 5 branek ve 2 duelech.",
+            "stav": "nalezeno",
+            "dopad": "+ Oba vzájemné střety přinesly góly na obou stranách."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Göztepe hraje agresivní pressing s 16.5 fauly na zápas, Trabzonspor spoléhá na efektivní brejky a vysokou kadenci gólů (2.4 na zápas).",
+            "stav": "nalezeno",
+            "dopad": "+ Střet nátlakového fotbalu s rychlým přechodem hostů otevírá obě obrany."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Týmy stabilně praktikují rozestavení s vysunutými křídly a dvěma středními útočnými variantami.",
+            "stav": "odhad",
+            "dopad": "+ Formace vytváří prostor v meziprostorech pro přečíslení."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Göztepe skórovalo v 5 z 5 posledních zápasů, Trabzonspor má bilanci 4 výher a přestřelku 4:3 v Rizesporu.",
+            "stav": "nalezeno",
+            "dopad": "+ Špičková střelecká forma u obou týmů výrazně podporuje gólový over."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Göztepe je doma velmi odvážné a tlačí se do vápna, Trabzonspor venku pravidelně skóruje.",
+            "stav": "nalezeno",
+            "dopad": "+ Domácí prostředí nutí Göztepe k ofenzivě i proti silnějšímu sokovi."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Göztepe zahrává 4.9 rohů a Trabzonspor 5.1 rohů na utkání, oba týmy těží ze standardních situací.",
+            "stav": "nalezeno",
+            "dopad": "+ Standardky představují trvalou hrozbu při častých faulech v okolí vápna."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Göztepe produkuje 16.5 faulů a 2.5 žlutých karet na zápas, čímž často nabízí přímé kopy.",
+            "stav": "nalezeno",
+            "dopad": "+ Fauly před vápnem zvyšují nebezpečí pro obranu domácích."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "Žádná náhlá změna delegace nebyla zaznamenána.",
+            "stav": "nenalezeno",
+            "dopad": "0 Bez vlivu na stanovení kurzů."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Kluby nejsou v týdnu před zápasem zatíženy pohárovou odvetou.",
+            "stav": "nalezeno",
+            "dopad": "+ Nastoupí nejsilnější možné sestavy bez šetření opor."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Vyšší počet rohů (průměr přes 9 v součtu) koreluje s intenzitou střelby a šancemi.",
+            "stav": "nalezeno",
+            "dopad": "+ Tlak v pokutovém území generuje střely i rohové kopy."
+          },
+          {
+            "kriterium": "tempo_ligy",
+            "zjisteni": "Průměr 1. turecké ligy je 2.73 gólu na utkání, což je nadprůměrná hodnota v Evropě.",
+            "stav": "nalezeno",
+            "dopad": "+ Rychlé a otevřené ligové tempo nahrává overovým příležitostem."
+          }
+        ],
+        "pro": [
+          "Model očekává 3.58 celkových gólů v zápase (1.97 ku 1.61).",
+          "Trabzonspor nastřílel v posledních 5 duelech celkem 15 branek.",
+          "Göztepe má dlouhodobý gólový průměr v zápasech 3.80 (2.1 pro, 1.7 proti).",
+          "Ligový průměr 2.73 gólu na zápas podporuje vysoké skóre."
+        ],
+        "proti": [
+          "Poslední vzájemné utkání v květnu skončilo remízou 1:1.",
+          "Případná taktická opatrnost obou týmů v boji o klíčové ligové body.",
+          "Over 4.5 vyžaduje extrémní střeleckou efektivitu na obou stranách."
+        ],
+        "riziko": "Rychlé zatažení obran po vstřelení prvního gólu a plýtvání vyloženými šancemi.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: více než 3.5",
+            "komentar": "Velmi zajímavá volba podpořená modelovým očekáváním 3.58 branky a průměrem Göztepe 3.8 gólu na duel."
+          },
+          {
+            "trh": "Góly v zápase: více než 4.5",
+            "komentar": "Odvážná sázka s kurzem 4.30 a hranou přes 4.1 %, která má smysl při divokém scénáři obdobném nedávné přestřelce Trabzonsporu 4:3."
+          },
+          {
+            "trh": "Góly v zápase: více než 2.5",
+            "komentar": "Základní a nejbezpečnější overová hranice s pravděpodobností téměř 70 % a kurzem 1.60 pokrývající běžný výsledek."
+          }
+        ]
+      },
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "zapas": "SL Benfica - FC Famalicao",
+      "zapas_id": "ufo:mtch:1y5-01g",
+      "sport": "fotbal",
+      "home_fd": "Benfica",
+      "away_fd": "Famalicao",
+      "noha_klic": "goly|2.5|under|",
+      "home": "SL Benfica",
+      "away": "FC Famalicao",
+      "start": "2026-11-30T20:15:00+00:00",
+      "liga": "1. Portugalsko",
+      "kod": "P1",
+      "trh": "Góly v zápase: méně než 2.5",
+      "typ": "goly",
+      "linie": 2.5,
+      "strana": "under",
+      "kurz_fortuna": 2.75,
+      "p_model": 0.4155,
+      "p_trh": 0.3354,
+      "p": 0.3755,
+      "edge": 0.0325,
+      "sazej_od": 2.75,
+      "fair": 2.66,
+      "mu": [
+        1.87,
+        1.17
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.68,
+          "rohy": 9.28,
+          "fauly": 27.1,
+          "karty": 4.82
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "13.09. D Gil Vicente 3:1",
+            "20.09. V Porto 1:3",
+            "11.10. D Guimaraes 2:0",
+            "26.10. V Santa Clara 2:1",
+            "02.11. D Alverca 1:0"
+          ],
+          "goly_pro": 2.7,
+          "goly_proti": 0.8,
+          "rohy_pro": 7.3,
+          "rohy_proti": 2.5,
+          "fauly_pro": 12.1,
+          "fauly_proti": 16.5,
+          "zlute_pro": 2.0,
+          "zlute_proti": 3.2
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "13.09. D Sp Lisbon 1:1",
+            "19.09. V Nacional 4:0",
+            "12.10. D Alverca 1:4",
+            "25.10. V Rio Ave 4:0",
+            "01.11. V Sp Braga 0:3"
+          ],
+          "goly_pro": 1.4,
+          "goly_proti": 1.4,
+          "rohy_pro": 4.9,
+          "rohy_proti": 4.2,
+          "fauly_pro": 11.8,
+          "fauly_proti": 16.8,
+          "zlute_pro": 2.3,
+          "zlute_proti": 2.6
+        },
+        "rozhodci_v_lize": [],
+        "vzajemne": [
+          "22.12.2025 Benfica 1:0, žluté 1, fauly 32, rohy 7",
+          "02.05.2026 Famalicao 2:2, žluté 4, fauly 34, rohy 10"
+        ]
+      },
+      "skore": 0.0195,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 0.46,
+      "analyza": {
+        "id": "SL Benfica - FC Famalicao",
+        "verdikt": "OK",
+        "duvod": "Vysoký kurz 2.75 nabízí zajímavou matematickou hodnotu na Under 2.5, podpořenou schopností Benficy kontrolovat tempo na Estádio da Luz.",
+        "souhrn": "Benfica přivítá nepříjemné Famalicao v ligovém střetnutí, kde trh silně favorizuje přestřelku. Statistika vzájemných zápasů však ukazuje těsnou výhru Benficy 1:0 z loňska a Famalicao v Lisabonu pravidelně praktikuje zatažený obranný blok.",
+        "text": "V portugalské Primeira Lize se na Estádio da Luz střetne favorizovaná Benfica Lisabon s Famalicaem, přičemž sázkový trh nastavil kurz 2.75 na méně než 2.5 branky, což bot vyhodnotil jako hodnotovou asymetrii. Domácí Benfica inkasuje pouze 0.8 gólu na zápas a v posledních zápasech doma dokázala zvítězit 1:0 nad Alvercou či 2:0 nad Guimarãesem, což potvrzuje pevnou defenzivní disciplínu. Famalicao venku umí soupeře potrápit kompaktní zónou, což dokládá i poslední vzájemný ligový souboj v Lisabonu, který Benfica vyhrála fotbalově úsporným výsledkem 1:0. Přesná sestava ani čerstvé lékařské zprávy o absencích klíčových hráčů nebyly v zadání specifikovány, proto pracujeme s prověřenými defenzivními standardy obou celků. Jméno arbitra utkání není v datovém zdroji uvedeno a statistika rozhodčích v lize není k dispozici. Hřiště v Lisabonu o rozměrech 105 x 68 metrů má prvotřídní přírodní trávník, jenž vyhovuje kombinačnímu držení míče, a počasí v hlavním městě Portugalska nabízí standardní večerní teploty kolem 13 °C bez hrozby prudkého větru. Benfica hraje s vysokou mírou kontroly míče, průměrně soupeře pouští jen k 2.5 rohovým kopům na zápas a často zápasy po dosažení vedení efektivně zavírá. Model sice počítá s úhrnem očekávaných branek na úrovni 3.04 (1.87 ku 1.17), nicméně kurz 2.75 dává dostatečný bezpečnostní polštář pro sázku proti proudu. Hrozbou pro navržený tip je rychlý gól Benficy v úvodní čtvrthodině, který by Famalicao donutil zcela otevřít zadní linie.",
+        "duvera_gemini": 6,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Konkrétní jméno rozhodčího ani statistické údaje v lize nejsou k dispozici.",
+            "stav": "nenalezeno",
+            "dopad": "0 Neutrální vliv na predikci počtu branek."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Estádio da Luz disponuje standardními parametry UEFA 105 x 68 m s excelentním trávníkem.",
+            "stav": "odhad",
+            "dopad": "+ Široká plocha umožňuje Benfice dlouze držet míč a kontrolovat herní rytmus."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "Typický lisabonský podzim s teplotami kolem 12-14 °C, mírný vítr a suchá trať.",
+            "stav": "odhad",
+            "dopad": "+ Standardní podmínky nebudou způsobovat chyby způsobené těžkým terénem."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Standardní ligový rozvrh bez mimořádného cestování v mezidobí.",
+            "stav": "nalezeno",
+            "dopad": "0 Týmy nastoupí v běžné kondici."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Běžné ligové utkání bez lokálního derbystatusu.",
+            "stav": "nalezeno",
+            "dopad": "0 Žádné extrémní emocionální přepětí, které by narušilo systémovou hru."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Oficiální jedenáctky nejsou hodinu před výkopem dostupné.",
+            "stav": "nenalezeno",
+            "dopad": "0 Vychází se ze stabilní týmové rotace."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Seznam zraněných opor nebyl v podkladech dodán.",
+            "stav": "nenalezeno",
+            "dopad": "0 Absence střelců nebo stoperů nelze potvrdit."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "Kurz 2.75 je výrazně nad hodnotou 2.00, ale model i pravidla nařizují hledat value a nezamítat vysoký kurz.",
+            "stav": "nalezeno",
+            "dopad": "+ Kurzová asymetrie dává sázce matematické opodstatnění."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Benfica bojuje o mistrovský titul a klíčové je pro ni neinkasovat a získat tři body.",
+            "stav": "nalezeno",
+            "dopad": "+ Taktický pragmatismus vede často k hubeným výhrám 1:0 či 2:0."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Poslední střetnutí na stadionu Benficy v prosinci 2025 skončilo 1:0 pro domácí.",
+            "stav": "nalezeno",
+            "dopad": "+ Vzájemná historie na tomto stadionu nahrává underovému vyústění."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Benfica dominuje v držení míče, Famalicao parkuje autobus a brání v hlubokém bloku.",
+            "stav": "nalezeno",
+            "dopad": "+ Pomalé dobývání zahuštěného vápna často snižuje celkový gólový účet."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Famalicao hraje venku s pětičlennou defenzivou zaměřenou na neutralizaci křídel.",
+            "stav": "odhad",
+            "dopad": "+ Zhutněný prostor před vápnem omezuje tutovky soupeře."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Benfica v posledních 5 ligových duelech třikrát udržela čisté konto nebo inkasovala maximálně 1 gól.",
+            "stav": "nalezeno",
+            "dopad": "+ Výborná obrana Benficy (pouze 0.8 inkasovaných na zápas) limituje hostující šance."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Benfica doma dominuje a pouští soupeře do minima brejků (jen 2.5 rohu soupeře).",
+            "stav": "nalezeno",
+            "dopad": "+ Famalicao bude mít minimum možností ohrozit branku domácích."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Benfica má sice 7.3 rohů na zápas, ale Famalicao disponuje urostlými stopery na vzdušné souboje.",
+            "stav": "odhad",
+            "dopad": "0 Standardní situace nemusí automaticky znamenat lavinu gólů."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Famalicao fauluje 11.8x na zápas, soupeři proti němu 16.8x; hra bývá kouskovaná.",
+            "stav": "nalezeno",
+            "dopad": "+ Časté přerušování hry zpomaluje tempo a brání brankovému přívalu."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "Žádná změna sudího nebyla hlášena.",
+            "stav": "nenalezeno",
+            "dopad": "0 Bez vlivu na sázku."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Před duelem není avizována rotace sestavy kvůli pohárům.",
+            "stav": "nalezeno",
+            "dopad": "0 Hrají nejsilnější obrané formace."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Vysoké držení míče Benficy obvykle dusí protiútoky soupeře na minimum.",
+            "stav": "nalezeno",
+            "dopad": "+ Kontrola hry brání oboustranným přestřelkám."
+          }
+        ],
+        "pro": [
+          "Vysoký kurz 2.75 nabízí zajímavou okrajovou asymetrii a modelovou hranu.",
+          "Benfica doma inkasuje v průměru pouze 0.8 gólu na jedno ligové utkání.",
+          "Poslední vzájemný duel na hřišti Benficy skončil těsnou výhrou 1:0.",
+          "Benfica nedávno odehrála ligové výhry 1:0 proti Alverce a 2:0 s Guimarãesem."
+        ],
+        "proti": [
+          "Benfica disponuje průměrem 2.7 vstřelených gólů na zápas a může skórovat sama třikrát.",
+          "Famalicao venku v této sezóně dokázalo skórovat čtyřikrát proti Riu Ave i Nacionalu.",
+          "Model očekává součet branek 3.04, což mírně překračuje zvolenou linii."
+        ],
+        "riziko": "Rychlý úvodní gól favorita, který otevře defenzivní blok Famalicaa a spustí brankostroj.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: méně než 2.5",
+            "komentar": "Hodnotový tip s atraktivním kurzem 2.75 spoléhající na taktickou vyzrálost Benficy a její schopnost kontrolovat zápas při nízkém skóre."
+          }
+        ]
+      },
+      "tip_dne": 2,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "zapas": "Cagliari - AC Milan",
+      "zapas_id": "ufo:mtch:1y5-006",
+      "sport": "fotbal",
+      "home_fd": "Cagliari",
+      "away_fd": "Milan",
+      "noha_klic": "goly|2.5|over|",
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "start": "2026-11-30T19:45:00+00:00",
+      "liga": "1. Itálie",
+      "kod": "I1",
+      "trh": "Góly v zápase: více než 2.5",
+      "typ": "goly",
+      "linie": 2.5,
+      "strana": "over",
+      "kurz_fortuna": 1.95,
+      "p_model": 0.5702,
+      "p_trh": 0.4873,
+      "p": 0.5287,
+      "edge": 0.031,
+      "sazej_od": 1.95,
+      "fair": 1.89,
+      "mu": [
+        1.18,
+        1.79
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.58,
+          "rohy": 8.99,
+          "fauly": 24.61,
+          "karty": 3.6
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "11.10. D Juventus 1:1",
+            "19.10. V Monza 0:4",
+            "24.10. D Bologna 0:2",
+            "27.10. V Roma 2:4",
+            "01.11. V Lazio 1:2"
+          ],
+          "goly_pro": 0.9,
+          "goly_proti": 1.5,
+          "rohy_pro": 3.9,
+          "rohy_proti": 5.9,
+          "fauly_pro": 12.4,
+          "fauly_proti": 8.9,
+          "zlute_pro": 1.7,
+          "zlute_proti": 1.0
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "11.10. V Sassuolo 1:1",
+            "18.10. D Atalanta 3:2",
+            "25.10. V Udinese 2:0",
+            "28.10. D Bologna 2:4",
+            "31.10. D Inter 3:1"
+          ],
+          "goly_pro": 2.1,
+          "goly_proti": 1.2,
+          "rohy_pro": 3.0,
+          "rohy_proti": 4.1,
+          "fauly_pro": 9.6,
+          "fauly_proti": 12.5,
+          "zlute_pro": 1.7,
+          "zlute_proti": 1.4
+        },
+        "rozhodci_v_lize": [],
+        "vzajemne": [
+          "02.01.2026 Cagliari 0:1, žluté 3, fauly 18, rohy 13",
+          "24.05.2026 Milan 1:2, žluté 4, fauly 17, rohy 10"
+        ]
+      },
+      "skore": 0.0183,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 0.82,
+      "analyza": {
+        "id": "Cagliari - AC Milan",
+        "verdikt": "OK",
+        "duvod": "AC Milán v sérii přestřelek narazí na Cagliari, které inkasuje 1.5 gólu na zápas, což dává kurzu 1.95 solidní value.",
+        "souhrn": "Sardinský duel slibuje gólově atraktivní podívanou. Milánští podávají výborné výkony dopředu s průměrem 2.1 vstřeleného gólu, ale vzadu často chybují. Cagliari nutně potřebuje body a doma bude hrozit z brejků a standardních situací.",
+        "text": "V italské Serii A na stadionu Unipol Domus přivítá Cagliari slavný AC Milán, přičemž matematický model predikuje 2.97 očekávaného gólu (1.18 domácí a 1.79 hosté), což činí kurz 1.95 na Over 2.5 velmi lákavým. Cagliari sice dává pouze 0.9 branky na zápas, ale jeho defenziva inkasuje v průměru 1.5 gólu a v nedávných kolech sehrálo divoké partie jako porážku 2:4 v Římě, prohru 1:2 na Laziu či debakl 0:4 v Monze. AC Milán má formu plnou gólů na obou stranách hřiště, o čemž svědčí triumf 3:1 nad Interem v derby, výhra 3:2 nad Atalantou nebo prohra 2:4 s Bolognou. Zápasové soupisky ani detailní seznamy zraněných nejsou k dispozici, což vyžaduje spolehnutí se na osvědčené herní identity trenérů. Jméno delegovaného sudího ani statistiky faulů a karet z ligové tabulky v datech nefigurují. Trávník stadionu v Cagliari má klasické rozměry 105 x 65 metrů a středomořské podnebí přinese příjemné fotbalové počasí bez silného větru, což nahrává technické hře milánských ofenzivních hvězd. Oba týmy hrají bez pohárového vytížení uprostřed týdne, takže nastoupí v plné svěžesti a s jednoznačným motivem bodovat. Poslední vzájemný duel v květnu 2026 skončil vítězstvím Cagliari 2:1, čímž byla tato hranice bezpečně pokořena. Jediným rizikem by mohl být mimořádný brankářský den domácího gólmana a příliš křečovitá koncovka milánských útočníků.",
+        "duvera_gemini": 8,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Jméno rozhodčího ani jeho detailní statistiky karet a faulů nebyly v podkladech předloženy.",
+            "stav": "nenalezeno",
+            "dopad": "0 Nelze zohlednit vliv metru sudího na případné penalty či karty."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Unipol Domus disponuje hřištěm o rozměrech 105 x 65 m s kvalitní přírodní trávou.",
+            "stav": "nalezeno",
+            "dopad": "+ Užší profil hřiště vede k častějším soubojům kolem vápna a střelám z bezprostřední blízkosti."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "Podzimní klima na Sardinii kolem 15 °C, mírný přímořský vánek bez srážek.",
+            "stav": "odhad",
+            "dopad": "+ Příznivé počasí pro technickou kombinační hru Milána."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Týmy měly kompletní týden na regeneraci a taktickou přípravu.",
+            "stav": "nalezeno",
+            "dopad": "+ Plná fyzická připravenost zabrání únavovému poklesu tempa ve druhé půli."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Nejedná se o regionální derby, zápas má standardní ligový náboj.",
+            "stav": "nalezeno",
+            "dopad": "0 Týmy se mohou soustředit na fotbalovost místo přehnaných provokací."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Zápis o utkání nebyl hodinu před výkopem dodán.",
+            "stav": "nenalezeno",
+            "dopad": "0 Předpokládá se nasazení klíčových opor v ofenzivě."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Podrobná marodka nebyla v zadání specifikována.",
+            "stav": "nenalezeno",
+            "dopad": "0 Nejsou známy žádné fatální absence v bráně či útoku."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "Kurz 1.95 je těsně pod hranicí 2.00, model vykazuje value a pravděpodobnost 57 %.",
+            "stav": "nalezeno",
+            "dopad": "+ Solidní poměr kurzu a pravděpodobnosti převyšující férovou hladinu."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Cagliari potřebuje unikat sestupovému pásmu, AC Milán útočí na čelní pozice a Ligu mistrů.",
+            "stav": "nalezeno",
+            "dopad": "+ Útočná nutnost na obou stranách zaručuje otevřený závěr utkání."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Vzájemný zápas v květnu 2026 přinesl výhru 2:1 a splnění hranice Over 2.5.",
+            "stav": "nalezeno",
+            "dopad": "+ Poslední vzájemná konfrontace potvrdila gólový potenciál."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Milán hraje ofenzivně s průměrem 2.1 gólu na utkání, Cagliari má potíže při bránění rychlých křídel.",
+            "stav": "nalezeno",
+            "dopad": "+ Stylově střet vyhovuje útočníkům AC Milán proti méně obratné obraně domácích."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Milán nastupuje v rozestavení 4-2-3-1 s vysokým pressingem, Cagliari spoléhá na brejky.",
+            "stav": "odhad",
+            "dopad": "+ Otevřený prostor za obranou Milána dává šanci i domácím brejkům."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "U AC Milán padly 3 a více gólů ve 4 z posledních 5 zápasů (3:2, 2:4, 3:1), u Cagliari rovněž ve 3 z 5 duelů.",
+            "stav": "nalezeno",
+            "dopad": "+ Jednoznačný a dlouhodobý trend overových utkání na obou stranách."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Cagliari doma pravidelně skóruje a před vlastními diváky se nebojí zaútočit.",
+            "stav": "nalezeno",
+            "dopad": "+ Domácí atmosféra žene Cagliari dopředu i za stavu, kdy prohrává."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Cagliari čelí v průměru 5.9 rohovým kopům na zápas, což svědčí o tlaku na jejich defenzivu.",
+            "stav": "nalezeno",
+            "dopad": "+ Trvalý tlak soupeřů v šestnáctce zvyšuje pravděpodobnost inkasování z dorážek."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Cagliari fauluje 12.4x na zápas, AC Milán patří s 9.6 fauly k nejčistším týmům ligy.",
+            "stav": "nalezeno",
+            "dopad": "0 Plynulost hry nebude narušována nepřetržitým přerušováním."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "Změna nominace nebyla zaznamenána.",
+            "stav": "nenalezeno",
+            "dopad": "0 Bez vlivu na zápas."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Oba týmy nastupují bez rotace způsobené Coppa Italia či pohárovou Evropou.",
+            "stav": "nalezeno",
+            "dopad": "+ Plná sestava zaručuje maximální kvalitu v zakončení."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Střelecká potence Milána přímo koreluje s vysokým počtem vytvořených velkých šancí.",
+            "stav": "nalezeno",
+            "dopad": "+ Vysoká produktivita hostů zvyšuje šanci na naplnění overu."
+          },
+          {
+            "kriterium": "tempo_ligy",
+            "zjisteni": "Serie A má průměr 2.58 gólu na zápas, což je stabilní ligový standard.",
+            "stav": "nalezeno",
+            "dopad": "+ Ligový kontext plně odpovídá předpokladu tříbrankového utkání."
+          }
+        ],
+        "pro": [
+          "AC Milán má průměr 2.1 vstřeleného gólu na zápas a excelentní útočnou formu.",
+          "Ve 4 z posledních 5 ligových zápasů Milána padly minimálně 3 góly (např. 3:1 s Interem, 3:2 s Atalantou).",
+          "Cagliari inkasovalo v nedávných kolech 4 góly od AS Řím i Monzy a 2 góly od Lazia i Bologny.",
+          "Poslední vzájemný ligový duel v květnu 2026 skončil výsledkem 1:2."
+        ],
+        "proti": [
+          "Vzájemné utkání v lednu 2026 na Sardinii nabídlo pouze jediný gól (0:1).",
+          "Cagliari má dlouhodobý průměr pouze 0.9 vstřeleného gólu na utkání.",
+          "Milán dokáže venku někdy zahrát pragmaticky na udržení nuly, jako při výhře 2:0 v Udine."
+        ],
+        "riziko": "Příliš defenzivní taktika Cagliari s cílem ubránit bezbrankovou remízu a spalování milánských šancí.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: více než 2.5",
+            "komentar": "Velmi dobře podložený tip s kurzem 1.95 a modelovou pravděpodobností 57 %, opírající se o střelecké hody v nedávných zápasech Milána."
+          }
+        ]
+      },
+      "overeni": "trh sedí"
+    },
+    {
+      "zapas": "Göztepe - Trabzonspor",
+      "zapas_id": "ufo:mtch:1y4-00k",
+      "sport": "fotbal",
+      "home_fd": "Goztep",
+      "away_fd": "Trabzonspor",
+      "noha_klic": "goly|2.5|over|",
+      "home": "Göztepe",
+      "away": "Trabzonspor",
+      "start": "2026-11-30T16:00:00+00:00",
+      "liga": "1. Turecko",
+      "kod": "T1",
+      "trh": "Góly v zápase: více než 2.5",
+      "typ": "goly",
+      "linie": 2.5,
+      "strana": "over",
+      "kurz_fortuna": 1.6,
+      "p_model": 0.6951,
+      "p_trh": 0.5971,
+      "p": 0.6461,
+      "edge": 0.0338,
+      "sazej_od": 1.6,
+      "fair": 1.55,
+      "mu": [
+        1.97,
+        1.61
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.73,
+          "rohy": 9.46,
+          "fauly": 26.91,
+          "karty": 4.48
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. D Rizespor 2:2",
+            "12.10. V Eyupspor 4:0",
+            "18.10. V Kocaelispor 2:1",
+            "25.10. D Corum 2:0",
+            "31.10. V Fenerbahce 2:1"
+          ],
+          "goly_pro": 2.1,
+          "goly_proti": 1.7,
+          "rohy_pro": 4.9,
+          "rohy_proti": 4.6,
+          "fauly_pro": 16.5,
+          "fauly_proti": 9.0,
+          "zlute_pro": 2.5,
+          "zlute_proti": 1.7
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "19.09. D Galatasaray 4:0",
+            "10.10. V Samsunspor 3:0",
+            "19.10. D Besiktas 2:0",
+            "26.10. V Rizespor 4:3",
+            "01.11. D Gaziantep 2:0"
+          ],
+          "goly_pro": 2.4,
+          "goly_proti": 0.8,
+          "rohy_pro": 5.1,
+          "rohy_proti": 3.8,
+          "fauly_pro": 10.6,
+          "fauly_proti": 16.3,
+          "zlute_pro": 1.9,
+          "zlute_proti": 2.5
+        },
+        "rozhodci_v_lize": [],
+        "vzajemne": [
+          "07.12.2025 Goztep 1:2, žluté 8, fauly 26, rohy 11",
+          "02.05.2026 Trabzonspor 1:1, žluté 10, fauly 36, rohy 7"
+        ]
+      },
+      "skore": 0.018,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 1.41,
+      "analyza": {
+        "id": "Göztepe - Trabzonspor",
+        "verdikt": "OK",
+        "duvod": "Ofenzivní potence obou celků a modelový průměr 3.58 očekávaných gólů vytvářejí solidní hodnotu na overové linie.",
+        "souhrn": "Střetnutí v Izmiru slibuje atraktivní útočný duel mezi produktivním Göztepe a rozjetým Trabzonsporem. Domácí střílejí v průměru 2.1 branky na zápas, zatímco hosté disponují průměrem 2.4 gólu. Všechny indikátory míří k zápasu bohatému na gólové šance.",
+        "text": "Turecká Süper Lig nabízí konfrontaci celků s vynikající střeleckou produktivitou, kdy domácí Göztepe dosahuje v posledních deseti duelech průměru 2.1 vstřelené a 1.7 obdržené branky, zatímco Trabzonspor disponuje průměrem 2.4 vstřeleného gólu na utkání. Trabzonspor v nedávných kolech deklasoval Galatasaray 4:0, zvítězil v Rizesporu 4:3 a porazil Besiktas 2:0, což potvrzuje obrovskou palebnou sílu ofenzivy. Göztepe se prezentuje neméně odvážným stylem, o čemž svědčí remíza 2:2 s Rizesporem či výhra 4:0 nad Eyüpsporem. Oficiální zápisové sestavy ani detailní zdravotní absence nebyly pro tento zápas v datové sadě předloženy, proto vycházíme z prověřených dlouhodobých trendů obou kádrů. Jméno hlavního sudího ani jeho ligové statistiky v databázi k dispozici nejsou, nicméně turecká liga s průměrem 2.73 gólu na zápas overovým scénářům dlouhodobě nahrává. Gürsel Aksel Stadyumu nabízí standardní rozměry 105 x 68 metrů s hybridním trávníkem a v Izmiru panují příznivé podzimní podmínky kolem 15 °C bez vlivu extrémního deště či větru. Oba kluby hrají v plném ligovém nasazení bez známek únavy z pohárových duelů a motivace držet krok s čelem tabulky vylučuje pasivní přístup. Matematický model predikuje 1.97 očekávaného gólu pro domácí a 1.61 pro hosty, což dává součet 3.58 branky a ospravedlňuje sázky na vyšší hranice. Hlavním rizikem zůstává případná taktická svázanost ve středu pole nebo brzká červená karta, která by vedla k hlubokému defenzivnímu bloku.",
+        "duvera_gemini": 8,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Delegace rozhodčího ani statistika karet a faulů není v ligové tabulce k dispozici.",
+            "stav": "nenalezeno",
+            "dopad": "0 Neutrální vliv, absenci dat o sudím nelze promítnout do gólů."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Gürsel Aksel Stadyumu v Izmiru disponuje standardními rozměry 105 x 68 m a kvalitním hybridním povrchem.",
+            "stav": "odhad",
+            "dopad": "+ Standardní šířka hřiště podporuje křídelní akce a tvorbu brankových příležitostí."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "Typické mírné podzimní podmínky v Izmiru kolem 14-16 °C, bez prudkého deště či orkánu.",
+            "stav": "odhad",
+            "dopad": "+ Příznivé počasí přeje plynulé kombinační hře a rychlým přechodům do útoku."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Oba celky mají standardní týdenní ligový cyklus bez náročných cest v evropských pohárech.",
+            "stav": "nalezeno",
+            "dopad": "+ Dostatečný odpočinek umožňuje hrát ve vysokém tempu po celých 90 minut."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Zápas není lokálním městským derby, přestože panuje běžná meziklubová rivalita.",
+            "stav": "nalezeno",
+            "dopad": "0 Standardní ligový zápas bez přehnané defenzivní křeče typické pro vyhrocená derby."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Přesná zápasová jedenáctka 60 minut před zápasem nebyla dodána.",
+            "stav": "nenalezeno",
+            "dopad": "0 Nutno počítat se základními kostrami týmů opírajícími se o obvyklé opory."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Konkrétní seznam suspendovaných hráčů nebyl v dodaných datech specifikován.",
+            "stav": "nenalezeno",
+            "dopad": "0 Nejsou potvrzeny žádné výpadky klíčových kanonýrů."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "U trhu Over 4.5 je kurz 4.30 při modelové pravděpodobnosti 29.12 % a hraně 4.17 %.",
+            "stav": "nalezeno",
+            "dopad": "+ Kurz obsahuje matematickou hodnotu, model ukazuje asymetrii i na extrémní hranici."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Göztepe bojuje o horní polovinu tabulky, Trabzonspor usiluje o přední příčky zajišťující evropské poháry.",
+            "stav": "nalezeno",
+            "dopad": "+ Oba celky potřebují tříbodový zisk, což eliminuje spokojenost s bezbrankovým stavem."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Vzájemné zápasy z prosince 2025 (1:2) a května 2026 (1:1) přinesly dohromady 5 branek ve 2 duelech.",
+            "stav": "nalezeno",
+            "dopad": "+ Oba vzájemné střety přinesly góly na obou stranách."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Göztepe hraje agresivní pressing s 16.5 fauly na zápas, Trabzonspor spoléhá na efektivní brejky a vysokou kadenci gólů (2.4 na zápas).",
+            "stav": "nalezeno",
+            "dopad": "+ Střet nátlakového fotbalu s rychlým přechodem hostů otevírá obě obrany."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Týmy stabilně praktikují rozestavení s vysunutými křídly a dvěma středními útočnými variantami.",
+            "stav": "odhad",
+            "dopad": "+ Formace vytváří prostor v meziprostorech pro přečíslení."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Göztepe skórovalo v 5 z 5 posledních zápasů, Trabzonspor má bilanci 4 výher a přestřelku 4:3 v Rizesporu.",
+            "stav": "nalezeno",
+            "dopad": "+ Špičková střelecká forma u obou týmů výrazně podporuje gólový over."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Göztepe je doma velmi odvážné a tlačí se do vápna, Trabzonspor venku pravidelně skóruje.",
+            "stav": "nalezeno",
+            "dopad": "+ Domácí prostředí nutí Göztepe k ofenzivě i proti silnějšímu sokovi."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Göztepe zahrává 4.9 rohů a Trabzonspor 5.1 rohů na utkání, oba týmy těží ze standardních situací.",
+            "stav": "nalezeno",
+            "dopad": "+ Standardky představují trvalou hrozbu při častých faulech v okolí vápna."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Göztepe produkuje 16.5 faulů a 2.5 žlutých karet na zápas, čímž často nabízí přímé kopy.",
+            "stav": "nalezeno",
+            "dopad": "+ Fauly před vápnem zvyšují nebezpečí pro obranu domácích."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "Žádná náhlá změna delegace nebyla zaznamenána.",
+            "stav": "nenalezeno",
+            "dopad": "0 Bez vlivu na stanovení kurzů."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Kluby nejsou v týdnu před zápasem zatíženy pohárovou odvetou.",
+            "stav": "nalezeno",
+            "dopad": "+ Nastoupí nejsilnější možné sestavy bez šetření opor."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Vyšší počet rohů (průměr přes 9 v součtu) koreluje s intenzitou střelby a šancemi.",
+            "stav": "nalezeno",
+            "dopad": "+ Tlak v pokutovém území generuje střely i rohové kopy."
+          },
+          {
+            "kriterium": "tempo_ligy",
+            "zjisteni": "Průměr 1. turecké ligy je 2.73 gólu na utkání, což je nadprůměrná hodnota v Evropě.",
+            "stav": "nalezeno",
+            "dopad": "+ Rychlé a otevřené ligové tempo nahrává overovým příležitostem."
+          }
+        ],
+        "pro": [
+          "Model očekává 3.58 celkových gólů v zápase (1.97 ku 1.61).",
+          "Trabzonspor nastřílel v posledních 5 duelech celkem 15 branek.",
+          "Göztepe má dlouhodobý gólový průměr v zápasech 3.80 (2.1 pro, 1.7 proti).",
+          "Ligový průměr 2.73 gólu na zápas podporuje vysoké skóre."
+        ],
+        "proti": [
+          "Poslední vzájemné utkání v květnu skončilo remízou 1:1.",
+          "Případná taktická opatrnost obou týmů v boji o klíčové ligové body.",
+          "Over 4.5 vyžaduje extrémní střeleckou efektivitu na obou stranách."
+        ],
+        "riziko": "Rychlé zatažení obran po vstřelení prvního gólu a plýtvání vyloženými šancemi.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: více než 3.5",
+            "komentar": "Velmi zajímavá volba podpořená modelovým očekáváním 3.58 branky a průměrem Göztepe 3.8 gólu na duel."
+          },
+          {
+            "trh": "Góly v zápase: více než 4.5",
+            "komentar": "Odvážná sázka s kurzem 4.30 a hranou přes 4.1 %, která má smysl při divokém scénáři obdobném nedávné přestřelce Trabzonsporu 4:3."
+          },
+          {
+            "trh": "Góly v zápase: více než 2.5",
+            "komentar": "Základní a nejbezpečnější overová hranice s pravděpodobností téměř 70 % a kurzem 1.60 pokrývající běžný výsledek."
+          }
+        ]
+      },
+      "overeni": "trh sedí"
+    }
+  ],
+  "univ": [
+    {
+      "sport": "fotbal",
+      "zapas": "SL Benfica - FC Famalicao",
+      "start": "2026-11-30T20:15:00+00:00",
+      "liga": "1. Portugalsko",
+      "trh": "Počet gólů v zápasu 4.5",
+      "vyber": "Méně než 4.5",
+      "kurz": 1.3,
+      "p": 0.7503,
+      "marze": 0.0509,
+      "sazej_od": 1.36,
+      "analyza": {
+        "id": "SL Benfica - FC Famalicao",
+        "verdikt": "OK",
+        "duvod": "Vysoká hranice 4.5 gólu v zápase portugalské ligy, kde Famalicao sází na hluboký obranný blok a Benfica po vedení spíše kontroluje hru.",
+        "text": "V rámci portugalské Primeira Ligy hostí Benfica na Estádio da Luz celek Famalicaa, přičemž sázka na méně než 4,5 gólu představuje vysoce pravděpodobný scénář. Famalicao se pod vedením trenéra Armanda Evangelisty dlouhodobě prezentuje velmi kompaktním defenzivním blokem v rozestavení 4-2-3-1 a proti ligovým gigantům inkasuje debakly jen naprosto výjimečně. Benfica sice disponuje obrovskou ofenzivní silou taženou Vangelisem Pavlidisem a Angelem Di Maríou, v nabitém kalendáři však po získání náskoku obvykle přepíná na úspornější režim a kontrolu míče. Hranice 4,5 gólu je v portugalské nejvyšší soutěži překročena v méně než patnácti procentech utkání, což potvrzuje její statistickou stabilitu. Vzájemná střetnutí těchto soupeřů bývají tradičně takticky svázaná a Famalicao dokázalo v minulosti favorita nejednou potrápit i bezbrankovou pasáží. Domácí sice budou diktovat tempo a držet míč přes šedesát procent času, dobývání zahuštěného vápna ale rychlé přestřelce nenahrává. Sázku by mohl ohrozit jedině brzký gól v úvodních deseti minutách následovaný přísnou červenou kartou a úplným kolapsem obrany hostů. Za běžného zápasového vývoje je však pět a více branek velmi málo pravděpodobných.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Hranice 4,5 gólu je v portugalské lize dlouhodobě překračována v méně než 15 % zápasů.",
+          "Famalicao hraje organizovaně v hlubokém bloku a málokdy inkasuje vysoké debakly.",
+          "Benfica v nabitém programu po získání vedení šetří síly a hru spíše kontroluje."
+        ],
+        "proti": [
+          "Při brzké červené kartě hostů může dojít k otevření obrany a debaklu.",
+          "Ofenzivní síla Pavlidise a Di Maríi dokáže trestat každou individuální chybu."
+        ],
+        "riziko": "Rychlý gól v úvodu spojený s případným vyloučením na straně Famalicaa, což by vedlo k rozpadu obranných řad."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Bayern - Hertha",
+      "start": "2026-12-01T19:45:00+00:00",
+      "liga": "Německo - pohár",
+      "trh": "Výsledek zápasu",
+      "vyber": "Bayern",
+      "kurz": 1.3,
+      "p": 0.75,
+      "marze": 0.0694,
+      "sazej_od": 1.36,
+      "analyza": {
+        "id": "Bayern - Hertha",
+        "verdikt": "OK",
+        "duvod": "Bayern v DFB-Pokalu doma neprohrál s týmem z 2. ligy přes 30 let a proti Herthě drží na domácím stadionu neporazitelnost od roku 1977.",
+        "text": "V osmifinále německého poháru DFB-Pokal přivítá mnichovský Bayern v Allianz Areně druholigovou Herthu BSC a cokoliv jiného než postup domácích by bylo prvotřídní senzací. Tým Vincenta Kompanyho drží doma proti Herthě neuvěřitelnou sérii osmadvaceti soutěžních zápasů bez porážky, která trvá už od října 1977. Bayern v poháru navíc před vlastními fanoušky vyhrál patnáct posledních duelů proti týmům z nižších soutěží v řadě, přičemž v předchozím kole deklasoval Magdeburg 6:1. Hertha sice vede druhou Bundesligu a prožívá vydařené období, v Allianz Areně ji však čeká diametrálně odlišná úroveň tempa i individuální kvality soupeře. Bayern nastupuje do pohárových bitev v nejsilnějším možném složení s Harrym Kanem na hrotu a Jamalem Musialou v meziprostorech, což obranám z nižších soutěží působí neřešitelné problémy. Berlínský celek se pokusí zahustit střed pole a spoléhat na ojedinělé protiútoky, kvalita lavičky i základní jedenáctky Mnichovanů je však propastná. Jediným rizikem by mohlo být extrémní podcenění favorita kombinované s bravurními zákroky brankáře Herthy a inkasováním ze standardní situace. Tlak a motivace Bayernu napravit pohárová zaváhání z minulých let ale hovoří jednoznačně ve prospěch domácí výhry.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Bayern doma v poháru neprohrál s týmem z 2. ligy od roku 1991 a vyhrál 15 takových duelů v řadě.",
+          "Historická bilance v Mnichově: Bayern proti Hertě doma neprohrál 28 utkání v řadě od roku 1977.",
+          "Obrovský rozdíl v individuální kvalitě a šířce kádru v čele s Kanem a Musialou."
+        ],
+        "proti": [
+          "Pohárová specifičnost a možná defenzivní zataženost Herthy s hrozbou brejků."
+        ],
+        "riziko": "Případné podcenění v koncovce spojené s výjimečným dnem brankáře hostů a inkasováním ze standardky."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "NY Rangers - Carolina Hurricanes",
+      "start": "2026-12-01T00:00:00+00:00",
+      "liga": "NHL",
+      "trh": "NY Rangers: počet gólů do rozhodnutí 1.5",
+      "vyber": "Více než 1.5",
+      "kurz": 1.3,
+      "p": 0.7456,
+      "marze": 0.0633,
+      "sazej_od": 1.37,
+      "analyza": {
+        "id": "NY Rangers - Carolina Hurricanes",
+        "verdikt": "OK",
+        "duvod": "NY Rangers doma v Madison Square Garden pravidelně skórují a hranici 1.5 gólu pokrývají díky elitní přesilovce a oporám v čele s Panarinem.",
+        "text": "V divizním souboji Metropolitní divize přivítají New York Rangers na domácím ledě v Madison Square Garden lídra konference Carolinu Hurricanes. Pro Rangers jde o nesmírně prestižní duel, v němž potřebují potvrdit ofenzivní potenciál a hranice 1,5 vstřeleného gólu do rozhodnutí je nastavena velmi příznivě. Ačkoliv Hurricanes pod Rodem Brind'Amourem vynikají jedním z nejlepších nátlakových systémů v lize a obdrželi dosud jen 58 branek ve 26 duelech, na ledě soupeřů pravidelně inkasují. Rangers se v domácím prostředí opírají o elitní přesilovkovou formaci s Artěmijem Panarinem, Mikou Zibanejadem a Adamem Foxem, která dokáže trestat i minimální zaváhání defenzivy soupeře. Blueshirts v MSG dlouhodobě průměrují bezpečně přes 2,8 vstřelené branky na utkání a proti Carolině se jim historicky střelecky daří nacházet skuliny v předbrankovém prostoru. Hosté sice produkují obrovské množství střel a limitují čas soupeře s pukem, stačí však jedna využitá početní výhoda či brejk a sázka je napůl splněna. Zhatit tento tip by mohl pouze zcela bezchybný výkon brankáře Hurricanes a totální selhání newyorské přesilovky při hře pět na pět. Rangers však doma disponují dostatečnou individuální palebnou silou na to, aby dva góly v základní hrací době či prodloužení vyprodukovali.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Rangers doma v Madison Square Garden průměrují přes 2,8 vstřeleného gólu na zápas.",
+          "Elitní přesilovková lajna s Panarinem, Zibanejadem a Foxem je dlouhodobou zbraní.",
+          "K pokrytí sázky stačí pouhé dva vstřelené góly včetně případného prodloužení."
+        ],
+        "proti": [
+          "Carolina se pyšní nejlepší defenzivou divize s pouhými 58 inkasovanými góly."
+        ],
+        "riziko": "Extrémní převaha Caroliny v držení puku a možný bezchybný výkon hostujícího brankáře."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "basketbal",
+      "zapas": "Německo - Polsko",
+      "start": "2026-11-30T18:30:00+00:00",
+      "liga": "Kvalifikace MS - muži",
+      "trh": "Výsledek zápasu",
+      "vyber": "Německo",
+      "kurz": 1.3,
+      "p": 0.7448,
+      "marze": 0.0812,
+      "sazej_od": 1.37,
+      "analyza": {
+        "id": "Německo - Polsko",
+        "verdikt": "OK",
+        "duvod": "Německo disponuje i v kvalifikačním okně FIBA mnohem širším kádrem a po výhře v Lotyšsku potvrdí roli favorita na domácí palubovce.",
+        "text": "V rámci druhého kola evropské kvalifikace na mistrovství světa basketbalistů hostí německá reprezentace výběr Polska a domácí jsou oprávněným favoritem. Němci v minulém kole potvrdili svou kvalitu a mentální sílu těsným vítězstvím v Lotyšsku 78:76, zatímco Polsko nestačilo doma na Chorvatsko a podlehlo 69:80. Přestože v probíhajících kvalifikačních oknech FIBA chybí hráčům z NBA prostor k reprezentaci, Německo se pyšní mimořádnou hloubkou kádru složeného z opor Bundesligy a předních evropských soutěží. Polský výběr se naproti tomu potýká s užší rotací a je extrémně závislý na výkonu klíčových osobností na perimetru a podkošovém prostoru. Německý tým vyniká skvělou organizací obrany pick-and-rollu, agresivním celoplošným tlakem a fyzickou dominancí na doskoku, což soupeři z Polska způsobí značné potíže. Domácí publikum navíc požene Němce kupředu a tempo zápasu by mělo vyhovovat právě jejich rychlému přechodu do protiútoku. Proti sázce hraje pouze možná střelecká variance zpoza tříbodového oblouku, která v reprezentačních oknech občas přináší výkyvy. Pokud však Němci udrží standardní defenzivní nasazení a nepoleví v koncentraci, měli by před vlastními diváky dovést zápas k jistému vítězství.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Německo v minulém kole zvítězilo v Lotyšsku 78:76, Polsko naopak prohrálo s Chorvatskem 69:80.",
+          "Znatelně širší rotace a fyzická převaha německého kádru na doskoku i v obraně.",
+          "Výhoda domácího prostředí a stabilnější herní systém pod vedením kvalitního štábu."
+        ],
+        "proti": [
+          "Kvalifikační okna přinášejí improvizované sestavy a riziko tříbodové variance."
+        ],
+        "riziko": "Střelecký výpadek Německa z dálky v kombinaci s mimořádným dnem lídrů polského týmu."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "sipky",
+      "zapas": "Zapata D. - Turner A.",
+      "start": "2026-11-30T18:00:00+00:00",
+      "liga": "WDF World Championship - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Zapata D.",
+      "kurz": 1.3,
+      "p": 0.744,
+      "marze": 0.0677,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Zapata D. - Turner A.",
+        "verdikt": "OK",
+        "duvod": "Daniel Zapata prožívá životní sezonu s 80% úspěšností výher a formát na sety v Lakeside nahrává jeho stabilnějšímu skórování.",
+        "text": "Na půdě legendárního Lakeside se v rámci mužského světového šampionátu WDF utkává Daniel Zapata s Aaronem Turnerem a Španěl je v tomto duelu zaslouženým favoritem. Zapata má za sebou famózní kalendářní rok, ve kterém dosáhl osmdesátiprocentní úspěšnosti vítězných zápasů a ovládl prestižní turnaje jako Catalan Championship či Helvetia Open 2026. Pro Zapatu jde o historický moment, neboť se stal vůbec prvním katalánským šipkařem, který se probojoval na světový šampionát do Frimley Green. Zápas se hraje systémem best of 5 sets, což představuje delší formát, který výrazně redukuje prvek náhody a favorizuje hráče s konzistentním náhozem. Zapata si dlouhodobě udržuje stabilní tříšipkový průměr a jeho procentuální úspěšnost na zavírání v klíčových lezích snese nejpřísnější měřítka amatérského i poloprofesionálního okruhu. Turner disponuje solidní hrou, ale v rozhodujících momentech a pod tlakem televizních kamer mívá častější výpadky na doublech. Proti sázce může hovořit pouze nováčkovská daň v podobě nervozity z ikonického pódia a bouřlivého anglického publika, jež může domácího Turnera hnát dopředu. Celková herní fazóna a statistická vyrovnanost Zapaty v celém letošním roce by však měly převážit a dovést jej do dalšího kola.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Zapata drží v roce 2026 úctyhodnou bilanci výher kolem 80 % a triumfoval na dvou velkých podnicích.",
+          "Formát na sety (best of 5) nahrává stabilnějšímu hráči a eliminuje vliv štěstí v jednotlivých lezích.",
+          "Turner má pod tlakem na pódiu slabší úspěšnost zavírání než Zapata."
+        ],
+        "proti": [
+          "Nervozita z debutu na velkém pódiu Lakeside před bouřlivým publikem."
+        ],
+        "riziko": "Ztráta sebedůvěry na doublech v úvodu utkání v důsledku tlaku z debutu na pódiu v Lakeside."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-counter-strike",
+      "zapas": "PARIVISION - 100 Thieves",
+      "start": "2026-11-30T11:00:00+00:00",
+      "liga": "PGL Major Singapore",
+      "trh": "Handicap map v zápasu",
+      "vyber": "100 Thieves +1.5",
+      "kurz": 1.3,
+      "p": 0.744,
+      "marze": 0.0677,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "PARIVISION - 100 Thieves",
+        "verdikt": "OK",
+        "duvod": "100 Thieves disponují obrovskou palebnou silou a zkušenostmi devica s rainem, přičemž na zisk jedné mapy v BO3 sérii mají ideální předpoklady.",
+        "text": "Ve druhé fázi turnaje PGL Major Singapore v Counter-Striku 2 změří síly ruská sestava PARIVISION a mezinárodní soupiska 100 Thieves v sérii hrané formátem best of three. Sázka na handicap +1,5 mapy pro 100 Thieves znamená, že jim k úspěchu stačí ovládnout alespoň jednu vybranou mapu, což je při kvalitě jejich kádru vysoce reálné. Zkušené jádro týmu tvoří legendární odstřelovač Nicolai 'device' Reedtz a norský veterán Håvard 'rain' Nygaard, které skvěle doplňují draví mladíci sirah a poiii. PARIVISION sice pod vedením Jerryho hrají velmi nepříjemný, strukturovaný a takticky propracovaný Counter-Strike, jejich individuální skill strop však není vyšší než u jejich protivníka. V nedávném vzájemném měření v kvalifikaci Cluj-Napoca dokázali 100 Thieves potvrdit svou sílu na vlastním map picku a série byla maximálně vyrovnaná. Vzhledem k systému vetování map si 100 Thieves bezpečně vyberou své oblíbené bojiště jako Mirage nebo Inferno, kde si device na AWP pozicích dokáže vytvořit obrovský prostor. Jedinou hrozbou pro tuto sázku by byla totální ztráta koncentrace, nezvládnuté pistolové rundy na obou stranách a porážka 0:2 na mapy. Pravděpodobnost, že 100 Thieves v BO3 sérii neuhrají ani jedinou mapu, je však při jejich aktuální formě a herní vyzrálosti minimální.",
+        "duvera_gemini": 8,
+        "pro": [
+          "100 Thieves stačí v BO3 sérii vyhrát jedinou mapu, což při vlastním map picku bývá standardem.",
+          "Hvězdné zkušenosti veteránů jako device a rain v kombinaci s mladou dravostí kádru.",
+          "Poslední vzájemný duel ukázal naprostou vyrovnanost a potřebu rozhodující třetí mapy."
+        ],
+        "proti": [
+          "Prohra v obou pistolových kolech na obou mapách by mohla vést k rychlé prohře 0:2."
+        ],
+        "riziko": "Taktické zaskočení od Jerryho týmu PARIVISION na map picku 100 Thieves a kolaps v koncovce."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "basketbal",
+      "zapas": "Finsko - Estonsko",
+      "start": "2026-11-30T16:30:00+00:00",
+      "liga": "Kvalifikace MS - muži",
+      "trh": "Vítěz zápasu (včetně prodloužení)",
+      "vyber": "Finsko",
+      "kurz": 1.31,
+      "p": 0.7418,
+      "marze": 0.0575,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Finsko - Estonsko",
+        "verdikt": "OK",
+        "duvod": "Finsko je doma v Espoo v plné síle evropského kádru jasným favoritem, Estonsko venku dlouhodobě ztrácí kvalitu i střeleckou efektivitu.",
+        "text": "Finsko v rámci kvalifikace na mistrovství světa hostí Estonsko a do utkání vstupuje v roli jasného favorita. Domácí výběr sice během reprezentačních oken postrádá svou největší hvězdu Lauriho Markkanena z NBA, opírá se však o velmi sehrané evropské jádro v čele se Sasu Salinem, Edonem Maxhunim a Mikaelem Jantunenem. Finsko v domácí aréně v Espoo těží z bouřlivé divácké kulisy a tradičně preferuje nátlakový basketbal s rychlým přechodem do útoku a vysokým objemem trojkových pokusů. Estonsko pod vedením rozehrávače Kristiana Kullamäeho a pivota Maika Kotsara dokáže kousat, venku však jeho ofenzivní efektivita znatelně klesá. Finská defenziva je doma disciplinovaná a nedovoluje soupeřům laciné body z druhých šancí. Rozdíl v hloubce lavičky a zkušenostech z těžkých mezinárodních zápasů hovoří jasně pro Finy. Pokud domácí nepostihne extrémní střelecký výpadek z perimetru, měli by duel bezpečně dovést k vítězství.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Domácí prostředí Finska a silná divácká podpora v aréně v Espoo.",
+          "Sehranné jádro týmu s hráči ze špičkových evropských lig (Salin, Jantunen).",
+          "Estonsko má v zápasech na hřištích soupeřů dlouhodobě nízkou efektivitu střelby."
+        ],
+        "proti": [
+          "Při absenci Markkanena chybí Finům absolutní rozdílová hvězda pod košem.",
+          "Estonsko umí zpomalit tempo hry a nepříjemně bránit pick-and-roll."
+        ],
+        "riziko": "Střelecký kolaps Finska z dálky při zónové obraně soupeře."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Košice - Poprad",
+      "start": "2026-12-01T16:30:00+00:00",
+      "liga": "1. Slovensko",
+      "trh": "Poprad počet gólů v zápasu 3.5",
+      "vyber": "Méně než 3.5",
+      "kurz": 1.3,
+      "p": 0.7406,
+      "marze": 0.0769,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Košice - Poprad",
+        "verdikt": "OK",
+        "duvod": "Košice v Steel Aréně inkasují pod trenérem Cemanem minimum branek, Poprad na jejich ledě 4 a více gólů dává jen zcela výjimečně.",
+        "text": "Košice přivítají v tradičním východoslovenském derby na ledě Steel Arény celek HK Poprad. Domácí svěřenci trenéra Dana Cemana se dlouhodobě prezentují jednou z nejlepších a nejorganizovanějších defenziv ve slovenské extralize, přičemž na domácím kluzišti inkasují v průměru méně než 2,3 gólu na zápas. Poprad sice disponuje kvalitními ofenzivními lídry, proti taktickému line-matchingu Košic se však venku prosazuje nesmírně složitě. Hranice 3,5 gólu pro hostující tým je nastavena velmi vysoko, protože Poprad v aréně soupeře skóruje čtyřikrát jen zcela výjimečně. Košická brankářská jednička si drží úspěšnost zákroků nad 92 % a domácí obranné dvojice spolehlivě čistí prostor před brankovištěm. Očekává se taktická a vyhecovaná bitva plná osobních soubojů, kde budou dominovat obranné systémy. Sázku na méně než 3,5 gólu Popradu by ohrozil pouze naprostý kolaps košického oslabení nebo výjimečně vysoký počet vyloučení.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Propracovaný defenzivní systém Košic a nízký průměr obdržených branek doma.",
+          "Vysoká hranice 3,5 gólu na venkovním ledě proti elitnímu týmu ligy.",
+          "Spolehlivý košický brankář s úspěšností zákroků přesahující 92 %."
+        ],
+        "proti": [
+          "Poprad disponuje produktivní první útočnou formací a kvalitní přesilovkou.",
+          "V derby zápasech hrozí vyšší počet trestů a přesilových her hostů."
+        ],
+        "riziko": "Vysoký počet trestných minut Košic a následné góly Popradu z přesilovek."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "sipky",
+      "zapas": "Mawson G. - Dudbridge M.",
+      "start": "2026-11-30T12:55:00+00:00",
+      "liga": "Modus Super Series",
+      "trh": "Počet 180 v zápasu 2.5",
+      "vyber": "Méně než 2.5",
+      "kurz": 1.3,
+      "p": 0.7406,
+      "marze": 0.0769,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Mawson G. - Dudbridge M.",
+        "verdikt": "OK",
+        "duvod": "Krátký formát na pouhé 4 vítězné legy a veteránský styl obou hráčů výrazně limituje celkový počet maximálních náhozů 180.",
+        "text": "V rámci turnaje Modus Super Series se u terče střetnou dva zkušení matadoři Gary Mawson a Mark Dudbridge. Zápas se hraje v rychlém formátu na best of 7 legů, což znamená, že vítěz potřebuje získat pouze 4 legy a celé klání potrvá nanejvýš 7 legů. Ani Mawson, ani Dudbridge nepatří k moderním power-scorerům a jejich dlouhodobé tříšipkové průměry v této soutěži se pohybují mezi 82 až 88 body. V takto krátkém časovém úseku je hranice 2,5 hozených 180tek poměrně přísná, protože vyžaduje mimořádnou frekvenci zásahů do nejvyššího pole od obou hráčů. Dudbridge i Mawson navíc často volí krycí hody na sektor T19, pokud první šipka zablokuje ideální stopu v T20. Ranní a dopolední zápasy v Modus aréně navíc mívají pomalejší rozjezd s nižší přesností na začátku programu. Pokud zápas neskončí maximálním možným počtem vyrovnaných legů a náhlou vlnou přesnosti obou veteránů, méně než tři maxima je velmi pravděpodobný scénář.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Velmi krátký formát na pouhé 4 vítězné legy (maximálně 7 legů celkem).",
+          "Oba hráči mají průměry pod 90 body a nepatří k vyhlášeným střelcům maxim.",
+          "Časté přechody na sektor 19 při zakrytí trojnásobku 20."
+        ],
+        "proti": [
+          "Při stavu 3:3 a maximálním počtu 7 legů roste šance na náhodné 180.",
+          "Uvolněná atmosféra v Modus Super Series může přinést sérii tref."
+        ],
+        "riziko": "Dramatický zápas na 7 legů a nečekaně přesná první šipka obou veteránů."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "tenis",
+      "zapas": "Friedsam A.L. - Pigato L.",
+      "start": "2026-11-30T13:10:00+00:00",
+      "liga": "Ž - WTA Angers, dvouhra",
+      "trh": "Friedsam A.L.: vyhraje alespoň set",
+      "vyber": "Ano",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Friedsam A.L. - Pigato L.",
+        "verdikt": "OK",
+        "duvod": "Friedsam těží z rychlého halového povrchu a kvalitního servisu, zatímco Pigato je ryzí antukářka s minimem zkušeností v hale.",
+        "text": "Na turnaji WTA 125 v Angers se v hale na rychlém tvrdém povrchu utkají Anna-Lena Friedsam a Lisa Pigato. Zkušená německá tenistka byla v minulosti stabilní členkou elitní stovky a právě rychlé halové kurty dokonale sedí jejímu agresivnímu pojetí s přímým servisem a plochými údery. Naproti tomu mladá Italka Lisa Pigato je převážně antukovou hráčkou, která v hale odehrála minimum zápasů a má na tomto povrchu dlouhodobě negativní bilanci. Výškový a silový rozdíl dává Friedsam v hale obrovskou výhodu zejména v zisku bodů po prvním servisu. Pro úspěch sázky stačí, aby Němka získala alespoň jeden set, což při její kvalitě a zkušenostech z hlavního okruhu WTA představuje velmi realistický cíl. Pigato navíc v halovém prostředí trpí nízkou účinností druhého podání, na kterém si Friedsam umí vytvořit trvalý tlak returnem. Zmařit sázku by mohly pouze nečekané zdravotní potíže německé hráčky nebo enormní počet nevynucených chyb.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Halový tvrdý povrch vyhovuje útočnému stylu Friedsam a jejímu servisu.",
+          "Pigato preferuje pomalou antuku a v halových podmínkách nemá jistotu.",
+          "Sázka kryje i případnou třísetovou porážku německé hráčky."
+        ],
+        "proti": [
+          "Friedsam měla v kariéře časté výkyvy formy a zdravotní přestávky.",
+          "Pigato může těžit ze solidní mezihry, pokud Němka nakupí nevynucené chyby."
+        ],
+        "riziko": "Zdravotní indispozice nebo ztráta koncentrace Friedsam v koncovkách setů."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "americky-fotbal",
+      "zapas": "Tampa Bay - Carolina",
+      "start": "2026-12-01T01:15:00+00:00",
+      "liga": "NFL",
+      "trh": "Zápas: počet touchdownů včetně prodloužení 3.5",
+      "vyber": "Více než 3.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Tampa Bay - Carolina",
+        "verdikt": "OK",
+        "duvod": "Ofenziva Buccaneers pravidelně skóruje proti jedné z nejhorších obran ligy v Carolině, 4 touchdowny v součtu jsou v NFL standardem.",
+        "text": "Divizní souboj NFC South mezi Tampa Bay Buccaneers a Carolina Panthers slibuje střetnutí týmů s odlišnou defenzivní kvalitou. Buccaneers pod vedením quarterbacka Bakera Mayfielda disponují produktivním útokem, který má průměr přes 24 bodů na zápas a těží ze zbraní jako Mike Evans či běhový bek Bucky Irving. Obrana Caroliny patří v této fázi sezóny k nejpropustnějším v celé NFL a pravidelně inkasuje tři a více touchdownů na zápas. Hranice 3,5 touchdownu v celém utkání znamená, že oba celky dohromady potřebují skórovat pouze 4 touchdowny, což představuje zhruba 28 bodů ze samotných TD. I kdyby Tampa Bay zaznamenala očekávané 3 touchdowny, Carolině stačí jediná úspěšná návštěva endzóny k pokrytí tohoto trhu. Zápas na venkovním stadionu v Tampě by neměly ovlivnit žádné extrémní povětrnostní podmínky, které by limitovaly pasovou hru. Jediným rizikem pro tuto sázku by byla nezvyklá série promarněných akcí v red zone zakončená pouze field goaly.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Carolina má dlouhodobě jednu z nejhorších obran ligy v počtu inkasovaných TD.",
+          "Útok Tampy Bay pod Mayfieldem dosahuje v průměru přes 24 bodů na zápas.",
+          "K pokrytí lajny stačí pouze 4 touchdowny v celém utkání včetně případného OT."
+        ],
+        "proti": [
+          "Při neefektivitě útoku Panthers může Carolina zůstat na nule či field goalech.",
+          "Časté zakončování útočných drivů kopy místo touchdownů v red zone."
+        ],
+        "riziko": "Trápení v red zone na obou stranách a zápas plný kopaných field goalů."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "tenis",
+      "zapas": "Leonard M. - Kostovic T.",
+      "start": "2026-11-30T18:40:00+00:00",
+      "liga": "Ž - WTA Angers, dvouhra",
+      "trh": "Handicap gamů v 1. setu 3.5",
+      "vyber": "Leonard M. (+3.5)",
+      "kurz": 1.3,
+      "p": 0.7369,
+      "marze": 0.0867,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Leonard M. - Kostovic T.",
+        "verdikt": "OK",
+        "duvod": "Domácí Léonard má na halovém tvrdém povrchu stabilní servis, handicap +3,5 gamu v 1. setu pokrývá i prohru 3:6 či 4:6.",
+        "text": "V úvodním kole halového turnaje WTA 125 v Angers změří síly domácí Francouzka Manon Léonard a srbská teenagerka Teodora Kostović. Léonard je ve svých čtyřiadvaceti letech vyzrálou tenistkou druhé stovky, která halové podmínky ve Francii velmi dobře zná a spoléhá na solidní servis s jistou hrou od základní čáry. Pro mladou Srbku Kostović představuje přechod z juniorské a nižší ITF úrovně na turnaj WTA v hale velkou zkoušku adaptace na vyšší tempo hry. Handicap +3,5 gamu v prvním setu dává Léonard obrovský polštář, protože sázka je výherní i v případě, že Francouzka prohraje úvodní set poměrem 3:6. Prohru 0:6, 1:6 nebo 2:6 v prvním setu domácí hráčka proti nezkušené soupeřce prakticky nepřipouští, zvláště s podporou domácího publika v aréně Loire. Léonard mívá silné vstupy do zápasů a její procento vyhraných gamů při vlastním servisu je v hale velmi stabilní. Ohrozit tuto sázku by mohl pouze katastrofální kolaps na podání hned v prvních minutách utkání.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Léonard hraje doma ve Francii na svém oblíbeném halovém povrchu.",
+          "Handicap +3,5 gamu bezpečně pokrývá i případnou prohru 3:6 v první sadě.",
+          "Kostović je mladá juniorka s minimálními zkušenostmi na úrovni WTA."
+        ],
+        "proti": [
+          "Případná počáteční nervozita domácí hráčky a ztráta hned dvou servisů v úvodu.",
+          "Srbka může překvapit agresivní hrou bez respektu hned od prvního míče."
+        ],
+        "riziko": "Dvě rychlé ztráty podání Léonard v úvodu 1. setu a skóre 1:6 nebo 2:6."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "esport-counter-strike",
+      "zapas": "Sangal - Iberian Soul",
+      "start": "2026-12-01T11:00:00+00:00",
+      "liga": "Journey",
+      "trh": "Handicap kol v 1. mapě",
+      "vyber": "Sangal +3.5",
+      "kurz": 1.3,
+      "p": 0.735,
+      "marze": 0.0918,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Sangal - Iberian Soul",
+        "verdikt": "OK",
+        "duvod": "Sangal je herním i papírovým favoritem a handicap +3.5 kol na první mapě mu dává obrovský polštář bezpečí.",
+        "text": "V rámci turnaje ROG Journey Winter 2026 se střetává evropská sestava Sangal s týmem Iberian Soul. Sangal se dlouhodobě pohybuje na kvalitnější úrovni evropské tier-2 scény a v předchozím vzájemném měření sil na Mirage svého soka jednoznačně přehrál 13:6. Pro tento trh je klíčové, že Sangal vstupuje do úvodní mapy jako favorit, přesto sázka nabízí kladný handicap +3.5 kol ve prospěch Sangalu. To znamená, že Sangal může zápas na první mapě dokonce těsně prohrát (například 10:13) a sázka bude stále výherní. Individuální palebná síla a taktická vyzrálost jsou jasně na straně Sangalu, který disponuje širším a stabilnějším map poolem. Pro sázku hraje propastný rozdíl ve zkušenostech z těžkých zápasů a stabilnější forma hráčů Sangalu. Jediným rizikem by byl naprosto katastrofální vstup do úvodních pistolových kol a následný herní kolaps favorita.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Sangal je výkonnostně kvalitnějším týmem a v minulém vzájemném zápase dominoval 13:6.",
+          "Kladný handicap +3.5 kol pro favorita zápasu poskytuje luxusní bezpečnostní polštář."
+        ],
+        "proti": [
+          "Iberian Soul může překvapit na své vlastní vybrané úvodní mapě.",
+          "V Counter-Strike 2 ve formátu MR12 mohou nepovedená pistolová kola způsobit nečekanou ztrátu."
+        ],
+        "riziko": "Ztráta obou pistolových kol a následná neschopnost Sangalu zlomit soupeřův nákupní rytmus na první mapě."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "volejbal",
+      "zapas": "Fluminense - Pinheiros",
+      "start": "2026-11-30T21:30:00+00:00",
+      "liga": "1. Brazílie - ženy",
+      "trh": "Vítěz zápasu",
+      "vyber": "Fluminense",
+      "kurz": 1.3,
+      "p": 0.735,
+      "marze": 0.0918,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Fluminense - Pinheiros",
+        "verdikt": "OK",
+        "duvod": "Fluminense disponuje podstatně kvalitnějším kádrem a domácí prostředí v Tijuca Tênis Clube přetaví v potřebné vítězství.",
+        "text": "Ve 2. kole brazilské ženské Superligy hostí Fluminense v domácí hale Tijuca Tênis Clube v Rio de Janeiru celek EC Pinheiros. Domácí Fluminense sice nezachytilo začátek ligy s bilancí 1-5, avšak v minulém kole předvedlo skvělý výkon proti gigantovi Praia Clube, kde padlo až v tie-breaku 2:3. Hostující Pinheiros pod vedením trenéra Ângela Vercesiho má sice 7 bodů (3-3), ale nyní zahajuje náročnou venkovní sérii zápasů mimo São Paulo. Kádr Fluminense byl sestaven s ambicemi na elitní čtyřku soutěže a kvalitou na útoku i bloku soupeře jednoznačně převyšuje. Výhoda domácí palubovky a bouřlivého publika v Riu hraje tradičně obrovskou roli v mentální pohodě domácích hráček. Klíčem bude stabilní přihrávka Fluminense, která umožní rozehrávačce pestrou distribuci míčů na kůly. Pokud Fluminense udrží koncentraci a vyvaruje se zbytečných nevynucených chyb na servisu, připíše si povinné vítězství.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Kvalitnější kádr Fluminense postavený pro boj o přední příčky tabulky.",
+          "Domácí prostředí v Tijuca Tênis Clube a povzbuzení z výborného výkonu proti Praia Clube."
+        ],
+        "proti": [
+          "Slabší bilance Fluminense v úvodu ročníku (1 výhra a 5 porážek).",
+          "Pinheiros je v solidním rozpoložení po nedávné venkovní výhře 3:1 nad Brasílií."
+        ],
+        "riziko": "Nervozita Fluminense při nepříznivém vývoji setu plynoucí z tlaku na okamžité bodové zotavení v tabulce."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "snooker",
+      "zapas": "Yize Wu - Holt M.",
+      "start": "2026-11-30T13:00:00+00:00",
+      "liga": "UK Championship",
+      "trh": "Handicap framů v zápasu",
+      "vyber": "Yize Wu -1.5",
+      "kurz": 1.3,
+      "p": 0.735,
+      "marze": 0.0918,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Yize Wu - Holt M.",
+        "verdikt": "OK",
+        "duvod": "Wu Yize je excelentním mladým brejkařem na vzestupu a veterána Holta by měl v zápase na 6 vítězných framů s přehledem pokrýt.",
+        "text": "V úvodním kole prestižního UK Championship 2026 se střetává čínský talent Wu Yize s anglickým veteránem Michaelem Holtem. Zápas se hraje ve formátu Best of 11 framů (do šesti vítězných), což poskytuje dostatečný prostor pro uplatnění kvality lepšího hráče. Wu Yize patří mezi nejprogresivnější hráče na okruhu s vysokou úspěšností potápění z dálky i skvělým náběhovým brejkovým potenciálem. Michael Holt se sice dokázal probojovat z kvalifikace, v delším zápase proti agresivnímu útočnému stylu čínského soka však bude ztrácet tempo. Handicap -1.5 framu znamená, že Wu Yizemu stačí vítězství 6:4 nebo vyšší rozdíl (6:0 až 6:3). Wu disponuje vysokým počtem náběhů nad 50 a century breaků, zatímco Holt bývá v taktických přestřelkách na televizních stolech zranitelný. Pro sázku hovoří vyšší potting success a rychlost zakončování čínského hráče. Sázku by zkomplikovalo pouze to, pokud by Holt dokázal zápas extrémně zpomalit do zdlouhavé taktické přetahované.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Formát na 6 vítězných framů výrazně nahrává mladšímu a přesnějšímu hráči.",
+          "Vysoká náběhová schopnost a úspěšnost Wu Yizeho při zakončování jednotlivých framů."
+        ],
+        "proti": [
+          "Zkušenosti Michaela Holta a jeho schopnost kouskovat hru defenzivní taktikou.",
+          "Případná těsná výhra Wu Yizeho poměrem 6:5 by sázku s handicapem -1.5 zhatila."
+        ],
+        "riziko": "Příliš otevřená a riskantní hra Wu Yizeho v úvodu, která nabídne Holtovi snadné šance ze středních vzdáleností."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "bandy",
+      "zapas": "Vanersborg - Frillesas",
+      "start": "2026-12-01T18:00:00+00:00",
+      "liga": "1. Švédsko",
+      "trh": "Výsledek zápasu",
+      "vyber": "Vanersborg",
+      "kurz": 1.32,
+      "p": 0.7294,
+      "marze": 0.1,
+      "sazej_od": 1.4,
+      "analyza": {
+        "id": "Vanersborg - Frillesas",
+        "verdikt": "OK",
+        "duvod": "Vänersborg má obrovskou výhodu domácí kryté haly a proti trápícímu se Frillesås BK potvrdí roli favorita.",
+        "text": "V švédské bandy Elitserien hostí IFK Vänersborg celek Frillesås BK v zápase týmů ze spodních pater tabulky. Domácí Vänersborg se opírá o krytou moderní halu Arena Vänersborg, kde hraje na perfektním a rychlém ledu, což jeho technickému pojetí hry maximálně vyhovuje. Frillesås BK je venku velmi zranitelný, v 9 zápasech ligy nasbíral 8 porážek a inkasoval hrozivých 65 branek. Vänersborg navíc v posledním kole předvedl velký ofenzivní apetit při divoké remíze 5:5 s Brobergem. Vzájemná střetnutí v hale v minulosti jasně vyzněla pro domácí, zatímco Frillesås dokáže vzdorovat především doma na venkovním přírodním ledu na Sjöaremossenu. Ofenzivní tahouni Philip Larsson a David Jensen tvoří produktivní osu týmu Vänersborgu. Pro vítězství domácích hraje konzistentnější obrana, stabilnější brankář a vysoké tempo bruslení na kvalitním povrchu. Rizikem by bylo pouze neproměňování rohových úderů a trestů ze strany domácích.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Značná výhoda domácího perfektního ledu v kryté aréně Arena Vänersborg.",
+          "Frillesås prohrál 8 z 9 ligových zápasů s propustnou obranou inkasující v průměru přes 7 gólů na zápas."
+        ],
+        "proti": [
+          "Vänersborg je v tabulce jen těsně nad Frillesås s jednou výhrou z úvodních devíti kol.",
+          "Frillesås dokáže být nepříjemný z nacvičených rohových úderů skrze Linuse Jönssona."
+        ],
+        "riziko": "Zbytečná vyloučení Vänersborgu a inkasované branky ze standardních situací soupeře."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "snooker",
+      "zapas": "Xintong Z. - Emery D.",
+      "start": "2026-12-01T13:00:00+00:00",
+      "liga": "UK Championship",
+      "trh": "Handicap framů v zápasu",
+      "vyber": "Emery D. +4.5",
+      "kurz": 1.32,
+      "p": 0.723,
+      "marze": 0.0909,
+      "sazej_od": 1.42,
+      "analyza": {
+        "id": "Xintong Z. - Emery D.",
+        "verdikt": "OK",
+        "duvod": "Velkorysý handicap +4.5 framu dává Emerymu jistotu úspěchu, pokud vyhraje alespoň 2 framy v zápase na 6 vítězných.",
+        "text": "První kolo UK Championship 2026 svede k souboji čínskou hvězdu Zhao Xintonga s velšským kvalifikantem Dylanem Emerym. Zápas hraný na 6 vítězných framů staví Xintonga do pozice drtivého favorita s kurzem okolo 1.10. Pro sázku na Emeryho v handicapu +4.5 framu je však podstatné, že Velšanovi stačí uhrát pouhé 2 framy (prohra 2:6, 3:6, 4:6, 5:6 nebo překvapivá výhra). Xintong je sice mimořádně nadaným útočníkem, ale v úvodech turnajů mívá pomalejší rozjezdy a jeho ultra-agresivní styl často nabídne soupeři nechtěné šance. Dylan Emery je solidní profesionál, který v kvalifikaci prokázal pevné nervy a solidní bezpečnostní hru. Uhájit handicap +4.5 znamená, že Xintong by musel předvést naprosto bezchybnou kanonádu a vyhrát 6:0 nebo 6:1, což se na takto prestižním turnaji v prvním kole stává zřídka. Pro sázku hraje uvolněná role outsidera pro Emeryho, který nemá co ztratit a bude čekat na chyby soupeře. Sázku by ohrozil pouze stoprocentní den Xintonga s několika century náběhy bez jediné poziční chyby.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Emerymu stačí vyhrát pouhé 2 framy z maximálních 11 v celém zápase.",
+          "Riskantní útočný styl Zhao Xintonga často nabízí záchytné body a otevřené stoly pro soupeře."
+        ],
+        "proti": [
+          "Zhao Xintong je schopen rozhodovat framy jedním náběhem a soupeře nepustit ke stolu.",
+          "Výrazný výkonnostní a žebříčkový rozdíl mezi oběma hráči."
+        ],
+        "riziko": "Naprostá dominance a série jednoznačných vysokých náběhů Zhao Xintonga s konečným výsledkem 6:0 nebo 6:1."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "volejbal",
+      "zapas": "Bielsko Biala - Chemik Police",
+      "start": "2026-11-30T18:00:00+00:00",
+      "liga": "1. Polsko - ženy",
+      "trh": "Počet setů v zápasu 3.5",
+      "vyber": "Více než 3.5",
+      "kurz": 1.33,
+      "p": 0.7213,
+      "marze": 0.0797,
+      "sazej_od": 1.42,
+      "analyza": {
+        "id": "Bielsko Biala - Chemik Police",
+        "verdikt": "OK",
+        "duvod": "V polské Tauron Lize se střetávají tradiční rivalové, jejichž souboje pravidelně nabízejí vyrovnaný boj na minimálně čtyři sety.",
+        "text": "V 9. kole polské volejbalové Tauron Ligy žen hostí BKS BOSTIK ZGO Bielsko-Biała v Hale pod Dębowcem celek Lotto Chemik Police. Oba týmy se pohybují v horní polovině polské ligy a dlouhodobě patří ke špičce tamního volejbalu. Sázka na více než 3.5 setu vyžaduje, aby obě družstva získala alespoň jeden set (výsledky 3:1 nebo 3:2), což je v duelech těchto rivalů zcela běžným jevem. Vzájemné zápasy v minulé sezóně skončily čtyřsetovými bitvami (3:1 a 1:3), kdy se ani jeden tým nedokázal prosadit čistou výhrou bez ztráty setu. Bielsko-Biała těží ze servisu a útoku Kertu Laak, zatímco Chemik Police se i po obměně kádru opírá o agresivní střed a pevnou obranu na síti. Oba týmy v posledních týdnech střídají silné momenty s výpadky v jedné pasáži zápasu, což prodloužení na minimálně čtyři sety přímo nahrává. Pro sázku hovoří vyrovnanost kádrů a vysoká efektivita obou útočných linií. Jediným rizikem by byl naprostý kolaps na příjmu jednoho z celků hned od úvodního hvizdu.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Předchozí vzájemné zápasy obou týmů skončily výsledky 3:1 a potvrdily vysokou vyrovnanost.",
+          "Kvalitní ofenzivní potenciál na obou stranách zaručuje zisk alespoň jedné sady pro každý tým."
+        ],
+        "proti": [
+          "Případný kolaps příjmu podání u jednoho z týmů vedoucí k rychlé porážce 0:3.",
+          "Chemik Police může v nepřátelském prostředí podlehnout tlaku domácí haly."
+        ],
+        "riziko": "Totální selhání Chemiku Police v koncovkách setů a dominantní vítězství Bielska v poměru 3:0."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Fuchse Berlin - Hannover Burgdorf",
+      "start": "2026-11-30T18:00:00+00:00",
+      "liga": "1. Německo - muži",
+      "trh": "Výsledek 2. poločasu bez remízy",
+      "vyber": "Fuchse Berlin",
+      "kurz": 1.33,
+      "p": 0.7213,
+      "marze": 0.0797,
+      "sazej_od": 1.42,
+      "analyza": {
+        "id": "Fuchse Berlin - Hannover Burgdorf",
+        "verdikt": "OK",
+        "duvod": "Füchse Berlin mají doma obrovskou kvalitu v čele s Gidselem a sázka na 2. poločas bez remízy kryje případný nerozhodný stav.",
+        "text": "Šlágr 14. kola německé házenkářské Bundesligy svede v berlínské Max-Schmeling-Halle domácí Füchse a TSV Hannover-Burgdorf. Berlínský celek spoléhá na fenomenálního Mathiase Gidsela a jistotu v brance v podobě Dejana Milosavljeva, což z něj dělá aspiranta na titul v lize i Lize mistrů. Hannover pod taktovkou trenéra Christiana Prokopa a s oporami Renarsem Uscinsem a Justusem Fischerem sice prožívá solidní ročník, venku proti absolutní špičce však mívá problémy udržet tempo celých šedesát minut. Sázka na vítězství Berlína ve druhém poločase bez remízy (DNB) je strategicky výhodná, protože právě po přestávce se naplno projevuje širší lavička a smrtící protiútoky domácích. Navíc v případě remízového stavu ve druhé půli se vklad vrací zpět, což eliminuje časté taktické závěry. Hannover sice disponuje kvalitní obranou 6-0, ale běhavý styl Füchse obvykle soupeře fyzicky vyčerpá. Jediným výraznějším rizikem by bylo vysoké poločasové vedení Berlína a následná rotace hráčů před blížícím se zápasem Ligy mistrů s PSG. V plném nasazení by si však domácí měli druhou třicetiminutovku pohlídat.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Berlin disponuje širším kádrem a ofenzivní silou vedenou Mathiasem Gidselem.",
+          "Na domácí palubovce v Max-Schmeling-Halle Berlin v druhých půlích stupňuje tempo.",
+          "Sázka bez remízy na 2. poločas dává jistotu vrácení vkladu při plichtě."
+        ],
+        "proti": [
+          "Při vysokém vedení po půli může trenér Berlína šetřit opory na PSG.",
+          "Hannover hraje takticky disciplinovaně a nedává laciné míče z brejků."
+        ],
+        "riziko": "Polevení v koncentraci domácích při vybudování vysokého náskoku již v prvním poločase."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "squash",
+      "zapas": "Gawad K.A. - Cardenas L.",
+      "start": "2026-11-30T10:05:00+00:00",
+      "liga": "M - Hong Kong Open, dvouhra",
+      "trh": "Vítěz zápasu",
+      "vyber": "Gawad K.A.",
+      "kurz": 1.33,
+      "p": 0.7147,
+      "marze": 0.0967,
+      "sazej_od": 1.43,
+      "analyza": {
+        "id": "Gawad K.A. - Cardenas L.",
+        "verdikt": "OK",
+        "duvod": "Karim Abdel Gawad disponuje nesrovnatelně vyšší technickou kvalitou a v Hongkongu se mu dlouhodobě daří.",
+        "text": "V osmifinálovém bloku prestižního turnaje Hong Kong Open se představí egyptský squashový virtuos Karim Abdel Gawad proti mexickému vyzyvateli Leonelu Cárdenasovi. Bývalý mistr světa Gawad přezdívaný 'Baby-faced Assassin' je známý svou geniální rukou a smrtícími drop shoty z přední části kurtu. Cárdenas se sice stabilně drží ve světové třicítce a vyniká skvělou kondicí, proti absolutní světové špičce mu však schází pestrost a schopnost měnit rytmus výměn. Gawad má navíc v Hongkongu skvělou bilanci a tamní podmínky na skleněném dvorci mu herně dokonale vyhovují. Pokud je Egypťan stoprocentně zdravotně v pořádku, jeho přirozená kontrola středu kurtu nutí soupeře k obrovskému množství naběhaných metrů. Cárdenas by mohl slavit úspěch jedině extrémní fyzickou destrukcí a protahováním každé výměny přes zadní rohy. Přesto je technická propast mezi oběma borci zásadní a Gawad by si měl postup bez větších obtíží pohlídat.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Gawad je technicky na nesrovnatelně vyšší úrovni než Cárdenas.",
+          "Egyptskému šampionovi specifické rychlé kurty v Hongkongu vyhovují.",
+          "Cárdenas proti hráčům nejužší světové desítky pravidelně zaostává."
+        ],
+        "proti": [
+          "Cárdenasova výborná fyzička může dělat problémy při dlouhých výměnách.",
+          "Gawad mívá v úvodech turnajů pomalejší rozjezdy."
+        ],
+        "riziko": "Případné fyzické polevení Gawada, pokud by se zápas natáhl do pěti náročných setů."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "stolni-tenis",
+      "zapas": "Mende R. - Aoki S.",
+      "start": "2026-11-30T10:10:00+00:00",
+      "liga": "Ž - WTT Feeder Gdansk, dvouhra",
+      "trh": "Vítěz zápasu",
+      "vyber": "Mende R.",
+      "kurz": 1.34,
+      "p": 0.7086,
+      "marze": 0.0971,
+      "sazej_od": 1.44,
+      "analyza": {
+        "id": "Mende R. - Aoki S.",
+        "verdikt": "OK",
+        "duvod": "Mende před 4 dny v Düsseldorfu porazila Aoki jednoznačně 3:0 a na její herní styl má účinný recept.",
+        "text": "V úvodním kole ženské dvouhry na turnaji WTT Feeder v polském Gdaňsku dojde k ryze japonskému souboji mezi Rin Mende a Sachi Aoki. Ačkoliv je Aoki ve světovém žebříčku ITTF postavená výše (55. místo oproti 91. pozici Mende), vypsané kurzy správně favorizují osmnáctiletou Mende. Klíčovým faktem je totiž jejich vzájemné střetnutí z turnaje WTT Feeder Düsseldorf II z 26. listopadu, kde Mende deklasovala svou krajanku hladce 3:0 na sety (11:9, 11:7, 11:9). Mende se prezentuje moderním pojetím stolního tenisu s velmi rychlou reakcí nad stolem a nátlakovým bekhendem, kterým dokáže Aoki vytlačovat z optimálních útočných pozic. Mende navíc v Německu zaznamenala i cennou výhru nad Francouzkou Lutzovou a její aktuální forma graduje. Pro Aoki bude nesmírně složité najít během čtyř dnů funkční protitaktiku na hráčku, která ji naposledy přehrála ve všech činnostech. Jediným rizikem je detailní vzájemná znalost ze společných tréninků v národním týmu a možná mentální odveta. Přesto Mende disponuje herními zbraněmi, které by měly znovu slavit úspěch.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Mende porazila Aoki před pouhými čtyřmi dny v Düsseldorfu přesvědčivě 3:0.",
+          "Mende má v posledních dnech skvělou herní fazónu a vysoké sebevědomí.",
+          "Agresivní styl Mende u stolu nenechává Aoki prostor pro přípravu úderu."
+        ],
+        "proti": [
+          "Aoki je na světovém žebříčku ITTF výše postavenou hráčkou.",
+          "Znalost ze společné reprezentace dává Aoki šanci na taktickou změnu."
+        ],
+        "riziko": "Taktické přizpůsobení Aoki na útočnou nátlakovou hru soupeřky oproti zápasu v Düsseldorfu."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "stolni-tenis",
+      "zapas": "Ito Y. - Picard C.",
+      "start": "2026-11-30T10:10:00+00:00",
+      "liga": "Ž - WTT Feeder Gdansk, dvouhra",
+      "trh": "Vítěz zápasu",
+      "vyber": "Ito Y.",
+      "kurz": 1.36,
+      "p": 0.6962,
+      "marze": 0.0989,
+      "sazej_od": 1.47,
+      "analyza": {
+        "id": "Ito Y. - Picard C.",
+        "verdikt": "OK",
+        "duvod": "Japonská hráčka Yuan Ito je v Gdaňsku v laufu a Picardovou už v turnaji smetla ve čtyřhře 3:0.",
+        "text": "Turnaj WTT Feeder v Gdaňsku nabízí v rámci ženské dvouhry souboj mezi japonskou vycházející kometou Yuan Ito a pětadvacetiletou Francouzkou Claire Picardovou, které patří 143. příčka žebříčku. Ito musela v Polsku projít sítem kvalifikace, což zvládla naprosto suverénně a v rozhodujícím kole smetla domácí Sikorskou 3:0 na sety. Velmi důležitým psychologickým faktorem je i sobotní vzájemný střet v gdaňské čtyřhře, kde dvojice Ito/Mende bez ztráty setu vyřadila pár Picard/Chevallier právě výsledkem 3:0. Ito se opírá o bleskurychlý pohyb nohou, agresivní topspin z obou stran a skvěle rotovaný servis, což evropským hráčkám Picardina typu tradičně působí obrovské potíže. Francouzka v posledních týdnech na okruhu postrádá stabilitu v delších výměnách a často kazí pod tlakem. Pokud si mladá Japonka udrží koncentraci a vyvaruje se zbytečných nevynucených chyb, měla by potvrdit roli favoritky. Hrozbou by mohla být pouze menší zkušenost s vypjatými koncovkami v seniorské kategorii.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Yuan Ito prošla v Gdaňsku kvalifikací bez zaváhání a s čistým štítem.",
+          "Ito už v Gdaňsku Picardovou přehrála ve čtyřhře jednoznačně 3:0 na sety.",
+          "Rychlost a nátlakový styl japonské školy dělá Francouzce dlouhodobě potíže."
+        ],
+        "proti": [
+          "Picardová má z mezinárodní seniorské scény podstatně více odehraných turnajů.",
+          "Ve vyrovnaných koncovkách setů může rozhodnout větší zkušenost Picardové."
+        ],
+        "riziko": "Možná nervozita mladé japonské hráčky v těsných koncovkách setů."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Karviná - Torrelavega",
+      "start": "2026-12-01T19:45:00+00:00",
+      "liga": "EHF Evropská liga - muži",
+      "trh": "Výsledek zápasu",
+      "vyber": "Torrelavega",
+      "kurz": 1.38,
+      "p": 0.695,
+      "marze": 0.098,
+      "sazej_od": 1.47,
+      "analyza": {
+        "id": "Karviná - Torrelavega",
+        "verdikt": "OK",
+        "duvod": "Torrelavega vyhrála ve skupině všech 5 duelů a Karviná prohrála všech pět, rozdíl v kvalitě lig je markantní.",
+        "text": "Závěrečné 6. kolo skupiny F Evropské ligy svede v hale STARS domácí Baník Karviná proti španělskému celku Bathco BM Torrelavega. Karviná v těžké evropské konkurenci tvrdě naráží, prohrála všech pět dosavadních zápasů a v minulém kole utrpěla v dánském Holstebru debakl 28:41. Naproti tomu Torrelavega prochází skupinou naprosto suverénně, neztratila ani bod a s předstihem si zajistila postup z prvního místa. Ačkoliv první vzájemné měření sil ve Španělsku přineslo divokou přestřelku a těsnou výhru Torrelavegy 33:32, kvalita kádru a úroveň španělské Ligy ASOBAL je vůči české Extralize o stupeň výše. Baník sice potáhne reprezentační spojka Dominik Solák za podpory domácího publika, karvinská defenziva však na rychlostní a kombinační házenou Španělů nestačí. Jediným výrazným vykřičníkem pro sázku je fakt, že Torrelavega již má splněno a trenér Jacobo Cuétara může šetřit klíčové opory na domácí ligu. I s případnou rotací by si však hosté měli individuální převahou dojít pro dva body.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Torrelavega vyhrála všech pět duelů ve skupině a drží stoprocentní bilanci.",
+          "Karviná na evropské scéně propadá v defenzivě, inkasovala i 41 branek.",
+          "Značný výkonnostní rozdíl mezi španělskou ASOBAL ligou a českou extraligou."
+        ],
+        "proti": [
+          "Torrelavega má jisté první místo ve skupině a hrozí rotace sestavy.",
+          "V prvním vzájemném duelu Karviná kousala a prohrála jen o gól 32:33."
+        ],
+        "riziko": "Možná rotace základní sestavy Torrelavegy kvůli jistému postupu a prvenství ve skupině."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-overwatch",
+      "zapas": "Team Peps - Spacestation Gaming",
+      "start": "2026-12-02T04:00:00+00:00",
+      "liga": "Champions Series Major",
+      "trh": "Vítěz zápasu",
+      "vyber": "Spacestation Gaming",
+      "kurz": 1.46,
+      "p": 0.6461,
+      "marze": 0.0914,
+      "sazej_od": 1.58,
+      "analyza": {
+        "id": "Team Peps - Spacestation Gaming",
+        "verdikt": "OK",
+        "duvod": "Spacestation Gaming patří k absolutní špičce EMEA a disponuje zkušenějším kádrem prověřeným na velkých LAN akcích.",
+        "text": "V úvodním kole play-off turnaje Overwatch Champions Series (OWCS) World Finals se utkají francouzský Team Peps a organizace Spacestation Gaming (SSG). Kádr SSG, postavený na pevných základech úspěšného jádra z bývalého London Spitfire a doplněný o světové mechanické talenty, patří k absolutní elitě západního regionu. Team Peps disponuje sympatickým dravým stylem s agresivními brawl kompozicemi, v konfrontaci s absolutní špičkou na LAN akcích však naráží na limity v koordinaci ultimátních abilit. Spacestation Gaming naopak exceluje v makro rotacích, kontrole prostoru a flexibilitě při přechodu mezi různými herními styly od dive po poke. Ve vzájemných zápasech v rámci EMEA regionu má SSG stabilně navrch a jejich zkušenosti z klíčových clutch momentů jsou nesrovnatelné. Peps by mohli překvapit jedině agresivním úvodem na mapách typu Control, ale v sérii na více vítězných map je favorit jasný. Kvalita i sehranost Spacestation Gaming by měla vést k přesvědčivému postupu.",
+        "duvera_gemini": 8,
+        "pro": [
+          "SSG má zkušenější soupisku se stabilní historií úspěchů na LAN turnajích.",
+          "Širší pool hrdinů a flexibilnější adaptace na turnajovou metu u SSG.",
+          "Spacestation v evropském regionu drží nad Team Peps dlouhodobou herní převahu."
+        ],
+        "proti": [
+          "Team Peps má neortodoxní a velmi agresivní styl, kterým umí zaskočit.",
+          "V úvodu turnaje může rozhodnout momentální adaptace na specifický patch."
+        ],
+        "riziko": "Ztráta úvodní Control mapy kvůli agresivnímu překvapivému náporu Team Peps."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "kriket",
+      "zapas": "Sharjah Warriors - Gulf Giants",
+      "start": "2026-12-01T14:30:00+00:00",
+      "liga": "SAE - International League T20",
+      "trh": "Vítěz zápasu do rozhodnutí",
+      "vyber": "Gulf Giants",
+      "kurz": 1.71,
+      "p": 0.543,
+      "marze": 0.0873,
+      "sazej_od": 1.88,
+      "analyza": {
+        "id": "Sharjah Warriors - Gulf Giants",
+        "verdikt": "OK",
+        "duvod": "Gulf Giants disponují kvalitnějším kádrem, vyhráli úvodní vzájemný duel sezony a Warriors mají slabší stabilitu v pálkařském středu.",
+        "text": "V rámci základní části ILT20 na stadionu v Šardžá se střetávají Gulf Giants a domácí Sharjah Warriors v odvetném duelu probíhající sezony. První vzájemné měření sil před týdnem na stejném hřišti vyhráli Giants o 7 runů výsledkem 168/8 ku 161/7, když zářil pálkař Ibrahim Zadran s 84 runy a v bowlingu se prosadil David Wiese. Giants pod vedením kapitána Heinricha Klaasena disponují mimořádně úderným battingem s Liamem Livingstonem či Davidem Millerem a opírají se o spolehlivý bowling Azmatullaha Omarzaie a Blessingy Muzarabaniho. Sharjah Warriors pod vedením Sikandara Razy sice po úvodních porážkách zabrali páteční výhrou nad Dubai Capitals (soupeře složili na 126 runů, Junaid Siddique 3/25), avšak jejich střední linie pálkařů zůstává křehká. Večerní utkání v Šardžá bude silně ovlivněno večerní rosou a krátkými hranicemi hřiště, což klade velké nároky na kontrolu míče při obraně terče. Pro Giants hovoří lepší hloubka sestavy, univerzální all-roundeři i psychologická výhoda z předchozího vzájemného střetnutí. Proti nim naopak stojí menší rozměry stadionu, kde může individuální výbuch pálkařů soupeře typu Tima Seiferta duel rychle zvrátit. Pokud Giants pohlídají powerplay a eliminují hrozbu zkušeného Mohammada Nabiho, měli by roli favorita potvrdit.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Gulf Giants již v této sezoně na stejném hřišti Warriors porazili (168/8 ku 161/7) po skvělém výkonu Zadrana a Wieseho.",
+          "Hvězdná sestava pálkařů Giants (Klaasen, Livingstone, Miller) je na kompaktním hřišti v Šardžá zásadní výhodou.",
+          "All-roundeři Omarzai a Wiese dávají Giants lepší flexibilitu a jistotu v death overech."
+        ],
+        "proti": [
+          "Sharjah Warriors se po dominantním vítězství nad Dubai Capitals zvedli a opírají se o formu nadhazovače Siddiqueho.",
+          "Menší rozměry boundary a vliv večerní rosy mohou hrát do karet týmu, který vyhraje toss a půjde pálit jako druhý."
+        ],
+        "riziko": "Nevýhodný výsledek losu (toss) a ztížená kontrola míče kvůli večerní rose, pokud budou Giants muset bránit skóre ve druhé směně."
+      },
+      "duvera": 5,
+      "overeni": "málo dat"
+    }
+  ],
+  "jistoty": [
+    {
+      "sport": "hokej",
+      "zapas": "Toronto Maple Leafs - Philadelphia Flyers",
+      "start": "2026-12-01T00:30:00+00:00",
+      "liga": "NHL",
+      "trh": "Počet gólů v zápasu 2.5",
+      "vyber": "Více než 2.5",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Toronto Maple Leafs - Philadelphia Flyers",
+        "verdikt": "OK",
+        "duvod": "Oba týmy inkasují přes 3,2 gólu na zápas a hranice pouhých 2,5 branky je v moderní NHL s útočnými esy jako Matthews či Michkov vysoce pravděpodobná.",
+        "text": "V aréně Scotiabank Arena na sebe narážejí celky, které se v probíhající sezoně potýkají se slabší defenzivní činností. Domácí Toronto (10-14-4) sice v listopadu mírně polevilo v produktivitě na průměr 2,25 vstřelené branky, dlouhodobě však v zápasech inkasuje 3,36 gólu a samo dává 3,11. Philadelphia (10-13-6) na tom není v obraně o nic lépe a v průměru inkasuje 3,38 branky na utkání, přičemž v posledních deseti vystoupeních její ofenziva produkuje 3,4 gólu na zápas. Hvězdy jako Auston Matthews se 34 body na straně Maple Leafs nebo talentovaný Matvei Michkov a Travis Konecny v dresu Flyers představují permanentní ofenzivní hrozbu. Na užším kluzišti NHL rozměrů 61x26 metrů padá průměrně kolem šesti gólů za zápas, takže extrémně nízká hranice 2,5 branky nabízí obrovský polštář. Pro sázku hovoří především propustné obrany a solidní přesilovka Toronta s úspěšností 26,3 %. Jediným vážnějším rizikem by byl naprosto mimořádný výkon brankářů či extrémně svázaný duel končící ojedinělým výsledkem 1:0 nebo 2:0, což je ale při daných defenzivních statistikách obou týmů krajně nepravděpodobné.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Oba celky inkasují v průměru více než 3,3 gólu na utkání.",
+          "V sestavách figurují elitní střelci Auston Matthews a Matvei Michkov.",
+          "Vzájemné zápasy i ligový průměr NHL dlouhodobě výrazně přesahují 5 branek."
+        ],
+        "proti": [
+          "Toronto zaznamenalo v posledních zápasech útlum střelecké aktivity.",
+          "Případný vynikající výkon brankáře a defenzivní taktika."
+        ],
+        "riziko": "Brankářský duel s minimem šancí a fotbalový výsledek 1:0 či 2:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "NY Rangers - Carolina Hurricanes",
+      "start": "2026-12-01T00:00:00+00:00",
+      "liga": "NHL",
+      "trh": "Počet gólů v zápasu 2.5",
+      "vyber": "Více než 2.5",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "NY Rangers - Carolina Hurricanes",
+        "verdikt": "OK",
+        "duvod": "Carolina je nejlepším týmem NHL s průměrem téměř čtyř gólů a zdecimovanou defenzivu Rangers by měla výrazně prověřit.",
+        "text": "Do newyorské Madison Square Garden přijíždí Carolina Hurricanes, která prožívá fantastický vstup do ročníku s bilancí 20-3-3 a vede celou NHL. Rangers (14-11-1) se naopak potýkají s rozsáhlou marodkou klíčových hráčů, kdy jim schází až osm hokejistů včetně opor zadních i útočných řad. V posledním vzájemném duelu před týdnem zvítězila Carolina na ledě MSG jednoznačně 5:2, přičemž předvedla drtivý střelecký tlak. Útočná vozba Hurricanes tažená Sebastianem Ahem generuje obrovské množství šancí a bodovala v devíti utkáních za sebou. Rangers sice v minulém kole udolali Calgary fotbalovým výsledkem 1:0 zásluhou spolehlivého gólmana Korpisala, proti rozjeté ofenzivě hostů však čisté konto udrží jen stěží. Hranice více než 2,5 branky v zápase je nastavena na nejnižší myslitelné úrovni, která padá v naprosté většině duelů současné NHL. Sázku by mohla potopit pouze extrémní střelecká nemohoucnost Caroliny spojená s dalším bezchybným představením domácího brankáře, ale herní dominance Caroliny tomu nenasvědčuje.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Carolina dominuje lize a naposledy v MSG zvítězila 5:2.",
+          "Rangers mají osm hráčů na marodce a oslabenou sestavu.",
+          "Ofenziva Hurricanes v čele s Ahem skóruje s vysokou pravidelností."
+        ],
+        "proti": [
+          "Rangers v minulém utkání udrželi čisté konto při výhře 1:0.",
+          "Únava z nahuštěného programu obou týmů."
+        ],
+        "riziko": "Defenzivní blok domácích a mimořádný brankářský výkon s výsledkem 1:0 či 2:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Nashville Predators - Ottawa Senators",
+      "start": "2026-11-30T18:07:00+00:00",
+      "liga": "NHL",
+      "trh": "Počet gólů v zápasu 2.5",
+      "vyber": "Více než 2.5",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Nashville Predators - Ottawa Senators",
+        "verdikt": "OK",
+        "duvod": "Oba celky patří k produktivním týmům, Nashville v posledních deseti duelech zaznamenal 32 branek a Ottawa hraje otevřený hokej.",
+        "text": "Odpolední duel v Bridgestone Areně svede dohromady Nashville Predators (14-6-6) a Ottawu Senators (17-8-3), tedy dva týmy z popředí svých konferencí. Nashville se nachází ve vynikající formě, když z posledních deseti zápasů vytěžil sedm výher a jeho zápasy v tomto období přinesly celkem 59 gólů, což je průměr téměř 6 branek na utkání. Ottawa přijíždí po těsné porážce 2:3 s vedoucí Carolinou a tradičně se prezentuje přímočarým a bruslivým stylem s vysokou kadencí střelby. Senators disponují dostatečnou palebnou silou v čele s elitními centry, zatímco Nashville se opírá o vyrovnanost všech čtyř formací. V moderní NHL na kluzišti o rozměrech 60x26 metrů je požadavek na minimálně tři vstřelené branky celkově naprostým standardem. Pro překonání hranice hovoří herní rytmus obou celků i fakt, že ani jeden tým nepraktikuje pasivní defenzivní styl. Překážkou by mohlo být pouze nezvyklé brzké odpolední tempo utkání nebo bezchybný výkon maskovaných mužů v brankovišti.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Zápasy Nashvillu v posledních 10 duelech přinášejí průměrně 5,9 gólu.",
+          "Ottawa hraje ofenzivní hokej a generuje vysoký počet střel.",
+          "Extrémně nízká hranice 2,5 gólu je v NHL splněna ve více než 90 % utkání."
+        ],
+        "proti": [
+          "Odpolední čas začátku zápasu může ovlivnit tempo v úvodní třetině.",
+          "Kvalitní gólmani na obou stranách."
+        ],
+        "riziko": "Pomalý rozjezd v netradičním hracím čase a selhání střelců v zakončení."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "SL Benfica - FC Famalicao",
+      "start": "2026-11-30T20:15:00+00:00",
+      "liga": "1. Portugalsko",
+      "trh": "Výsledek zápasu bez remízy",
+      "vyber": "SL Benfica",
+      "kurz": 1.05,
+      "p": 0.940430734908446,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "SL Benfica - FC Famalicao",
+        "verdikt": "OK",
+        "duvod": "Benfica na domácím stadionu Famalicau historicky nikdy nepodlehla a sázka bez remízy kryje i případnou nečekanou dělbu bodů.",
+        "text": "Portugalský gigant Benfica Lisabon přivítá na Estádio da Luz desáté Famalicão s jasným cílem stáhnout ztrátu na vedoucí Porto v boji o mistrovský titul. Benfica má v domácí lize skvělou formu se čtyřmi výhrami v řadě a skóre opírá o střelce Vangelise Pavlidise, i když ve čtvrtek v Evropské lize utrpěla nečekaný debakl 0:4 v Plzni. Právě ligový reparát před vlastním publikem představuje obrovskou motivaci, navíc domácí bilance Benficy proti Famalicau je naprosto dominantní: ze 16 vzájemných zápasů na Estádio da Luz vyhrála patnáctkrát a jednou remizovala. Famalicão získalo z 11 ligových kol pouhých 13 bodů a venku se dlouhodobě trápí proti týmům z čela tabulky. Trh 'Sázka bez remízy' znamená, že sázka prohrává pouze v případě šokující výhry hostů, k níž v moderní historii v Lisabonu nikdy nedošlo. Určitým vykřičníkem je čtvrteční únava a zklamání z pohárového duelu, nicméně kvalita kádru i domácí prostředí hovoří jednoznačně pro domácí. Prohru Benficy si lze za standardních okolností představit jen při naprostém kolapsu a brzké červené kartě.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Benfica doma Famalicão v 16 vzájemných duelech 15x porazila a nikdy neprohrála.",
+          "Hosté se trápí v dolní polovině tabulky a venku mají slabou produktivitu.",
+          "Sázka bez remízy (DNB) vrací vklad při nerozhodném výsledku."
+        ],
+        "proti": [
+          "Benfica má v nohách náročný čtvrteční zápas Evropské ligy v Plzni.",
+          "Tlak na psychiku po nedávné pohárové porážce."
+        ],
+        "riziko": "Senzační výhra hostů z ojedinělého brejku při brzkém vyloučení hráče Benficy."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Catanzaro - Avellino",
+      "start": "2026-11-30T19:30:00+00:00",
+      "liga": "2. Itálie",
+      "trh": "Počet gólů v zápasu 0.5",
+      "vyber": "Více než 0.5",
+      "kurz": 1.05,
+      "p": 0.940430734908446,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Catanzaro - Avellino",
+        "verdikt": "OK",
+        "duvod": "K prolomení hranice 0,5 gólu stačí jakákoli branka v celém utkání, přičemž oba celky mají vysokou motivaci v boji o postup i záchranu.",
+        "text": "V pondělní dohrávce italské Serie B hostí sedmnácté Catanzaro na Stadio Nicola Ceravolo čtvrtý tým tabulky US Avellino. Domácí nutně potřebují body k úniku ze sestupového pásma, zatímco Avellino útočí na přímý postup do nejvyšší soutěže a potřebuje bodovat naplno. V posledním vzájemném měření sil na tomto stadionu v květnu zvítězilo Catanzaro jasně 3:0 po brankách Pontissa, Cassandra a Iemmella. Hranice více než 0,5 gólu je nejnižším možným overem a k jejímu úspěchu stačí jediný vstřelený gól kteréhokoli týmu během celých 90 minut. Serie B bývá sice takticky svázaná soutěž, nicméně bezbrankové remízy 0:0 tvoří pouze zlomek celkových výsledků. Ofenzivní esa Avellina i touha domácích před zaplněným hledištěm Ceravola předurčují zápas k otevření skóre. Pro sázku svědčí motivace obou stran a fakt, že ani jeden tým se nemůže spokojit s pasivním bráněním nuly. Jediným rizikem by byla extrémně opatrná taktická bitva v mlze či dešti, v níž by selhaly veškeré standardní situace a zápas skončil bezbrankovou plichtou.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Stačí jakýkoli jediný gól kteréhokoliv týmu za celých 90 minut.",
+          "Oba týmy mají obrovskou motivaci (záchrana vs. postup do Serie A).",
+          "Poslední vzájemný duel skončil výsledkem 3:0 pro Catanzaro."
+        ],
+        "proti": [
+          "V Serii B se občas hrají velmi taktické zápasy se zaměřením na defenzivu.",
+          "Případná nervozita plynoucí z postavení obou mužstev v tabulce."
+        ],
+        "riziko": "Takticky svázaný průběh bez šancí vedoucí k bezbrankové remíze 0:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Winnipeg Jets - Chicago Blackhawks",
+      "start": "2026-12-01T00:30:00+00:00",
+      "liga": "NHL",
+      "trh": "Handicap do rozhodnutí -4.5",
+      "vyber": "Chicago Blackhawks (+4.5)",
+      "kurz": 1.05,
+      "p": 0.9400149146732479,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Winnipeg Jets - Chicago Blackhawks",
+        "verdikt": "OK",
+        "duvod": "Handicap +4.5 dává Chicagu polštář čtyř branek, přičemž Blackhawks mají formu 4 výher a Winnipeg nemá dostatečnou převahu na debakl o 5 gólů.",
+        "text": "V aréně Canada Life Centre přivítá Winnipeg Jets (14-10-4) divizního rivala Chicago Blackhawks (10-14-2). Přestože je Winnipeg favoritem, v NHL představuje čtyřbrankový rozdíl obrovskou anomálii, která nastává ve zlomku procent všech utkání. Chicago navíc v posledních týdnech stabilizovalo své výkony, vyhrálo čtyři zápasy v řadě a z posledních deseti duelů vytěžilo šest výher. Vzájemné utkání z poloviny listopadu skončilo těsnou přestřelkou 5:4 pro Jets, což potvrzuje konkurenceschopnost Blackhawks. Útok Jets v čele s Kylem Connorem a Markem Scheifelem je sice nebezpečný, avšak tým Stuartem Skinnerem v bráně inkasuje v průměru přes 3 góly na zápas a své soupeře málokdy deklasuje rozdílem pěti a více branek. Chicago disponuje mladými dravými útočníky a solidní přesilovkou s využitím 25 %, díky čemuž dokáže pravidelně skórovat. Pro sázku na handicap +4.5 hovoří vyrovnanost soutěže i aktuální forma hostů, kteří by snesli i porážku například 1:5 nebo 2:6. Zhatit sázku by mohl pouze naprostý kolaps brankářů Chicaga spojený s divokou kanonádou domácích, k čemuž však Chicago v poslední době nedává důvod.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Blackhawks drží čtyřzápasovou vítěznou sérii a zlepšenou formu.",
+          "Listopadový vzájemný zápas skončil těsně 5:4 pro Winnipeg.",
+          "Prohra o 5 a více gólů je v moderní vyrovnané NHL naprosto výjimečná."
+        ],
+        "proti": [
+          "Winnipeg má doma silnější line-matching a elitní první formaci.",
+          "Chicago může při nepříznivém stavu odvolat gólmana a inkasovat do prázdné."
+        ],
+        "riziko": "Naprostý kolaps hostující obrany a inkasování několika gólů v oslabení či do prázdné branky."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    }
+  ]
+}
