@@ -1,11 +1,67 @@
 [
  {
-  "turnaj": "1. Portugalsko",
-  "home": "Casa Pia",
-  "away": "SC Braga",
-  "kod_ligy": "P1",
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Pohang",
+  "away": "Shanghai Port FC",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Kashiwa",
+  "away": "Cong An",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Buriram Utd.",
+  "away": "Kyoto",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Johor DT",
+  "away": "Daejeon Citizen",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Vissel Kobe",
+  "away": "Newcastle Jets",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Beijing Guoan",
+  "away": "Ratchaburi",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "1. Anglie",
+  "home": "Hull",
+  "away": "Nottingham",
+  "kod_ligy": "E0",
   "chybi": [
-   "SC Braga"
+   "Nottingham"
   ]
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Jeonbuk",
+  "away": "Gamba Osaka",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Port FC",
+  "away": "Kashima",
+  "kod_ligy": null,
+  "chybi": []
  }
 ]
