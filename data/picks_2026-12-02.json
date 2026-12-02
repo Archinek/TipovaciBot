@@ -1,0 +1,3440 @@
+{
+  "datum": "2026-12-02",
+  "picks": [],
+  "vyrazene": [],
+  "vcera": "",
+  "doplnkove": [],
+  "fortuna": [
+    {
+      "zapas": "Liverpool - Sunderland",
+      "zapas_id": "ufo:mtch:1y7-038",
+      "sport": "fotbal",
+      "home_fd": "Liverpool",
+      "away_fd": "Sunderland",
+      "noha_klic": "goly|2.5|under|",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "start": "2026-12-02T19:30:00+00:00",
+      "liga": "1. Anglie",
+      "kod": "E0",
+      "trh": "Góly v zápase: méně než 2.5",
+      "typ": "goly",
+      "linie": 2.5,
+      "strana": "under",
+      "kurz_fortuna": 2.37,
+      "p_model": 0.5134,
+      "p_trh": 0.3939,
+      "p": 0.4536,
+      "edge": 0.0751,
+      "sazej_od": 2.28,
+      "fair": 2.2,
+      "mu": [
+        1.55,
+        1.07
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.74,
+          "rohy": 9.92,
+          "fauly": 21.96,
+          "karty": 3.81
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. V Bournemouth 1:0",
+            "11.10. D Man City 0:3",
+            "17.10. V Brentford 2:1",
+            "25.10. D Brighton 2:0",
+            "01.11. D Arsenal 0:1"
+          ],
+          "goly_pro": 1.2,
+          "goly_proti": 1.0,
+          "rohy_pro": 5.9,
+          "rohy_proti": 3.9,
+          "fauly_pro": 13.7,
+          "fauly_proti": 10.0,
+          "zlute_pro": 2.5,
+          "zlute_proti": 2.5
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. V Man City 3:5",
+            "10.10. D Brighton 0:2",
+            "18.10. V Bournemouth 0:2",
+            "25.10. D Leeds 0:0",
+            "31.10. V Coventry 1:3"
+          ],
+          "goly_pro": 0.9,
+          "goly_proti": 1.8,
+          "rohy_pro": 4.5,
+          "rohy_proti": 4.5,
+          "fauly_pro": 11.4,
+          "fauly_proti": 14.7,
+          "zlute_pro": 2.0,
+          "zlute_proti": 1.7
+        },
+        "rozhodci_v_lize": [
+          {
+            "jmeno": "M Oliver",
+            "zapasu": 36,
+            "zlute": 3.06,
+            "fauly": 22.61,
+            "rohy": 10.89
+          },
+          {
+            "jmeno": "C Kavanagh",
+            "zapasu": 36,
+            "zlute": 4.19,
+            "fauly": 23.19,
+            "rohy": 10.64
+          },
+          {
+            "jmeno": "A Taylor",
+            "zapasu": 31,
+            "zlute": 3.94,
+            "fauly": 20.48,
+            "rohy": 9.81
+          },
+          {
+            "jmeno": "S Barrott",
+            "zapasu": 30,
+            "zlute": 3.6,
+            "fauly": 19.5,
+            "rohy": 9.63
+          },
+          {
+            "jmeno": "S Attwell",
+            "zapasu": 30,
+            "zlute": 4.73,
+            "fauly": 22.47,
+            "rohy": 9.97
+          },
+          {
+            "jmeno": "D England",
+            "zapasu": 29,
+            "zlute": 4.17,
+            "fauly": 21.9,
+            "rohy": 8.93
+          },
+          {
+            "jmeno": "J Gillett",
+            "zapasu": 28,
+            "zlute": 3.82,
+            "fauly": 20.71,
+            "rohy": 9.71
+          },
+          {
+            "jmeno": "P Bankes",
+            "zapasu": 28,
+            "zlute": 4.07,
+            "fauly": 22.93,
+            "rohy": 10.5
+          },
+          {
+            "jmeno": "T Bramall",
+            "zapasu": 27,
+            "zlute": 3.7,
+            "fauly": 21.59,
+            "rohy": 9.7
+          },
+          {
+            "jmeno": "C Pawson",
+            "zapasu": 26,
+            "zlute": 3.04,
+            "fauly": 22.58,
+            "rohy": 9.35
+          },
+          {
+            "jmeno": "A Madley",
+            "zapasu": 26,
+            "zlute": 3.54,
+            "fauly": 23.08,
+            "rohy": 10.54
+          },
+          {
+            "jmeno": "R Jones",
+            "zapasu": 23,
+            "zlute": 3.83,
+            "fauly": 22.39,
+            "rohy": 8.91
+          },
+          {
+            "jmeno": "M Salisbury",
+            "zapasu": 18,
+            "zlute": 4.0,
+            "fauly": 22.17,
+            "rohy": 10.78
+          },
+          {
+            "jmeno": "J Brooks",
+            "zapasu": 18,
+            "zlute": 4.33,
+            "fauly": 20.67,
+            "rohy": 9.33
+          },
+          {
+            "jmeno": "P Tierney",
+            "zapasu": 17,
+            "zlute": 3.65,
+            "fauly": 21.35,
+            "rohy": 8.59
+          },
+          {
+            "jmeno": "S Hooper",
+            "zapasu": 16,
+            "zlute": 4.0,
+            "fauly": 23.44,
+            "rohy": 10.06
+          },
+          {
+            "jmeno": "T Harrington",
+            "zapasu": 15,
+            "zlute": 3.07,
+            "fauly": 20.0,
+            "rohy": 11.27
+          },
+          {
+            "jmeno": "T Robinson",
+            "zapasu": 9,
+            "zlute": 4.0,
+            "fauly": 22.89,
+            "rohy": 10.44
+          },
+          {
+            "jmeno": "F Hallam",
+            "zapasu": 8,
+            "zlute": 3.12,
+            "fauly": 22.25,
+            "rohy": 8.75
+          },
+          {
+            "jmeno": "T Kirk",
+            "zapasu": 7,
+            "zlute": 3.14,
+            "fauly": 24.14,
+            "rohy": 8.86
+          }
+        ],
+        "vzajemne": [
+          "03.12.2025 Liverpool 1:1, žluté 2, fauly 15, rohy 10",
+          "11.02.2026 Sunderland 0:1, žluté 1, fauly 18, rohy 14"
+        ]
+      },
+      "skore": 0.0339,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 1.37,
+      "analyza": {
+        "id": "Liverpool - Sunderland",
+        "verdikt": "OK",
+        "duvod": "Sunderland se v ofenzivě extrémně trápí a venku brání v bloku, Liverpoolu chybí Gravenberch s Gakpem a po derby s Evertonem se očekává kontrolovaný průběh.",
+        "souhrn": "Čtvrtý Liverpool hostí na Anfieldu trápící se osmnáctý Sunderland v rámci vloženého ligového kola. Domácí po remíze 1:1 v derby potřebují povinné tři body, hosté se potýkají s rozsáhlou marodkou a karetními tresty. Zápas by měl nabídnout jednostranné dobývání zformovaného bloku bez gólových hodů.",
+        "text": "Liverpool vstupuje do prosincového maratonu po frustrující remíze 1:1 v Goodison Parku, kde se v Merseyside derby výrazně projevil nedostatek údernosti v zakončení. Svěřenci trenéra čelí osmnáctému Sunderlandu, který se po postupu nachází v sestupovém pásmu a v posledních ligových vystoupeních skóruje v průměru pouze 0,9 branky na zápas. Domácí ofenzivu sice táhnou Florian Wirtz a Alexander Isak, chybí však Ryan Gravenberch s bolestmi paty a zraněný Cody Gakpo, což omezuje křídelní rotaci. Sunderland má personální situaci ještě kritičtější, neboť po červené kartě proti Tottenhamu stojí zkušený obránce Thomas Meunier a pro svalové zranění vypadl klíčový záložník Enzo Le Fée. Hlavním sudím je Lewis Smith, u něhož ligová statistika v poskytnutých datech není k dispozici, nicméně v dosavadních zápasech na této úrovni nepatří k arbitrům, kteří by zbytečně kouskovali hru. Rozměrné hřiště na Anfieldu o rozměrech 105 x 68 metrů nabídne domácím dostatek šířky pro kombinaci, avšak hustá zatažená obrana Sunderlandu prostor na střely z velkého vápna minimalizuje. Chladné liverpoolské počasí kolem 8 °C a mírný vítr plynulost fotbalu neohrozí, klíčovou roli však sehraje únava z náročného nedělního kola a nadcházející víkendový šlágr proti Chelsea. Modelové pravděpodobnosti 51,3 % pro méně než 2,5 gólu a přes 73 % pro méně než 3,5 gólu přesně reflektují defenzivní realitu hostů i pragmatický přístup favorita. Hlavní překážkou pro sázku by byl pouze brzký náhodný gól hostů z ojedinělé standardní situace, který by Liverpool donutil k bezhlavému útočení.",
+        "duvera_gemini": 8,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Utkání píská Lewis Smith. V ligové tabulce rozhodčích v datech není statistika k dispozici.",
+            "stav": "nalezeno",
+            "dopad": "0 Nemá přímý doložený vliv na kurzové podhodnocení gólů."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Anfield disponuje standardními rozměry 105 x 68 metrů a kvalitním hybridním povrchem.",
+            "stav": "nalezeno",
+            "dopad": "+ Šířka hřiště usnadňuje kontrolu míče, ale nesvědčí chaotickým brejkům outsidera."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "V Liverpoolu se očekává zataženo, teplota kolem 8 °C, mírný vítr cca 20 km/h bez deště.",
+            "stav": "nalezeno",
+            "dopad": "+ Standardní zimní podmínky podporují organizovanou defenzivní strukturu."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Vložené ligové kolo hrané pouhé 3 dny po derby s Evertonem a před víkendovým duelem s Chelsea.",
+            "stav": "nalezeno",
+            "dopad": "+ Únava z nabitého kalendáře vede favority k úspornému vedení zápasu a kontrole stavu."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Běžný ligový zápas bez vyhrocené regionální rivality.",
+            "stav": "nalezeno",
+            "dopad": "0 Žádné emoce odvádějící týmy od taktického plánu."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Finální sestavy budou známy 60-75 minut před výkopem.",
+            "stav": "odhad",
+            "dopad": "0 Pravděpodobné sestavy odpovídají nahlášeným zdravotním stavům z tiskových konferencí."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Liverpool bez Gravenbercha a Gakpa; Sunderland postrádá Meuniera (červená karta), Le Féeho, Brobbeye a Ballarda.",
+            "stav": "nalezeno",
+            "dopad": "+ Sunderland bez klíčového tvůrce Le Féeho drasticky ztrácí ofenzivní nebezpečnost."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "Kurz 2.37 na méně než 2.5 gólu představuje hodnotnou asymetrii vůči férové ceně modelu.",
+            "stav": "nalezeno",
+            "dopad": "+ Matematická výhoda 7,5 % při podpoře faktických ukazatelů."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Liverpool je 4. a potřebuje body na špičku, Sunderland je 18. v pásmu sestupu a hraje na zisk aspoň bodu.",
+            "stav": "nalezeno",
+            "dopad": "+ Sunderland přijede s hlubokým defenzivním blokem zaměřeným na minimalizaci inkasovaných branek."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Poslední vzájemné zápasy skončily výsledky 1:1 a 1:0 pro Liverpool.",
+            "stav": "nalezeno",
+            "dopad": "+ Historická bilance dlouhodobě potvrzuje nízký brankový průměr ve vzájemných soubojích."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Dominantní držení míče Liverpoolu proti zahuštěnému bloku 5-4-1 Sunderlandu.",
+            "stav": "nalezeno",
+            "dopad": "+ Hra do plných zpomaluje tempo a omezuje gólové šance na obou stranách."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Liverpool hraje systém 4-3-3 s Wirtzem jako tvůrcem, Sunderland přechází na konzervativní pětičlennou obranu.",
+            "stav": "nalezeno",
+            "dopad": "+ Zahuštěný střed hřiště eliminuje náběhové prostory pro domácí křídla."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Z posledních 5 ligových zápasů Liverpoolu padlo méně než 2.5 gólu ve čtyřech případech (1:0, 0:3, 2:1, 2:0, 0:1).",
+            "stav": "nalezeno",
+            "dopad": "+ Dlouhodobý trend nízkoobrátkových výsledků v lize pokračuje."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Liverpool doma inkasuje v průměru 1.0 gólu, Sunderland venku vstřelil jen 0.9 gólu na utkání.",
+            "stav": "nalezeno",
+            "dopad": "+ Vysoká pravděpodobnost čistého konta pro Liverpool drží gólový strop dole."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Liverpool má spolehlivou defenzivní stoperskou dvojici vedenou Van Dijkem bránící rohové kopy.",
+            "stav": "nalezeno",
+            "dopad": "+ Eliminuje největší zbraň outsidera pro vstřelení náhodného gólu."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Sunderland obdržel v sezóně už 4 červené karty a hraje pod neustálým karetním rizikem.",
+            "stav": "nalezeno",
+            "dopad": "- Případné oslabení hostů by mohlo otevřít prostor pro kanonádu Liverpoolu."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "K žádné neohlášené změně hlavního sudího ani VAR nedošlo.",
+            "stav": "nalezeno",
+            "dopad": "0 Beze změny."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Trenér domácích avizoval nutnost rozložit zátěž před sobotním duelem s Chelsea.",
+            "stav": "nalezeno",
+            "dopad": "+ Případné střídání opor za vedení 1:0 či 2:0 tempo utkání definitivně otupí."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Vysoké držení míče Liverpoolu nekoreluje s vysokým počtem branek, nýbrž s trpělivým obléháním.",
+            "stav": "nalezeno",
+            "dopad": "+ Podporuje sázky na Under."
+          }
+        ],
+        "pro": [
+          "Sunderland venku skóruje v průměru méně než 1 gól na zápas a postrádá Le Féeho",
+          "Čtyři z posledních pěti ligových utkání Liverpoolu skončily pod hranicí 2.5 branky",
+          "Liverpool po náročném derby a před duelem s Chelsea bude chtít zápas kontrolovat bez honby za skóre",
+          "Vzájemná bilance z nedávných duelů skončila výsledky 1:1 a 1:0"
+        ],
+        "proti": [
+          "Sunderlandu chybí distancovaný Meunier, což může oslabit pravou stranu obrany",
+          "Kvalita Wirtze a Isaka dokáže individuální akcí rozbít jakýkoliv defenzivní val"
+        ],
+        "riziko": "Rychlý gól Liverpoolu v úvodních patnácti minutách, který by donutil Sunderland otevřít formaci.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: méně než 2.5",
+            "komentar": "Velmi hodnotný kurz 2.37 s hranou 7,5 % krytý neschopností Sunderlandu prosadit se v ofenzivě na hřištích favoritů."
+          },
+          {
+            "trh": "Góly v zápase: méně než 3.5",
+            "komentar": "Vysoce bezpečná varianta s pravděpodobností 73 %, která ustojí i případné vítězství Liverpoolu 3:0."
+          }
+        ]
+      },
+      "tip_dne": 1,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "zapas": "Liverpool - Sunderland",
+      "zapas_id": "ufo:mtch:1y7-038",
+      "sport": "fotbal",
+      "home_fd": "Liverpool",
+      "away_fd": "Sunderland",
+      "noha_klic": "goly|3.5|under|",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "start": "2026-12-02T19:30:00+00:00",
+      "liga": "1. Anglie",
+      "kod": "E0",
+      "trh": "Góly v zápase: méně než 3.5",
+      "typ": "goly",
+      "linie": 3.5,
+      "strana": "under",
+      "kurz_fortuna": 1.55,
+      "p_model": 0.7316,
+      "p_trh": 0.6239,
+      "p": 0.6777,
+      "edge": 0.0505,
+      "sazej_od": 1.52,
+      "fair": 1.48,
+      "mu": [
+        1.55,
+        1.07
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.74,
+          "rohy": 9.92,
+          "fauly": 21.96,
+          "karty": 3.81
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. V Bournemouth 1:0",
+            "11.10. D Man City 0:3",
+            "17.10. V Brentford 2:1",
+            "25.10. D Brighton 2:0",
+            "01.11. D Arsenal 0:1"
+          ],
+          "goly_pro": 1.2,
+          "goly_proti": 1.0,
+          "rohy_pro": 5.9,
+          "rohy_proti": 3.9,
+          "fauly_pro": 13.7,
+          "fauly_proti": 10.0,
+          "zlute_pro": 2.5,
+          "zlute_proti": 2.5
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. V Man City 3:5",
+            "10.10. D Brighton 0:2",
+            "18.10. V Bournemouth 0:2",
+            "25.10. D Leeds 0:0",
+            "31.10. V Coventry 1:3"
+          ],
+          "goly_pro": 0.9,
+          "goly_proti": 1.8,
+          "rohy_pro": 4.5,
+          "rohy_proti": 4.5,
+          "fauly_pro": 11.4,
+          "fauly_proti": 14.7,
+          "zlute_pro": 2.0,
+          "zlute_proti": 1.7
+        },
+        "rozhodci_v_lize": [
+          {
+            "jmeno": "M Oliver",
+            "zapasu": 36,
+            "zlute": 3.06,
+            "fauly": 22.61,
+            "rohy": 10.89
+          },
+          {
+            "jmeno": "C Kavanagh",
+            "zapasu": 36,
+            "zlute": 4.19,
+            "fauly": 23.19,
+            "rohy": 10.64
+          },
+          {
+            "jmeno": "A Taylor",
+            "zapasu": 31,
+            "zlute": 3.94,
+            "fauly": 20.48,
+            "rohy": 9.81
+          },
+          {
+            "jmeno": "S Barrott",
+            "zapasu": 30,
+            "zlute": 3.6,
+            "fauly": 19.5,
+            "rohy": 9.63
+          },
+          {
+            "jmeno": "S Attwell",
+            "zapasu": 30,
+            "zlute": 4.73,
+            "fauly": 22.47,
+            "rohy": 9.97
+          },
+          {
+            "jmeno": "D England",
+            "zapasu": 29,
+            "zlute": 4.17,
+            "fauly": 21.9,
+            "rohy": 8.93
+          },
+          {
+            "jmeno": "J Gillett",
+            "zapasu": 28,
+            "zlute": 3.82,
+            "fauly": 20.71,
+            "rohy": 9.71
+          },
+          {
+            "jmeno": "P Bankes",
+            "zapasu": 28,
+            "zlute": 4.07,
+            "fauly": 22.93,
+            "rohy": 10.5
+          },
+          {
+            "jmeno": "T Bramall",
+            "zapasu": 27,
+            "zlute": 3.7,
+            "fauly": 21.59,
+            "rohy": 9.7
+          },
+          {
+            "jmeno": "C Pawson",
+            "zapasu": 26,
+            "zlute": 3.04,
+            "fauly": 22.58,
+            "rohy": 9.35
+          },
+          {
+            "jmeno": "A Madley",
+            "zapasu": 26,
+            "zlute": 3.54,
+            "fauly": 23.08,
+            "rohy": 10.54
+          },
+          {
+            "jmeno": "R Jones",
+            "zapasu": 23,
+            "zlute": 3.83,
+            "fauly": 22.39,
+            "rohy": 8.91
+          },
+          {
+            "jmeno": "M Salisbury",
+            "zapasu": 18,
+            "zlute": 4.0,
+            "fauly": 22.17,
+            "rohy": 10.78
+          },
+          {
+            "jmeno": "J Brooks",
+            "zapasu": 18,
+            "zlute": 4.33,
+            "fauly": 20.67,
+            "rohy": 9.33
+          },
+          {
+            "jmeno": "P Tierney",
+            "zapasu": 17,
+            "zlute": 3.65,
+            "fauly": 21.35,
+            "rohy": 8.59
+          },
+          {
+            "jmeno": "S Hooper",
+            "zapasu": 16,
+            "zlute": 4.0,
+            "fauly": 23.44,
+            "rohy": 10.06
+          },
+          {
+            "jmeno": "T Harrington",
+            "zapasu": 15,
+            "zlute": 3.07,
+            "fauly": 20.0,
+            "rohy": 11.27
+          },
+          {
+            "jmeno": "T Robinson",
+            "zapasu": 9,
+            "zlute": 4.0,
+            "fauly": 22.89,
+            "rohy": 10.44
+          },
+          {
+            "jmeno": "F Hallam",
+            "zapasu": 8,
+            "zlute": 3.12,
+            "fauly": 22.25,
+            "rohy": 8.75
+          },
+          {
+            "jmeno": "T Kirk",
+            "zapasu": 7,
+            "zlute": 3.14,
+            "fauly": 24.14,
+            "rohy": 8.86
+          }
+        ],
+        "vzajemne": [
+          "03.12.2025 Liverpool 1:1, žluté 2, fauly 15, rohy 10",
+          "11.02.2026 Sunderland 0:1, žluté 1, fauly 18, rohy 14"
+        ]
+      },
+      "skore": 0.0251,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 2.0,
+      "analyza": {
+        "id": "Liverpool - Sunderland",
+        "verdikt": "OK",
+        "duvod": "Sunderland se v ofenzivě extrémně trápí a venku brání v bloku, Liverpoolu chybí Gravenberch s Gakpem a po derby s Evertonem se očekává kontrolovaný průběh.",
+        "souhrn": "Čtvrtý Liverpool hostí na Anfieldu trápící se osmnáctý Sunderland v rámci vloženého ligového kola. Domácí po remíze 1:1 v derby potřebují povinné tři body, hosté se potýkají s rozsáhlou marodkou a karetními tresty. Zápas by měl nabídnout jednostranné dobývání zformovaného bloku bez gólových hodů.",
+        "text": "Liverpool vstupuje do prosincového maratonu po frustrující remíze 1:1 v Goodison Parku, kde se v Merseyside derby výrazně projevil nedostatek údernosti v zakončení. Svěřenci trenéra čelí osmnáctému Sunderlandu, který se po postupu nachází v sestupovém pásmu a v posledních ligových vystoupeních skóruje v průměru pouze 0,9 branky na zápas. Domácí ofenzivu sice táhnou Florian Wirtz a Alexander Isak, chybí však Ryan Gravenberch s bolestmi paty a zraněný Cody Gakpo, což omezuje křídelní rotaci. Sunderland má personální situaci ještě kritičtější, neboť po červené kartě proti Tottenhamu stojí zkušený obránce Thomas Meunier a pro svalové zranění vypadl klíčový záložník Enzo Le Fée. Hlavním sudím je Lewis Smith, u něhož ligová statistika v poskytnutých datech není k dispozici, nicméně v dosavadních zápasech na této úrovni nepatří k arbitrům, kteří by zbytečně kouskovali hru. Rozměrné hřiště na Anfieldu o rozměrech 105 x 68 metrů nabídne domácím dostatek šířky pro kombinaci, avšak hustá zatažená obrana Sunderlandu prostor na střely z velkého vápna minimalizuje. Chladné liverpoolské počasí kolem 8 °C a mírný vítr plynulost fotbalu neohrozí, klíčovou roli však sehraje únava z náročného nedělního kola a nadcházející víkendový šlágr proti Chelsea. Modelové pravděpodobnosti 51,3 % pro méně než 2,5 gólu a přes 73 % pro méně než 3,5 gólu přesně reflektují defenzivní realitu hostů i pragmatický přístup favorita. Hlavní překážkou pro sázku by byl pouze brzký náhodný gól hostů z ojedinělé standardní situace, který by Liverpool donutil k bezhlavému útočení.",
+        "duvera_gemini": 8,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Utkání píská Lewis Smith. V ligové tabulce rozhodčích v datech není statistika k dispozici.",
+            "stav": "nalezeno",
+            "dopad": "0 Nemá přímý doložený vliv na kurzové podhodnocení gólů."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Anfield disponuje standardními rozměry 105 x 68 metrů a kvalitním hybridním povrchem.",
+            "stav": "nalezeno",
+            "dopad": "+ Šířka hřiště usnadňuje kontrolu míče, ale nesvědčí chaotickým brejkům outsidera."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "V Liverpoolu se očekává zataženo, teplota kolem 8 °C, mírný vítr cca 20 km/h bez deště.",
+            "stav": "nalezeno",
+            "dopad": "+ Standardní zimní podmínky podporují organizovanou defenzivní strukturu."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Vložené ligové kolo hrané pouhé 3 dny po derby s Evertonem a před víkendovým duelem s Chelsea.",
+            "stav": "nalezeno",
+            "dopad": "+ Únava z nabitého kalendáře vede favority k úspornému vedení zápasu a kontrole stavu."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Běžný ligový zápas bez vyhrocené regionální rivality.",
+            "stav": "nalezeno",
+            "dopad": "0 Žádné emoce odvádějící týmy od taktického plánu."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Finální sestavy budou známy 60-75 minut před výkopem.",
+            "stav": "odhad",
+            "dopad": "0 Pravděpodobné sestavy odpovídají nahlášeným zdravotním stavům z tiskových konferencí."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Liverpool bez Gravenbercha a Gakpa; Sunderland postrádá Meuniera (červená karta), Le Féeho, Brobbeye a Ballarda.",
+            "stav": "nalezeno",
+            "dopad": "+ Sunderland bez klíčového tvůrce Le Féeho drasticky ztrácí ofenzivní nebezpečnost."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "Kurz 2.37 na méně než 2.5 gólu představuje hodnotnou asymetrii vůči férové ceně modelu.",
+            "stav": "nalezeno",
+            "dopad": "+ Matematická výhoda 7,5 % při podpoře faktických ukazatelů."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Liverpool je 4. a potřebuje body na špičku, Sunderland je 18. v pásmu sestupu a hraje na zisk aspoň bodu.",
+            "stav": "nalezeno",
+            "dopad": "+ Sunderland přijede s hlubokým defenzivním blokem zaměřeným na minimalizaci inkasovaných branek."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Poslední vzájemné zápasy skončily výsledky 1:1 a 1:0 pro Liverpool.",
+            "stav": "nalezeno",
+            "dopad": "+ Historická bilance dlouhodobě potvrzuje nízký brankový průměr ve vzájemných soubojích."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Dominantní držení míče Liverpoolu proti zahuštěnému bloku 5-4-1 Sunderlandu.",
+            "stav": "nalezeno",
+            "dopad": "+ Hra do plných zpomaluje tempo a omezuje gólové šance na obou stranách."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Liverpool hraje systém 4-3-3 s Wirtzem jako tvůrcem, Sunderland přechází na konzervativní pětičlennou obranu.",
+            "stav": "nalezeno",
+            "dopad": "+ Zahuštěný střed hřiště eliminuje náběhové prostory pro domácí křídla."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Z posledních 5 ligových zápasů Liverpoolu padlo méně než 2.5 gólu ve čtyřech případech (1:0, 0:3, 2:1, 2:0, 0:1).",
+            "stav": "nalezeno",
+            "dopad": "+ Dlouhodobý trend nízkoobrátkových výsledků v lize pokračuje."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Liverpool doma inkasuje v průměru 1.0 gólu, Sunderland venku vstřelil jen 0.9 gólu na utkání.",
+            "stav": "nalezeno",
+            "dopad": "+ Vysoká pravděpodobnost čistého konta pro Liverpool drží gólový strop dole."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Liverpool má spolehlivou defenzivní stoperskou dvojici vedenou Van Dijkem bránící rohové kopy.",
+            "stav": "nalezeno",
+            "dopad": "+ Eliminuje největší zbraň outsidera pro vstřelení náhodného gólu."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Sunderland obdržel v sezóně už 4 červené karty a hraje pod neustálým karetním rizikem.",
+            "stav": "nalezeno",
+            "dopad": "- Případné oslabení hostů by mohlo otevřít prostor pro kanonádu Liverpoolu."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "K žádné neohlášené změně hlavního sudího ani VAR nedošlo.",
+            "stav": "nalezeno",
+            "dopad": "0 Beze změny."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Trenér domácích avizoval nutnost rozložit zátěž před sobotním duelem s Chelsea.",
+            "stav": "nalezeno",
+            "dopad": "+ Případné střídání opor za vedení 1:0 či 2:0 tempo utkání definitivně otupí."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Vysoké držení míče Liverpoolu nekoreluje s vysokým počtem branek, nýbrž s trpělivým obléháním.",
+            "stav": "nalezeno",
+            "dopad": "+ Podporuje sázky na Under."
+          }
+        ],
+        "pro": [
+          "Sunderland venku skóruje v průměru méně než 1 gól na zápas a postrádá Le Féeho",
+          "Čtyři z posledních pěti ligových utkání Liverpoolu skončily pod hranicí 2.5 branky",
+          "Liverpool po náročném derby a před duelem s Chelsea bude chtít zápas kontrolovat bez honby za skóre",
+          "Vzájemná bilance z nedávných duelů skončila výsledky 1:1 a 1:0"
+        ],
+        "proti": [
+          "Sunderlandu chybí distancovaný Meunier, což může oslabit pravou stranu obrany",
+          "Kvalita Wirtze a Isaka dokáže individuální akcí rozbít jakýkoliv defenzivní val"
+        ],
+        "riziko": "Rychlý gól Liverpoolu v úvodních patnácti minutách, který by donutil Sunderland otevřít formaci.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: méně než 2.5",
+            "komentar": "Velmi hodnotný kurz 2.37 s hranou 7,5 % krytý neschopností Sunderlandu prosadit se v ofenzivě na hřištích favoritů."
+          },
+          {
+            "trh": "Góly v zápase: méně než 3.5",
+            "komentar": "Vysoce bezpečná varianta s pravděpodobností 73 %, která ustojí i případné vítězství Liverpoolu 3:0."
+          }
+        ]
+      },
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "zapas": "Man.City - Leeds",
+      "zapas_id": "ufo:mtch:1y7-035",
+      "sport": "fotbal",
+      "home_fd": "Man City",
+      "away_fd": "Leeds",
+      "noha_klic": "goly|2.5|under|",
+      "home": "Man.City",
+      "away": "Leeds",
+      "start": "2026-12-02T19:30:00+00:00",
+      "liga": "1. Anglie",
+      "kod": "E0",
+      "trh": "Góly v zápase: méně než 2.5",
+      "typ": "goly",
+      "linie": 2.5,
+      "strana": "under",
+      "kurz_fortuna": 2.27,
+      "p_model": 0.5033,
+      "p_trh": 0.4133,
+      "p": 0.4583,
+      "edge": 0.0403,
+      "sazej_od": 2.25,
+      "fair": 2.18,
+      "mu": [
+        1.58,
+        1.08
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.74,
+          "rohy": 9.92,
+          "fauly": 21.96,
+          "karty": 3.81
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. D Sunderland 5:3",
+            "11.10. V Liverpool 3:0",
+            "17.10. D Ipswich 3:2",
+            "24.10. V Aston Villa 1:2",
+            "31.10. D Brighton 0:1"
+          ],
+          "goly_pro": 2.1,
+          "goly_proti": 1.2,
+          "rohy_pro": 6.3,
+          "rohy_proti": 3.9,
+          "fauly_pro": 10.9,
+          "fauly_proti": 14.0,
+          "zlute_pro": 1.4,
+          "zlute_proti": 2.0
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. D Crystal Palace 0:0",
+            "10.10. V Arsenal 1:2",
+            "18.10. D Man United 1:1",
+            "25.10. V Sunderland 0:0",
+            "31.10. V Bournemouth 0:2"
+          ],
+          "goly_pro": 0.9,
+          "goly_proti": 1.1,
+          "rohy_pro": 4.1,
+          "rohy_proti": 4.3,
+          "fauly_pro": 13.2,
+          "fauly_proti": 11.6,
+          "zlute_pro": 2.0,
+          "zlute_proti": 2.0
+        },
+        "rozhodci_v_lize": [
+          {
+            "jmeno": "M Oliver",
+            "zapasu": 36,
+            "zlute": 3.06,
+            "fauly": 22.61,
+            "rohy": 10.89
+          },
+          {
+            "jmeno": "C Kavanagh",
+            "zapasu": 36,
+            "zlute": 4.19,
+            "fauly": 23.19,
+            "rohy": 10.64
+          },
+          {
+            "jmeno": "A Taylor",
+            "zapasu": 31,
+            "zlute": 3.94,
+            "fauly": 20.48,
+            "rohy": 9.81
+          },
+          {
+            "jmeno": "S Barrott",
+            "zapasu": 30,
+            "zlute": 3.6,
+            "fauly": 19.5,
+            "rohy": 9.63
+          },
+          {
+            "jmeno": "S Attwell",
+            "zapasu": 30,
+            "zlute": 4.73,
+            "fauly": 22.47,
+            "rohy": 9.97
+          },
+          {
+            "jmeno": "D England",
+            "zapasu": 29,
+            "zlute": 4.17,
+            "fauly": 21.9,
+            "rohy": 8.93
+          },
+          {
+            "jmeno": "J Gillett",
+            "zapasu": 28,
+            "zlute": 3.82,
+            "fauly": 20.71,
+            "rohy": 9.71
+          },
+          {
+            "jmeno": "P Bankes",
+            "zapasu": 28,
+            "zlute": 4.07,
+            "fauly": 22.93,
+            "rohy": 10.5
+          },
+          {
+            "jmeno": "T Bramall",
+            "zapasu": 27,
+            "zlute": 3.7,
+            "fauly": 21.59,
+            "rohy": 9.7
+          },
+          {
+            "jmeno": "C Pawson",
+            "zapasu": 26,
+            "zlute": 3.04,
+            "fauly": 22.58,
+            "rohy": 9.35
+          },
+          {
+            "jmeno": "A Madley",
+            "zapasu": 26,
+            "zlute": 3.54,
+            "fauly": 23.08,
+            "rohy": 10.54
+          },
+          {
+            "jmeno": "R Jones",
+            "zapasu": 23,
+            "zlute": 3.83,
+            "fauly": 22.39,
+            "rohy": 8.91
+          },
+          {
+            "jmeno": "M Salisbury",
+            "zapasu": 18,
+            "zlute": 4.0,
+            "fauly": 22.17,
+            "rohy": 10.78
+          },
+          {
+            "jmeno": "J Brooks",
+            "zapasu": 18,
+            "zlute": 4.33,
+            "fauly": 20.67,
+            "rohy": 9.33
+          },
+          {
+            "jmeno": "P Tierney",
+            "zapasu": 17,
+            "zlute": 3.65,
+            "fauly": 21.35,
+            "rohy": 8.59
+          },
+          {
+            "jmeno": "S Hooper",
+            "zapasu": 16,
+            "zlute": 4.0,
+            "fauly": 23.44,
+            "rohy": 10.06
+          },
+          {
+            "jmeno": "T Harrington",
+            "zapasu": 15,
+            "zlute": 3.07,
+            "fauly": 20.0,
+            "rohy": 11.27
+          },
+          {
+            "jmeno": "T Robinson",
+            "zapasu": 9,
+            "zlute": 4.0,
+            "fauly": 22.89,
+            "rohy": 10.44
+          },
+          {
+            "jmeno": "F Hallam",
+            "zapasu": 8,
+            "zlute": 3.12,
+            "fauly": 22.25,
+            "rohy": 8.75
+          },
+          {
+            "jmeno": "T Kirk",
+            "zapasu": 7,
+            "zlute": 3.14,
+            "fauly": 24.14,
+            "rohy": 8.86
+          }
+        ],
+        "vzajemne": [
+          "29.11.2025 Man City 3:2, žluté 5, fauly 28, rohy 9",
+          "28.02.2026 Leeds 0:1, žluté 3, fauly 18, rohy 8"
+        ]
+      },
+      "skore": 0.0227,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 0.79,
+      "analyza": {
+        "id": "Man.City - Leeds",
+        "verdikt": "OK",
+        "duvod": "Leeds má nejlepší defenzivu v lize s pouhými 9 inkasovanými góly ve 12 kolech, City po vyčerpávající remíze s Arsenalem naráží na kompaktní val.",
+        "souhrn": "Manchester City přivítá na Etihad Stadium Leeds United v souboji třetího s týmem z horní poloviny tabulky. Leeds se opírá o fantastickou obrannou statistiku a pět čistých kont, zatímco domácí po remíze 2:2 na Arsenalu a zátěži z Ligy mistrů procházejí fyzicky náročným obdobím. Vše nasvědčuje taktické bitvě s nižším počtem branek.",
+        "text": "Manchester City nastupuje do vloženého kola po emotivní a vyčerpávající bitvě na Emirates Stadium, kde s Arsenalem remizoval 2:2 po inkasovaném gólu v samotném závěru. Hostující Leeds United pod vedením Daniela Farkeho udivuje celou Premier League naprosto neprostupnou defenzivou, když v dosavadních dvanácti kolech inkasoval pouhých devět branek, což z něj dělá nejlépe bránící celek soutěže. Hosté přijíždějí se sérií nízkých výsledků, když v jejich posledních pěti ligových střetnutích padlo dohromady jen sedm gólů a hned dvakrát uhráli bezbrankovou remízu. Jedinou citelnou absencí hostů je vykartovaný pravý bek Jayden Bogle, jehož však na kraji zformované defenzivní řady spolehlivě zastoupí James Justin s podporou stopera Rodona. City se sice mohou spolehnout na kanonýra Erlinga Haalanda, avšak ofenzivní podpora ze zálohy je po náročném programu v rotaci, přičemž Semenyo po zranění kolene teprve sbírá tréninkové minuty. Zápas bude řídit rozhodčí Chris Kavanagh, který má v ligovém přehledu průměr 23,19 faulů a 4,19 žlutých karet na utkání, což naznačuje ochotu hru přerušovat a kouskovat její spád. Rozměry hřiště 105 x 68 metrů na perfektně střiženém hybridním trávníku Etihad Stadium umožní domácím širokou cirkulaci balonu, ale Farkeho zahuštěná formace 5-4-1 dovede eliminovat průnikové přihrávky do pokutového území. Předpověď počasí pro Manchester hlásí suchý, chladný večer s teplotami kolem 7 °C, což přeje disciplinovanému fyzickému bránění. Modelový předpoklad 50,3 % na méně než 2,5 gólu při kurzu 2.27 skýtá solidní hodnotu podpořenou nevídanou stabilitou defenzivy Leedsu. Jediným vážným ohrožením sázky je individuální genialita Haalanda při proměňování polovičních šancí.",
+        "duvera_gemini": 8,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Píská Chris Kavanagh: 36 zápasů, průměr 4.19 žlutých karet a 23.19 faulů na zápas.",
+            "stav": "nalezeno",
+            "dopad": "+ Mírně přísnější metr v přerušování hry zpomaluje tempo a brzdí rychlé přechody do brejku."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Etihad Stadium má rozměry 105 x 68 metrů s prvotřídním hybridním povrchem GrassMaster.",
+            "stav": "nalezeno",
+            "dopad": "+ Špičkový povrch pomáhá kombinaci City, ale usnadňuje i skluzové zachytávání míčů zformovaného bloku."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "Chladno, teplota kolem 6-7 °C, sucho a bezvětří.",
+            "stav": "nalezeno",
+            "dopad": "+ Dobré fotbalové podmínky bez extrémů umožňují udržet taktickou koncentraci 90 minut."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "City hráli v neděli náročné utkání s Arsenalem (2:2) a předtím Ligu mistrů; Leeds hrál v sobotu v klidu doma.",
+            "stav": "nalezeno",
+            "dopad": "+ City mají o den kratší regeneraci po fyzicky extrémním duelu, což sníží tempo nátlaku."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Historická rivalita mezi Yorkshirem a Lancashire, obvykle přináší vyšší důraz v osobních soubojích.",
+            "stav": "nalezeno",
+            "dopad": "+ Bojovnost hostů zredukuje čas, který hráči City dostanou na zakončení v pokutovém území."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Základní jedenáctky budou oznámeny přibližně hodinu před zápasem.",
+            "stav": "odhad",
+            "dopad": "0 Očekává se návrat Fodena či Diase do sestavy City z důvodu rotace."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Leeds postrádá suspendovaného Boglea (5 ŽK) a zraněného Josepha; City bez dlouhodobějších absencí kromě ne zcela fit Semenya.",
+            "stav": "nalezeno",
+            "dopad": "0 Bogleova absence v obraně je vyřešena přesunem Justina, Joseph chybí v útoku hostů."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "Kurz 2.27 na méně než 2.5 gólu nabízí 4% hranu oproti modelové pravděpodobnosti 50,3 %.",
+            "stav": "nalezeno",
+            "dopad": "+ Bookmakeři nadhodnocují ofenzivní apetit City kvůli jménu klubu a přehlížejí defenzivní čísla Leedsu."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "City stíhají vedoucí Arsenal, Leeds potřebuje body pro udržení kontaktu s pohárovými příčkami.",
+            "stav": "nalezeno",
+            "dopad": "+ Leeds se spokojí s bodem a od začátku zvolí hlubokou obrannou strategii."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Poslední vzájemný zápas na jaře 2026 skončil výhrou City 1:0, předchozí 3:2 v divokém závěru.",
+            "stav": "nalezeno",
+            "dopad": "+ Poslední střetnutí již proběhlo pod taktovkou současné pevné organizace Leedsu."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Guardiola volí drtivé držení míče (přes 65 %), Leeds hraje kompaktní blok 5-4-1 a spoléhá na gólmana Trafforda.",
+            "stav": "nalezeno",
+            "dopad": "+ Hra na jedné polovině hřiště proti 10 bránícím hráčům drasticky snižuje frekvenci velkých šancí."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Leeds přešel k pětičlenné obranné linii, která v lize inkasovala nejméně branek ze všech týmů.",
+            "stav": "nalezeno",
+            "dopad": "+ Defenzivní schéma přináší stabilitu v ligovém měřítku (0.75 gólu na zápas)."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Leeds v posledních 5 ligových duelech v datech: 0:0, 1:2, 1:1, 0:0, 0:2. Čtyři z pěti byly Under 2.5.",
+            "stav": "nalezeno",
+            "dopad": "+ Neprůstřelná forma potvrzuje správnost underové predikce."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "City doma inkasovalo v ligových duelech i nečekaně (0:1 Brighton), Leeds venku drží nízké skóre.",
+            "stav": "nalezeno",
+            "dopad": "+ Leeds venku sám téměř neskóruje (0.9 gólu/zápas), což tlačí zátěž jen na City."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Leeds má vysoké stopery (Rodon, Struijk) vynikající ve vzdušných soubojích.",
+            "stav": "nalezeno",
+            "dopad": "+ Neutralizace rohových kopů a standardních situací Manchesteru City."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "City mají pouze 1.4 žluté na zápas, Leeds 2.0 žluté karty.",
+            "stav": "nalezeno",
+            "dopad": "0 Čistá hra bez zbytečných penaltových excesů."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "Žádná změna delegace, Chris Kavanagh potvrzen.",
+            "stav": "nalezeno",
+            "dopad": "0 Beze změny."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Vzhledem k prosincovému programu trenér City pravděpodobně pošetří některé vytěžované záložníky.",
+            "stav": "nalezeno",
+            "dopad": "+ Menší sehranost v přechodové fázi nahrává bránícímu celku."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Vysoký počet střel City z dálky málokdy vede k přímému gólu proti zahuštěným tělům.",
+            "stav": "nalezeno",
+            "dopad": "+ Přináší spíše rohy než branky."
+          }
+        ],
+        "pro": [
+          "Leeds United inkasoval pouze 9 branek ve 12 ligových zápasech této sezóny",
+          "V posledních pěti ligových utkáních Leedsu padlo v průměru pouze 1.4 gólu na zápas",
+          "Manchester City má v nohách vyčerpávající šlágr na Arsenalu a o den méně na odpočinek",
+          "Farkeho systém 5-4-1 úspěšně eliminuje volný prostor pro křídelní akce soupeře"
+        ],
+        "proti": [
+          "Erling Haaland je ve skvělé střelecké formě a dokáže skórovat i z minimálního počtu šancí",
+          "Absence suspendovaného pravého beka Boglea v sestavě Leedsu"
+        ],
+        "riziko": "Rychlé dvě branky City z individuálních akcí v prvním poločase, které by donutily Leeds rezignovat na zatažený blok.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: méně než 2.5",
+            "komentar": "Kurz 2.27 s kladnou hranou představuje vynikající hodnotu s ohledem na to, že Leeds má nejpevnější defenzivní blok v celé soutěži."
+          }
+        ]
+      },
+      "tip_dne": 2,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "zapas": "Chelsea - Crystal Palace",
+      "zapas_id": "ufo:mtch:1y7-039",
+      "sport": "fotbal",
+      "home_fd": "Chelsea",
+      "away_fd": "Crystal Palace",
+      "noha_klic": "goly|2.5|under|",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "start": "2026-12-02T19:30:00+00:00",
+      "liga": "1. Anglie",
+      "kod": "E0",
+      "trh": "Góly v zápase: méně než 2.5",
+      "typ": "goly",
+      "linie": 2.5,
+      "strana": "under",
+      "kurz_fortuna": 2.55,
+      "p_model": 0.4487,
+      "p_trh": 0.3638,
+      "p": 0.4062,
+      "edge": 0.0359,
+      "sazej_od": 2.54,
+      "fair": 2.46,
+      "mu": [
+        1.76,
+        1.13
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.74,
+          "rohy": 9.92,
+          "fauly": 21.96,
+          "karty": 3.81
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "18.09. V Brentford 0:3",
+            "10.10. D Bournemouth 5:1",
+            "17.10. V Everton 2:0",
+            "24.10. D Tottenham 0:2",
+            "31.10. D Man United 2:0"
+          ],
+          "goly_pro": 2.0,
+          "goly_proti": 1.7,
+          "rohy_pro": 6.0,
+          "rohy_proti": 5.8,
+          "fauly_pro": 10.5,
+          "fauly_proti": 13.1,
+          "zlute_pro": 2.0,
+          "zlute_proti": 3.3
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. V Leeds 0:0",
+            "11.10. D Nott'm Forest 3:1",
+            "18.10. V Brighton 0:5",
+            "25.10. D Newcastle 0:2",
+            "31.10. V Tottenham 0:2"
+          ],
+          "goly_pro": 1.0,
+          "goly_proti": 2.3,
+          "rohy_pro": 3.2,
+          "rohy_proti": 6.7,
+          "fauly_pro": 10.1,
+          "fauly_proti": 10.1,
+          "zlute_pro": 1.3,
+          "zlute_proti": 1.6
+        },
+        "rozhodci_v_lize": [
+          {
+            "jmeno": "M Oliver",
+            "zapasu": 36,
+            "zlute": 3.06,
+            "fauly": 22.61,
+            "rohy": 10.89
+          },
+          {
+            "jmeno": "C Kavanagh",
+            "zapasu": 36,
+            "zlute": 4.19,
+            "fauly": 23.19,
+            "rohy": 10.64
+          },
+          {
+            "jmeno": "A Taylor",
+            "zapasu": 31,
+            "zlute": 3.94,
+            "fauly": 20.48,
+            "rohy": 9.81
+          },
+          {
+            "jmeno": "S Barrott",
+            "zapasu": 30,
+            "zlute": 3.6,
+            "fauly": 19.5,
+            "rohy": 9.63
+          },
+          {
+            "jmeno": "S Attwell",
+            "zapasu": 30,
+            "zlute": 4.73,
+            "fauly": 22.47,
+            "rohy": 9.97
+          },
+          {
+            "jmeno": "D England",
+            "zapasu": 29,
+            "zlute": 4.17,
+            "fauly": 21.9,
+            "rohy": 8.93
+          },
+          {
+            "jmeno": "J Gillett",
+            "zapasu": 28,
+            "zlute": 3.82,
+            "fauly": 20.71,
+            "rohy": 9.71
+          },
+          {
+            "jmeno": "P Bankes",
+            "zapasu": 28,
+            "zlute": 4.07,
+            "fauly": 22.93,
+            "rohy": 10.5
+          },
+          {
+            "jmeno": "T Bramall",
+            "zapasu": 27,
+            "zlute": 3.7,
+            "fauly": 21.59,
+            "rohy": 9.7
+          },
+          {
+            "jmeno": "C Pawson",
+            "zapasu": 26,
+            "zlute": 3.04,
+            "fauly": 22.58,
+            "rohy": 9.35
+          },
+          {
+            "jmeno": "A Madley",
+            "zapasu": 26,
+            "zlute": 3.54,
+            "fauly": 23.08,
+            "rohy": 10.54
+          },
+          {
+            "jmeno": "R Jones",
+            "zapasu": 23,
+            "zlute": 3.83,
+            "fauly": 22.39,
+            "rohy": 8.91
+          },
+          {
+            "jmeno": "M Salisbury",
+            "zapasu": 18,
+            "zlute": 4.0,
+            "fauly": 22.17,
+            "rohy": 10.78
+          },
+          {
+            "jmeno": "J Brooks",
+            "zapasu": 18,
+            "zlute": 4.33,
+            "fauly": 20.67,
+            "rohy": 9.33
+          },
+          {
+            "jmeno": "P Tierney",
+            "zapasu": 17,
+            "zlute": 3.65,
+            "fauly": 21.35,
+            "rohy": 8.59
+          },
+          {
+            "jmeno": "S Hooper",
+            "zapasu": 16,
+            "zlute": 4.0,
+            "fauly": 23.44,
+            "rohy": 10.06
+          },
+          {
+            "jmeno": "T Harrington",
+            "zapasu": 15,
+            "zlute": 3.07,
+            "fauly": 20.0,
+            "rohy": 11.27
+          },
+          {
+            "jmeno": "T Robinson",
+            "zapasu": 9,
+            "zlute": 4.0,
+            "fauly": 22.89,
+            "rohy": 10.44
+          },
+          {
+            "jmeno": "F Hallam",
+            "zapasu": 8,
+            "zlute": 3.12,
+            "fauly": 22.25,
+            "rohy": 8.75
+          },
+          {
+            "jmeno": "T Kirk",
+            "zapasu": 7,
+            "zlute": 3.14,
+            "fauly": 24.14,
+            "rohy": 8.86
+          }
+        ],
+        "vzajemne": [
+          "17.08.2025 Chelsea 0:0, žluté 5, fauly 22, rohy 13",
+          "25.01.2026 Crystal Palace 1:3, žluté 4, fauly 21, rohy 9"
+        ]
+      },
+      "skore": 0.0209,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 0.58,
+      "analyza": {
+        "id": "Chelsea - Crystal Palace",
+        "verdikt": "OK",
+        "duvod": "Chelsea postrádá klíčového kanonýra Joaa Pedra i opory obrany a v krizi hraje křečovitě, což navzdory prostupným obranám favorizuje pojistku Under 3.5.",
+        "souhrn": "Londýnské derby na Stamford Bridge zastihuje oba týmy v hluboké herní krizi. Jedenáctá Chelsea pod Xabim Alonsem utrpěla tři ligové porážky v řadě, zatímco poslední Crystal Palace Thomase Franka padl pětkrát za sebou. Sázka na méně než 3.5 branky poskytuje skvělý polštář pro souboj dvou trápících se týmů bez útočné pohody.",
+        "text": "Atmosféra na Stamford Bridge je po třech ligových porážkách v řadě napjatá a manažer Xabi Alonso nutně potřebuje bodový restart v malém londýnském derby proti beznadějně poslednímu Crystal Palace. Ačkoliv oba týmy v předchozích kolech inkasovaly nadprůměrné množství branek a prohrály shodně 2:3, dnešní kontext je výrazně ovlivněn absencemi klíčových postav. Chelsea se musí obejít bez svého nejlepšího střelce Joaa Pedra, který laboruje se svalovým zraněním, a mimo hru zůstávají také Reece James, Jamie Gittens a obránce Maxence Lacroix. Útočná fáze Blues tak spočívá na mladém Emeghovi a Pedro Netovi, což se v posledních týdnech projevovalo spíše křečovitou snahou než plynulou kombinací. Crystal Palace pod Thomasem Frankem přijíždí sice s navrátilci z disciplinárních trestů Matetou a Yeremym Pinem, avšak jejich sebevědomí po pěti porážkách je na bodu mrazu a venku skórují v průměru pouze 0,83 gólu na zápas. Zápas dostal na starost nepříliš zkušený arbitr Thomas Kirk, který má v ligovém záznamu 7 utkání s průměrem 3,14 žlutých karet a 24,14 faulů. Kirk nechává hru plynout bez zbytečných penaltových excesů a Stamford Bridge s mírně užšími rozměry 103 x 67 metrů napomůže zahuštění předbrankového prostoru. Počasí v Londýně bude fotbalové, polojasno kolem 8 °C, takže vnější vlivy výsledek nezkreslí. Z pohledu sázkových příležitostí je trh na méně než 3,5 gólu v kurzu 1.64 a s modelovou pravděpodobností 67,2 % vynikající volbou, jež bez potíží pokryje i případné nervózní vítězství Chelsea 2:0 nebo 2:1. Ohrožením by byla jedině totální taktická anarchie v obranách obou celků podobná jejich předchozím víkendovým duelům.",
+        "duvera_gemini": 7,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Rozhodčí Thomas Kirk: 7 zápasů, průměr 3.14 žlutých karet a 24.14 faulů na zápas.",
+            "stav": "nalezeno",
+            "dopad": "+ Podprůměrný počet udělených karet a přísné posuzování zákroků rozkouskuje hru v zárodku."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Stamford Bridge měří 103 x 67 metrů, což je mírně pod ligovým standardem.",
+            "stav": "nalezeno",
+            "dopad": "+ Kompaktnější rozměry umožňují bránícímu týmu rychleji zavírat křídelní prostory."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "Londýn hlásí polojasno, cca 8 °C, klidný vítr bez deště.",
+            "stav": "nalezeno",
+            "dopad": "+ Příznivé povětrnostní podmínky pro taktickou disciplínu."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Anglický týden po víkendovém kole; Chelsea i Palace hrály těžké ligové zápasy v pátek a v sobotu.",
+            "stav": "nalezeno",
+            "dopad": "+ Únava snižuje tempo presinku ve druhých poločasech a nutí týmy k pasivnější poziční hře."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Londýnské derby s dlouhou tradicí, Chelsea je však neporažena v 17 vzájemných duelech v řadě.",
+            "stav": "nalezeno",
+            "dopad": "+ Psychologická dominance Chelsea vede hosty k bázlivému defenzivnímu pojetí."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Sestavy budou oficiálně potvrzeny cca hodinu před zápasem.",
+            "stav": "odhad",
+            "dopad": "0 Emegha v útoku Chelsea místo zraněného Joaa Pedra potvrzen manažerem na tiskovce."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Chelsea postrádá klíčového střelce Joaa Pedra, Jamese, Hata, Gittense a Lacroixe; Palace bez Sarra a Riada.",
+            "stav": "nalezeno",
+            "dopad": "+ Absence nejlepšího zakončovatele Joaa Pedra výrazně limituje gólový potenciál domácích."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "Kurz 2.55 na méně než 2.5 gólu i 1.64 na méně než 3.5 gólu nabízejí pozitivní očekávanou hodnotu.",
+            "stav": "nalezeno",
+            "dopad": "+ Modelová pravděpodobnost překonává vypsanou hladinu sázkových kanceláří."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Chelsea bojuje o návrat do boje o top 4, Palace je poslední a hraje o holé přežití a odvrácení krize.",
+            "stav": "nalezeno",
+            "dopad": "+ Obrovský psychický tlak na obou stranách povede spíše k opatrnosti než k exhibici."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Vzájemná utkání na Stamford Bridge: 0:0, 1:1, 2:1, 1:0. Výrazná převaha nízkogólových zápasů.",
+            "stav": "nalezeno",
+            "dopad": "+ Historie vzájemných střetnutí jednoznačně podporuje Under 3.5 i Under 2.5."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Alonsova snaha o kontrolu hry se střetává s Frankovým přechodem na přímočařejší brejky.",
+            "stav": "nalezeno",
+            "dopad": "+ Bez Joaa Pedra Chelsea chybí mezihra na hranici šestnáctky, což útoky zpomaluje."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Palace s návratem Matety posílí hrot, ale obranná pětka zůstává hluboko zatažená.",
+            "stav": "nalezeno",
+            "dopad": "+ Omezení volného prostoru před vápnem hostů."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Chelsea prohrála 4 z 5 zápasů, Palace má sérii 5 porážek za sebou a venku se střelecky trápí.",
+            "stav": "nalezeno",
+            "dopad": "+ Nedostatek herní pohody a křeč v zakončení na obou stranách."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Chelsea doma v lize 3 výhry z 6 utkání, Palace venku získal pouhé 4 body s 5 vstřelenými góly.",
+            "stav": "nalezeno",
+            "dopad": "+ Velmi nízká gólová produkce hostů na hřištích soupeřů drží celkový součet nízko."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Chelsea má po absenci stoperů rezervy při bránění rohových kopů, ale Palace jich venku kope minimum (3.2/zápas).",
+            "stav": "nalezeno",
+            "dopad": "+ Nízký počet rohů hostů eliminuje nebezpečí ze vzduchu."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Chelsea dostává 2.0 žluté karty, Palace 1.3 žluté karty na zápas.",
+            "stav": "nalezeno",
+            "dopad": "0 Klidný disciplinární profil v dosavadním průběhu ročníku."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "Delegace Thomase Kirka platí bez ohlášených změn.",
+            "stav": "nalezeno",
+            "dopad": "0 Beze změny."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Palace rotuje síly s ohledem na účast v Evropské lize a náročný program.",
+            "stav": "nalezeno",
+            "dopad": "+ Šetření některých hráčů oslabuje intenzitu pressingu hostů."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Chelsea doma dominuje v držení míče, ale bez gólového vyjádření generuje spíše rohy než góly.",
+            "stav": "nalezeno",
+            "dopad": "+ Vhodné pro kombinaci Under gólů s převahou střel."
+          }
+        ],
+        "pro": [
+          "Chelsea chybí klíčový ofenzivní lídr a nejlepší střelec Joao Pedro",
+          "Crystal Palace je venku ofenzivně bezradný s průměrem pouhých 0.83 gólu na zápas",
+          "Vzájemné zápasy na Stamford Bridge dlouhodobě končí nízkým počtem gólů (např. 0:0, 1:1, 1:0)",
+          "Oba týmy jsou pod enormním psychickým tlakem sérií porážek, což vede k taktické opatrnosti"
+        ],
+        "proti": [
+          "Oba týmy v minulém kole předvedly defenzivní kolaps a inkasovaly po třech brankách",
+          "Návrat potrestaných útočníků Matety a Pina do sestavy Crystal Palace"
+        ],
+        "riziko": "Případná hrubá individuální chyba nejistých obran v úvodu utkání, která by zápas otevřela do divoké přestřelky.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: méně než 2.5",
+            "komentar": "Velmi zajímavý kurz 2.55 pro odvážnější sázkaře, který kalkuluje s absencí Joaa Pedra a střeleckou impotencí Palace venku."
+          },
+          {
+            "trh": "Góly v zápase: méně než 3.5",
+            "komentar": "Hlavní doporučený tip s kurzem 1.64 a pravděpodobností 67 %, který spolehlivě absorbuje i výsledek 2:1 či 3:0."
+          }
+        ]
+      },
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "zapas": "Chelsea - Crystal Palace",
+      "zapas_id": "ufo:mtch:1y7-039",
+      "sport": "fotbal",
+      "home_fd": "Chelsea",
+      "away_fd": "Crystal Palace",
+      "noha_klic": "goly|3.5|under|",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "start": "2026-12-02T19:30:00+00:00",
+      "liga": "1. Anglie",
+      "kod": "E0",
+      "trh": "Góly v zápase: méně než 3.5",
+      "typ": "goly",
+      "linie": 3.5,
+      "strana": "under",
+      "kurz_fortuna": 1.64,
+      "p_model": 0.6722,
+      "p_trh": 0.5876,
+      "p": 0.6299,
+      "edge": 0.0331,
+      "sazej_od": 1.64,
+      "fair": 1.59,
+      "mu": [
+        1.76,
+        1.13
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.74,
+          "rohy": 9.92,
+          "fauly": 21.96,
+          "karty": 3.81
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "18.09. V Brentford 0:3",
+            "10.10. D Bournemouth 5:1",
+            "17.10. V Everton 2:0",
+            "24.10. D Tottenham 0:2",
+            "31.10. D Man United 2:0"
+          ],
+          "goly_pro": 2.0,
+          "goly_proti": 1.7,
+          "rohy_pro": 6.0,
+          "rohy_proti": 5.8,
+          "fauly_pro": 10.5,
+          "fauly_proti": 13.1,
+          "zlute_pro": 2.0,
+          "zlute_proti": 3.3
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. V Leeds 0:0",
+            "11.10. D Nott'm Forest 3:1",
+            "18.10. V Brighton 0:5",
+            "25.10. D Newcastle 0:2",
+            "31.10. V Tottenham 0:2"
+          ],
+          "goly_pro": 1.0,
+          "goly_proti": 2.3,
+          "rohy_pro": 3.2,
+          "rohy_proti": 6.7,
+          "fauly_pro": 10.1,
+          "fauly_proti": 10.1,
+          "zlute_pro": 1.3,
+          "zlute_proti": 1.6
+        },
+        "rozhodci_v_lize": [
+          {
+            "jmeno": "M Oliver",
+            "zapasu": 36,
+            "zlute": 3.06,
+            "fauly": 22.61,
+            "rohy": 10.89
+          },
+          {
+            "jmeno": "C Kavanagh",
+            "zapasu": 36,
+            "zlute": 4.19,
+            "fauly": 23.19,
+            "rohy": 10.64
+          },
+          {
+            "jmeno": "A Taylor",
+            "zapasu": 31,
+            "zlute": 3.94,
+            "fauly": 20.48,
+            "rohy": 9.81
+          },
+          {
+            "jmeno": "S Barrott",
+            "zapasu": 30,
+            "zlute": 3.6,
+            "fauly": 19.5,
+            "rohy": 9.63
+          },
+          {
+            "jmeno": "S Attwell",
+            "zapasu": 30,
+            "zlute": 4.73,
+            "fauly": 22.47,
+            "rohy": 9.97
+          },
+          {
+            "jmeno": "D England",
+            "zapasu": 29,
+            "zlute": 4.17,
+            "fauly": 21.9,
+            "rohy": 8.93
+          },
+          {
+            "jmeno": "J Gillett",
+            "zapasu": 28,
+            "zlute": 3.82,
+            "fauly": 20.71,
+            "rohy": 9.71
+          },
+          {
+            "jmeno": "P Bankes",
+            "zapasu": 28,
+            "zlute": 4.07,
+            "fauly": 22.93,
+            "rohy": 10.5
+          },
+          {
+            "jmeno": "T Bramall",
+            "zapasu": 27,
+            "zlute": 3.7,
+            "fauly": 21.59,
+            "rohy": 9.7
+          },
+          {
+            "jmeno": "C Pawson",
+            "zapasu": 26,
+            "zlute": 3.04,
+            "fauly": 22.58,
+            "rohy": 9.35
+          },
+          {
+            "jmeno": "A Madley",
+            "zapasu": 26,
+            "zlute": 3.54,
+            "fauly": 23.08,
+            "rohy": 10.54
+          },
+          {
+            "jmeno": "R Jones",
+            "zapasu": 23,
+            "zlute": 3.83,
+            "fauly": 22.39,
+            "rohy": 8.91
+          },
+          {
+            "jmeno": "M Salisbury",
+            "zapasu": 18,
+            "zlute": 4.0,
+            "fauly": 22.17,
+            "rohy": 10.78
+          },
+          {
+            "jmeno": "J Brooks",
+            "zapasu": 18,
+            "zlute": 4.33,
+            "fauly": 20.67,
+            "rohy": 9.33
+          },
+          {
+            "jmeno": "P Tierney",
+            "zapasu": 17,
+            "zlute": 3.65,
+            "fauly": 21.35,
+            "rohy": 8.59
+          },
+          {
+            "jmeno": "S Hooper",
+            "zapasu": 16,
+            "zlute": 4.0,
+            "fauly": 23.44,
+            "rohy": 10.06
+          },
+          {
+            "jmeno": "T Harrington",
+            "zapasu": 15,
+            "zlute": 3.07,
+            "fauly": 20.0,
+            "rohy": 11.27
+          },
+          {
+            "jmeno": "T Robinson",
+            "zapasu": 9,
+            "zlute": 4.0,
+            "fauly": 22.89,
+            "rohy": 10.44
+          },
+          {
+            "jmeno": "F Hallam",
+            "zapasu": 8,
+            "zlute": 3.12,
+            "fauly": 22.25,
+            "rohy": 8.75
+          },
+          {
+            "jmeno": "T Kirk",
+            "zapasu": 7,
+            "zlute": 3.14,
+            "fauly": 24.14,
+            "rohy": 8.86
+          }
+        ],
+        "vzajemne": [
+          "17.08.2025 Chelsea 0:0, žluté 5, fauly 22, rohy 13",
+          "25.01.2026 Crystal Palace 1:3, žluté 4, fauly 21, rohy 9"
+        ]
+      },
+      "skore": 0.0193,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 1.29,
+      "analyza": {
+        "id": "Chelsea - Crystal Palace",
+        "verdikt": "OK",
+        "duvod": "Chelsea postrádá klíčového kanonýra Joaa Pedra i opory obrany a v krizi hraje křečovitě, což navzdory prostupným obranám favorizuje pojistku Under 3.5.",
+        "souhrn": "Londýnské derby na Stamford Bridge zastihuje oba týmy v hluboké herní krizi. Jedenáctá Chelsea pod Xabim Alonsem utrpěla tři ligové porážky v řadě, zatímco poslední Crystal Palace Thomase Franka padl pětkrát za sebou. Sázka na méně než 3.5 branky poskytuje skvělý polštář pro souboj dvou trápících se týmů bez útočné pohody.",
+        "text": "Atmosféra na Stamford Bridge je po třech ligových porážkách v řadě napjatá a manažer Xabi Alonso nutně potřebuje bodový restart v malém londýnském derby proti beznadějně poslednímu Crystal Palace. Ačkoliv oba týmy v předchozích kolech inkasovaly nadprůměrné množství branek a prohrály shodně 2:3, dnešní kontext je výrazně ovlivněn absencemi klíčových postav. Chelsea se musí obejít bez svého nejlepšího střelce Joaa Pedra, který laboruje se svalovým zraněním, a mimo hru zůstávají také Reece James, Jamie Gittens a obránce Maxence Lacroix. Útočná fáze Blues tak spočívá na mladém Emeghovi a Pedro Netovi, což se v posledních týdnech projevovalo spíše křečovitou snahou než plynulou kombinací. Crystal Palace pod Thomasem Frankem přijíždí sice s navrátilci z disciplinárních trestů Matetou a Yeremym Pinem, avšak jejich sebevědomí po pěti porážkách je na bodu mrazu a venku skórují v průměru pouze 0,83 gólu na zápas. Zápas dostal na starost nepříliš zkušený arbitr Thomas Kirk, který má v ligovém záznamu 7 utkání s průměrem 3,14 žlutých karet a 24,14 faulů. Kirk nechává hru plynout bez zbytečných penaltových excesů a Stamford Bridge s mírně užšími rozměry 103 x 67 metrů napomůže zahuštění předbrankového prostoru. Počasí v Londýně bude fotbalové, polojasno kolem 8 °C, takže vnější vlivy výsledek nezkreslí. Z pohledu sázkových příležitostí je trh na méně než 3,5 gólu v kurzu 1.64 a s modelovou pravděpodobností 67,2 % vynikající volbou, jež bez potíží pokryje i případné nervózní vítězství Chelsea 2:0 nebo 2:1. Ohrožením by byla jedině totální taktická anarchie v obranách obou celků podobná jejich předchozím víkendovým duelům.",
+        "duvera_gemini": 7,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Rozhodčí Thomas Kirk: 7 zápasů, průměr 3.14 žlutých karet a 24.14 faulů na zápas.",
+            "stav": "nalezeno",
+            "dopad": "+ Podprůměrný počet udělených karet a přísné posuzování zákroků rozkouskuje hru v zárodku."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Stamford Bridge měří 103 x 67 metrů, což je mírně pod ligovým standardem.",
+            "stav": "nalezeno",
+            "dopad": "+ Kompaktnější rozměry umožňují bránícímu týmu rychleji zavírat křídelní prostory."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "Londýn hlásí polojasno, cca 8 °C, klidný vítr bez deště.",
+            "stav": "nalezeno",
+            "dopad": "+ Příznivé povětrnostní podmínky pro taktickou disciplínu."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Anglický týden po víkendovém kole; Chelsea i Palace hrály těžké ligové zápasy v pátek a v sobotu.",
+            "stav": "nalezeno",
+            "dopad": "+ Únava snižuje tempo presinku ve druhých poločasech a nutí týmy k pasivnější poziční hře."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Londýnské derby s dlouhou tradicí, Chelsea je však neporažena v 17 vzájemných duelech v řadě.",
+            "stav": "nalezeno",
+            "dopad": "+ Psychologická dominance Chelsea vede hosty k bázlivému defenzivnímu pojetí."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Sestavy budou oficiálně potvrzeny cca hodinu před zápasem.",
+            "stav": "odhad",
+            "dopad": "0 Emegha v útoku Chelsea místo zraněného Joaa Pedra potvrzen manažerem na tiskovce."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Chelsea postrádá klíčového střelce Joaa Pedra, Jamese, Hata, Gittense a Lacroixe; Palace bez Sarra a Riada.",
+            "stav": "nalezeno",
+            "dopad": "+ Absence nejlepšího zakončovatele Joaa Pedra výrazně limituje gólový potenciál domácích."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "Kurz 2.55 na méně než 2.5 gólu i 1.64 na méně než 3.5 gólu nabízejí pozitivní očekávanou hodnotu.",
+            "stav": "nalezeno",
+            "dopad": "+ Modelová pravděpodobnost překonává vypsanou hladinu sázkových kanceláří."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Chelsea bojuje o návrat do boje o top 4, Palace je poslední a hraje o holé přežití a odvrácení krize.",
+            "stav": "nalezeno",
+            "dopad": "+ Obrovský psychický tlak na obou stranách povede spíše k opatrnosti než k exhibici."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Vzájemná utkání na Stamford Bridge: 0:0, 1:1, 2:1, 1:0. Výrazná převaha nízkogólových zápasů.",
+            "stav": "nalezeno",
+            "dopad": "+ Historie vzájemných střetnutí jednoznačně podporuje Under 3.5 i Under 2.5."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Alonsova snaha o kontrolu hry se střetává s Frankovým přechodem na přímočařejší brejky.",
+            "stav": "nalezeno",
+            "dopad": "+ Bez Joaa Pedra Chelsea chybí mezihra na hranici šestnáctky, což útoky zpomaluje."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Palace s návratem Matety posílí hrot, ale obranná pětka zůstává hluboko zatažená.",
+            "stav": "nalezeno",
+            "dopad": "+ Omezení volného prostoru před vápnem hostů."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Chelsea prohrála 4 z 5 zápasů, Palace má sérii 5 porážek za sebou a venku se střelecky trápí.",
+            "stav": "nalezeno",
+            "dopad": "+ Nedostatek herní pohody a křeč v zakončení na obou stranách."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Chelsea doma v lize 3 výhry z 6 utkání, Palace venku získal pouhé 4 body s 5 vstřelenými góly.",
+            "stav": "nalezeno",
+            "dopad": "+ Velmi nízká gólová produkce hostů na hřištích soupeřů drží celkový součet nízko."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Chelsea má po absenci stoperů rezervy při bránění rohových kopů, ale Palace jich venku kope minimum (3.2/zápas).",
+            "stav": "nalezeno",
+            "dopad": "+ Nízký počet rohů hostů eliminuje nebezpečí ze vzduchu."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Chelsea dostává 2.0 žluté karty, Palace 1.3 žluté karty na zápas.",
+            "stav": "nalezeno",
+            "dopad": "0 Klidný disciplinární profil v dosavadním průběhu ročníku."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "Delegace Thomase Kirka platí bez ohlášených změn.",
+            "stav": "nalezeno",
+            "dopad": "0 Beze změny."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Palace rotuje síly s ohledem na účast v Evropské lize a náročný program.",
+            "stav": "nalezeno",
+            "dopad": "+ Šetření některých hráčů oslabuje intenzitu pressingu hostů."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Chelsea doma dominuje v držení míče, ale bez gólového vyjádření generuje spíše rohy než góly.",
+            "stav": "nalezeno",
+            "dopad": "+ Vhodné pro kombinaci Under gólů s převahou střel."
+          }
+        ],
+        "pro": [
+          "Chelsea chybí klíčový ofenzivní lídr a nejlepší střelec Joao Pedro",
+          "Crystal Palace je venku ofenzivně bezradný s průměrem pouhých 0.83 gólu na zápas",
+          "Vzájemné zápasy na Stamford Bridge dlouhodobě končí nízkým počtem gólů (např. 0:0, 1:1, 1:0)",
+          "Oba týmy jsou pod enormním psychickým tlakem sérií porážek, což vede k taktické opatrnosti"
+        ],
+        "proti": [
+          "Oba týmy v minulém kole předvedly defenzivní kolaps a inkasovaly po třech brankách",
+          "Návrat potrestaných útočníků Matety a Pina do sestavy Crystal Palace"
+        ],
+        "riziko": "Případná hrubá individuální chyba nejistých obran v úvodu utkání, která by zápas otevřela do divoké přestřelky.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Góly v zápase: méně než 2.5",
+            "komentar": "Velmi zajímavý kurz 2.55 pro odvážnější sázkaře, který kalkuluje s absencí Joaa Pedra a střeleckou impotencí Palace venku."
+          },
+          {
+            "trh": "Góly v zápase: méně než 3.5",
+            "komentar": "Hlavní doporučený tip s kurzem 1.64 a pravděpodobností 67 %, který spolehlivě absorbuje i výsledek 2:1 či 3:0."
+          }
+        ]
+      },
+      "jistejsi": 1,
+      "overeni": "trh sedí"
+    },
+    {
+      "zapas": "Barcelona - Atl.Madrid",
+      "zapas_id": "ufo:mtch:1y7-02d",
+      "sport": "fotbal",
+      "home_fd": "Barcelona",
+      "away_fd": "Real Madrid",
+      "noha_klic": "fauly|23.5|under|",
+      "home": "Barcelona",
+      "away": "Atl.Madrid",
+      "start": "2026-12-02T20:30:00+00:00",
+      "liga": "1. Španělsko",
+      "kod": "SP1",
+      "trh": "Fauly: méně než 23.5",
+      "typ": "fauly",
+      "linie": 23.5,
+      "strana": "under",
+      "kurz_fortuna": 1.9,
+      "p_model": 0.6026,
+      "p_trh": 0.4848,
+      "p": 0.5437,
+      "edge": 0.033,
+      "sazej_od": 1.9,
+      "fair": 1.84,
+      "mu": [
+        2.63,
+        1.55
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.76,
+          "rohy": 9.66,
+          "fauly": 25.02,
+          "karty": 4.4
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "19.09. V Sevilla 3:1",
+            "10.10. D Getafe 3:0",
+            "17.10. V Betis 5:2",
+            "25.10. D Real Madrid 1:2",
+            "31.10. D Alaves 6:1"
+          ],
+          "goly_pro": 4.1,
+          "goly_proti": 1.2,
+          "rohy_pro": 7.4,
+          "rohy_proti": 2.8,
+          "fauly_pro": 10.4,
+          "fauly_proti": 10.1,
+          "zlute_pro": 1.7,
+          "zlute_proti": 2.1
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "20.09. V Ath Madrid 1:2",
+            "10.10. D Villarreal 1:0",
+            "18.10. D Sevilla 4:1",
+            "25.10. V Barcelona 2:1",
+            "01.11. V Santander 3:0"
+          ],
+          "goly_pro": 2.6,
+          "goly_proti": 0.9,
+          "rohy_pro": 6.2,
+          "rohy_proti": 4.4,
+          "fauly_pro": 8.9,
+          "fauly_proti": 13.3,
+          "zlute_pro": 2.2,
+          "zlute_proti": 2.4
+        },
+        "rozhodci_v_lize": [],
+        "vzajemne": [
+          "26.10.2025 Real Madrid 2:1, žluté 10, fauly 21, rohy 16",
+          "10.05.2026 Barcelona 2:0, žluté 6, fauly 27, rohy 12",
+          "25.10.2026 Barcelona 1:2, žluté 6, fauly 26, rohy 12"
+        ]
+      },
+      "skore": 0.0185,
+      "rodina": "Fotbal: fauly",
+      "vklad_pct": 0.92,
+      "analyza": {
+        "id": "Barcelona - Atl.Madrid",
+        "verdikt": "NEJISTE",
+        "duvod": "Přímý souboj o titul prvního s druhým tradičně přináší enormní emoce, přičemž poslední dvě vzájemná střetnutí nabídla 26 a 27 faulů a ligová data rozhodčího chybí.",
+        "souhrn": "Španělská La Liga nabízí přímý souboj o čelo tabulky na Spotify Camp Nou mezi vedoucí Barcelonou a druhým Atléticem Madrid. Zápas nese obrovský psychologický i bodový význam v boji o titul, což se v historii tohoto střetnutí pravidelně projevuje vyhrocenými osobními souboji a vysokým počtem nedovolených zákroků. Hranice 23.5 faulů je nastavena pod ligovým průměrem i pod průměrem vzájemných bitev.",
+        "text": "Vrchol 23. kola španělské La Ligy svede na trávník Spotify Camp Nou lídra soutěže FC Barcelonu a druhé Atlético Madrid, které ztrácí pouhých pět bodů. Barcelona pod Hansi Flickem předvádí ofenzivní festival a po drtivé výhře 5:1 nad La Coruňou vévodí tabulce, přičemž do sestavy se po zranění vrací Rodri po bok Pedriho, zatímco Frenkie de Jong zůstává na marodce a Fermín López odpykává trest za červenou kartu. Diego Simeone se svými svěřenci po výhře 3:2 v Elche ví, že případná porážka by jim boj o mistrovský titul výrazně zkomplikovala, a do Barcelony přiváží svou tradiční pragmatickou a fyzicky agresivní taktiku vedenou Juliánem Álvarezem. Trh nabízí sázku na méně než 23.5 faulů v kurzu 1.90, nicméně historická fakta a povaha tohoto střetnutí hovoří výrazně v neprospěch underového scénáře. Ligový průměr v La Lize činí vysokých 25,02 faulů na utkání a poslední dva vzájemné zápasy nabídly 27 faulů v květnu 2026 a 26 faulů v říjnu 2026. Zápas řídí José Luis Munuera Montero, u něhož v dodané tabulce rozhodčích statistika zcela chybí, což zvyšuje informační deficit a riziko predikce. Ačkoliv prostorný trávník Camp Nou o rozměrech 105 x 68 metrů a ideální katalánské počasí kolem 12 °C nahrávají kombinačnímu fotbalu, Simeoneho styl je postaven na okamžitém taktickém přerušování náběhů Yamala s Raphinhou. Modelové číslo sice ukazuje pravděpodobnost 60,3 % na méně než 23.5 faulů na základě průměrů z běžných ligových duelů, avšak v přímém souboji o titul jde statistická rutina stranou. Vzhledem k absenci klíčových statistických dat rozhodčího a tvrdé povaze vzájemných zápasů je sázka vyhodnocena jako nejistá.",
+        "duvera_gemini": 4,
+        "faktory": [
+          {
+            "kriterium": "rozhodci_vliv",
+            "zjisteni": "Delegován je José Luis Munuera Montero. V dodané ligové tabulce rozhodčích jeho statistika není k dispozici.",
+            "stav": "nenalezeno",
+            "dopad": "- Absence ověřených ligových čísel rozhodčího v datovém podkladu zvyšuje nejistotu modelu."
+          },
+          {
+            "kriterium": "velikost_hriste",
+            "zjisteni": "Spotify Camp Nou má rozměry 105 x 68 metrů, perfektní hybridní povrch.",
+            "stav": "nalezeno",
+            "dopad": "+ Prostorné hřiště teoreticky snižuje hustotu kontaktů, pokud soupeř nehraje osobní presink."
+          },
+          {
+            "kriterium": "pocasi",
+            "zjisteni": "V Barceloně se čeká příjemný večer, teplota cca 12 °C, bezvětří a sucho.",
+            "stav": "nalezeno",
+            "dopad": "0 Ideální počasí bez vlivu na skluzy zaviněné mokrým terénem."
+          },
+          {
+            "kriterium": "program_a_unava",
+            "zjisteni": "Oba celky mají náročný program před odletem na Supercopu, kádry jsou však dostatečně široké.",
+            "stav": "nalezeno",
+            "dopad": "0 Žádná dramatická asymetrie v odpočinku."
+          },
+          {
+            "kriterium": "derby_rivalita",
+            "zjisteni": "Obrovská dlouholetá rivalita dvou nejlepších celků Španělska, přímý souboj 1. proti 2. o titul.",
+            "stav": "nalezeno",
+            "dopad": "- Emoce a důležitost bodů dramaticky zvyšují počet taktických i frustračních faulů."
+          },
+          {
+            "kriterium": "potvrzena_sestava",
+            "zjisteni": "Oficiální sestavy budou k dispozici 60 minut před zápasem.",
+            "stav": "odhad",
+            "dopad": "0 Očekává se start Rodriho u domácích a Álvareze u hostů."
+          },
+          {
+            "kriterium": "zraneni_a_suspendace",
+            "zjisteni": "Barcelona bez De Jonga a potrestaného Fermína Lópeze; Atlético bez zraněného Romera, Sørlotha a Lookmana.",
+            "stav": "nalezeno",
+            "dopad": "0 Absence Fermína mírně ubírá na agresivitě Barcy, ale záloha Atlética zůstává kompletní."
+          },
+          {
+            "kriterium": "ignoruj_vysoky_kurz",
+            "zjisteni": "Kurz 1.90 odpovídá standardní vyrovnané hladině.",
+            "stav": "nalezeno",
+            "dopad": "0 Kurz nepředstavuje extrémní anomálii."
+          },
+          {
+            "kriterium": "motivace_tabulka",
+            "zjisteni": "Barcelona vede ligu o 5 bodů před Atléticem; pro hosty je to zápas podzimu o udržení kontaktu s titulem.",
+            "stav": "nalezeno",
+            "dopad": "- Enormní tlak nutí Atlético bojovat o každý metr a sáhnout k taktickému přerušování hry."
+          },
+          {
+            "kriterium": "vzajemne_zapasy",
+            "zjisteni": "Poslední vzájemné ligové zápasy: 27 faulů (květen 2026), 26 faulů (říjen 2026) a 21 faulů (říjen 2025).",
+            "stav": "nalezeno",
+            "dopad": "- Dva ze tří posledních duelů výrazně překonaly vypsanou hranici 23.5 faulů."
+          },
+          {
+            "kriterium": "styl_a_taktika",
+            "zjisteni": "Barcelona hraje nátlakový fotbal s křídly Yamalem a Raphinhou; Atlético je zastavuje agresivním zdvojováním.",
+            "stav": "nalezeno",
+            "dopad": "- Taktické fauly na křídelní útočníky Barcelony jsou základním stavebním kamenem Simeoneho taktiky."
+          },
+          {
+            "kriterium": "formace_a_styl",
+            "zjisteni": "Flickův systém 4-2-3-1 proti Simeoneho flexibilnímu 4-4-2 / 5-3-2.",
+            "stav": "nalezeno",
+            "dopad": "- Přehuštěný střed pole a souboje Barrios vs. Pedri vygenerují řadu drobných faulů."
+          },
+          {
+            "kriterium": "forma_poslednich_zapasu",
+            "zjisteni": "Barcelona vyhrála 6 soutěžních zápasů v řadě, Atlético vyhrálo 3 z posledních 5.",
+            "stav": "nalezeno",
+            "dopad": "0 Barcelona v obrovském laufu donutí hosty k zoufalým obranným zákrokům."
+          },
+          {
+            "kriterium": "domaci_vs_venku",
+            "zjisteni": "Barcelona doma drží vysoké tempo a nutí soupeře faulovat (soupeři průměrně 10.1 faulu v datech).",
+            "stav": "nalezeno",
+            "dopad": "0 Domácí prostředí požene Barcu do vápna, což zvyšuje faulovanost."
+          },
+          {
+            "kriterium": "standardky",
+            "zjisteni": "Oba týmy mají nebezpečné standardní situace, o to více se bránící hráči dopouštějí faulů v soubojích.",
+            "stav": "nalezeno",
+            "dopad": "- Přetahování v pokutovém území při rozích vede k pískání útočných faulů."
+          },
+          {
+            "kriterium": "disciplina_tymu",
+            "zjisteni": "Průměr ligy je 25.02 faulů na zápas, což je samo o sobě výrazně výše než hranice 23.5.",
+            "stav": "nalezeno",
+            "dopad": "- Celá soutěž je postavena na vyšším počtu odpískaných kontaktů než modelový limit."
+          },
+          {
+            "kriterium": "zmena_rozhodciho",
+            "zjisteni": "K žádné neohlášené změně nedošlo, delegován je Munuera Montero.",
+            "stav": "nalezeno",
+            "dopad": "0 Beze změny."
+          },
+          {
+            "kriterium": "rotace_pohar",
+            "zjisteni": "Oba trenéři nasadí nejsilnější možnou sestavu bez šetření opor.",
+            "stav": "nalezeno",
+            "dopad": "- Plné nasazení elitních hráčů zvyšuje intenzitu a agresivitu celého zápasu."
+          },
+          {
+            "kriterium": "korelace_builder",
+            "zjisteni": "Zápasy o titul v La Lize vykazují přímou korelaci mezi důležitostí bodů a nárůstem faulů a karet.",
+            "stav": "nalezeno",
+            "dopad": "- Přímý rozpor s předpokladem klidného underového průběhu."
+          }
+        ],
+        "pro": [
+          "V ligových statistikách má Barcelona průměr pouze 10.4 spáchaných faulů na utkání",
+          "Kvalitní a široký trávník Camp Nou umožňuje rychlé přenášení hry bez zbytečných skrumáží",
+          "Návrat klidného dirigenta Rodriho do středu pole Barcelony může hru zklidnit"
+        ],
+        "proti": [
+          "Ligový průměr La Ligy (25.02 faulů) leží výrazně nad vypsanou hranicí 23.5",
+          "V posledních dvou vzájemných zápasech bylo odpískáno 27 a 26 faulů",
+          "Přímý souboj o titul (1. proti 2.) vyvolá obrovské emoce a taktické přerušování brejků",
+          "V ligové tabulce rozhodčích v datech zcela chybí statistika delegovaného sudího Munuery Montera"
+        ],
+        "riziko": "Simeoneho tradiční destruktivní taktika plná taktických faulů na Yamala s Raphinhou snadno posune součet přes 25 faulů.",
+        "komentare_k_trhum": [
+          {
+            "trh": "Fauly: méně než 23.5",
+            "komentar": "Sázku hodnotíme jako NEJISTE, protože ligový průměr (25.02) i poslední vzájemné zápasy (26 a 27 faulů) v přímém souboji o titul mluví jasně proti hranici 23.5."
+          }
+        ]
+      },
+      "tip_dne": 3,
+      "overeni": "trh přeceňuje"
+    }
+  ],
+  "univ": [
+    {
+      "sport": "fotbal",
+      "zapas": "Liverpool - Sunderland",
+      "start": "2026-12-02T19:30:00+00:00",
+      "liga": "1. Anglie",
+      "trh": "Výsledek zápasu",
+      "vyber": "Liverpool",
+      "kurz": 1.3,
+      "p": 0.7584,
+      "marze": 0.0379,
+      "sazej_od": 1.35,
+      "analyza": {
+        "id": "Liverpool - Sunderland",
+        "verdikt": "OK",
+        "duvod": "Liverpool na Anfieldu bojuje o čelo tabulky a přivítá Sunderland ze sestupového pásma, který venku dlouhodobě tápe.",
+        "text": "Liverpool nastupuje na domácím stadionu Anfield proti Sunderlandu, který se nachází až na 18. místě tabulky Premier League v pásmu sestupu. Domácí Reds potřebují nutně plný bodový zisk v těsném souboji o ligový titul po předchozí remíze 1:1 v městském derby na Evertonu. Sunderland prožívá náročné období, když z posledních šesti ligových vystoupení vyhrál pouze jediné a o víkendu podlehl doma Tottenhamu 0:2. Hosté navíc vykazují velkou nedisciplinovanost, na kontě mají už čtyři červené karty v probíhající ligové sezoně. V kádru Liverpoolu sice chybí zranění Ryan Gravenberch a Cody Gakpo, ve skvělé formě se však nachází Florian Wirtz, jenž v této sezoně nasbíral již sedm branek za klub i reprezentaci. Rozdíl v individuální kvalitě i herní dominanci obou mužstev je propastný a domácí si na širokém hřišti Anfieldu vytvoří trvalý tlak. Sunderland se pokusí bránit v hlubokém bloku, ofenzivní síle Liverpoolu však po celých 90 minut neodolá. Čistá výhra domácího favorita představuje plně opodstatněnou sázku s vysokou pravděpodobností úspěchu.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Liverpool nutně potřebuje vyhrát v boji o čelo tabulky a doma na Anfieldu je obrovsky silný.",
+          "Sunderland je v pásmu sestupu na 18. příčce a z posledních šesti zápasů vyhrál jediný.",
+          "Skvělá forma Floriana Wirtze, který je klíčovým motorem ofenzivy Reds."
+        ],
+        "proti": [
+          "Liverpoolu chybí zraněná dvojice Ryan Gravenberch a Cody Gakpo.",
+          "Možná únava domácích opor po fyzicky vypjatém derby na hřišti Evertonu."
+        ],
+        "riziko": "Případné podcenění soupeře ze sestupového pásma a dlouhé dobývání zahuštěného bloku."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Real Sociedad - Real Madrid",
+      "start": "2026-12-02T18:00:00+00:00",
+      "liga": "1. Španělsko",
+      "trh": "Počet gólů v zápasu 2.5",
+      "vyber": "Více než 2.5",
+      "kurz": 1.3,
+      "p": 0.7517,
+      "marze": 0.047,
+      "sazej_od": 1.36,
+      "analyza": {
+        "id": "Real Sociedad - Real Madrid",
+        "verdikt": "OK",
+        "duvod": "Real Madrid dominuje s 34 góly v lize a obrana Sociedadu vykazuje slabiny s 23 inkasovanými brankami.",
+        "text": "Na baskickém stadionu Reale Arena se střetává pátý Real Sociedad se třetím Realem Madrid v rámci dohrávky španělské La Ligy. Domácí Real Sociedad v letošním ročníku vykazuje nezvykle propustnou defenzivu, když ve 13 odehraných kolech inkasoval už 23 gólů a stejný počet jich sám vstřelil. Madridský gigant disponuje obrovskou palebnou silou v čele s Kylianem Mbappém a se 34 vstřelenými brankami vládne ligovým ofenzivním statistikám. Hosté po nečekané ligové prohře 1:2 s Alavésem potřebují naplno bodovat, což je požene do útočení hned od úvodu zápasu. V posledních pěti duelech Realu Madrid padlo dohromady 18 branek, včetně demolice PSV Eindhoven 5:1 v Lize mistrů. Také poslední vzájemné měření sil těchto soupeřů nabídlo otevřenou partii a skončilo přesvědčivou výhrou Madridu v poměru 4:1. Baskický celek se doma proti favoritovi nebude bát hrát aktivně, což otevře prostor pro smrtící brejky hostujících hvězd. Hranice 2,5 gólu byla v duelech obou týmů v posledních týdnech překonávána s vysokou pravidelností.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Real Madrid nastřílel v lize už 34 gólů v 13 zápasech a má obrovskou ofenzivní sílu.",
+          "Real Sociedad má vysoký gólový průměr při celkovém ligovém skóre 23:23.",
+          "Poslední vzájemný zápas skončil jasnou přestřelkou a výhrou Realu Madrid 4:1."
+        ],
+        "proti": [
+          "Baskické prostředí v San Sebastiánu bývá pro hosty tradičně bouřlivé a taktické.",
+          "Případná defenzivní opatrnost domácích s cílem nedostat rychlý gól."
+        ],
+        "riziko": "Příliš svázaný taktický průběh úvodního poločasu s minimem vyložených šancí."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "basketbal",
+      "zapas": "Fenerbahce - CZ Beograd",
+      "start": "2026-12-03T17:45:00+00:00",
+      "liga": "Euroliga - muži",
+      "trh": "Vítěz zápasu (včetně prodloužení)",
+      "vyber": "Fenerbahce",
+      "kurz": 1.3,
+      "p": 0.7503,
+      "marze": 0.0509,
+      "sazej_od": 1.36,
+      "analyza": {
+        "id": "Fenerbahce - CZ Beograd",
+        "verdikt": "OK",
+        "duvod": "Fenerbahce v Istanbulu drží neporazitelnost a Crvena Zvezda prohrála tři z posledních čtyř zápasů Euroligy.",
+        "text": "V 15. kole basketbalové Euroligy přivítá turecké Fenerbahce na palubovce Ülker Sports Areny srbskou Crvenu Zvezdu Bělehrad. Tým trenéra Šarūnase Jasikevičiuse má bilanci devíti výher a pěti porážek a na domácím hřišti v letošní euroligové sezoně drží stoprocentní úspěšnost. Bělehradský celek s bilancí 8-6 prochází mírným útlumem, když prohrál tři ze svých posledních čtyř zápasů na evropské scéně. Fenerbahce se opírá o druhou nejlepší obranu v soutěži, která v průměru dovoluje soupeřům pouhých 78,6 bodu na zápas. Ve výtečné střelecké pohodě hraje především Talen Horton-Tucker, jenž zaznamenal dvouciferný počet bodů v šesti po sobě jdoucích duelech. Domácí sice musí řešit drobné absence v rotaci, kde chybí Braxton Key a Nicolò Melli, šíře kádru v čele s Clyburnem a Shieldsem je však dostatečná. Bělehradský tým mívá na horké půdě v Istanbulu tradičně problémy s agresivním tlakem na perimetru a kontrolou doskoku. Všechny klíčové faktory od výhody domácí haly až po aktuální formu hrají jednoznačně ve prospěch tureckého favorita.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Fenerbahce má v probíhající sezoně Euroligy doma stoprocentní úspěšnost.",
+          "Turecký tým inkasuje pouze 78,6 bodu na zápas, což je druhá nejlepší obrana v soutěži.",
+          "Crvena Zvezda zaznamenala pokles formy a padla ve třech z posledních čtyř duelů."
+        ],
+        "proti": [
+          "Na straně domácích absentují zranění Braxton Key a Nicolò Melli.",
+          "Crvena Zvezda disponuje kvalitní perimetrovou střelbou schopnou držet krok."
+        ],
+        "riziko": "Tlak vyrovnané koncovky při slabším střeleckém dni opor tureckého celku."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "basketbal",
+      "zapas": "Anadolu Efes - Valencia",
+      "start": "2026-12-03T17:30:00+00:00",
+      "liga": "Euroliga - muži",
+      "trh": "Handicap (včetně prodloužení) 9.5",
+      "vyber": "Anadolu Efes (+9.5)",
+      "kurz": 1.3,
+      "p": 0.7472,
+      "marze": 0.0591,
+      "sazej_od": 1.37,
+      "analyza": {
+        "id": "Anadolu Efes - Valencia",
+        "verdikt": "OK",
+        "duvod": "Handicap +9.5 bodu pro domácí Efes nabízí mimořádný polštář v utkání, kde je Valencia na kurzech jen těsným favoritem.",
+        "text": "V istanbulském Basketbol Gelişim Merkezi se střetne domácí Anadolu Efes s Valencií v rámci 15. kola Euroligy. Ačkoliv se španělský celek drží na skvělém druhém místě tabulky a Anadolu Efes zaostává na 13. příčce, základní předzápasový handicap favorizuje Valencii jen velmi těsně o zhruba 1,5 bodu. Vybraná sázka na alternativní handicap +9,5 bodu pro domácí celek tak představuje mimořádně bezpečný polštář, který pokrývá i případnou porážku Efesu až o devět bodů. Anadolu Efes se před vlastními fanoušky prezentuje mnohem houževnatějším výkonem a proti silným soupeřům dokáže své tempo kontrolovat. Valencia hraje ve vysokém tempu s velkým množstvím trojkových pokusů, což s sebou nese vysokou bodovou varianci zejména na venkovních palubovkách. Vzájemná střetnutí těchto dvou týmů v Turecku končí téměř výhradně vyrovnaným bojem o každé držení míče až do závěrečných minut. Pokud by Valencia dokázala zvítězit, jen zřídka se jí v Istanbulu podaří vybudovat dvouciferný náskok. Domácí publikum navíc nedovolí Efesu zápas předčasně zabalit ani při nepříznivém průběhu.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Obrovský polštář handicapu +9.5 bodu na domácí palubovce Anadolu Efes.",
+          "Základní zápasové kurzy favorizují Valencii pouze nejtěsnějším rozdílem.",
+          "Tradičně vyrovnaná historie vzájemných zápasů na turecké půdě."
+        ],
+        "proti": [
+          "Valencia Basket prožívá velmi úspěšnou sezonu a okupuje druhé místo tabulky.",
+          "Efes se v této euroligové sezoně občas potýká s výpadky v defenzivní koncentraci."
+        ],
+        "riziko": "Mimořádná střelecká série Valencie zpoza oblouku vedoucí k dvoucifernému úniku."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Vítkovice - Liberec",
+      "start": "2026-12-02T16:30:00+00:00",
+      "liga": "1. Česko",
+      "trh": "Počet gólů v zápasu 6.5",
+      "vyber": "Méně než 6.5",
+      "kurz": 1.3,
+      "p": 0.7472,
+      "marze": 0.0591,
+      "sazej_od": 1.37,
+      "analyza": {
+        "id": "Vítkovice - Liberec",
+        "verdikt": "OK",
+        "duvod": "Defenzivní povaha české extraligy i postavení obou týmů v tabulce výrazně nahrávají výsledku pod 6.5 branky.",
+        "text": "V rámci Tipsport Extraligy se v Ostravar aréně střetnou trápící se Vítkovice s Libercem v souboji týmů ze spodní poloviny tabulky. Vítkovice se nacházejí na 13. místě s 23 body a skóre 50:72 z 23 zápasů, což činí průměr pouhých 2,17 vstřeleného gólu na utkání. Liberečtí Bílí Tygři okupují 7. příčku se ziskem 33 bodů a skóre 64:60 po 22 odehraných kolech. Hranice 6,5 gólu je v české nejvyšší soutěži nastavena vysoko, běžný extraligový standard činí 5,5 branky. Oba týmy potřebují sbírat body k úniku ze spodních pater tabulky, což předznamenává takticky svázanou partii s důrazem na poctivou defenzivu. V brance domácích bude spolehlivou oporou Dominik Hrachovina, na straně hostů zase funguje organizovaný defenzivní systém. Poslední vzájemná utkání v Ostravě přinesla výsledky 4:1 a 4:3, přičemž hranice sedmi branek bývá v základní hrací době překonávána zřídka. Opatrný přístup a důležitost bodů pro oba soupeře jednoznačně nahrávají variantě s maximálně šesti vstřelenými góly.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Průměrný počet vstřelených gólů Vítkovic v sezoně je pouhých 2,17 na zápas.",
+          "Hranice 6.5 gólu je v Tipsport Extralize nadstandardně vysoká a poskytuje rezervu.",
+          "Důležitost bodů pro oba týmy povede k opatrnému a disciplinovanému pojetí."
+        ],
+        "proti": [
+          "Vítkovice mají druhou nejhorší obranu v extralize se 72 inkasovanými brankami.",
+          "Riziko vyššího počtu vyloučení a produktivních přesilových her na obou stranách."
+        ],
+        "riziko": "Brzké inkasované góly v první třetině nutící oba týmy k otevření obranných valů."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Utah Mammoth - Winnipeg Jets",
+      "start": "2026-12-03T02:37:00+00:00",
+      "liga": "NHL",
+      "trh": "Handicap v zápasu 1.5",
+      "vyber": "Utah Mammoth (+1.5)",
+      "kurz": 1.3,
+      "p": 0.7472,
+      "marze": 0.0591,
+      "sazej_od": 1.37,
+      "analyza": {
+        "id": "Utah Mammoth - Winnipeg Jets",
+        "verdikt": "OK",
+        "duvod": "Utah je doma v Delta Center nepříjemným soupeřem a handicap +1.5 gólu pokrývá i těsnou jednobrankovou porážku.",
+        "text": "Hokejisté Utah Mammoth přivítají v Delta Center v Salt Lake City špičkový celek Winnipeg Jets. Pro Utah jde o odvetu za nedávné venkovní měření sil z 23. listopadu, kdy na ledě Winnipegu dokázal držet krok a duel byl nesmírně těsný. Domácí celek sice trápí marodka tří opor, přesto se dokázal semknout a drží se na pozicích zajišťujících postup do play-off. Winnipeg Jets sice patří k nejlepším celkům celé NHL s výbornou formou opor Kylea Connora a Gabriela Vilardiho, venkovní duely ale hraje pragmaticky. Handicap +1,5 gólu na domácí Utah představuje silnou hodnotu, jelikož pokrývá nejen výhru či remízu domácích po 60 minutách, ale i případnou porážku o jediný gól. V nadmořské výšce Salt Lake City se soupeřům nehraje lehce a Utah zde před bouřlivou kulisou pravidelně předvádí obětavý výkon. Jets na venkovním kluzišti často kontrolují těsné vedení a nepouštějí se do bezhlavého ofenzivního rizika. Vše směřuje k vyrovnanému střetnutí, v němž by domácí neměli prohrát vyšším než jednobrankovým rozdílem.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Handicap +1.5 gólu pokrývá bodový zisk Utahu i případnou těsnou prohru o jeden gól.",
+          "Specifické domácí prostředí v Salt Lake City s vyšší nadmořskou výškou.",
+          "Utah se i přes marodku drží na pozicích pro play-off a hraje organizovaně."
+        ],
+        "proti": [
+          "Winnipeg Jets disponuje elitní ofenzivou vedenou Kylem Connorem.",
+          "Domácí celek postrádá trojici zraněných stabilních hráčů základní sestavy."
+        ],
+        "riziko": "Inkasovaný gól při hře bez brankáře v závěrečných minutách zápasu."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "sipky",
+      "zapas": "Thornton R. - Mawson G.",
+      "start": "2026-12-02T12:00:00+00:00",
+      "liga": "Modus Super Series",
+      "trh": "Vítěz zápasu",
+      "vyber": "Mawson G.",
+      "kurz": 1.3,
+      "p": 0.744,
+      "marze": 0.0677,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Thornton R. - Mawson G.",
+        "verdikt": "OK",
+        "duvod": "Mawson v pondělí vyhrál 4 z 5 duelů a porazil i Thorntona 4:1, zatímco Thornton prohrál všech 5 zápasů.",
+        "text": "V rámci turnaje Modus Super Series Seniors Showdown se v krátkém formátu na čtyři vítězné legy střetávají dva zkušení matadoři, ovšem v naprosto rozdílném rozpoložení. Gary Mawson vstoupil do turnajové skupiny A ve skvělé formě, když opanoval úvodní program se čtyřmi výhrami z pěti duelů a drží vysokou úspěšnost zavírání. Naproti tomu Robert Thornton se herně trápí, v pondělí zaznamenal pět porážek z pěti zápasů a jeho průměry na tři šipky se pohybovaly hluboko pod jeho obvyklým standardem. V jejich vzájemném měření sil zvítězil Mawson přesvědčivě 4:1 a dominoval především v klíčových pasážích při zakončení na doublech. Krátký formát zápasu sice skýtá mírnou šanci na náhodný zvrat, ale Mawsonova herní jistota na doublech a stabilita ve skórování jsou momentálně o třídu výše. Thornton by k úspěchu musel předvést radikální zlepšení na náhozu i na checkoutu, což se v posledních hodinách neukazuje jako pravděpodobné. Jediným výraznějším rizikem tak zůstává Mawsonův možný výpadek koncentrace v případě, že si soupeř rychle vytvoří brejk. Sázka na Mawsona v kurzu 1,30 odpovídá aktuální propasti ve sportovní formě obou šipkařů.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Mawson opanoval pondělní skupinu se 4 výhrami z 5 zápasů.",
+          "Thornton zapsal 5 porážek v řadě a trápí se na skórování i doublu.",
+          "Vzájemný zápas z tohoto týdne vyhrál Mawson jasně 4:1."
+        ],
+        "proti": [
+          "Krátký formát na 4 vítězné legy přeje občasným náhodným zvratům.",
+          "Thornton je zkušený veterán s tituly z velkých pódií."
+        ],
+        "riziko": "Rychlá ztráta servisu v krátkém formátu na 4 vítězné legy může favorita dostat pod nečekaný tlak."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "sipky",
+      "zapas": "Thornton R. - Dudbridge M.",
+      "start": "2026-12-02T13:30:00+00:00",
+      "liga": "Modus Super Series",
+      "trh": "Vítěz zápasu",
+      "vyber": "Dudbridge M.",
+      "kurz": 1.3,
+      "p": 0.744,
+      "marze": 0.0677,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Thornton R. - Dudbridge M.",
+        "verdikt": "OK",
+        "duvod": "Thornton v turnaji prohrál všech 5 úvodních zápasů včetně porážky 1:4 s Dudbridgem.",
+        "text": "Další zápas skupiny Seniors Showdown v Modus Super Series svede dohromady Roberta Thorntona a Marka Dudbridge v rychlém formátu na čtyři vítězné legy. Robert Thornton prožívá velmi těžký turnajový týden, když na podniku sbírá jednu porážku za druhou a vykazuje nízké průměry na tři šipky i velké obtíže na checkoutu. Mark Dudbridge si naproti tomu udržuje stabilní čísla, drží se v postupových pozicích skupiny a těží ze solidního skórování. V předchozím vzájemném měření sil v této skupině Dudbridge bez větších potíží přehrál skotského soka poměrem 4:1 a byl výrazně jistější při zavírání legů. Formát na pouhé čtyři vítězné legy sice favority někdy zradí, pokud soupeř trefí dvě maxima v řadě, ovšem Thornton je v současnosti pod těžkou psychickou dekou. Dudbridge hází vyrovnaně, lépe si připravuje klíčové náhozy a vstup do utkání mívá pevně pod kontrolou. Pokud Dudbridge nezaznamená nečekaný kolaps na doublu 10 či 16, měl by si připsat povinné vítězství. Kurz 1,30 reálně zrcadlí Thorntonovo aktuální trápení v celém průběhu soutěže.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Thornton zapsal sérii pěti porážek v řadě s podprůměrným náhozem.",
+          "Dudbridge vzájemný zápas v této skupině vyhrál přesvědčivě 4:1.",
+          "Lepší stabilita Dudbridge na zavírání v klíčových momentech."
+        ],
+        "proti": [
+          "Krátký formát (best of 7) dává outsiderovi šanci při chybách na terči.",
+          "Dudbridge sám občas zaznamená výpadek na prvním podání."
+        ],
+        "riziko": "Případné oživení Thorntonova skórování může zápas v krátkém formátu rychle zdramatizovat."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "volejbal",
+      "zapas": "Voluntari - Budowlani Lodz",
+      "start": "2026-12-03T17:00:00+00:00",
+      "liga": "Liga mistrů - ženy",
+      "trh": "Vítěz zápasu",
+      "vyber": "Budowlani Lodz",
+      "kurz": 1.3,
+      "p": 0.744,
+      "marze": 0.0677,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Voluntari - Budowlani Lodz",
+        "verdikt": "OK",
+        "duvod": "Polský celek disponuje výrazně kvalitnějším kádrem z elitní soutěže a má převahu v mezinárodních zkušenostech.",
+        "text": "V základní skupině E prestižní volejbalové Ligy mistryň se rumunský mistr CSO Voluntari utká s polským celkem PGE Budowlani Lodž. Polský zástupce patří k tradičním a velmi kvalitním evropským týmům z prestižní soutěže TAURON Liga, což mu dává znatelnou herní převahu. Voluntari sice těží z domácího prostředí haly Gabriela Szabo v Bukurešti, avšak mezinárodní zkušenosti a celková hloubka kádru hovoří jasně pro Lodž. Klíčovým faktorem bude dominance Budowlani na bloku a stabilnější přihrávka, která umožní rychlou distribuci nahrávky pro útočnice. Rumunský celek v Lize mistryň naráží na limity svého útoku proti organizovaným obranám špičkového polského typu. Hostující hráčky navíc potřebují v boji o postup ze skupiny plný bodový zisk bez zbytečných ztrát, což jim dodává maximální motivaci. Riziko pro sázku představuje pouze případné podcenění ze strany favoritek v bouřlivé atmosféře rumunské haly. Celkově je však kvalita na straně polského družstva natolik výrazná, že kurz 1,30 na vítězství Lodže odpovídá realitě.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Budowlani Lodž hraje kvalitnější polskou ligu s vyšší konkurencí.",
+          "Polský tým má jasnou převahu na bloku a v mezihře na síti.",
+          "Vysoká motivace Lodže pro boj o postupové pozice ze skupiny."
+        ],
+        "proti": [
+          "Domácí prostředí bukurešťské haly pro CSO Voluntari.",
+          "Rumunský celek umí doma kousat na servisu."
+        ],
+        "riziko": "Podcenění úvodu zápasu ze strany hostujících favoritek v bouřlivém venkovním prostředí."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "bandy",
+      "zapas": "Hammarby - Bollnäs",
+      "start": "2026-12-02T18:00:00+00:00",
+      "liga": "1. Švédsko",
+      "trh": "Výsledek zápasu",
+      "vyber": "Bollnäs",
+      "kurz": 1.3,
+      "p": 0.7431,
+      "marze": 0.0942,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Hammarby - Bollnäs",
+        "verdikt": "OK",
+        "duvod": "Bollnäs je v top 5 Elitserien, střelecky táhne 21gólový Pettersson a v poháru už Hammarby porazil 8:5.",
+        "text": "Ve švédské bandy Elitserien hostí celek Hammarby IF na otevřeném stadionu Zinkensdamm favorizovaný tým Bollnäs GOIF. Bollnäs prožívá velmi vydařenou sezonu, drží se v elitní pětce tabulky se 14 body z 10 kol a spoléhá na produktivní duo Erik Pettersson a Simon Jansson. Pettersson s 21 zásahy patří k nejlepším kanonýrům celé soutěže a jeho ofenzivní síla je pro defenzivy soupeřů extrémně nebezpečná. Hammarby se v letošním ročníku trápí na spodních příčkách ligové tabulky a vykazuje velké defenzivní mezery, které se naplno projevily i ve vzájemném pohárovém duelu, kde Bollnäs zvítězil 8:5. Zinkensdamm je sice specifické venkovní kluziště, kde hraje roli počasí i kvalita ledu, ale herní a rychlostní kvalita hostů je nesporná. Bollnäs potřebuje body v boji o elitní čtyřku a venkovní bilanci si hodlá proti slabšímu rivalovi vylepšit. Sázku by mohly ohrozit pouze extrémní povětrnostní podmínky nebo nečekaně laxní přístup obrany Bollnäsu v úvodu. Kurz 1,30 plně odpovídá postavení obou celků v tabulce i jejich střelecké formě.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Bollnäs patří k elitě ligy se 14 body po 10 kolech.",
+          "Skvělá střelecká fazona Erika Petterssona s 21 brankami.",
+          "Výhra Bollnäsu 8:5 ve vzájemném pohárovém měření sil v této sezoně."
+        ],
+        "proti": [
+          "Zinkensdamm je specifické venkovní kluziště závislé na počasí.",
+          "Bollnäs venku nepředvádí tak suverénní výkony jako na domácím ledě."
+        ],
+        "riziko": "Specifické venkovní podmínky a horší kvalita ledu na Zinkensdammu mohou smazat herní rozdíly."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "volejbal",
+      "zapas": "NUC Volleyball - CAV Esquimo",
+      "start": "2026-12-02T19:00:00+00:00",
+      "liga": "CEV Cup - ženy",
+      "trh": "Počet setů v zápasu 4.5",
+      "vyber": "Méně než 4.5",
+      "kurz": 1.3,
+      "p": 0.7406,
+      "marze": 0.0769,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "NUC Volleyball - CAV Esquimo",
+        "verdikt": "OK",
+        "duvod": "Švýcarský celek vyhrál úvodní zápas venku 3:1 a v domácí odvetě se nepředpokládá vyrovnaný pětisetový duel.",
+        "text": "V odvetném utkání poháru CEV žen hostí švýcarský mistr Viteos NUC Volleyball španělský tým CAV Esquimo Andalucia. První měření sil ve Španělsku vyznělo jasně pro švýcarský celek, který zvítězil poměrem 3:1 na sety a prokázal herní převahu. Sázka na méně než 4,5 setu znamená, že zápas nesmí dospět do pátého rozhodujícího tie-breaku a skončí výsledkem 3:0 nebo 3:1 pro kterýkoli tým. NUC Volleyball je na domácí palubovce v Neuchâtelu mimořádně dominantní, disponuje stabilnějším servisem a kompaktní obranou na síti. Domácímu týmu stačí k jistotě postupu uhrát dva sety, přičemž španělský zástupce v evropských pohárech na hřištích soupeřů pravidelně ztrácí dech. Výkonnostní rozdíl mezi oběma kluby je patrný a tří- nebo čtyřsetové rozuzlení představuje nejpravděpodobnější scénář. Hlavní komplikací by byl pouze případný hluboký propad koncentrace švýcarského týmu po zisku postupových setů a následné nasazení náhradnic. S kurzem 1,30 a vysokou pravděpodobností rychlého průběhu je tato volba velmi solidně podložena.",
+        "duvera_gemini": 9,
+        "pro": [
+          "První zápas ve Španělsku skončil jednoznačně 3:1 pro NUC Volleyball.",
+          "Pohárové odvety tohoto typu málokdy dospějí do vyčerpávajícího pátého setu.",
+          "Domácí dominance Neuchâtelu a slabší venkovní bilance španělského celku."
+        ],
+        "proti": [
+          "Při vedení 2:0 na sety může NUC protočit sestavu a ztratit rytmus.",
+          "Esquimo hraje bez tlaku a může zariskovat na servisu."
+        ],
+        "riziko": "Rotace sestavy domácího favorita po matematickém zajištění postupu ze stavu 2:0."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "tenis",
+      "zapas": "Ivanovski K. - Faurel T.",
+      "start": "2026-12-02T08:30:00+00:00",
+      "liga": "M - ATP Chall. Kišiněv, dvouhra",
+      "trh": "Počet gamů v 1.setu 8.5",
+      "vyber": "Více než 8.5",
+      "kurz": 1.3,
+      "p": 0.7406,
+      "marze": 0.0769,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Ivanovski K. - Faurel T.",
+        "verdikt": "OK",
+        "duvod": "Rychlý halový tvrdý povrch v Kišiněvě a kvalitní podání obou hráčů výrazně nahrávají zisku alespoň 9 gamů v setu.",
+        "text": "Na halovém turnaji kategorie ATP Challenger v moldavském Kišiněvě na tvrdém povrchu změří síly severomakedonský tenista Kalin Ivanovski a mladý Francouz Thomas Faurel. Sázka na více než 8,5 gemu v prvním setu představuje velmi příznivou hranici, která vyžaduje stav 6:3 nebo těsnější výsledek úvodní sady. Rychlý halový tvrdý povrch v kišiněvském areálu výrazně nahrává podávajícím hráčům a zkracuje výměny po prvním servisu. Ivanovski disponuje agresivním podáním a v halových podmínkách si tradičně opírá hru o vysoké procento bodů získaných z prvního servisu. Faurel je sice favoritem zápasu, ale ani jeho herní styl nespočívá v drtivém přejíždění soupeřů hned od prvního returnu. V úvodním setu bývají oba tenisté plní sil a maximálně se soustředí na držení vlastního podání, což minimalizuje riziko dvou rychlých ztrát servisu. Sázku by zhatil pouze totální kolaps jednoho z aktérů na podání hned v prvních minutách utkání výsledkem 6:0, 6:1 nebo 6:2. Celkově se v daných podmínkách a s profilem obou hráčů jedná o vysoce spolehlivou volbu.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Rychlý halový tvrdý povrch podporuje dominanci podávajících hráčů.",
+          "Kalin Ivanovski staví hru na razantním servisu.",
+          "K pokrytí hranice stačí běžný výsledek 6:3 bez nutnosti tie-breaku."
+        ],
+        "proti": [
+          "Hrozba rychlého brejku a ztráty koncentrace outsidera hned v úvodu.",
+          "Faurel může na returnu zachytit hned první gamy zápasu."
+        ],
+        "riziko": "Dva ztracené servisy jednoho z hráčů v úvodních třech gamech setu."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "tenis",
+      "zapas": "Paroulek T. - Gengel M.",
+      "start": "2026-12-02T10:00:00+00:00",
+      "liga": "M - ATP Chall. Trnava, dvouhra",
+      "trh": "Gengel M.: vyhraje alespoň set",
+      "vyber": "Ano",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Paroulek T. - Gengel M.",
+        "verdikt": "OK",
+        "duvod": "Gengel je žebříčkově výše, v hale těží z nátlakového servisu a zisk aspoň jednoho setu plně odpovídá jeho formě.",
+        "text": "V rámci prvního kola halového challengeru v Trnavě na tvrdém povrchu se střetávají dva čeští tenisté, Tadeáš Paroulek (#447 ATP) a zkušenější Marek Gengel (#297 ATP). Gengel je v zápase podle trhu favoritem na celkové vítězství, což dělá sázku na zisk minimálně jedné sady z jeho strany velmi solidní volbou. Gengelův herní projev se dlouhodobě opírá o agresivní první servis a přímou nátlakovou hru ze základní čáry, která v rychlých podmínkách slovenské haly platí podstatně více než Paroulkův kombinační styl. Paroulek se naopak v poslední době pohybuje převážně na okruhu ITF a v kvalifikacích menších turnajů, kde proti stabilním servismanům často naráží na limity na returnu. Vzájemný zápas na okruhu ATP či Challenger dosud neodehráli (bilance nenalezena). Pro zisk setu jednoznačně hovoří vyšší žebříčkové postavení Gengela, větší herní praxe s kvalitnějšími soupeři i schopnost podržet si servis v kritických stavech. Proti výběru hraje snad jen občasná nevyrovnanost Gengela v mezihře a riziko, že mu v úvodu uteče koncovka vyrovnaného tie-breaku. Žádné zranění ani zdravotní komplikace hlášeny nebyly, takže sázku by ohrozil jedině nečekaný kolaps na podání.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Gengel má kvalitnější servis a vyhovuje mu rychlý tvrdý povrch v trnavské hale.",
+          "Zkušenosti z úrovně ATP Challenger hovoří jasně pro výše postaveného Gengela."
+        ],
+        "proti": [
+          "Gengel mívá v zápasech výpadky na returnu a ztrácí brejkové příležitosti.",
+          "Paroulek dokáže těžit z delších výměn, pokud dostane čas na základní čáře."
+        ],
+        "riziko": "Ztráta koncentrace Gengela v případné zkrácené hře a následná ztráta dvou těsných koncovek."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Veszprem KC - Melsungen",
+      "start": "2026-12-02T17:45:00+00:00",
+      "liga": "Liga mistrů - muži",
+      "trh": "Sigrist Luca: Počet gólů",
+      "vyber": "+2.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Veszprem KC - Melsungen",
+        "verdikt": "NEJISTE",
+        "duvod": "Nejistá minutáž Sigrista v rotaci Melsungenu a velmi těžká obrana Veszprému dělají hranici 2.5 gólu riskantní.",
+        "text": "V hlavní fázi Ligy mistrů hostí maďarský velkoklub One Veszprém německý MT Melsungen ve vyprodané Veszprém Aréně. Pro sázku na over 2,5 gólu švýcarského středního rozehrávače Lucy Sigrista je zásadní jeho aktuální herní vytížení v Bundeslize a pohárech. Jednadvacetiletý Sigrist v kádru Melsungenu čelí obrovské konkurenci na spojkách, kde hrají Aaron Mensing, Reynir Thor Stefansson či Daniel Dujshebaev. V dosavadním průběhu letošní Ligy mistrů byla jeho minutáž velmi nepravidelná a v některých duelech, například proti Nantes, vyšel zcela střelecky naprázdno bez jediného pokusu. Přesná zápasová sestava a plán rotace trenéra Roberta Garcii Parronda pro dnešní duel nebyly předem zveřejněny (nenalezeno). Obranný val Veszprému navíc patří k nejtvrdším v Evropě a na rozehrávače vyvíjí permanentní fyzický tlak. Pro sázku hraje pouze teoretické šetření klíčových spojek Melsungenu před ligou, což by Sigristovi přineslo více minut. Proti však stojí fakt, že Sigrist nepatří mezi exekutory sedmimetrových hodů a z pole potřebuje vysokou střeleckou efektivitu. Sázku zhatí, pokud Sigrist odehraje pouze střídané minuty a nedostane se k dostatečnému počtu zakončení.",
+        "duvera_gemini": 5,
+        "pro": [
+          "Při širší rotaci kádru Melsungenu může mladý Sigrist dostat větší prostor v útoku.",
+          "Sigrist disponuje rychlou změnou směru a nebezpečnou střelou ze střední vzdálenosti."
+        ],
+        "proti": [
+          "V Lize mistrů má nízký průměr střel a v zápasech často zaznamená 0 až 1 gól.",
+          "Nepatří k exekutorům sedmiček a čelí elitnímu obrannému valu Veszprému."
+        ],
+        "riziko": "Limitovaný herní čas na hřišti kvůli preferenci zkušenějších spojek Melsungenu."
+      },
+      "duvera": 4,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Aalborg - Wisla Plock",
+      "start": "2026-12-02T19:45:00+00:00",
+      "liga": "Liga mistrů - muži",
+      "trh": "Anderson Patrick: Počet gólů",
+      "vyber": "+3.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Aalborg - Wisla Plock",
+        "verdikt": "NEJISTE",
+        "duvod": "Anderson má v letošní LM průměr jen 2,6 gólu na zápas a obrana Wisly Plock patří k nejtvrdším v celé soutěži.",
+        "text": "Dánský Aalborg Håndbold přivítá v hale Gigantium polského šampiona Orlen Wislu Plock v rámci souboje hlavní fáze Ligy mistrů. Sázka vyžaduje, aby norská pravá spojka Patrick Helland Anderson překonal hranici 3,5 vstřelené branky. Anderson má v probíhajícím ročníku Champions League na kontě 18 gólů ze 7 odehraných střetnutí, což odpovídá průměru 2,6 gólu na zápas. Aalborg navíc na spojkách disponuje širokým kádrem a přesné rozdělení herního času pro dnešní střetnutí zatím nebylo oznámeno (nenalezeno). Zásadním faktorem je taktický styl Wisly Plock pod vedením Xaviho Sabatého, která hraje v extrémně pomalém tempu a opírá se o agresivní obranu 6-0. V takových zápasech bývá počet útoků výrazně pod průměrem a prosadit se ze spojky bývá velmi komplikované. Pro sázku hovoří domácí prostředí v Gigantiu, kde Aalborg dokáže hru zrychlit z rychlých protiútoků, a také Andersonova dobrá dálková střela. Proti je však skutečnost, že Anderson obvykle nestřílí sedmičky a jeho průměrná gólová produkce v milionářské soutěži je hluboko pod vypsanou linií. Sázku zhatí především nízký počet útoků v režii defenzívy Wisly a Andersonovo střídání při neúspěšné střelbě.",
+        "duvera_gemini": 5,
+        "pro": [
+          "Domácí prostředí v Gigantiu tlačí Aalborg do rychlých přechodů a vyššího počtu útoků.",
+          "Anderson je dynamická spojka s výborným výskokem a tvrdou střelou z dálky."
+        ],
+        "proti": [
+          "V probíhající sezoně LM má průměr 2,6 gólu na zápas, což je pod vypsanou linií.",
+          "Wisla Plock hraje nejpomalejší tempo v Evropě a dovoluje minimum volných střel."
+        ],
+        "riziko": "Wisla Plock hru výrazně zpomalí a Anderson se nedostane k potřebnému počtu zakončení."
+      },
+      "duvera": 4,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-counter-strike",
+      "zapas": "Astralis - Team Spirit",
+      "start": "2026-12-02T06:30:00+00:00",
+      "liga": "PGL Major Singapore",
+      "trh": "Handicap kol v 2. mapě",
+      "vyber": "Astralis +6.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Astralis - Team Spirit",
+        "verdikt": "OK",
+        "duvod": "Handicap +6.5 v systému MR12 je obrovský polštář, Astralis stačí uhrát 7 kol a ze Stage 2 jsou skvěle rozehraní.",
+        "text": "Na prestižním PGL Majoru v Singapuru startuje rozhodující Stage 3 duelem mezi Teamem Spirit a dánskými Astralis v sérii Best of 3. Spirit se světovou čtyřkou a hvězdami jako donk a sh1ro jsou favority zápasu, Astralis však mají výhodu plné rozehranosti, neboť úspěšně prošli Stage 2 s bilancí 3-1. Kádr Astralis pod vedením nového IGL siuhyho předvádí organizovaný projev a v turnaji už dokázal porazit NAVI 13:11 i The MongolZ 13:9. Vzájemná bilance obou organizací v roce 2026 je vyrovnaná 1:1, přičemž Astralis v březnu zvítězili 2:0. Ve formátu CS2 s pravidlem MR12 znamená handicap +6.5 kol to, že Astralis stačí k pokrytí sázky získat pouhých 7 kol, a to i při prohře 7:13. Astralis mají navíc velmi solidní map pool na mapách Ancient či Cache, kde se mohou opřít o natrénované taktiky. Proti sázce stojí riziko, že duo donk a sh1ro předvede naprosto bezchybný start a Spirit ovládnou obě pistolová kola. Takto široká hranice handicapu nicméně nabízí dostatečný polštář pro to, aby Astralis uhráli potřebný počet kol.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Astralis stačí ve formátu MR12 uhrát pouhých 7 kol k úspěšnému pokrytí handicapu.",
+          "Astralis jsou skvěle rozehraní ze Stage 2 singapurského Majoru s bilancí 3-1."
+        ],
+        "proti": [
+          "Hvězdné duo Spirit donk a sh1ro dokáže jednotlivé mapy rozhodnout sérií individuálních akcí.",
+          "Ztráta obou pistolových kol může vytvořit propastný ekonomický deficit."
+        ],
+        "riziko": "Hladká prohra v obou pistolkových kolech a následná jednostranná jízda Teamu Spirit."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-dota2",
+      "zapas": "LGD Gaming - Resilience",
+      "start": "2026-12-02T11:00:00+00:00",
+      "liga": "Dream League",
+      "trh": "Vítěz 1. mapy",
+      "vyber": "LGD Gaming",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "LGD Gaming - Resilience",
+        "verdikt": "OK",
+        "duvod": "LGD Gaming je na scéně Dota 2 zavedenou velmocí s výraznou převahou v draftu, makru i individuálním skillu.",
+        "text": "Úvodní hrací den prestižního turnaje DreamLeague Season 30 přináší souboj základní skupiny mezi čínským celkem LGD Gaming a vyzyvatelem Team Resilience. V zápase hraném formátem Best of 3 je sázka vypsána na vítězství LGD v první mapě. LGD Gaming je špičková organizace s letitými zkušenostmi z mezinárodních Tier 1 turnajů, zatímco Team Resilience představuje outsidera z regionálních sítí. Detailní vzájemná bilance obou sestav v databázích dosud nefiguruje (nenalezeno). Hra LGD se opírá o disciplinovaný draft, precizní hru kolem klíčových časovačů Roshanů a výbornou koordinaci týmových soubojů. Vstup do skupinové fáze nenechávají favorité náhodě a čínské týmy bývají na úvodní mapu série maximálně takticky připravené. Pro LGD mluví výrazný výkonnostní rozdíl v makro hře a individuální kvalita na pozicích carry i mid. Proti sázce hraje pouze možná nevyzpytatelnost úvodu nového turnaje a riziko překvapivé cheese taktiky od Resilience. Pokud však LGD nasadí své prověřené hrdiny a udrží kontrolu nad mapou, první hru by měli bez potíží zvládnout.",
+        "duvera_gemini": 8,
+        "pro": [
+          "LGD Gaming má obrovskou převahu ve zkušenostech i individuálním umění hráčů.",
+          "Čínský tým je pověstný precizní přípravou na úvodní mapy a disciplinovaným draftem."
+        ],
+        "proti": [
+          "Úvodní zápasy turnaje mohou přinést experimentální drafty a lehkou nesehranost.",
+          "Outsider Resilience může zaskočit agresivní cheese strategií hned v early game."
+        ],
+        "riziko": "Podcenění draftu ze strany LGD a úspěšná cheese strategie od Resilience v úvodu 1. mapy."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "vodni-polo",
+      "zapas": "Brescia - Radnicki Kragujevac",
+      "start": "2026-12-02T19:30:00+00:00",
+      "liga": "Liga mistrů - muži",
+      "trh": "Alesiani Jacopo: Počet gólů hráče 0.5",
+      "vyber": "+ 0.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Brescia - Radnicki Kragujevac",
+        "verdikt": "OK",
+        "duvod": "Alesiani je klíčový střelec z perimetru i přesilovek a k úspěchu sázky stačí jediný gól v ofenzivně laděném duelu.",
+        "text": "Ve skupině B prestižní vodnopólové Ligy mistrů hostí italská AN Brescia srbský VK Radnički Kragujevac v bazénu Centro Natatorio Mompiano. V prvním vzájemném duelu v Srbsku utrpěla Brescia vysokou porážku 8:18 a před domácím publikem má maximální motivaci tento výsledek odčinit. Sázka na to, že dlouholetá opora Jacopo Alesiani vstřelí alespoň jeden gól (+0,5), představuje velmi pravděpodobný scénář. Alesiani je pilířem sestavy trenéra Sandra Bova, nastupuje na perimetru a je primárním zakončovatelem při přesilových hrách (man-up). Brescia v domácím bazénu pravidelně nastřílí vysoký počet gólů, což potvrdila i v zápasech proti Pro Reccu (13 branek) či Oradei (17 branek). Radnički disponují kvalitním brankářem, ale jejich venkovní zápasy v Lize mistrů bývají otevřené a přinášejí velké množství vyloučení. Pro Alesianiho hovoří jeho častá střelecká aktivita, tvrdá pravá ruka z dálky a vysoká zápasová minutáž. Proti sázce hraje pouze možnost, že se srbská obrana zaměří na jeho osobní pokrytí a Alesiani bude pouze asistovat. Vzhledem k tomu, že k vyhodnocení stačí jediná přesná trefa, je sázka velmi dobře podložena.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Alesiani je primární střelec Brescie z perimetru a zakončovatel přesilových her.",
+          "Brescia hraje doma velmi ofenzivně a k pokrytí sázky stačí vstřelit jediný gól."
+        ],
+        "proti": [
+          "Radnički má organizovanou obranu schopnou eliminovat nejlepší střelce soupeře.",
+          "Riziko nižší střelecké efektivity a několika zblokovaných pokusů v utkání."
+        ],
+        "riziko": "Důsledné zdvojování Alesianiho srbskou obranou a přesun střelecké zátěže na centry."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "vodni-polo",
+      "zapas": "CSM Oradea - Pro Recco",
+      "start": "2026-12-02T17:30:00+00:00",
+      "liga": "Liga mistrů - muži",
+      "trh": "Kholod Dmitrii: Počet gólů hráče 0.5",
+      "vyber": "+ 0.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "CSM Oradea - Pro Recco",
+        "verdikt": "OK",
+        "duvod": "Dmitrii Kholod je klíčovým střelcem Oradei a hlavním exekutorem přesilovek, na vstřelení jednoho gólu má vysokou šanci.",
+        "text": "V rámci 5. kola základní skupiny B Ligy mistrů přivítá rumunská CSM Oradea italského giganta Pro Recco. Pro rumunský celek jde o nesmírně náročný duel, nicméně doma se prezentuje odvážnou ofenzivou podpořenou kvalitními zahraničními posilami. Jednou z hlavních útočných opor Oradei je černohorský reprezentant Dmitrii Kholod, který do týmu přišel před sezonou a okamžitě převzal roli primárního střelce na křídle. Kholod má v zápasech stabilně vysoký počet střeleckých pokusů a pravidelně zakončuje přesilové hry šest na pět. V dosavadním průběhu skupiny se dokázal střelecky prosadit i proti těžkým defenzivám Radnički Kragujevac a Brescie. Pro Recco sice disponuje prvotřídní obranou, ale při předpokládaném tempu hry se Oradea k zakončením dostane. Sázka na minimálně jeden vstřelený gól Kholoda stojí na jeho vysokém herním vytížení a exekuci standardních situací. Jediným výrazným rizikem by bylo jeho brzké vyloučení do konce utkání se třemi chybami nebo absolutní eliminace ze strany italských obránců.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Kholod je primárním křídelním střelcem Oradei s vysokou minutáží a četností střelby.",
+          "Pravidelně skóruje v přesilovkách, což potvrdil i proti Radnički a Brescii."
+        ],
+        "proti": [
+          "Pro Recco má jednu z nejlepších obran na světě s minimem inkasovaných gólů.",
+          "Riziko osobní obrany na Kholoda ze strany defenzivních specialistů hostů."
+        ],
+        "riziko": "Brzké nasbírání osobních chyb Kholoda nebo mimořádný výkon italského brankáře."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-dota2",
+      "zapas": "Team Yandex - HULIGANI",
+      "start": "2026-12-02T11:00:00+00:00",
+      "liga": "Dream League",
+      "trh": "Který tým získá první Aegis of Immortal v 1. mapě 1",
+      "vyber": "Team Yandex",
+      "kurz": 1.3,
+      "p": 0.7369,
+      "marze": 0.0867,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Team Yandex - HULIGANI",
+        "verdikt": "OK",
+        "duvod": "Team Yandex herně dominuje na linkách i v kontrole Roshana, HULIGANI proti elitě na neutral objectivech výrazně ztrácejí.",
+        "text": "V prestižní soutěži DreamLeague Season 30 se v základní skupině střetávají favorizovaný Team Yandex a outsider HULIGANI. Team Yandex patří k absolutní světové špičce a do turnaje vstupuje po finálové účasti na BLAST Slam IX, zatímco HULIGANI se pohybují na pomezí širší scény. Ve vzájemných zápasech má Yandex jasnou dominanci, což potvrdil i hladkým vítězstvím 2:0 na The International. V Dota 2 získává první Aegis of the Immortal tým, který v rané až střední fázi hry získá kontrolu nad mapou a donutí soupeře stáhnout se k základně. Yandex se vyznačuje agresivním early game tempem s dominancí na linkách a rychlým zajištěním kontroly kolem Roshanova doupěte. HULIGANI mají slabší statistiky v držení vize a soubojích o neutrální cíle proti elitním celkům. Předpokládá se, že si favorit vybuduje dostatečný náskok v net worthu a bezpečně si vezme prvního Roshana kolem dvacáté minuty. Sázku by mohla ohrozit pouze nečekaná taktická chyba Yandexu u jámy nebo riskantní krádež neutrálního předmětu ze strany outsidera.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Team Yandex je světovou čtyřkou s dominantním přechodem do mid-game fáze.",
+          "HULIGANI v srpnu na The International podlehli Yandexu jasně 0:2 na mapy."
+        ],
+        "proti": [
+          "Při divokém draftu může outsider zariskovat a pokusit se o překvapivý sneak Roshana.",
+          "Náhodný steal Roshana skrze globální schopnosti či nepozornost favorita."
+        ],
+        "riziko": "Nečekané zaskočení Yandexu na lince a následný rychlý pokus outsidera o tajného Roshana."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-counter-strike",
+      "zapas": "Team Vitality - G2 Esports",
+      "start": "2026-12-02T09:00:00+00:00",
+      "liga": "PGL Major Singapore",
+      "trh": "Vítěz 2. mapy",
+      "vyber": "Team Vitality",
+      "kurz": 1.31,
+      "p": 0.7329,
+      "marze": 0.0808,
+      "sazej_od": 1.4,
+      "analyza": {
+        "id": "Team Vitality - G2 Esports",
+        "verdikt": "OK",
+        "duvod": "Vitality porazili G2 pětkrát v řadě a na 2. mapě disponují výrazně propracovanějším taktickým plánem a širším map poolem.",
+        "text": "V úvodním kole 3. fáze PGL Majoru v Singapuru se utkávají Team Vitality a G2 Esports ve formátu Best-of-3. G2 sice prošli 2. fází s bilancí 3-0, ale čelili papírově slabším protivníkům, zatímco Vitality vstupují do turnaje odpočatí jako přímo nasazení favorité. Vitality drží proti G2 sérii pěti po sobě jdoucích vyhraných vzájemných zápasů na velkých turnajích. Klíčovým faktorem pro druhou mapu je veto fáze a hloubka map poolu, kde má sestava kolem Mathieuho „ZywOo“ Herbauta enormní taktickou výhodu. Vitality na svých tradičních mapách jako Dust II či Mirage disponují vysokou konzistencí a výbornou koordinací na obou stranách. G2 sice mají střelecký potenciál díky NertZovi a HeavyGodovi, ale proti sehraným strukturám Vitality jim často dochází dech v závěrech poloviček. Pokud je 2. mapa volbou Vitality, jejich převaha v taktické přípravě bude ještě markantnější. Zhatit tento tip může pouze individuální exploze klíčových střelců G2 v kombinaci se slabším úvodem Vitality do zápasu.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Vitality vyhráli posledních 5 vzájemných duelů proti G2 v řadě.",
+          "ZywOo a stabilní struktura Vitality přinášejí dlouhodobou herní převahu."
+        ],
+        "proti": [
+          "G2 mají formu ze Stage 2 (3-0) a vysoký individuální fragovací potenciál.",
+          "2. mapa může být volbou G2, pokud si ji vybrali jako svůj domovský pick."
+        ],
+        "riziko": "Výborný start G2 na pistolkových kolech a následná ztráta tempa ze strany Vitality."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "americky-fotbal",
+      "zapas": "LA Rams - Kansas",
+      "start": "2026-12-04T01:15:00+00:00",
+      "liga": "NFL",
+      "trh": "Zápas: počet touchdownů včetně prodloužení 3.5",
+      "vyber": "Více než 3.5",
+      "kurz": 1.32,
+      "p": 0.7271,
+      "marze": 0.0802,
+      "sazej_od": 1.41,
+      "analyza": {
+        "id": "LA Rams - Kansas",
+        "verdikt": "OK",
+        "duvod": "Oba týmy vedené elitními quarterbacky (Mahomes, Stafford) běžně překonávají hranici 4 touchdownů v zápase.",
+        "text": "Čtvrteční předehrávka NFL v SoFi Stadium přináší souboj mezi Los Angeles Rams s bilancí 7-4 a Kansas City Chiefs s bilancí 8-3. Oba celky mají silné ofenzivní jádro schopné pravidelně zakončovat útočné drivy v red zone touchdownem namísto pouhého field goalu. Hranice 3.5 touchdownu v zápase je při celkovém předpokládaném skóre s over/under okolo 43.5 bodu velmi dostupná, neboť vyžaduje pouhé čtyři šestibodové zásahy za celých 60 minut. V dresu Rams září running back Blake Corum podpořený pasovou produkcí Matthewa Stafforda, zatímco Chiefs spoléhají na genialitu Patricka Mahomese a souhru s Travisem Kelcem. Ačkoliv obě obrany v posledních týdnech inkasovaly méně bodů, vzájemné střety trenérů McVaye a Reida tradičně přinášejí dynamický fotbal plný moderních herních schémat. K dosažení čtyř touchdownů postačí dva úspěšné útoky na každé straně či podpora speciálních formací. Sázku by ohrozil jedině scénář dlouhých, vyčerpávajících útoků zakončených opakovanými field goaly a slabou konverzí třetích downů v red zone.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Trh s celkovým počtem bodů je vypsán kolem 43.5 bodu, což 4 TD plně nahrává.",
+          "Kreativní útoky vedené Seanem McVayem a Andy Reidem excelují v red zone."
+        ],
+        "proti": [
+          "Obě defenzivy v posledních duelech udržely soupeře na nízkém počtu bodů.",
+          "Riziko vysokého počtu field goalů při selhání třetích downů v red zone."
+        ],
+        "riziko": "Zpomalení tempa zápasu častými běhy a spoléhání se trenérů na kopy za 3 body."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "snooker",
+      "zapas": "O´Sullivan R. - Robertson N.",
+      "start": "2026-12-02T19:00:00+00:00",
+      "liga": "UK Championship",
+      "trh": "Počet framů v zápasu 8.5",
+      "vyber": "Více než 8.5",
+      "kurz": 1.34,
+      "p": 0.7109,
+      "marze": 0.0911,
+      "sazej_od": 1.44,
+      "analyza": {
+        "id": "O´Sullivan R. - Robertson N.",
+        "verdikt": "OK",
+        "duvod": "Dvě vyrovnané legendy ve formátu Bo11; k výhře stačí, aby poražený uhrál alespoň 3 framy, což je velmi pravděpodobné.",
+        "text": "V osmifinále prestižního UK Championship 2026 v York Barbican se střetávají dvě legendy světového snookeru, Ronnie O'Sullivan a Neil Robertson. Zápas se hraje na formát Best of 11 framů, což znamená, že hranice více než 8.5 framu vyžaduje konečný výsledek minimálně 6:3, 6:4 nebo rozhodující 6:5. Oba hráči mají na kontě dohromady 11 titulů z UK Championship a do osmifinále prošli po shodných a náročných výhrách 6:4, kdy O'Sullivan přehrál Lisowského a Robertson Highfielda. Ronnie ukázal v úvodním kole skvělé náběhy včetně stovek 109 a 133, přičemž deklaroval touhu opět bojovat o nejvyšší trofeje. Robertson je známý vynikajícím long pottingem i pevnou taktickou safety hrou, což mu dává skvělé předpoklady držet se s favoritem v těsném kontaktu. Vzájemná bilance i herní vyspělost napovídají, že jednostranná demolice typu 6:0, 6:1 či 6:2 je mezi těmito mistry mimořádně nepravděpodobná. Každý z nich disponuje schopností trestat nepřesnosti soupeře vysokým náběhem a vyhrávat framy z jediné návštěvy stolu. Sázku by mohla překazit pouze naprostá herní krize jednoho ze soupeřů spojená s neobvyklým množstvím nevynucených chyb.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Oba hráči v 1. kole zvítězili shodně 6:4 po vyrovnaném průběhu.",
+          "Vzájemné zápasy O'Sullivana a Robertsona tradičně nabízejí dlouhé a těsné bitvy."
+        ],
+        "proti": [
+          "Pokud Ronnie chytí svůj absolutní vrchol, dokáže soupeře smést 6:1 či 6:2.",
+          "Robertsonovy občasné výpadky v koncentraci proti nejlepším hráčům."
+        ],
+        "riziko": "Drtivý nástup jednoho z hráčů se sérií stovek a rychlé vedení 5:1, které už nepustí."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "snooker",
+      "zapas": "Xintong Z. - Anda Z.",
+      "start": "2026-12-03T19:00:00+00:00",
+      "liga": "UK Championship",
+      "trh": "Handicap framů v zápasu",
+      "vyber": "Xintong Z. +0.5",
+      "kurz": 1.34,
+      "p": 0.7109,
+      "marze": 0.0911,
+      "sazej_od": 1.44,
+      "analyza": {
+        "id": "Xintong Z. - Anda Z.",
+        "verdikt": "OK",
+        "duvod": "Zhao Xintong je světovou jedničkou, handicap +0.5 znamená jeho výhru v zápase a proti Zhangovi má herní i psychickou převahu.",
+        "text": "Ve druhém kole UK Championship 2026 v Yorku se proti sobě postaví dva přední čínští zástupci Zhao Xintong a Zhang Anda. Sázka na handicap +0.5 framu pro Zhao Xintonga je ve vyřazovacím formátu Best of 11 fakticky ekvivalentní sázce na jeho celkové vítězství v zápase. Zhao je aktuální světovou jedničkou a v úvodním kole kontroloval průběh zápasu proti Dylanu Emerymu výhrou 6:3, kde ukázal vysokou úspěšnost náběhů. Zhang Anda sice dokázal v prvním kole vyřadit Xiao Guodonga 6:3 a v srpnu na China Open porazil Zhaa v decideru 6:5, avšak na velkých britských turnajích mívá navrch Zhao, který jej letos zdolal 10:6 ve finále World Grand Prix. Xintong dominuje v úspěšnosti long potů a otevřený styl na rychlém suknu v Barbican Centru mu maximálně vyhovuje. Zhang Anda je spíše taktický hráč spoléhající na precizní safety game, ale pokud Zhao nechybuje z dálky, k šancím na stůl se Zhang dostává složitě. Tento tip by zhatila pouze taktická past ze strany Zhanga Andy, kterou by favorita úspěšně zatáhl do zdlouhavých obranných výměn.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Zhao Xintong je nasazenou světovou jedničkou s fenomenální potovací formou.",
+          "V letošním finále World Grand Prix porazil Zhanga Andu přesvědčivě 10:6."
+        ],
+        "proti": [
+          "Zhang Anda vyhrál jejich poslední střetnutí na China Open těsně 6:5.",
+          "Zhangova kvalitní safety hra může Zhaovi nabourat ofenzivní rytmus."
+        ],
+        "riziko": "Vynucení taktické a pomalé hry Zhangem Andou, která otupí Zhaovu útočnou sílu."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "stolni-tenis",
+      "zapas": "Postelt V. - Sobisek M.",
+      "start": "2026-12-02T11:30:00+00:00",
+      "liga": "Czech Liga Pro - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Sobisek M.",
+      "kurz": 1.34,
+      "p": 0.7086,
+      "marze": 0.0971,
+      "sazej_od": 1.44,
+      "analyza": {
+        "id": "Postelt V. - Sobisek M.",
+        "verdikt": "OK",
+        "duvod": "Sobíšek má proti Posteltovi perfektní vzájemnou bilanci 4:0 a na stole dominuje technickou jistotou i lepší mezihrou.",
+        "text": "V utkání české Pro Ligy ve stolním tenise se střetávají Vladimír Postelt a Martin Sobíšek, kde trh výrazně a oprávněně favorizuje Sobíška. Vzájemná bilance hovoří jednoznačně ve prospěch Sobíška, který vyhrál všechny čtyři předchozí vzájemné zápasy s celkovým poměrem setů 12:6. Postelt se v posledních týdnech potýká se slabší formou, když prohrál čtyři z pěti předchozích duelů včetně porážek s Čermákem či Tůmou. Sobíšek naopak předvádí podstatně stabilnější mezihru, méně kazí na vlastním podání a dokáže soupeře přetlačit v delších výměnách topspinem. Klíčovým faktorem bude právě příjem servisu a úspěšnost prvního útočného míče, v čemž má Sobíšek dlouhodobou převahu. Pro sázku hraje psychická i herní dominance favorita a neschopnost Postelta najít na jeho rotace účinnou protizbraň. Proti hraje pouze nevyzpytatelnost rychlého formátu Pro Ligy, kde jakýkoliv vlažný začátek může znamenat ztrátu setu. Sobíšek by si však měl své postavení pohlídat a zápas dotáhnout do vítězného konce.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Sobíšek vyhrál všechny 4 dosavadní vzájemné zápasy proti Posteltovi.",
+          "Postelt je z formy a v nedávných duelech prohrál 4 z 5 zápasů.",
+          "Vyšší stabilita Sobíška v delších výměnách a lepší útočný servis."
+        ],
+        "proti": [
+          "Rychlý formát stolního tenisu může přinést nečekaný výpadek v setu.",
+          "Dva vzájemné zápasy šly do pěti setů s těsným výsledkem 3:2."
+        ],
+        "riziko": "Podcenění úvodu utkání a následná ztráta koncentrace v koncovkách setů."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "bojove-sporty",
+      "zapas": "Tanazawa S. - Iwanaga S.",
+      "start": "2026-12-02T07:30:00+00:00",
+      "liga": "One FC",
+      "trh": "Vítěz zápasu",
+      "vyber": "Tanazawa S.",
+      "kurz": 1.36,
+      "p": 0.7037,
+      "marze": 0.0801,
+      "sazej_od": 1.45,
+      "analyza": {
+        "id": "Tanazawa S. - Iwanaga S.",
+        "verdikt": "OK",
+        "duvod": "Tanazawa má špičkovou formu i karate průpravu, zatímco Iwanaga třikrát selhal při hydratačních testech před vážením.",
+        "text": "Na galavečeru ONE Samurai 6 v Jokohamě se ve slámové váze kickboxu střetnou Sora Tanazawa a Shosuke Iwanaga. Devatenáctiletý talent Tanazawa disponuje vynikající bilancí 13 výher a jediné porážky, navíc drží mistrovské pásy z RISE Gachi i DEEP KICK. Jeho styl je založen na špičkovém pohybu, bleskových kombinacích z plnokontaktního karate a výborném přehledu v ringu. Iwanaga sice vyznává nátlakový styl a boj zblízka, avšak před tímto duelem třikrát po sobě nesplnil přísný hydratační limit organizace ONE. Tento fyzický kolaps a náročné shazování se na jeho kondici a reakční rychlosti nevyhnutelně podepíší. Tanazawa byl naopak na oficiálním vážení naprosto v pořádku a do ringu půjde s plnou energií. Proti sázce stojí Iwanagova tvrdost v klinčích a snaha duel okamžitě svázat na pletivo či do rohů. Přesto by měla Tanazawova technická převaha a zřetelná fyzická svěžest rozhodnout o jeho jasném vítězství.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Tanazawa má skvělou bilanci 13-1 a pásy z prestižních organizací.",
+          "Iwanaga 3x selhal na hydratačním testu, což zásadně poznamená jeho fyzický fond.",
+          "Tanazawa vládne v rychlosti, pohybu i přesnosti kopy a kombinacemi."
+        ],
+        "proti": [
+          "Iwanagův nátlakový styl může duel zkrátit na boj zblízka na pletivu.",
+          "Riziko trefeného kontru v přestřelkách v malých rukavicích."
+        ],
+        "riziko": "Nebezpečný lucky punch či tvrdý tlak soupeře hned v úvodním kole."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "rugby",
+      "zapas": "Biarritz Olympique - Provence Rugby",
+      "start": "2026-12-03T20:00:00+00:00",
+      "liga": "RU - Pro D2",
+      "trh": "Handicap v zápasu",
+      "vyber": "Biarritz Olympique +4.5",
+      "kurz": 1.35,
+      "p": 0.7024,
+      "marze": 0.0979,
+      "sazej_od": 1.46,
+      "analyza": {
+        "id": "Biarritz Olympique - Provence Rugby",
+        "verdikt": "OK",
+        "duvod": "Biarritz je doma na stadionu Aguiléra velmi houževnatý a poslední dvě domácí vzájemná střetnutí s Provence vyhrál.",
+        "text": "Ve 13. kole francouzské soutěže Pro D2 přivítá Biarritz Olympique na domácím stadionu Aguiléra celek Provence Rugby. Ačkoliv je Provence v tabulce druhá se 46 body a Biarritz desátý s 28 body po těžké porážce v Brive, domácí prostředí hraje v Pro D2 tradičně obrovskou roli. Biarritz před vlastními diváky Provence dlouhodobě trápí a vyhrál obě poslední vzájemná měření sil v Baskicku poměrem 26:18 a 25:0. Domácí potřebují odčinit nedávný nezdar a do utkání vloží maximální agresivitu v rucích i pevnou obranu. Provence venku není zdaleka tak suverénní, což potvrdila prohra v Grenoblu či remíza v Daxu. Handicap +4.5 bodu poskytuje Biarritzu solidní polštář, který pokrývá nejen vítězství, ale i případnou těsnou prohru do čtyř bodů. Proti výběru mluví vysoká ofenzivní síla Provence vedené bývalým hráčem Biarritzu Jalagoniou a disciplinární výpadky domácích. Houževnatost baskického celku před zaplněnými tribunami by však měla zajistit vyrovnaný duel.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Biarritz vyhrál poslední 2 vzájemná domácí měření sil (26:18 a 25:0).",
+          "Silný domácí faktor Aguiléra a obrovská motivace po venkovním propadáku.",
+          "Provence venku ztrácí body, prohrála v Grenoblu a remizovala v Daxu."
+        ],
+        "proti": [
+          "Provence je na 2. místě tabulky v parádní formě s 10 výhrami z 12 zápasů.",
+          "Biarritz trpí na nedisciplinovanost a karty v osobních soubojích."
+        ],
+        "riziko": "Případné oslabení domácích po žluté kartě v klíčových momentech zápasu."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "futsal",
+      "zapas": "Helas Brno - Chrudim",
+      "start": "2026-12-02T19:00:00+00:00",
+      "liga": "Česko - pohár",
+      "trh": "Výsledek zápasu",
+      "vyber": "Chrudim",
+      "kurz": 1.38,
+      "p": 0.6978,
+      "marze": 0.0927,
+      "sazej_od": 1.47,
+      "analyza": {
+        "id": "Helas Brno - Chrudim",
+        "verdikt": "OK",
+        "duvod": "Chrudim je futsalový gigant, má kompletní kvalitu i fazónu a v semifinále poháru deklasovala Pardubice 10:1.",
+        "text": "Ve finále Poháru SFČR se v brněnské hale Vodova střetnou celky Helas Brno a FK Chrudim. Chrudim je se třinácti pohárovými triumfy historickým vládcem této soutěže a do finále jde po drtivém semifinálovém vítězství 10:1 nad Pardubicemi ve výborném rozpoložení. V ligovém střetnutí na podzim dokázali Východočeši v Brně zvítězit 3:1 a dlouhodobá vzájemná bilance je naprosto jednostranná, neboť Helas proti Chrudimi nebodoval už od roku 2005. Tým trenéra Matěje Slováčka se může opřít o stabilní brankáře a produktivní opory Grycynu s Balogem. Helas sice letos v poháru vyřadil Plzeň a Chomutov a v kádru má ex-chrudimské hráče v čele s Rešetárem, kvalita kádru a taktická vyzrálost jsou však na straně hostů. Chrudim navíc disponuje excelentní hrou při power play i precizní obranou při bránění oslabení. Proti sázce hraje pouze atmosféra brněnského publika a velká touha Helasu po první pohárové trofeji v historii. Chrudim má však v klíčových zápasech o titul obrovskou mentální odolnost a roli favorita potvrdí.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Chrudim v semifinále poháru smetla Pardubice 10:1 a v lize vyhrála v Brně 3:1.",
+          "Drtivá vzájemná bilance hovořící pro Chrudim bez ztráty bodu od roku 2005.",
+          "Širší kádr s reprezentanty a vynikající taktické zvládnutí power play."
+        ],
+        "proti": [
+          "Helas v poháru vyřadil mistrovskou Plzeň a hraje před vlastním publikem.",
+          "Vysoká motivace brněnských hráčů, z nichž řada v Chrudimi dříve působila."
+        ],
+        "riziko": "Vynikající výkon brněnského brankáře a neproměňování chrudimských šancí."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "stolni-tenis",
+      "zapas": "Vonasek J. - Kulveit J.",
+      "start": "2026-12-02T09:25:00+00:00",
+      "liga": "TT Cup - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Vonasek J.",
+      "kurz": 1.36,
+      "p": 0.6962,
+      "marze": 0.0989,
+      "sazej_od": 1.47,
+      "analyza": {
+        "id": "Vonasek J. - Kulveit J.",
+        "verdikt": "OK",
+        "duvod": "Vonásek v TT Cupu Kulveita pravidelně přehrává (poslední zápasy 3:0) a má znatelně stabilnější hru.",
+        "text": "V ranním duelu stolnětenisového turnaje TT Cup na sebe narazí Jan Vonásek a Jonáš Kulveit. Vonásek do tohoto střetnutí vstupuje jako oprávněný kurzový favorit s tržní pravděpodobností okolo 70 procent. Vzájemné zápasy obou borců v této sérii vyznívají jasně pro Vonáska, který si připsal dominantní výhry 3:0 jak v prosincovém, tak v dřívějším měření sil. Kulveit je sice schopen držet krok v krátkých výměnách, ale při delším tlaku a změnách rotací kupí nevynucené chyby na bekhendové straně. Vonásek naopak těží z velmi kvalitního podání a navazujícího agresivního forehandového topspinu, kterým soupeře okamžitě dostává pod tlak. Pro sázku svědčí Vonáskova herní vyhranost a psychická výhoda z předchozích hladkých triumfů. Proti výběru hraje pouze ranní čas zápasu a možnost, že Kulveit chytne stoprocentní úspěšnost na servisu. Herní převaha Vonáska by se však měla projevit v klíčových koncovkách setů.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Poslední vzájemné zápasy ovládl Vonásek jednoznačně bez ztráty setu (3:0).",
+          "Lepší útočný topspin a stabilnější příjem servisu na straně Vonáska.",
+          "Kulveitova vysoká chybovost v delších výměnách pod nátlakem soupeře."
+        ],
+        "proti": [
+          "Ranní harmonogram zápasů v TT Cupu nahrává pomalejšímu rozjezdu favorita.",
+          "Kulveit dokáže být nebezpečný, pokud se dostane do rychlého vedení."
+        ],
+        "riziko": "Ztráta koncentrace v těsných koncovkách jednotlivých setů."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "bojove-sporty",
+      "zapas": "Shiba, Kojiro - Rikuto, King",
+      "start": "2026-12-02T07:30:00+00:00",
+      "liga": "One FC",
+      "trh": "Vítěz zápasu",
+      "vyber": "Shiba, Kojiro",
+      "kurz": 1.38,
+      "p": 0.6919,
+      "marze": 0.0818,
+      "sazej_od": 1.48,
+      "analyza": {
+        "id": "Shiba, Kojiro - Rikuto, King",
+        "verdikt": "OK",
+        "duvod": "Shiba je technicky vyspělejším thaiboxerem a favoritem duelu, potíže s hydratací však vyžadují ostražitost.",
+        "text": "Úvodní zápas na galavečeru ONE Samurai 6 ve slámové váze kickboxu obstarají japonští bojovníci Kojiro Shiba a King Rikuto. Kojiro Shiba je vnímán jako zkušenější a technicky všestrannější postojář s kvalitním boxerským základem a tvrdými kombinacemi. Proti němu stojí King Rikuto, který se prezentuje dravým a divokým stylem, v obraně má však značné mezery a často inkasuje z kontrů. Důležitým faktorem před zápasem však byla hydratace, kde Shiba při oficiálním vážení třikrát neprošel hydratačním testem a limit splnil až na poslední chvíli. Tento náročný proces odvodnění a následného doplňování tekutin může negativně ovlivnit jeho fyzický fond v závěrečném kole. Pro sázku na Shibovo vítězství mluví jeho vyšší úderová přesnost, práce nohou a schopnost kontrovat soupeřovy přímočaré útoky. Proti hraje právě vyčerpání z hydratace a hladový, agresivní tlak Rikuta od prvních sekund. Pokud Shiba udrží střed ringu ve svém tempu a nepustí se do bezhlavé rvačky, technickou převahou si dojde pro vítězství.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Shiba je technicky vyzrálejší postojář s lepším krytem a přesnější kombinací.",
+          "King Rikuto má v obraně díry a často inkasuje čisté údery z kontrů.",
+          "Předzápasové kurzy a trh stabilně reflektují Shibovu vyšší třídu."
+        ],
+        "proti": [
+          "Shiba měl velké problémy s hydratací (3 neúspěšné pokusy), což může vzít sílu.",
+          "King Rikuto začíná zápasy s obrovskou agresivitou a tlakem na tělo."
+        ],
+        "riziko": "Úbytek sil a ztráta dynamiky ve druhém a třetím kole po drastickém odvodnění."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-overwatch",
+      "zapas": "Team Liquid - Tsm",
+      "start": "2026-12-02T06:30:00+00:00",
+      "liga": "Champions Series Major",
+      "trh": "Vítěz zápasu",
+      "vyber": "Team Liquid",
+      "kurz": 1.38,
+      "p": 0.6893,
+      "marze": 0.0883,
+      "sazej_od": 1.48,
+      "analyza": {
+        "id": "Team Liquid - Tsm",
+        "verdikt": "OK",
+        "duvod": "Team Liquid vyhrál základní část NA Stage 3 a disponuje sehranou sestavou, zatímco TSM převzali sestavu 1234 teprve před týdnem.",
+        "text": "V úvodním kole horního pavouka prestižního turnaje Overwatch Champions Series World Finals 2026 v čínském Kantonu se střetávají zástupci Severní Ameriky a Evropy. Team Liquid vstoupil do finálové fáze sezóny ve špičkové pohodě po vítězství v základní části NA Stage 3 pod vedením zkušeného trenéra Casorese. Jejich sestava opírající se o hráče jako Tr33, zeruhh a tanka Attacka vykazuje vysokou stabilitu na všech typech map od hybridních až po kontrolní body. Naopak TSM převzali evropskou sestavu známou jako 1234 teprve týden před startem šampionátu, což jim dává sice organizační zázemí, ale nikoli herní převahu. Evropský tým postoupil až z třetího místa regionální kvalifikace a proti severoamerické špičce bude muset předvést výkon na hranici svých možností. Jediným výraznějším varovným faktorem pro sázející je formát série, který se v úvodním kole hraje pouze na dvě vítězné mapy (Best of 3). Tento zkrácený formát značně zužuje prostor pro adaptaci a v případě nepovedeného úvodu může favorita dostat pod zbytečný tlak. Přesto kvalita na jednotlivých pozicích i zkušenosti z velkých offline turnajů jednoznačně favorizují Team Liquid.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Team Liquid vyhrál základní část NA Stage 3 a na velkých LAN akcích má bohaté zkušenosti.",
+          "TSM (ex-1234) postoupili z EMEA až jako třetí nasazení a před turnajem měnili organizaci."
+        ],
+        "proti": [
+          "Formát Bo3 (na 2 vítězné mapy) poskytuje v úvodním kole velký prostor pro překvapení.",
+          "TSM nemají v pozici outsidera co ztratit a mohou hrát zcela bez tlaku."
+        ],
+        "riziko": "Zkrácený formát Bo3 dává minimální prostor pro chyby a adaptaci na meta hry."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "badminton",
+      "zapas": "Vitidsarn S. - Mir T.",
+      "start": "2026-12-02T12:10:00+00:00",
+      "liga": "Ž - Guwahati Masters, dvouhra",
+      "trh": "Vítěz zápasu",
+      "vyber": "Vitidsarn S.",
+      "kurz": 1.38,
+      "p": 0.6893,
+      "marze": 0.0883,
+      "sazej_od": 1.48,
+      "analyza": {
+        "id": "Vitidsarn S. - Mir T.",
+        "verdikt": "OK",
+        "duvod": "Sarunrak Vitidsarn má vyšší technickou kvalitu a obě hráčky jsou fit, Tasnim Mir však těží ze silné podpory domácího indického publika.",
+        "text": "V úvodním kole turnaje Guwahati Masters spadajícího do kategorie BWF Super 100 se představí thajská naděje Sarunrak Vitidsarn proti domácí Tasnim Mir. Sedmnáctiletá sestra mistra světa Kunlavuta Vitidsarna aktuálně drží 69. pozici světového žebříčku a prezentuje se komplexní celodvorcovou hrou s výborným přechodem do útoku. Její indická soupeřka figuruje na 75. místě rankingu a obě hráčky vstupují do vzájemného duelu bez známek zranění či nedávných skrečí, přičemž H2H historie na seniorské úrovni dosud chybí. Zásadním faktorem v hale Sarju Sarai v indickém Ásámu však bude specifické proudění vzduchu vyvolané klimatizací a bouřlivá podpora domácích tribun stojících za Mir. Pokud Vitidsarn nezachytí rychlost košíčku po změně stran kurtu, může mít v těsných koncovkách setů psychologickou výhodu indická reprezentantka. Thajská hráčka nicméně disponuje vyšší úderovou variabilitou a v delších výměnách dokáže soupeřku donutit k nevynuceným chybám. Vzhledem k vyrovnanému žebříčkovému postavení kurz 1.38 nese mírné riziko, avšak herní potenciál Thajky odpovídá roli mírné favoritky.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Sarunrak Vitidsarn (69. BWF) disponuje vynikající technikou a taktickou vyzrálostí.",
+          "Obě hráčky jsou zdravotně v pořádku bez nedávných skrečí či absencí."
+        ],
+        "proti": [
+          "Tasnim Mir (75. BWF) se může spolehnout na bouřlivou podporu domácího indického publika.",
+          "Specifické proudění vzduchu v hale v Ásámu lépe vyhovuje domácí hráčce."
+        ],
+        "riziko": "Domácí bouřlivé prostředí v Guwahati a specifický drift košíčku mohou nahrát indické hráčce."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "bandy",
+      "zapas": "Volga Ulyanovsk - Sibselmash",
+      "start": "2026-12-02T14:30:00+00:00",
+      "liga": "1. Rusko",
+      "trh": "Výsledek zápasu",
+      "vyber": "Volga Ulyanovsk",
+      "kurz": 1.4,
+      "p": 0.6882,
+      "marze": 0.0886,
+      "sazej_od": 1.49,
+      "analyza": {
+        "id": "Volga Ulyanovsk - Sibselmash",
+        "verdikt": "OK",
+        "duvod": "Volga hraje v domácí kryté hale Volga-Sport-Arena, zatímco Sibselmash patří k nejhorším týmům ligy na venkovních kluzištích.",
+        "text": "V rámci ruské Superligy v bandy hokeji přivítá Volga Uljanovsk na svém ledě celek Sibselmash Novosibirsk. Domácí Volga hraje v moderní kryté hale Volga-Sport-Arena, což zcela eliminuje vliv nepříznivého počasí a umožňuje kombinační a dynamický styl hry. Volga sice v posledních ligových kolech utrpěla několik těsných porážek se silnějšími týmy, ale tento domácí duel pro ni představuje ideální šanci na bodový restart. Sibselmash dlouhodobě patří mezi celky ze spodních pater tabulky a jeho bilance z venkovních stadionů je tradičně velmi slabá. Vzájemná bilance na krytém oválu v Uljanovsku vyznívá dlouhodobě ve prospěch domácího týmu, který dokáže vnutit soupeři vysoké tempo bruslení. Hrozbou pro sázku na čisté vítězství Volgy může být jedině tuhá defenzivní taktika Novosibirsku s hlubokým blokem na vlastní polovině. Pokud si však Volga pohlídá rychlé protiútoky soupeře a promění své standardní situace z rohových úderů, měla by duel kontrolovat a dovést k výhře.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Výhoda domácí kryté Volga-Sport-Areny bez vlivu počasí nahrává kombinační hře Volgy.",
+          "Sibselmash Novosibirsk patří k dlouhodobě nejslabším celkům na hřištích soupeřů."
+        ],
+        "proti": [
+          "Volga v předešlých ligových kolech utrpěla několik porážek a hledá ideální pohodu.",
+          "Sibselmash může sázet na zataženou defenzivu a rychlé protiútoky."
+        ],
+        "riziko": "Případné trápení Volgy v zakončení proti hlubokému defenzivnímu bloku Novosibirsku."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-lol",
+      "zapas": "TEAM CARZZY - TEAM DVORSON",
+      "start": "2026-12-02T20:00:00+00:00",
+      "liga": "Streamers Clash",
+      "trh": "Vítěz zápasu",
+      "vyber": "TEAM CARZZY",
+      "kurz": 1.4,
+      "p": 0.6745,
+      "marze": 0.0974,
+      "sazej_od": 1.52,
+      "analyza": {
+        "id": "TEAM CARZZY - TEAM DVORSON",
+        "verdikt": "OK",
+        "duvod": "Carzzy jako aktivní LEC hvězda má obrovský mechanický náskok a tým KOI v turnaji předvedl suverénní výkony, zatímco DIK tvrdě narazil s FOB.",
+        "text": "Pátá sezóna komunitního turnaje Streamers Clash s podtitulem Winter Mayhem pokračuje zápasem skupiny B mezi formacemi KOI a DIK. Karzzyho Opičí Imaginárium těží z přítomnosti aktivního profesionálního marksmana Matyáše „Carzzyho“ Orsága, trojnásobného šampiona evropské LEC. Carzzy na turnaji potvrzuje obrovský výkonnostní odstup od amatérských hráčů, což demonstroval suverénními hrami na Lucianovi a Xayah i drtivým týmovým triumfem 19:1 na zabití. Dvorsnův institut kritiky vedený streamerem Dvorsonem sice dokázal porazit celky SDD a JOP, avšak v konfrontaci s týmem FOB naprosto vyhořel debaklem 6:26 na killy. Individuální mechanická propast mezi Carzzym a botlane soupeře Its_Adelaida s Taxromem je hlavním předpokladem pro vytvoření brzkého goldového náskoku. Jediným rizikem zůstává formát BO1, kde i náhodný úspěšný level 1 invaze nebo nečekaný pick může průběh zdramatizovat. V koordinovaných teamfightech ve střední a pozdní fázi hry by však Carzzyho zkušenosti a poziční hra měly bezpečně rozhodnout ve prospěch týmu KOI.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Matyáš „Carzzy“ Orság přináší jako aktivní hvězda LEC drtivý individuální převis na botlane.",
+          "Tým KOI v dosavadním průběhu skupiny zničil SDD poměrem 19:1 na zabití."
+        ],
+        "proti": [
+          "Formát BO1 je náchylný na náhodné chyby na úvodních úrovních nebo cheese strategie.",
+          "Dvorsonův tým má za sebou kvalitní sehrávací scrimy a slušnou týmovou souhru."
+        ],
+        "riziko": "Jednozápasový BO1 formát dává prostor pro nečekané překvapení z agresivních úvodních invazí."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-lol",
+      "zapas": "TEAM NYX - TEAM TWIGHT",
+      "start": "2026-12-02T16:00:00+00:00",
+      "liga": "Streamers Clash",
+      "trh": "Vítěz zápasu",
+      "vyber": "TEAM NYX",
+      "kurz": 1.4,
+      "p": 0.6745,
+      "marze": 0.0974,
+      "sazej_od": 1.52,
+      "analyza": {
+        "id": "TEAM NYX - TEAM TWIGHT",
+        "verdikt": "OK",
+        "duvod": "Tým Lynx Dark Tulenyx táhne neuvěřitelná forma střelce Stroda s KDA přes 22, zatímco Twightova formace na turnaji zatím herně tápe.",
+        "text": "V pátém hracím dni turnaje Streamers Clash Winter Mayhem se ve skupině A střetne Lynx Dark Tulenyx pod vedením Nyx s týmem Twightova Druhá Dynastie. Tým LX patří k největším objevům celé akce a jeho základním stavebním kamenem je střelec Strode, jenž dominuje celému turnaji s nevídaným KDA a průměrem přes dvacet killů na zápas. Nyx na podpůrných šampionech skvěle doplňuje jungler Hankeee, díky čemuž sestava LX přejela silné soupeře jako KBG i Tomomasa před těsnou první porážkou od IKEA. Naopak obhájce minulé trofeje Twight v roli kapitána zatím nedokázal svůj celek optimálně vyladit a jeho tým si připsal porážky s IKEA i Gorilami. Rozpoložení obou týmů a herní chemie hovoří jasně pro Lynx Dark Tulenyx, jejichž týmová koordinace je na výrazně vyšší úrovni. Hrozbou je fakt, že Twight zůstává individuálně velmi schopným poloprofesionálním junglerem, který dokáže v BO1 sérii připravit nepříjemné ganky na úvodních úrovních. Přesto současná forma střelce Stroda a dominance LX v mapových objectivech dává Nyx skvělé vyhlídky na další turnajový bod.",
+        "duvera_gemini": 8,
+        "pro": [
+          "ADC Strode v barvách LX předvádí životní formu a dominuje střeleckým statistikám turnaje.",
+          "Twightův tým na turnaji prohrál s formacemi IKEA i Kolofou a postrádá stabilitu."
+        ],
+        "proti": [
+          "Kapitán Twight je výborný a zkušený jungler, který může zápas ovlivnit v rané fázi.",
+          "Jediná mapa ve formátu BO1 s sebou vždy nese prvek náhody a riziko chyby."
+        ],
+        "riziko": "V BO1 formátu může brzký úspěšný gank Twighta zvrátit tempo zápasu ještě před teamfighty."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "florbal",
+      "zapas": "Classic Tampere - EraViikingit",
+      "start": "2026-12-02T16:30:00+00:00",
+      "liga": "1. Finsko - ženy",
+      "trh": "Výsledek zápasu",
+      "vyber": "Classic Tampere",
+      "kurz": 1.43,
+      "p": 0.6731,
+      "marze": 0.0884,
+      "sazej_od": 1.52,
+      "analyza": {
+        "id": "Classic Tampere - EraViikingit",
+        "verdikt": "OK",
+        "duvod": "Classic Tampere dominuje ženské F-Liize s bilancí 9-0-0 a 30 body, na domácí půdě v Tampere Areena je jednoznačným favoritem.",
+        "text": "Ve finské ženské F-Liize přivítá suverénní lídr soutěže SC Classic celek EräViikingit v prostředí Tampere Areena. Classic prožívá bezchybnou sezónu, když po jedenácti odehraných kolech drží devět čistých výher v základní hrací době a s 30 body vévodí celé tabulce. Kádr Tampere se může spolehnout na ofenzivní sílu Sofie Mittentag i pevnou brankářskou dvojici a doma soupeře pravidelně přehrává drtivým tlakem. EräViikingit se sice pohybují na solidní páté příčce se sedmi výhrami z deseti zápasů, avšak proti elitním celkům z čela ligy jim schází dostatečná hloubka kádru. Vzájemná bilance na půdě Tampere dlouhodobě favorizuje Classic, který doma dominuje v přesilových hrách i celkovém držení míčku. Zranění klíčových hráček ani změny brankářské jedničky nebyly hlášeny, takže Classic nastoupí v plné síle. Jediným rizikem pro domácí favoritky může být případné podcenění zataženého bloku soupeře nebo výjimečný výkon helsinské brankářky. Přesto všechna herní fakta i stoprocentní fazóna předurčují Classic Tampere k zisku plného počtu bodů.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Classic Tampere vévodí finské F-Liize bez jediné prohry a s plným bodovým ziskem.",
+          "V domácí Tampere Areena disponuje Classic drtivým tlakem a efektivní ofenzivou."
+        ],
+        "proti": [
+          "EräViikingit vyhrali 7 z 10 utkání a mají konsolidovanou defenzivu.",
+          "Vzájemná ligová střetnutí bývají takticky velmi svázaná s minimem prostoru."
+        ],
+        "riziko": "Disciplinovaná obrana EräViikingit a slabší střelecká produktivita Classicu mohou přinést drama."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "badminton",
+      "zapas": "Dwi Wardoyo C.A. - Nguyen H.D.",
+      "start": "2026-12-02T07:30:00+00:00",
+      "liga": "M - Guwahati Masters, dvouhra",
+      "trh": "Vítěz zápasu",
+      "vyber": "Dwi Wardoyo C.A.",
+      "kurz": 1.44,
+      "p": 0.6582,
+      "marze": 0.0866,
+      "sazej_od": 1.55,
+      "analyza": {
+        "id": "Dwi Wardoyo C.A. - Nguyen H.D.",
+        "verdikt": "OK",
+        "duvod": "Dwi Wardoyo má nesrovnatelně vyšší mezinárodní úroveň a v 1. kole potvrdil dobrou formu.",
+        "text": "V šestnáctifinále turnaje BWF Super 100 Guwahati Masters se indonéský reprezentant Chico Aura Dwi Wardoyo utká s vietnamským hráčem Hai Dang Nguyenem. Dwi Wardoyo, někdejší světová patnáctka a šampion turnajů z Tchaj-peje či Malajsie, sice v žebříčku kvůli menšímu vytížení dočasně klesl mimo stovku, herní kvalitou však stále představuje širší světovou třídu. V úvodním kole Chico suverénně vyřadil domácího Kavina Thangama 2:0 na sety (21:18, 21:17) a potvrdil solidní kondici bez zdravotních limitů. Jeho soupeř Nguyen je sice houževnatý levoruký hráč figurující kolem 82. místa žebříčku, proti agresivně hrajícím ranařům však dlouhodobě postrádá útočnou razanci a dostatečnou délku úderů. Podmínky v indické hale Saru Sajai Complex nahrávají rychlé hře, v níž má indonéský favorit navrch díky prudkým smečím i dominanci na síti. Jediným rizikem pro Wardoya bývají výpadky koncentrace a zbytečné nevynucené chyby v těsných koncovkách setů. Rozdíl v individuální třídě i zkušenostech z turnajů vyšší kategorie Super 500 a 750 však hovoří jasně pro indonéského hráče.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Chico Aura Dwi Wardoyo je bývalý hráč top 15 BWF s výrazně vyšší herní třídou i razancí úderů.",
+          "V prvním kole turnaje vyhrál 2:0 a potvrdil dobrou fyzickou kondici bez známek zranění."
+        ],
+        "proti": [
+          "Hai Dang Nguyen je houževnatý levoruký obranář schopný prodlužovat výměny a nutit favorita k chybám.",
+          "Dwi Wardoyo se v posledních měsících potýkal s kolísavou formou a propadem v žebříčku BWF."
+        ],
+        "riziko": "Případná ztráta koncentrace Wardoya v koncovkách setů spojená s nevynucenými chybami proti trpělivé obraně Nguyena."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "futsal",
+      "zapas": "MNK Uspinjača Gimka - HMNK Rijeka",
+      "start": "2026-12-02T16:30:00+00:00",
+      "liga": "Croatia - Cup",
+      "trh": "Počet gólů v zápasu 6.5",
+      "vyber": "Méně než 6.5",
+      "kurz": 1.5,
+      "p": 0.6305,
+      "marze": 0.0833,
+      "sazej_od": 1.62,
+      "analyza": {
+        "id": "MNK Uspinjača Gimka - HMNK Rijeka",
+        "verdikt": "OK",
+        "duvod": "Rijeka má rozsáhlé absence v útoku a pohárová vyřazovací fáze nahrává opatrnému tempu.",
+        "text": "V osmifinále chorvatského futsalového poháru vyzve vedoucí celek druhé ligy MNK Uspinjača Gimka obhájce trofeje HMNK Rijeka v záhřebské hale Sutinska vrela. Domácí Uspinjača se nachází v ideálním rozpoložení se sérií sedmi ligových výher v řadě a spoléhá na mimořádně zkušenou osu bývalých reprezentantů Horvata, Postružina a obránce Jakovljeviće. Rijeka do hlavního města přijíždí ve značně okleštěné sestavě, když kvůli trestům chybí Mihael Matijević a Manolo Bilić a vinou zranění nenastoupí klíčové ofenzivní opory Rafinha ani Rosić. Ztráta čtyř předních střelců dramaticky oslabí útočný potenciál prvoligového favorita, který bude nucen tempo zápasu kontrolovat a hrát trpělivě ze zabezpečeného bloku. Pohárové vyřazovací duely na tomto typu palubovky bývají svázané taktikou a přísným hlídáním akumulovaných faulů. Obě mužstva se zaměří primárně na defenzivní disciplínu a eliminaci brejkových situací. Hlavní hrozbou pro hranici 6,5 gólu je případná hra s létajícím brankářem v závěru, pokud by jeden z celků prohrával o více branek. Celkový kontext personálních ztrát Rijeky a zkušené defenzivy domácích však výrazně nahrává underu.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Rijeka nastupuje bez čtyř klíčových zakončovatelů včetně zraněného Rafinhy a potrestaného Matijeviće.",
+          "Uspinjača disponuje vyzrálou defenzivou složenou z bývalých reprezentantů s prvoligovými zkušenostmi."
+        ],
+        "proti": [
+          "Závěrečná power play s pátým hráčem v poli může v otevřené obraně rychle přinést laciné branky.",
+          "V zářijové přípravě obou týmů padlo hned 11 gólů, ačkoliv Rijeka nastoupila v plném složení."
+        ],
+        "riziko": "Brzká power play za nepříznivého stavu, která by otevřela hru a vyústila v rychlou sérii gólů do prázdné branky."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "kriket",
+      "zapas": "Dubai Capitals - MI Emirates",
+      "start": "2026-12-02T14:30:00+00:00",
+      "liga": "SAE - International League T20",
+      "trh": "Vítěz zápasu do rozhodnutí",
+      "vyber": "MI Emirates",
+      "kurz": 1.56,
+      "p": 0.6,
+      "marze": 0.0915,
+      "sazej_od": 1.71,
+      "analyza": {
+        "id": "Dubai Capitals - MI Emirates",
+        "verdikt": "OK",
+        "duvod": "MI Emirates mají výbornou formu, kvalitnější pálkaře i nadhazovače a 3 vzájemné výhry v řadě.",
+        "text": "V 16. utkání International League T20 na stadionu v Dubaji změří síly domácí Dubai Capitals s rozjetým celkem MI Emirates. MI Emirates předvádějí v probíhající sezoně velmi přesvědčivé výkony a s bilancí čtyř výher z pěti duelů diktují tempo soutěže. Dubai Capitals mají vyrovnanou bilanci dvou výher a dvou porážek, přičemž jejich batting order pod vedením Sama Billingse a Fafa du Plessise vykazuje značnou nevyrovnanost. Emirates mají zásadní převahu v pálkařské hloubce a formě es jako Nicholas Pooran či Muhammad Waseem, kteří dokáží trestat i delší hranice dubajského hřiště. Rozdíl mezi oběma celky je patrný také v bowlingu, kde Fazalhaq Farooqi bravurně kontroluje úvodní powerplay a Chris Jordan zajišťuje koncovku v death overs. Vzájemná série z poslední doby jednoznačně hovoří pro tým Kierona Pollarda, jelikož Emirates zvítězili v posledních třech vzájemných zápasech. Večerní utkání pod umělým osvětlením sice může mírně zkomplikovat padající rosa pro tým bránící skóre, herní kvalita i fazona však staví Emirates do pozice zaslouženého favorita.",
+        "duvera_gemini": 8,
+        "pro": [
+          "MI Emirates dominují ročníku se 4 výhrami z 5 zápasů a disponují skvělou formou klíčových opor.",
+          "Emirates vyhráli poslední tři vzájemná střetnutí proti Capitals a mají mnohem vyrovnanější bowling."
+        ],
+        "proti": [
+          "Dubai Capitals mají zkušené individuality jako Faf du Plessis nebo Marcus Stoinis schopné sami rozhodnout.",
+          "Večerní rosa v Dubaji může ztížit bowling týmu, který bude nucen hájit skóre ve druhé směně."
+        ],
+        "riziko": "Nečekaný výpadek elitního top orderu Emirates proti novému míči soupeře nebo výrazný vliv rosy při obhajobě náskoku."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    }
+  ],
+  "jistoty": [
+    {
+      "sport": "fotbal",
+      "zapas": "Liberec - Ostrava",
+      "start": "2026-12-02T17:00:00+00:00",
+      "liga": "1. Česko",
+      "trh": "Počet gólů v zápasu 1",
+      "vyber": "Více než 1",
+      "kurz": 1.05,
+      "p": 0.9432825093841798,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Liberec - Ostrava",
+        "verdikt": "OK",
+        "duvod": "Ofenzivní forma obou týmů a absence v obraně Ostravy výrazně snižují pravděpodobnost bezbrankové remízy.",
+        "text": "V dohrávce 12. kola Chance Ligy hostí třetí Slovan Liberec na stadionu U Nisy čtrnáctý Baník Ostrava. Domácí tým pod vedením trenéra Branislava Fodreka usiluje o návrat na druhou příčku tabulky a pyšní se výbornou střeleckou fazónou, kterou táhnou Lukáš Mašek se sedmi góly a Vasil Kušej. Liberec v posledním ligovém kole remizoval 2:2 v Teplicích a předtím dokázal zvítězit na hřišti Sparty 3:1. Baník se sice výsledkově trápí, ale v ofenzivě je nebezpečný, o čemž svědčí nedělní těsná porážka 2:3 na půdě Slavie. Hostům bude kvůli čtyřem žlutým kartám citelně scházet klíčový tvůrce hry Jiří Boula, navíc marodka čítá hráče jako Knapík či Krollis. Volba na více než 1 gól v zápase nabízí enormní bezpečnost, neboť prohru znamená pouze bezbranková remíza 0:0, zatímco jediný zásah vrací vklad. Vzhledem k otevřenému stylu obou celků a prostupné defenzivě Ostravy je naprosto reálné očekávat několik přesných zásahů. Sázku by ohrozilo pouze extrémně neefektivní zakončení v chladném podještědském počasí a hluboký obranný blok Baníku.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Liberec v posledních dvou duelech vstřelil pět branek a Baník inkasoval pět gólů.",
+          "Při přesně jednom vstřeleném gólu se vklad vrací zpět."
+        ],
+        "proti": [
+          "Baníku chybí nejlepší nahrávač týmu Jiří Boula kvůli disciplinárnímu trestu.",
+          "Chladné prosincové počasí může ovlivnit kvalitu trávníku a tempo hry."
+        ],
+        "riziko": "Trápení obou mužstev v koncovce a bezbrankový stav 0:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Bournemouth - Brighton",
+      "start": "2026-12-02T20:15:00+00:00",
+      "liga": "1. Anglie",
+      "trh": "Počet gólů v zápasu 1",
+      "vyber": "Více než 1",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Bournemouth - Brighton",
+        "verdikt": "OK",
+        "duvod": "Střet dvou nejproduktivnějších týmů soutěže a vysoké tempo zaručují ofenzivní podívanou.",
+        "text": "V rámci 13. kola Premier League se na Vitality Stadium střetne pátý Bournemouth se třetím Brightonem v souboji celků z absolutní špičky tabulky. Domácí Cherries pod trenérem Marcem Rosem prožívají snové období, když vyhráli neuvěřitelných jedenáct soutěžních utkání v řadě. Brighton pod taktovkou Fabiana Hürzelera patří s 26 vstřelenými brankami ve dvanácti kolech k nejúdernějším ofenzivám celé soutěže. Bournemouthu bude sice chybět vykartovaný Justin Kluivert, ofenzivní síla týmu i standardní situace však zůstávají na špičkové úrovni. Hostující Seagulls hrají pravidelně s velmi vysunutou obrannou linií, což vytváří obrovský prostor pro rychlé brejky na obou stranách hřiště. Hranice více než 1 branky v zápase je navíc kryta refundací při jediném gólu, takže sázka selže pouze při stavu 0:0. Poslední vzájemný ligový duel skončil remízou 1:1 a oba týmy disponují dostatečnou individuální kvalitou k prolomení soupeřovy obrany. Jediným rizikem by mohlo být takticky svázané tempo a vzájemné vymazání elitních středových formací.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Brighton má průměr více než dva vstřelené góly na ligové utkání.",
+          "Bournemouth vyhrál jedenáct soutěžních utkání v řadě."
+        ],
+        "proti": [
+          "Domácím chybí vyloučený křídelník Justin Kluivert.",
+          "Oba týmy si uvědomují důležitost zápasu v boji o elitní čtyřku."
+        ],
+        "riziko": "Taktická opatrnost obou manažerů vedoucí k bezbrankové remíze 0:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Aston Villa - Everton",
+      "start": "2026-12-02T20:15:00+00:00",
+      "liga": "1. Anglie",
+      "trh": "Počet gólů v zápasu 1",
+      "vyber": "Více než 1",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Aston Villa - Everton",
+        "verdikt": "OK",
+        "duvod": "Pravidelná gólová produkce obou celků i oslabení v defenzivě Evertonu nahrávají gólům.",
+        "text": "Na zaplněném Villa Parku se odehraje tradiční ligový duel mezi třináctou Aston Villou a desátým Evertonem, které dělí pouhé dva body. Domácí výběr Unaie Emeryho sice čeká na plný bodový zisk, ale v Premier League čtyřikrát v řadě remizoval včetně divokého výsledku 2:2 na půdě Ipswiche. O produktivitu Villans se stará šestigólový Nicolas Jackson, zatímco Everton spoléhá na útočníka Thierna Barryho, jenž má rovněž 6 ligových tref. Hostujícím Toffees pod Davidem Moyesem citelně vypadává ze sestavy potrestaný klíčový stoper James Tarkowski a zraněný záložník Christian Nørgaard. Ztráta pilíře obrany Evertonu poskytne domácím útočníkům značné množství střeleckých i brejkových příležitostí. Sázka na více než 1 gól v zápase chrání vklad při případném těsném výsledku 1:0 a zisk přinášejí alespoň dvě trefy. Vzhledem k průměru více než 1,3 obdrženého gólu na zápas u obou stran je bezbrankový stav statisticky nepravděpodobný. Negativní roli by mohla sehrát pouze přehnaná opatrnost obou manažerů a tuhý soubojový charakter střetnutí.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Evertonu chybí distancovaný šéf obrany James Tarkowski.",
+          "Aston Villa v lize čtyřikrát v řadě remizovala při skóre svědčícím pro góly."
+        ],
+        "proti": [
+          "Everton pod Davidem Moyesem umí hrát hluboký a neprostupný blok.",
+          "Aston Villa postrádá zraněného záložníka Amadoua Onanu."
+        ],
+        "riziko": "Urputná defenziva Evertonu a remízový výsledek 0:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Brentford - Arsenal",
+      "start": "2026-12-02T20:15:00+00:00",
+      "liga": "1. Anglie",
+      "trh": "Počet gólů v zápasu 5.5",
+      "vyber": "Méně než 5.5",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Brentford - Arsenal",
+        "verdikt": "OK",
+        "duvod": "Špičková defenziva Arsenalu a absence kanonýrů na obou stranách vylučují šestigólovou přestřelku.",
+        "text": "Londýnské derby na Gtech Community Stadium svede dohromady šestý Brentford a vedoucí celek Premier League Arsenal. Svěřenci Mikela Artety se pyšní nejlepší defenzivou v celé soutěži, když za úvodních dvanáct kol inkasovali pouhých devět branek. Arsenal se navíc musí obejít bez zraněného Bukaya Saky i Martína Zubimendiho a sám trenér Arteta odpykává disciplinární trest na tribuně. Domácí Brentford pod vedením Keitha Andrewse sice vyhrál poslední zápasy, postrádá však suspendovaného střelce Igora Thiaga i obránce Collinse s Hickeym. Poslední vzájemná střetnutí těchto soupeřů nabídla těsné a taktické bitvy s výsledky 1:1, 2:0 a 1:1, což podtrhuje respekt obou týmů. Hranice 5,5 gólu je v tomto střetnutí nastavena extrémně vysoko a pro její prolomení by muselo padnout minimálně šest branek. Zápas bude řídit arbitr Samuel Barrott, jenž udržuje přísný metr a kouskovaná hra zamezí divokým ofenzivním smrštím. Výběr na méně než 5,5 gólu tak může reálně ohrozit jedině brzká červená karta spojená s naprostým defenzivním kolapsem jednoho z týmů.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Arsenal disponuje nejpevnější obranou ligy s pouhými devíti inkasovanými góly.",
+          "Vzájemné zápasy dlouhodobě nepřekračují hranici tří branek."
+        ],
+        "proti": [
+          "Brentford v minulých dvou kolech nastřílel dohromady osm gólů.",
+          "Arsenal v posledním utkání remizoval s Manchesterem City 2:2."
+        ],
+        "riziko": "Brzké vyloučení jednoho z týmů a následný rozpad taktické struktury."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Montreal Canadiens - Tampa Bay Lightning",
+      "start": "2026-12-03T00:37:00+00:00",
+      "liga": "NHL",
+      "trh": "Počet gólů v zápasu 9.5",
+      "vyber": "Méně než 9.5",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Montreal Canadiens - Tampa Bay Lightning",
+        "verdikt": "OK",
+        "duvod": "Trápící se útok Montrealu a absence klíčových es Tampy dělají hranici 9.5 gólu takřka nepřekonatelnou.",
+        "text": "V rámci zámořské NHL přivítá kanadský Montreal Canadiens na ledě Bell Centre floridského divizního soka Tampa Bay Lightning. Domácí Canadiens prožívají hlubokou ofenzivní krizi, když v předešlých třech duelech dokázali vstřelit pouhé dva góly a dvakrát vyšli naprázdno. Tampa sice disponuje kvalitním kádrem, pro toto utkání jí však chybí dvě největší hvězdy, lídr bodování Nikita Kučerov i elitní obránce Victor Hedman. V brance Canadiens podává stabilní výkony Jacob Fowler s úspěšností zákroků přes 91 %, což otupuje šance soupeřů. V brankovišti Lightning nastoupí Andrei Vasilevskiy, který má proti Montrealu dlouhodobou kariérní úspěšnost 92,9 % a průměr pod tři branky. Extrémní hranice méně než 9,5 gólu vyžaduje, aby v zápase nepadlo deset a více přesných zásahů, což je v NHL naprosto výjimečný jev. Užší kluziště v Bell Centre navíc svědčí důraznému forčekingu a organizované defenzivě. Sázku by zhatila pouze naprostá brankářská tragédie na obou stranách kombinovaná s bezprecedentním festivalem využitých přesilovek.",
+        "duvera_gemini": 10,
+        "pro": [
+          "Tampa Bay nastupuje bez zraněných opor Nikity Kučerova a Victora Hedmana.",
+          "Montreal vstřelil v posledních třech ligových zápasech pouhé dva góly."
+        ],
+        "proti": [
+          "Vzájemné zápasy v minulosti občas přinesly divočejší přestřelky.",
+          "Oslabení Montrealu patří s úspěšností pod 77 % k horším v soutěži."
+        ],
+        "riziko": "Totální selhání brankářů a mimořádná divočina s deseti brankami."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "CS Minerul Lupeni - Botosani",
+      "start": "2026-12-02T17:30:00+00:00",
+      "liga": "Rumunsko - pohár",
+      "trh": "Počet gólů v zápasu 1",
+      "vyber": "Více než 1",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "CS Minerul Lupeni - Botosani",
+        "verdikt": "OK",
+        "duvod": "Rozdíl dvou soutěží a zranitelná defenziva prvoligisty přinesou brankové příležitosti.",
+        "text": "V rumunském poháru Cupa României se v rámci skupiny A utká třetiligový outsider ACS Minerul Lupeni s prvoligovým celkem FC Botoșani. Domácí Minerul se drží na špici své skupiny třetí ligy a na vlastním hřišti se prezentuje odvážnou útočnou hrou se stabilní střeleckou produktivitou. Botoșani v nejvyšší soutěži sice bojuje ve spodních patrech tabulky, proti soupeři z nižší soutěže však disponuje nesrovnatelně vyšší individuální kvalitou. Hostující obrana navíc v lize pravidelně chybuje, což dokládají nedávné porážky 1:3 s Petrolulem a 0:2 s Dinamem či divoká remíza 2:2 v Aradu. Rozdíl dvou ligových pater a očekávaná rotace v kádru favorita povedou k otevřeným pasážím a chybám v defenzivním postavení obou týmů. Trh na více než 1 gól přináší stoprocentní jištění vkladu při jakékoliv nejtěsnější výhře 1:0 a k úspěchu stačí alespoň dvě branky. Oba týmy potřebují pro udržení pohárových nadějí bodovat, takže se nedá očekávat pasivní vyčkávání. Jediným vážným ohrožením by mohl být těžký terén stadionu v Lupeni a totální selhání v koncovce obou mužstev.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Rozdíl dvou ligových pater slibuje taktické chyby a šance pro favorita.",
+          "Obrana Botoșani pravidelně inkasuje a v lize patří k nejprostoupnějším."
+        ],
+        "proti": [
+          "Pohárové zápasy v Rumunsku bývají poznamenány rotací a těžkým terénem.",
+          "Outsider se může zatáhnout do hlubokého bloku s cílem uhrát bod."
+        ],
+        "riziko": "Těžký prosincový terén a bezbranková remíza 0:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    }
+  ]
+}
