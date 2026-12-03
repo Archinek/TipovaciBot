@@ -242,7 +242,11 @@ ucici:
   max_kurz: 8.0
   max_marze: 0.12        # trhy s vyšší marží (půlené linie, chybějící strana) se přeskočí
   okno_h: 36             # zápasy začínající do 36 h
-  max_radku_den: 20000   # pojistka proti nafouknutí repozitáře
+  max_radku_den: 120000  # pojistka proti nafouknutí repozitáře
+  max_radku_sport: 25000 # strop na sport a den, ať jeden sport nevyčerpá celý limit
+  max_radku_zvlast: 40000 # trhy se 4-40 možnostmi, kombinace a přesné výsledky (skupina ucici_x)
+  max_kurz_zvlast: 30
+  max_marze_zvlast: 0.45
 
 # Ověření segmentů (sport × druh trhu × pásmo kurzu): kdy se pravděpodobnost z trhu smí považovat za ověřenou
 overeni:

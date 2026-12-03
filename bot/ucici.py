@@ -58,7 +58,14 @@ def zaloguj(datum, zapasy, ted, okno_h=36, log=print, cfg=None):
     vse = bool(u.get("vse", False))                                     # všechny sporty a trhy (výsledky z API Fortuny)
     kmin, kmax, max_marze = float(u.get("min_kurz", 1.05)), float(u.get("max_kurz", 4.0 if not vse else 8.0)), float(u.get("max_marze", 0.12))
     okno_h = float(u.get("okno_h", okno_h))
-    limit = int(u.get("max_radku_den", 20000))
+    limit = int(u.get("max_radku_den", 120000))
+    limit_sport = int(u.get("max_radku_sport", 25000))                  # žádný sport nesmí sebrat prostor ostatním
+    limit_x = int(u.get("max_radku_zvlast", 40000))                     # trhy s mnoha možnostmi, kombinace, přesné výsledky
+    kmax_x, marze_x = float(u.get("max_kurz_zvlast", 30.0)), float(u.get("max_marze_zvlast", 0.45))
+    pocty = {}
+    for r in rows:
+        k_ = r["sport"] + ("|x" if r.get("skupina") == "ucici_x" else "")
+        pocty[k_] = pocty.get(k_, 0) + 1
     if ted.tzinfo:                                                      # porovnává se s časy zápasů v UTC bez zóny
         ted = ted.astimezone(datetime.timezone.utc).replace(tzinfo=None)
     od, do = ted + datetime.timedelta(minutes=15), ted + datetime.timedelta(hours=okno_h)
@@ -80,11 +87,15 @@ def zaloguj(datum, zapasy, ted, okno_h=36, log=print, cfg=None):
         for t in z.get("dvou") or []:
             kurzy = [k for _, k in t["o"]]
             marze = sum(1 / k for k in kurzy) - 1
-            if not (0 <= marze <= max_marze) or len(kurzy) < 2:
+            x = bool(t.get("x"))
+            if not (0 <= marze <= (marze_x if x else max_marze)) or len(kurzy) < 2:
+                continue
+            kl = z["sport"] + ("|x" if x else "")
+            if pocty.get(kl, 0) >= (limit_x if x else limit_sport):
                 continue
             ps = engine.no_vig_power(kurzy)
             for (jm, k), p in zip(t["o"], ps):
-                if not (kmin <= k <= kmax):
+                if not (kmin <= k <= (kmax_x if x else kmax)):
                     continue
                 if not vse and not _rozpoznan(t["n"], jm, z["sport"], z["nazev"]):
                     nerozp[t["n"][:60]] = nerozp.get(t["n"][:60], 0) + 1
@@ -94,7 +105,8 @@ def zaloguj(datum, zapasy, ted, okno_h=36, log=print, cfg=None):
                     continue
                 mam.add(i)
                 rows.append({"id": i, "datum": datum, "sport": z["sport"], "liga": z.get("turnaj", ""), "zapas": z["nazev"], "start": s.isoformat(timespec="minutes"),
-                             "trh": t["n"], "vyber": jm, "kurz": k, "p": round(float(p), 4), "zdroj": "trh", "skupina": "ucici", "vysledek": "", "duvod": ""})
+                             "trh": t["n"], "vyber": jm, "kurz": k, "p": round(float(p), 4), "zdroj": "trh", "skupina": "ucici_x" if x else "ucici", "vysledek": "", "duvod": ""})
+                pocty[kl] = pocty.get(kl, 0) + 1
                 nove += 1
     if rows:
         _uloz(f, rows)
@@ -133,7 +145,7 @@ def kalibrace(rows=None, min_n=1):
     rows = rows if rows is not None else vsechny_radky()
     t = {}
     for r in rows:
-        if r["vysledek"] not in ("0", "1"):
+        if r["vysledek"] not in ("0", "1") or r.get("skupina", "ucici") == "ucici_x":
             continue
         k, y, p = float(r["kurz"]), int(r["vysledek"]), float(r["p"])
         pasmo = next((f"{lo}-{hi:g}" for lo, hi in PASMA if lo <= k < hi), "jiné")

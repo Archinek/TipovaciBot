@@ -17,7 +17,7 @@ def nejpravdepodobnejsi(zapasy, cfg, n=None):
     min_p, min_p2, max_marze = float(u.get("min_p", 0.60)), float(u.get("min_p_slabsi", 0.54)), float(u.get("max_marze", 0.10))
     kand = []
     for z in zapasy:
-        for t in z.get("dvou") or []:
+        for t in [t_ for t_ in z.get("dvou") or [] if not t_.get("x")]:
             kurzy = [k for _, k in t["o"]]
             marze = sum(1 / k for k in kurzy) - 1
             if not (0 <= marze <= max_marze):

@@ -372,18 +372,25 @@ def _prio_turnaj(t):
     return 2 if sp == "fotbal" else 3
 
 
-def vsechny_trhy(markets):
-    """Všechny dvou/třícestné trhy jakéhokoli sportu (pro žebříček bez modelu). Kombinace, přesné výsledky a builder se vynechají."""
+def vsechny_trhy(markets, siroce=True):
+    """Všechny trhy jakéhokoli sportu pro sběr dat bez modelu.
+    Dvou/třícestné trhy jdou do hlavní skupiny. S `siroce` se přidají i trhy se 4-40 možnostmi, kombinace, přesné výsledky a builder
+    (příznak "x": 1) - u nich pravděpodobnost z trhu platí jen přibližně, proto se vedou jako zvláštní skupina."""
     out = []
     for m in markets:
         nm = re.sub(r"\s+", " ", m.get("name") or "").strip()
         tl = f"{nm} {m.get('marketTypeName') or ''}".lower()
-        if m.get("kind") not in (None, "PREMATCH") or "," in nm or any(x in tl for x in ("kombinac", "builder", "přesn", "přesný")):
+        if m.get("kind") not in (None, "PREMATCH"):
             continue
+        zvlast = "," in nm or any(x in tl for x in ("kombinac", "builder", "přesn", "přesný"))
         vys = [(re.sub(r"\s+", " ", o.get("longName") or o.get("name") or "").strip(), _kurz(o)) for o in m.get("outcomes") or []]
         vys = [(n, k) for n, k in vys if k and n]
-        if 2 <= len(vys) <= 3 and len(vys) == len(m.get("outcomes") or []):
+        if len(vys) != len(m.get("outcomes") or []):
+            continue
+        if 2 <= len(vys) <= 3 and not zvlast:
             out.append({"n": nm, "o": [[n, k] for n, k in vys]})
+        elif siroce and 2 <= len(vys) <= 40:
+            out.append({"n": nm, "o": [[n, k] for n, k in vys], "x": 1})
     return out
 
 

@@ -1001,3 +1001,28 @@ def test_kalibrace_p_pouzije_jen_overenou(tmp_path, monkeypatch):
     assert v["hokej"]["pouzit"] and v["hokej"]["b"] < 0.9
     kalibrace_p._CACHE.clear()
     assert kalibrace_p.oprav(0.8, "hokej") < 0.8 and kalibrace_p.oprav(0.8, "fotbal") == 0.8
+
+
+def test_ucici_siroke_trhy_a_strop_na_sport(tmp_path, monkeypatch):
+    """Trhy se 4+ možnostmi jdou do skupiny ucici_x a tikety je nevidí; sport s vyčerpaným stropem neblokuje ostatní."""
+    import datetime
+    from bot import config, fortuna, tikety, ucici
+    monkeypatch.setattr(config, "DATA", tmp_path)
+    ted = datetime.datetime(2026, 11, 12, 6, 0, tzinfo=datetime.timezone.utc)
+    st = (ted + datetime.timedelta(hours=3)).isoformat()
+    ms = [{"name": "Přesný výsledek", "kind": "PREMATCH", "outcomes": [{"name": f"{i}:0", "odds": 5.0 + i} for i in range(5)]},
+          {"name": "Vítěz zápasu", "kind": "PREMATCH", "outcomes": [{"name": "A", "odds": 1.8}, {"name": "B", "odds": 2.0}]}]
+    t = fortuna.vsechny_trhy(ms)
+    assert [bool(x.get("x")) for x in t] == [True, False]
+    assert len(fortuna.vsechny_trhy(ms, siroce=False)) == 1
+    z = [{"sport": "fotbal", "nazev": f"A{i} - B{i}", "turnaj": "L", "start": st,
+          "dvou": [{"n": "Výsledek", "o": [["1", 2.0], ["2", 2.0]]}]} for i in range(3)]
+    z.append({"sport": "hazena", "nazev": "C - D", "turnaj": "L", "start": st,
+              "dvou": [{"n": "Přesný", "o": [[f"{i}", 6.0] for i in range(6)], "x": 1},
+                       {"n": "Vítěz", "o": [["C", 1.9], ["D", 1.9]]}]})
+    cfg = {"ucici": {"vse": True, "max_radku_sport": 2}}
+    ucici.zaloguj("2026-11-12", z, ted, cfg=cfg)
+    rows = ucici.vsechny_radky()
+    assert sum(r["sport"] == "fotbal" for r in rows) == 2          # strop na sport
+    assert sum(r["sport"] == "hazena" and r["skupina"] == "ucici" for r in rows) == 2
+    assert sum(r["skupina"] == "ucici_x" for r in rows) == 6

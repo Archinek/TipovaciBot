@@ -34,7 +34,7 @@ def _stack(zapasy, fort, cfg, ted):
     for z in zapasy:
         if not v_okne(z.get("start")):
             continue
-        for tr in z.get("dvou") or []:
+        for tr in [t_ for t_ in z.get("dvou") or [] if not t_.get("x")]:
             kurzy = [k for _, k in tr["o"]]
             marze = sum(1 / k for k in kurzy) - 1
             if not (0 <= marze <= max_marze):
