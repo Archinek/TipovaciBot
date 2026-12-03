@@ -1,25 +1,45 @@
 [
  {
-  "turnaj": "1. Anglie",
-  "home": "Hull",
-  "away": "Nottingham",
-  "kod_ligy": "E0",
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "MC Alger",
+  "away": "Zamalek SC",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "Sporting CP",
+  "away": "Maritimo Madeira",
+  "kod_ligy": "P1",
   "chybi": [
-   "Nottingham"
+   "Sporting CP"
   ]
  },
  {
-  "turnaj": "Liga Mistrů - Asie",
-  "home": "Jeonbuk",
-  "away": "Gamba Osaka",
-  "kod_ligy": null,
-  "chybi": []
+  "turnaj": "2. Francie",
+  "home": "Annecy FC",
+  "away": "Lavallois",
+  "kod_ligy": "F2",
+  "chybi": [
+   "Lavallois"
+  ]
  },
  {
-  "turnaj": "Liga Mistrů - Asie",
-  "home": "Port FC",
-  "away": "Kashima",
-  "kod_ligy": null,
-  "chybi": []
+  "turnaj": "1. Německo",
+  "home": "Bayern",
+  "away": "Paderborn",
+  "kod_ligy": "D1",
+  "chybi": [
+   "Bayern"
+  ]
+ },
+ {
+  "turnaj": "1. Francie",
+  "home": "Toulouse",
+  "away": "PSG",
+  "kod_ligy": "F1",
+  "chybi": [
+   "PSG"
+  ]
  }
 ]
