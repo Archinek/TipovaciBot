@@ -41,5 +41,118 @@
   "chybi": [
    "PSG"
   ]
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Maghreb Fes",
+  "away": "Al Hilal Omdurman",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Club Africain",
+  "away": "Young Africans",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Orlando Pirates",
+  "away": "RSB Berkane",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "SC Braga",
+  "away": "FC Arouca",
+  "kod_ligy": "P1",
+  "chybi": [
+   "SC Braga"
+  ]
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Wolverhampton",
+  "away": "Southampton",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Wolverhampton"
+  ]
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Stoke",
+  "away": "Q.P.R.",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Q.P.R."
+  ]
+ },
+ {
+  "turnaj": "1. Anglie",
+  "home": "Nottingham",
+  "away": "Brighton",
+  "kod_ligy": "E0",
+  "chybi": [
+   "Nottingham"
+  ]
+ },
+ {
+  "turnaj": "1. Německo",
+  "home": "Frankfurt",
+  "away": "Bremen",
+  "kod_ligy": "D1",
+  "chybi": [
+   "Frankfurt",
+   "Bremen"
+  ]
+ },
+ {
+  "turnaj": "1. Nizozemsko",
+  "home": "Sittard",
+  "away": "Zwolle",
+  "kod_ligy": "N1",
+  "chybi": [
+   "Sittard"
+  ]
+ },
+ {
+  "turnaj": "2. Německo",
+  "home": "K lautern",
+  "away": "Fürth",
+  "kod_ligy": "D2",
+  "chybi": [
+   "K lautern",
+   "Fürth"
+  ]
+ },
+ {
+  "turnaj": "2. Německo",
+  "home": "Karlsruhe",
+  "away": "Kiel",
+  "kod_ligy": "D2",
+  "chybi": [
+   "Kiel"
+  ]
+ },
+ {
+  "turnaj": "1. Turecko",
+  "home": "Amed SK",
+  "away": "Alanyaspor",
+  "kod_ligy": "T1",
+  "chybi": [
+   "Amed SK"
+  ]
+ },
+ {
+  "turnaj": "1. Turecko",
+  "home": "Istanbul Basaksehir",
+  "away": "Fenerbahce",
+  "kod_ligy": "T1",
+  "chybi": [
+   "Istanbul Basaksehir"
+  ]
  }
 ]
