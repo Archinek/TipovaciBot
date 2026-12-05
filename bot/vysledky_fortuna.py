@@ -6,6 +6,7 @@ bot jen čte. Trhy, které v přehledu nejsou (rohy, střely, karty...), zůstá
 Pravidla slušnosti stejná jako u nabídky: poctivý User-Agent, pauzy, při 403/429 se končí a nic neobchází.
 """
 import datetime
+import gzip
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
@@ -112,6 +113,36 @@ def _zapas(fx, trhy_podle, tur, sport):
 
 
 VLAKNA = 4
+def _snimky():
+    return config.DATA / "vysledky_fortuna"
+
+
+def _nacti_snimek(d, sport):
+    """Fortuna drží výsledky jen krátce (některé turnaje a zápasy zmizí během dne či dvou), proto se každé stažené výsledky ukládají a dohledávání se pak dělá i z uložené kopie."""
+    try:
+        with gzip.open(_snimky() / f"{d}.json.gz", "rt", encoding="utf-8") as f:
+            return json.load(f).get(sport) or []
+    except (OSError, ValueError):
+        return []
+
+
+def _uloz_snimek(d, sport, zapasy):
+    zap = [z for z in zapasy if z.get("h") is not None or z.get("trhy")]
+    if not zap:
+        return
+    try:
+        _snimky().mkdir(parents=True, exist_ok=True)
+        f = _snimky() / f"{d}.json.gz"
+        try:
+            with gzip.open(f, "rt", encoding="utf-8") as fh:
+                data = json.load(fh)
+        except (OSError, ValueError):
+            data = {}
+        data[sport] = zap
+        with gzip.open(f, "wt", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
+    except OSError:
+        pass
 
 
 def stahni(dny, sporty, log=print, klient=None):
@@ -157,6 +188,9 @@ def stahni(dny, sporty, log=print, klient=None):
                     with ThreadPoolExecutor(VLAKNA) as ex:                # turnaje jednoho sportu a dne se stahují souběžně (klient drží společný rozestup požadavků)
                         for casti in ex.map(turnaj, tt):
                             zap += casti
+                    videno = {z["id"] for z in zap}
+                    zap += [z for z in _nacti_snimek(d, sp.get("name")) if z["id"] not in videno]   # co už Fortuna zveřejnila a později stáhla, zůstává k dispozici
+                    _uloz_snimek(d, sp.get("name"), zap)
                     _CACHE[klic] = zap
                 out += _CACHE[klic]
     except fortuna.FortunaBlok as e:
