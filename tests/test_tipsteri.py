@@ -1053,3 +1053,15 @@ def test_stavy_zapsanych_sazek():
     rows = [{"vysledek": "1", "start": "2026-12-05T08:00:00+00:00"}, {"vysledek": "V", "start": "2026-12-04T08:00"},
             {"vysledek": "", "start": "2026-12-05T20:00:00+00:00"}, {"vysledek": "", "start": "2026-12-01T20:00"}, {"vysledek": "", "start": "chyba"}]
     assert prehled._stavy(rows, ted) == {"ceka": 1, "zruseno": 1, "nevyhodnoceno": 2}
+
+
+def test_najdi_prohozeny_zapas():
+    from bot import vysledky_fortuna as vf
+    import datetime
+    st = int(datetime.datetime(2026, 11, 30, 9, 0, tzinfo=datetime.timezone.utc).timestamp() * 1000)
+    z = {"id": "x", "name": "KAMUI - Young Tigeres", "start_ms": st, "h": 0, "a": 2, "trhy": {"vitez zapasu": {"young tigeres": "1", "kamui": "0", "1": "0"}}}
+    idx = vf.index([z])
+    n = vf.najdi(idx, "Young Tigeres - KAMUI", "2026-11-30T09:00:00+00:00")
+    assert n and n["swap"] and (n["h"], n["a"]) == (2, 0)
+    assert vf.rozhodni("Vítěz zápasu", "Young Tigeres", n)[0] == "1"
+    assert vf.rozhodni("Vítěz zápasu", "1", n)[0] is None

@@ -182,7 +182,23 @@ def najdi(idx, zapas, start_iso):
     except (TypeError, ValueError):
         return kand[0] if len(kand) == 1 else None
     kand = [z for z in kand if z.get("start_ms") and abs(z["start_ms"] - s) <= 36 * 3600 * 1000]
-    return min(kand, key=lambda z: abs(z["start_ms"] - s)) if kand else None
+    if kand:
+        return min(kand, key=lambda z: abs(z["start_ms"] - s))
+    return _prohozeny(idx, zapas, s)
+
+
+def _prohozeny(idx, zapas, s_ms):
+    """Fortuna u některých zápasů (hlavně esport, šipky) ve výsledcích prohodí domácí a hosty oproti nabídce ('Young Tigeres - KAMUI' -> 'KAMUI - Young Tigeres').
+    Zápas se pak dohledá s obráceným pořadím; vrací kopii se skóre otočeným do orientace nabídky a příznakem swap (trhy typu 1/2 se u ní nerozhodují)."""
+    cast = (zapas or "").split(" - ")
+    if len(cast) != 2:
+        return None
+    kand = [z for z in idx.get(_n(f"{cast[1]} - {cast[0]}")) or [] if z.get("start_ms") and abs(z["start_ms"] - s_ms) <= 36 * 3600 * 1000]
+    if not kand:
+        return None
+    z = dict(min(kand, key=lambda z: abs(z["start_ms"] - s_ms)))
+    z["h"], z["a"], z["swap"] = z.get("a"), z.get("h"), True
+    return z
 
 
 def rozhodni(trh, vyber, z):
@@ -190,6 +206,8 @@ def rozhodni(trh, vyber, z):
     t = z["trhy"].get(_n(trh))
     if t is None:
         return None, "trh není ve výsledcích Fortuny"
+    if z.get("swap") and re.match(r"^(1|2|x|1x|x2|12|0|01|02)( |$)", _n(vyber)):      # zápas je ve výsledcích s prohozenými stranami: 1/2 by bylo obráceně
+        return None, "strany zápasu jsou ve výsledcích prohozené"
     r = t.get(_n(vyber))
     if r is None:
         return None, "možnost není ve výsledcích Fortuny"
