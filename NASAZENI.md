@@ -22,6 +22,10 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - [ ] Zbývá 14 130 nevyhodnocených (hlavně tenis: vítěz zápasu/setu, gamy, handicapy setů; zápas nenalezen). Prověřit po dalším běhu.
 - [ ] Pojistka: noha tiketu bez výsledku déle než N dní nesmí navždy blokovat Pyramidu.
 
+## Učení od analytiků Tipsportu
+- [ ] Dnes jsou tipsteři jen jednorázový profil z 6. 11. (váhy rodin odhadnuté, bot se neučí průběžně). Cíl: tipy TOP analytiků ukládat (tipster, ROI, sport, trh, kurz, výsledek) a po sportech a trzích měřit, čí rodiny sázek skutečně vyhrávají; váhy rodin pak z dat, ne z odhadu. Vstup: screenshoty od uživatele, které stejně posílá (bot z GitHub Actions Tipsport číst nemůže); Fortuna nabízí stejné trhy, takže se dá vyhodnotit i srovnat s kurzem.
+- [ ] Fildovy tipy po dodání hintů.
+
 ## Model a sázení
 - [ ] Žebříčky: TOP 10 napříč sporty (max 1 tip na zápas, max 3 na sport) a TOP 4–5 v každém sportu zvlášť (dnes `na_sport=2`). Každý tip uložit s pozicí (celková 1–10, ve sportu 1–5) a vyhodnotit úspěšnost po pozicích; do reportu přidat tabulku. Seznam zkrátit, pokud pozice nad 3 neprokáží výsledek.
 - [ ] „Nejjistější dne“ (skupina `jistota`): odhad p je nadsazený (92,1 % skutečně vs 94,2 % odhad, n=139, ROI −3,3 %). Zkalibrovat p pro tuto skupinu.
