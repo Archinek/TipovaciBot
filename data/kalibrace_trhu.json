@@ -606,40 +606,40 @@
   "uspesnost": 0.7273
  },
  "rugby|1.3-1.6": {
-  "n": 70,
-  "p_trhu": 0.6609,
-  "roi": 0.0407,
-  "uspesnost": 0.7286
+  "n": 77,
+  "p_trhu": 0.657,
+  "roi": 0.0468,
+  "uspesnost": 0.7273
  },
  "rugby|1.6-2": {
-  "n": 200,
-  "p_trhu": 0.5073,
-  "roi": -0.079,
-  "uspesnost": 0.51
+  "n": 208,
+  "p_trhu": 0.5075,
+  "roi": -0.0793,
+  "uspesnost": 0.5096
  },
  "rugby|2.0-2.6": {
-  "n": 61,
-  "p_trhu": 0.4015,
-  "roi": -0.2116,
-  "uspesnost": 0.3607
+  "n": 69,
+  "p_trhu": 0.4005,
+  "roi": -0.2414,
+  "uspesnost": 0.3478
  },
  "rugby|2.6-4.01": {
-  "n": 51,
-  "p_trhu": 0.2829,
-  "roi": -0.1118,
-  "uspesnost": 0.2941
+  "n": 52,
+  "p_trhu": 0.2831,
+  "roi": -0.0731,
+  "uspesnost": 0.3077
  },
  "rugby|jiné": {
-  "n": 24,
-  "p_trhu": 0.1478,
-  "roi": -0.25,
-  "uspesnost": 0.1667
+  "n": 25,
+  "p_trhu": 0.1461,
+  "roi": -0.28,
+  "uspesnost": 0.16
  },
  "rugby|vše": {
-  "n": 439,
-  "p_trhu": 0.4945,
-  "roi": -0.0963,
-  "uspesnost": 0.4966
+  "n": 464,
+  "p_trhu": 0.4936,
+  "roi": -0.0971,
+  "uspesnost": 0.4957
  },
  "sipky|1.0-1.3": {
   "n": 229,
@@ -654,16 +654,16 @@
   "uspesnost": 0.6221
  },
  "sipky|1.6-2": {
-  "n": 327,
-  "p_trhu": 0.5162,
-  "roi": -0.0975,
-  "uspesnost": 0.5046
+  "n": 328,
+  "p_trhu": 0.5163,
+  "roi": -0.0952,
+  "uspesnost": 0.5061
  },
  "sipky|2.0-2.6": {
-  "n": 314,
-  "p_trhu": 0.3945,
-  "roi": -0.0002,
-  "uspesnost": 0.4395
+  "n": 315,
+  "p_trhu": 0.3946,
+  "roi": -0.0034,
+  "uspesnost": 0.4381
  },
  "sipky|2.6-4.01": {
   "n": 310,
@@ -678,10 +678,10 @@
   "uspesnost": 0.165
  },
  "sipky|vše": {
-  "n": 1685,
-  "p_trhu": 0.4699,
-  "roi": -0.0775,
-  "uspesnost": 0.4706
+  "n": 1687,
+  "p_trhu": 0.47,
+  "roi": -0.0777,
+  "uspesnost": 0.4707
  },
  "snooker|1.0-1.3": {
   "n": 96,
@@ -780,16 +780,16 @@
   "uspesnost": 0.6262
  },
  "stolni-tenis|1.6-2": {
-  "n": 189,
-  "p_trhu": 0.5153,
-  "roi": -0.1372,
-  "uspesnost": 0.4762
+  "n": 193,
+  "p_trhu": 0.5157,
+  "roi": -0.1378,
+  "uspesnost": 0.4767
  },
  "stolni-tenis|2.0-2.6": {
-  "n": 119,
-  "p_trhu": 0.3969,
-  "roi": 0.0204,
-  "uspesnost": 0.4622
+  "n": 121,
+  "p_trhu": 0.3976,
+  "roi": 0.0202,
+  "uspesnost": 0.4628
  },
  "stolni-tenis|2.6-4.01": {
   "n": 46,
@@ -804,9 +804,9 @@
   "uspesnost": 0.3636
  },
  "stolni-tenis|vše": {
-  "n": 497,
+  "n": 503,
   "p_trhu": 0.4991,
-  "roi": -0.0485,
+  "roi": -0.0492,
   "uspesnost": 0.499
  },
  "tenis|1.0-1.3": {

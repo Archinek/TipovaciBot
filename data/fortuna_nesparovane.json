@@ -1,1 +1,84 @@
-[]
+[
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Maghreb Fes",
+  "away": "Al Hilal Omdurman",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "SC Braga",
+  "away": "FC Arouca",
+  "kod_ligy": "P1",
+  "chybi": [
+   "SC Braga"
+  ]
+ },
+ {
+  "turnaj": "1. Nizozemsko",
+  "home": "Sittard",
+  "away": "Zwolle",
+  "kod_ligy": "N1",
+  "chybi": [
+   "Sittard"
+  ]
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Wiliet",
+  "away": "Petro de Luanda",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Nouadhibou",
+  "away": "Esperance Tunis",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Colombe Lobo",
+  "away": "Simba SC",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "1. Řecko",
+  "home": "OFI Kreta",
+  "away": "POT Iraklis",
+  "kod_ligy": "G1",
+  "chybi": [
+   "OFI Kreta"
+  ]
+ },
+ {
+  "turnaj": "1. Řecko",
+  "home": "PAOK Thessaloniki",
+  "away": "Volos FC",
+  "kod_ligy": "G1",
+  "chybi": [
+   "Volos FC"
+  ]
+ },
+ {
+  "turnaj": "1. Španělsko",
+  "home": "Bilbao",
+  "away": "Real Madrid",
+  "kod_ligy": "SP1",
+  "chybi": [
+   "Bilbao"
+  ]
+ },
+ {
+  "turnaj": "2. Španělsko",
+  "home": "Sporting Gijón",
+  "away": "Granada",
+  "kod_ligy": "SP2",
+  "chybi": [
+   "Sporting Gijón"
+  ]
+ }
+]
