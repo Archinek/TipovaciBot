@@ -84,22 +84,22 @@
   "uspesnost": 0.4891
  },
  "bandy|1.0-1.3": {
-  "n": 11,
-  "p_trhu": 0.8761,
-  "roi": -0.1991,
-  "uspesnost": 0.7273
+  "n": 12,
+  "p_trhu": 0.8671,
+  "roi": -0.2658,
+  "uspesnost": 0.6667
  },
  "bandy|1.3-1.6": {
-  "n": 6,
-  "p_trhu": 0.6504,
-  "roi": -0.5033,
-  "uspesnost": 0.3333
+  "n": 7,
+  "p_trhu": 0.6564,
+  "roi": -0.3757,
+  "uspesnost": 0.4286
  },
  "bandy|1.6-2": {
-  "n": 64,
-  "p_trhu": 0.5129,
-  "roi": -0.1512,
-  "uspesnost": 0.4688
+  "n": 68,
+  "p_trhu": 0.5122,
+  "roi": -0.1475,
+  "uspesnost": 0.4706
  },
  "bandy|2.0-2.6": {
   "n": 13,
@@ -114,16 +114,16 @@
   "uspesnost": 0.4167
  },
  "bandy|jiné": {
-  "n": 21,
-  "p_trhu": 0.1265,
-  "roi": 0.2238,
-  "uspesnost": 0.1905
+  "n": 24,
+  "p_trhu": 0.1296,
+  "roi": 0.0708,
+  "uspesnost": 0.1667
  },
  "bandy|vše": {
-  "n": 127,
-  "p_trhu": 0.4566,
-  "roi": -0.028,
-  "uspesnost": 0.4488
+  "n": 136,
+  "p_trhu": 0.4551,
+  "roi": -0.0552,
+  "uspesnost": 0.4412
  },
  "baseball|1.3-1.6": {
   "n": 2,
@@ -156,28 +156,28 @@
   "uspesnost": 0.8125
  },
  "basketbal|1.3-1.6": {
-  "n": 1174,
-  "p_trhu": 0.6421,
-  "roi": -0.0648,
-  "uspesnost": 0.6295
+  "n": 1178,
+  "p_trhu": 0.6422,
+  "roi": -0.063,
+  "uspesnost": 0.6307
  },
  "basketbal|1.6-2": {
-  "n": 6990,
-  "p_trhu": 0.5157,
-  "roi": -0.0762,
-  "uspesnost": 0.5112
+  "n": 7032,
+  "p_trhu": 0.5156,
+  "roi": -0.0766,
+  "uspesnost": 0.5109
  },
  "basketbal|2.0-2.6": {
-  "n": 2499,
+  "n": 2507,
   "p_trhu": 0.4204,
-  "roi": -0.0501,
-  "uspesnost": 0.4366
+  "roi": -0.0498,
+  "uspesnost": 0.4368
  },
  "basketbal|2.6-4.01": {
-  "n": 598,
-  "p_trhu": 0.2976,
-  "roi": -0.1233,
-  "uspesnost": 0.2977
+  "n": 600,
+  "p_trhu": 0.2975,
+  "roi": -0.1263,
+  "uspesnost": 0.2967
  },
  "basketbal|jiné": {
   "n": 154,
@@ -186,10 +186,10 @@
   "uspesnost": 0.1688
  },
  "basketbal|vše": {
-  "n": 11623,
+  "n": 11679,
   "p_trhu": 0.4974,
-  "roi": -0.0722,
-  "uspesnost": 0.4969
+  "roi": -0.0723,
+  "uspesnost": 0.497
  },
  "box-1|1.0-1.3": {
   "n": 13,
@@ -234,46 +234,46 @@
   "uspesnost": 0.5
  },
  "esport-counter-strike|1.0-1.3": {
-  "n": 49,
-  "p_trhu": 0.8071,
-  "roi": 0.0059,
-  "uspesnost": 0.8367
+  "n": 61,
+  "p_trhu": 0.8099,
+  "roi": -0.0752,
+  "uspesnost": 0.7705
  },
  "esport-counter-strike|1.3-1.6": {
-  "n": 115,
-  "p_trhu": 0.6538,
-  "roi": -0.1178,
-  "uspesnost": 0.6087
+  "n": 145,
+  "p_trhu": 0.6552,
+  "roi": -0.1201,
+  "uspesnost": 0.6069
  },
  "esport-counter-strike|1.6-2": {
-  "n": 339,
-  "p_trhu": 0.5097,
-  "roi": -0.049,
-  "uspesnost": 0.528
+  "n": 389,
+  "p_trhu": 0.5107,
+  "roi": -0.0506,
+  "uspesnost": 0.527
  },
  "esport-counter-strike|2.0-2.6": {
-  "n": 118,
-  "p_trhu": 0.4003,
-  "roi": -0.1067,
-  "uspesnost": 0.3983
+  "n": 144,
+  "p_trhu": 0.4015,
+  "roi": -0.1124,
+  "uspesnost": 0.3958
  },
  "esport-counter-strike|2.6-4.01": {
-  "n": 76,
-  "p_trhu": 0.2689,
-  "roi": -0.1339,
-  "uspesnost": 0.2895
+  "n": 98,
+  "p_trhu": 0.2708,
+  "roi": -0.0115,
+  "uspesnost": 0.3265
  },
  "esport-counter-strike|jiné": {
-  "n": 19,
-  "p_trhu": 0.1491,
-  "roi": 0.0105,
-  "uspesnost": 0.2105
+  "n": 25,
+  "p_trhu": 0.1443,
+  "roi": 0.44,
+  "uspesnost": 0.28
  },
  "esport-counter-strike|vše": {
-  "n": 716,
-  "p_trhu": 0.5001,
-  "roi": -0.0732,
-  "uspesnost": 0.507
+  "n": 862,
+  "p_trhu": 0.5,
+  "roi": -0.0557,
+  "uspesnost": 0.5058
  },
  "esport-dota2|1.0-1.3": {
   "n": 6,
@@ -348,34 +348,34 @@
   "uspesnost": 0.5
  },
  "florbal|1.0-1.3": {
-  "n": 6,
-  "p_trhu": 0.8452,
-  "roi": -0.215,
-  "uspesnost": 0.6667
- },
- "florbal|1.3-1.6": {
-  "n": 28,
-  "p_trhu": 0.6512,
-  "roi": 0.0371,
+  "n": 7,
+  "p_trhu": 0.8582,
+  "roi": -0.1771,
   "uspesnost": 0.7143
  },
+ "florbal|1.3-1.6": {
+  "n": 32,
+  "p_trhu": 0.6498,
+  "roi": 0.0484,
+  "uspesnost": 0.7188
+ },
  "florbal|1.6-2": {
-  "n": 47,
-  "p_trhu": 0.5229,
-  "roi": 0.0323,
-  "uspesnost": 0.5745
+  "n": 57,
+  "p_trhu": 0.5209,
+  "roi": 0.007,
+  "uspesnost": 0.5614
  },
  "florbal|2.0-2.6": {
-  "n": 32,
-  "p_trhu": 0.4043,
-  "roi": -0.2194,
-  "uspesnost": 0.3438
+  "n": 37,
+  "p_trhu": 0.4037,
+  "roi": -0.2686,
+  "uspesnost": 0.3243
  },
  "florbal|2.6-4.01": {
-  "n": 17,
-  "p_trhu": 0.3032,
-  "roi": -0.3306,
-  "uspesnost": 0.2353
+  "n": 18,
+  "p_trhu": 0.3045,
+  "roi": -0.2233,
+  "uspesnost": 0.2778
  },
  "florbal|jiné": {
   "n": 18,
@@ -384,50 +384,50 @@
   "uspesnost": 0.1111
  },
  "florbal|vše": {
-  "n": 148,
-  "p_trhu": 0.4644,
-  "roi": -0.1211,
-  "uspesnost": 0.4595
+  "n": 169,
+  "p_trhu": 0.4714,
+  "roi": -0.1172,
+  "uspesnost": 0.4675
  },
  "fotbal|1.0-1.3": {
-  "n": 33195,
-  "p_trhu": 0.8305,
-  "roi": -0.0417,
-  "uspesnost": 0.8207
+  "n": 33374,
+  "p_trhu": 0.8304,
+  "roi": -0.0416,
+  "uspesnost": 0.8208
  },
  "fotbal|1.3-1.6": {
-  "n": 37033,
+  "n": 37251,
   "p_trhu": 0.663,
-  "roi": -0.0705,
-  "uspesnost": 0.6496
+  "roi": -0.0707,
+  "uspesnost": 0.6495
  },
  "fotbal|1.6-2": {
-  "n": 35590,
+  "n": 35803,
   "p_trhu": 0.5215,
-  "roi": -0.0755,
-  "uspesnost": 0.5208
+  "roi": -0.0753,
+  "uspesnost": 0.521
  },
  "fotbal|2.0-2.6": {
-  "n": 33831,
+  "n": 34039,
   "p_trhu": 0.3991,
-  "roi": -0.0942,
-  "uspesnost": 0.4033
+  "roi": -0.0948,
+  "uspesnost": 0.403
  },
  "fotbal|2.6-4.01": {
-  "n": 41423,
+  "n": 41675,
   "p_trhu": 0.2698,
-  "roi": -0.1533,
-  "uspesnost": 0.2698
+  "roi": -0.1536,
+  "uspesnost": 0.2697
  },
  "fotbal|jiné": {
-  "n": 24808,
+  "n": 24923,
   "p_trhu": 0.135,
-  "roi": -0.2556,
-  "uspesnost": 0.1433
+  "roi": -0.2547,
+  "uspesnost": 0.1434
  },
  "fotbal|vše": {
-  "n": 205880,
-  "p_trhu": 0.4794,
+  "n": 207065,
+  "p_trhu": 0.4795,
   "roi": -0.1096,
   "uspesnost": 0.477
  },
@@ -474,87 +474,87 @@
   "uspesnost": 0.4314
  },
  "hazena|1.0-1.3": {
-  "n": 95,
-  "p_trhu": 0.8355,
-  "roi": -0.0042,
-  "uspesnost": 0.8526
+  "n": 98,
+  "p_trhu": 0.8332,
+  "roi": 0.004,
+  "uspesnost": 0.8571
  },
  "hazena|1.3-1.6": {
-  "n": 182,
-  "p_trhu": 0.6395,
-  "roi": -0.0329,
-  "uspesnost": 0.6538
+  "n": 187,
+  "p_trhu": 0.6393,
+  "roi": -0.0352,
+  "uspesnost": 0.6524
  },
  "hazena|1.6-2": {
-  "n": 1098,
-  "p_trhu": 0.5104,
-  "roi": -0.0812,
-  "uspesnost": 0.5046
+  "n": 1122,
+  "p_trhu": 0.5105,
+  "roi": -0.0802,
+  "uspesnost": 0.5053
  },
  "hazena|2.0-2.6": {
-  "n": 370,
-  "p_trhu": 0.4131,
+  "n": 382,
+  "p_trhu": 0.4132,
   "roi": -0.0842,
-  "uspesnost": 0.4189
+  "uspesnost": 0.4188
  },
  "hazena|2.6-4.01": {
-  "n": 85,
-  "p_trhu": 0.2738,
-  "roi": -0.3301,
-  "uspesnost": 0.2235
+  "n": 88,
+  "p_trhu": 0.2727,
+  "roi": -0.353,
+  "uspesnost": 0.2159
  },
  "hazena|jiné": {
-  "n": 115,
-  "p_trhu": 0.1225,
-  "roi": -0.1087,
-  "uspesnost": 0.1391
+  "n": 116,
+  "p_trhu": 0.1229,
+  "roi": -0.1164,
+  "uspesnost": 0.1379
  },
  "hazena|vše": {
-  "n": 1945,
-  "p_trhu": 0.4865,
-  "roi": -0.086,
-  "uspesnost": 0.4853
+  "n": 1993,
+  "p_trhu": 0.4868,
+  "roi": -0.0868,
+  "uspesnost": 0.4857
  },
  "hokej|1.0-1.3": {
-  "n": 29284,
+  "n": 29317,
   "p_trhu": 0.8373,
-  "roi": -0.047,
+  "roi": -0.0469,
   "uspesnost": 0.8225
  },
  "hokej|1.3-1.6": {
-  "n": 27363,
+  "n": 27396,
   "p_trhu": 0.6592,
-  "roi": -0.0635,
-  "uspesnost": 0.6516
+  "roi": -0.0633,
+  "uspesnost": 0.6518
  },
  "hokej|1.6-2": {
-  "n": 30340,
+  "n": 30375,
   "p_trhu": 0.5203,
-  "roi": -0.0781,
+  "roi": -0.0782,
   "uspesnost": 0.5192
  },
  "hokej|2.0-2.6": {
-  "n": 27713,
+  "n": 27751,
   "p_trhu": 0.3996,
-  "roi": -0.0962,
-  "uspesnost": 0.403
+  "roi": -0.0965,
+  "uspesnost": 0.4029
  },
  "hokej|2.6-4.01": {
-  "n": 29945,
+  "n": 29977,
   "p_trhu": 0.2708,
-  "roi": -0.1217,
-  "uspesnost": 0.2821
+  "roi": -0.1219,
+  "uspesnost": 0.282
  },
  "hokej|jiné": {
-  "n": 20871,
+  "n": 20889,
   "p_trhu": 0.132,
-  "roi": -0.255,
+  "roi": -0.2551,
   "uspesnost": 0.143
  },
  "hokej|vše": {
-  "n": 165516,
+  "n": 165705,
   "p_trhu": 0.4851,
-  "roi": -0.1034,
+  "roi": -0.1035,
   "uspesnost": 0.485
  },
  "kriket|1.0-1.3": {
@@ -684,34 +684,34 @@
   "uspesnost": 0.4707
  },
  "snooker|1.0-1.3": {
-  "n": 96,
-  "p_trhu": 0.7929,
-  "roi": -0.1893,
-  "uspesnost": 0.6667
+  "n": 97,
+  "p_trhu": 0.7927,
+  "roi": -0.1848,
+  "uspesnost": 0.6701
  },
  "snooker|1.3-1.6": {
-  "n": 153,
-  "p_trhu": 0.6589,
-  "roi": -0.076,
-  "uspesnost": 0.6405
+  "n": 154,
+  "p_trhu": 0.6592,
+  "roi": -0.0732,
+  "uspesnost": 0.6429
  },
  "snooker|1.6-2": {
-  "n": 194,
-  "p_trhu": 0.5172,
-  "roi": -0.0534,
-  "uspesnost": 0.5309
+  "n": 202,
+  "p_trhu": 0.5179,
+  "roi": -0.0485,
+  "uspesnost": 0.5347
  },
  "snooker|2.0-2.6": {
-  "n": 132,
-  "p_trhu": 0.399,
-  "roi": -0.1439,
-  "uspesnost": 0.3788
+  "n": 136,
+  "p_trhu": 0.3999,
+  "roi": -0.1541,
+  "uspesnost": 0.375
  },
  "snooker|2.6-4.01": {
-  "n": 141,
-  "p_trhu": 0.2634,
-  "roi": 0.0518,
-  "uspesnost": 0.3333
+  "n": 143,
+  "p_trhu": 0.2633,
+  "roi": 0.0371,
+  "uspesnost": 0.3287
  },
  "snooker|jiné": {
   "n": 25,
@@ -720,9 +720,9 @@
   "uspesnost": 0.36
  },
  "snooker|vše": {
-  "n": 741,
+  "n": 757,
   "p_trhu": 0.5006,
-  "roi": -0.045,
+  "roi": -0.0478,
   "uspesnost": 0.5007
  },
  "squash|1.0-1.3": {
@@ -768,34 +768,34 @@
   "uspesnost": 0.4444
  },
  "stolni-tenis|1.0-1.3": {
-  "n": 25,
-  "p_trhu": 0.8076,
-  "roi": -0.2792,
-  "uspesnost": 0.6
+  "n": 26,
+  "p_trhu": 0.805,
+  "roi": -0.3069,
+  "uspesnost": 0.5769
  },
  "stolni-tenis|1.3-1.6": {
-  "n": 107,
-  "p_trhu": 0.6446,
-  "roi": -0.0818,
-  "uspesnost": 0.6262
+  "n": 115,
+  "p_trhu": 0.6433,
+  "roi": -0.0937,
+  "uspesnost": 0.6174
  },
  "stolni-tenis|1.6-2": {
-  "n": 193,
-  "p_trhu": 0.5157,
-  "roi": -0.1378,
-  "uspesnost": 0.4767
+  "n": 195,
+  "p_trhu": 0.5155,
+  "roi": -0.1369,
+  "uspesnost": 0.4769
  },
  "stolni-tenis|2.0-2.6": {
-  "n": 121,
-  "p_trhu": 0.3976,
-  "roi": 0.0202,
-  "uspesnost": 0.4628
+  "n": 128,
+  "p_trhu": 0.3968,
+  "roi": 0.0366,
+  "uspesnost": 0.4688
  },
  "stolni-tenis|2.6-4.01": {
-  "n": 46,
-  "p_trhu": 0.2812,
-  "roi": 0.1207,
-  "uspesnost": 0.3696
+  "n": 48,
+  "p_trhu": 0.2815,
+  "roi": 0.1385,
+  "uspesnost": 0.375
  },
  "stolni-tenis|jiné": {
   "n": 11,
@@ -804,39 +804,39 @@
   "uspesnost": 0.3636
  },
  "stolni-tenis|vše": {
-  "n": 503,
+  "n": 523,
   "p_trhu": 0.4991,
-  "roi": -0.0492,
+  "roi": -0.0469,
   "uspesnost": 0.499
  },
  "tenis|1.0-1.3": {
-  "n": 8574,
+  "n": 8575,
   "p_trhu": 0.8309,
   "roi": -0.0465,
   "uspesnost": 0.8192
  },
  "tenis|1.3-1.6": {
-  "n": 10640,
+  "n": 10643,
   "p_trhu": 0.6543,
-  "roi": -0.0604,
-  "uspesnost": 0.6519
+  "roi": -0.0605,
+  "uspesnost": 0.6518
  },
  "tenis|1.6-2": {
-  "n": 18285,
+  "n": 18286,
   "p_trhu": 0.5125,
   "roi": -0.0804,
   "uspesnost": 0.5133
  },
  "tenis|2.0-2.6": {
-  "n": 9928,
+  "n": 9932,
   "p_trhu": 0.3975,
-  "roi": -0.1065,
+  "roi": -0.1064,
   "uspesnost": 0.4011
  },
  "tenis|2.6-4.01": {
-  "n": 8140,
+  "n": 8141,
   "p_trhu": 0.2642,
-  "roi": -0.1753,
+  "roi": -0.1754,
   "uspesnost": 0.2663
  },
  "tenis|jiné": {
@@ -846,15 +846,15 @@
   "uspesnost": 0.1282
  },
  "tenis|vše": {
-  "n": 60795,
+  "n": 60805,
   "p_trhu": 0.4961,
   "roi": -0.1102,
   "uspesnost": 0.4962
  },
  "vodni-polo|1.0-1.3": {
-  "n": 2,
-  "p_trhu": 0.9375,
-  "roi": 0.05,
+  "n": 3,
+  "p_trhu": 0.8816,
+  "roi": 0.1167,
   "uspesnost": 1.0
  },
  "vodni-polo|1.3-1.6": {
@@ -864,16 +864,16 @@
   "uspesnost": 0.7143
  },
  "vodni-polo|1.6-2": {
-  "n": 18,
-  "p_trhu": 0.5018,
-  "roi": -0.1583,
-  "uspesnost": 0.4444
+  "n": 23,
+  "p_trhu": 0.5034,
+  "roi": -0.1065,
+  "uspesnost": 0.4783
  },
  "vodni-polo|2.0-2.6": {
-  "n": 5,
-  "p_trhu": 0.382,
-  "roi": 0.344,
-  "uspesnost": 0.6
+  "n": 8,
+  "p_trhu": 0.4063,
+  "roi": 0.09,
+  "uspesnost": 0.5
  },
  "vodni-polo|2.6-4.01": {
   "n": 4,
@@ -882,57 +882,57 @@
   "uspesnost": 0.25
  },
  "vodni-polo|jiné": {
-  "n": 1,
-  "p_trhu": 0.1199,
+  "n": 3,
+  "p_trhu": 0.1308,
   "roi": -1.0,
   "uspesnost": 0.0
  },
  "vodni-polo|vše": {
-  "n": 37,
-  "p_trhu": 0.5101,
-  "roi": -0.0819,
-  "uspesnost": 0.5135
+  "n": 48,
+  "p_trhu": 0.4959,
+  "roi": -0.1121,
+  "uspesnost": 0.5
  },
  "volejbal|1.0-1.3": {
-  "n": 144,
-  "p_trhu": 0.8377,
-  "roi": -0.0082,
-  "uspesnost": 0.8542
+  "n": 160,
+  "p_trhu": 0.8365,
+  "roi": -0.0136,
+  "uspesnost": 0.85
  },
  "volejbal|1.3-1.6": {
-  "n": 208,
-  "p_trhu": 0.6505,
-  "roi": -0.0315,
-  "uspesnost": 0.6635
+  "n": 218,
+  "p_trhu": 0.6506,
+  "roi": -0.0566,
+  "uspesnost": 0.6468
  },
  "volejbal|1.6-2": {
-  "n": 604,
-  "p_trhu": 0.5121,
-  "roi": -0.074,
-  "uspesnost": 0.5182
+  "n": 633,
+  "p_trhu": 0.5119,
+  "roi": -0.0757,
+  "uspesnost": 0.5166
  },
  "volejbal|2.0-2.6": {
-  "n": 233,
-  "p_trhu": 0.4028,
-  "roi": -0.1908,
-  "uspesnost": 0.3648
+  "n": 243,
+  "p_trhu": 0.4022,
+  "roi": -0.1586,
+  "uspesnost": 0.3786
  },
  "volejbal|2.6-4.01": {
-  "n": 137,
-  "p_trhu": 0.2706,
-  "roi": -0.2631,
-  "uspesnost": 0.2482
+  "n": 148,
+  "p_trhu": 0.2687,
+  "roi": -0.2142,
+  "uspesnost": 0.2635
  },
  "volejbal|jiné": {
-  "n": 98,
-  "p_trhu": 0.1157,
-  "roi": -0.2653,
-  "uspesnost": 0.1429
+  "n": 106,
+  "p_trhu": 0.1161,
+  "roi": -0.3208,
+  "uspesnost": 0.1321
  },
  "volejbal|vše": {
-  "n": 1424,
-  "p_trhu": 0.4969,
-  "roi": -0.1116,
-  "uspesnost": 0.4965
+  "n": 1508,
+  "p_trhu": 0.497,
+  "roi": -0.1105,
+  "uspesnost": 0.4967
  }
 }
