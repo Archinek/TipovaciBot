@@ -103,6 +103,15 @@ def uloz(rows, log=print):
 _CACHE = {}
 
 
+def stav():
+    """Uložená kalibrace po sportech (pro report): {sport: {a, b, n, pouzit, ...}}; bez souboru prázdný slovník."""
+    f = config.DATA / "kalibrace_p.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    except Exception:
+        return {}
+
+
 def oprav(p, sport):
     """Opravená férová p trhu; bez ověřené kalibrace pro sport vrací p beze změny."""
     if "v" not in _CACHE:

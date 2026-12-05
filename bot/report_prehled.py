@@ -33,6 +33,14 @@ tr.klik{cursor:pointer}tr.klik td:first-child{border-left:3px solid var(--acc)}t
 .kdy{white-space:nowrap;font-weight:600}.sipka{color:var(--acc);font-size:12px}
 """
 
+CSS += """
+.bud-karta{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+.bud-hlava{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:4px}.bud-hlava h4{margin:0;font-size:16px}
+.bud-rada{display:flex;flex-wrap:wrap;gap:6px 18px}.bud{width:132px;text-align:center}.bsv{width:132px;height:80px;display:block}
+.bt{font-size:15px;font-weight:700;fill:var(--txt)}.bp{font-size:11.5px;color:var(--mut);margin-top:-6px}
+.bud-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+"""
+
 SCRIPT = """<script>
 document.documentElement.classList.add('js');
 document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
@@ -220,3 +228,53 @@ def pyramida_postup(u):
             "<p class='mut'>* Součin čekaných pravděpodobností kol 1 až N podle modelu a trhu (ne zaručená šance). "
             "Pravidla Tipsportu: 10 kol s min. kurzem 1,1 až 10, prohra Pyramidu ukončí (jeden život jen při zrušené příležitosti), nejvýš jeden tiket denně (kola 1–3 lze za jeden den), na dokončení 42 dní, najednou až 5 Pyramid. "
             f"Simulace hraje {p['soubezne']} Pyramid{'u' if p['soubezne'] == 1 else 'y'} najednou (sporty.yaml: pyramida.soubezne) hlavními tikety kol. Zatím {p['dnu']} dní dat, takže čísla u vyšších kol vycházejí z pár tiketů.</p>")
+
+
+MIN_VZOREK_SPORT = 2000
+
+
+def _budik(frac, text, popis, barva):
+    v = max(0.0, min(1.0, frac)) * 100
+    luk = "M10 62A50 50 0 0 1 110 62"
+    return (f"<div class='bud'><svg viewBox='0 0 120 72' class='bsv' role='img' aria-label='{_e(popis)}: {_e(text)}'>"
+            f"<path d='{luk}' pathLength='100' fill='none' stroke='var(--line)' stroke-width='10' stroke-linecap='round'/>"
+            f"<path d='{luk}' pathLength='100' fill='none' stroke='{barva}' stroke-width='10' stroke-linecap='round' stroke-dasharray='{v:.1f} 100'/>"
+            f"<text x='60' y='58' text-anchor='middle' class='bt'>{_e(text)}</text></svg><div class='bp'>{_e(popis)}</div></div>")
+
+
+def sporty_budiky(u, kal=None, cfg=None):
+    """Budíky učení pro každý sport zvlášť: vzorek, kalibrace (skutečná vs čekaná úspěšnost), ROI, stav ověření segmentů a kalibrace p."""
+    if not u or not u.get("sporty"):
+        return ""
+    min_n = int((((cfg or {}).get("uceni") or {}).get("min_vzorek_sport")) or MIN_VZOREK_SPORT)
+    kal = kal or {}
+    ok, bad, acc, var = "var(--ok)", "var(--bad)", "var(--acc)", "var(--warn,#e0b341)"
+    seg = {}
+    for (sport, _rod, _pas), v in (u.get("segmenty") or {}).items():
+        seg.setdefault(sport, {}).setdefault(v["stav"], 0)
+        seg[sport][v["stav"]] += 1
+    out = ["<h3>Učení po sportech</h3><p class='mut'>Každý sport se měří zvlášť na všech vyhodnocených sázkách. Budíky: vzorek proti minimu "
+           f"({tis(min_n)} vyhodnocených), rozdíl skutečné a čekané úspěšnosti (čím blíž nule, tím lépe sedí trh) a ROI při stejném vkladu.</p>"]
+    for sport, v in sorted(u["sporty"].items(), key=lambda x: -x[1]["n"]):
+        n = v["n"]
+        rozdil = (v["uspesnost"] - v["cekano"]) * 100
+        s = seg.get(sport, {})
+        if s.get("ověřeno"):
+            stav = "ověřeno"
+        elif s.get("kandidát"):
+            stav = "kandidát"
+        elif n < min_n:
+            stav = "sbírá se"
+        else:
+            stav = "měří se"
+        b_vz = _budik(n / min_n, tis(n), f"vzorek z {tis(min_n)}", ok if n >= min_n else acc)
+        b_kal = _budik(min(abs(rozdil), 5) / 5, f"{rozdil:+.1f} b.", "skutečná − čekaná", ok if abs(rozdil) < 1 else (var if abs(rozdil) < 2.5 else bad))
+        b_roi = _budik((v["roi"] + 0.15) / 0.30, _sg(v["roi"]), "ROI (stejný vklad)", ok if v["roi"] > 0 else bad)
+        k = kal.get(sport)
+        kch = (f"<span class='chip'>kalibrace p: <b>{'POUŽITA' if k.get('pouzit') else 'nepoužita'}</b> (b={k.get('b')})</span>" if k
+               else "<span class='chip'>kalibrace p: <b>málo dat</b></span>")
+        schips = "".join(f"<span class='chip'>{_e(st)}: <b>{c}</b></span>" for st, c in sorted(s.items(), key=lambda x: -x[1]))
+        out.append(f"<div class='bud-karta'><div class='bud-hlava'><h4>{_e(sport.capitalize())}</h4><span class='mut'>{tis(n)} vyhodnocených · {_pct(v['uspesnost'], 1)} vyšlo, čekáno {_pct(v['cekano'], 1)}</span>"
+                   f"<span class='chip'>stav: <b>{stav}</b></span></div><div class='bud-rada'>{b_vz}{b_kal}{b_roi}</div>"
+                   f"<div class='bud-chips'>{kch}{schips}</div></div>")
+    return "".join(out)

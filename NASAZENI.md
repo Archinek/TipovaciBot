@@ -13,7 +13,8 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 
 ## Report
 - [x] (5. 12.) Odstraněna dolní sekce „📝 Analýzy zápasů“ pro zápasy, jejichž analýza už je pod rozkliknutím („Faktory, pro a proti“) v tabulkách nahoře. Před odstraněním ověřit, že každý zápas z dolní sekce má rozbalení nahoře.
-- [ ] Sekce po sportech: samostatné ladění prahů a modelů pro každý sport a jeho úspěšnost (n, úspěšnost, p odhad, ROI, stav segmentu).
+- [x] (5. 12.) Sekce „Učení po sportech“ s budíky (vzorek, skutečná vs čekaná úspěšnost, ROI, stav segmentů, kalibrace p) v reportu v části Učení.
+- [ ] Rozšířit sekci po sportech o vlastní stránku sportu (`reports/sporty/<sport>.html`) a o samostatné ladění prahů a modelu po sportu (YAML sportu).
 
 ## Model a sázení
 - [ ] Žebříčky: TOP 10 napříč sporty (max 1 tip na zápas, max 3 na sport) a TOP 4–5 v každém sportu zvlášť (dnes `na_sport=2`). Každý tip uložit s pozicí (celková 1–10, ve sportu 1–5) a vyhodnotit úspěšnost po pozicích; do reportu přidat tabulku. Seznam zkrátit, pokud pozice nad 3 neprokáží výsledek.

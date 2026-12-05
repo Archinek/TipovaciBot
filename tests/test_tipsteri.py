@@ -1026,3 +1026,12 @@ def test_ucici_siroke_trhy_a_strop_na_sport(tmp_path, monkeypatch):
     assert sum(r["sport"] == "fotbal" for r in rows) == 2          # strop na sport
     assert sum(r["sport"] == "hazena" and r["skupina"] == "ucici" for r in rows) == 2
     assert sum(r["skupina"] == "ucici_x" for r in rows) == 6
+
+
+def test_sporty_budiky_a_sekce_v_reportu():
+    from bot import report, report_prehled
+    st = {"n": 3000, "vyslo": 1500, "uspesnost": 0.5, "cekano": 0.49, "roi": -0.05, "brier": 0.25}
+    u = {"sporty": {"hokej": st, "tenis": {**st, "n": 50}}, "segmenty": {("hokej", "over/under", "1.5–2"): {"stav": "kandidát"}}}
+    h = report_prehled.sporty_budiky(u, {"hokej": {"pouzit": True, "b": 0.93}}, {})
+    assert h.count("bud-karta") == 2 and "Hokej" in h and "POUŽITA" in h and "kandidát" in h and "sbírá se" in h
+    assert report_prehled.sporty_budiky(None) == "" and report_prehled.sporty_budiky({"sporty": {}}) == ""

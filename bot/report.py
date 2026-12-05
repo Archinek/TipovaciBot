@@ -3,7 +3,7 @@ import html
 import json
 import urllib.request
 from zoneinfo import ZoneInfo
-from . import config, kapital, report_prehled
+from . import config, kalibrace_p, kapital, report_prehled
 from .cisla import tis
 
 CSS = """
@@ -362,7 +362,7 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
-    dalsi = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_tab_uceni(uceni, model_text)}"
+    dalsi = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_tab_uceni(uceni, model_text)}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
              f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>"
              f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
     return (f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
