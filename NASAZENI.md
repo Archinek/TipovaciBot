@@ -14,6 +14,7 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - [ ] Sekce po sportech: samostatné ladění prahů a modelů pro každý sport a jeho úspěšnost (n, úspěšnost, p odhad, ROI, stav segmentu).
 
 ## Model a sázení
+- [ ] Žebříčky: TOP 10 napříč sporty (max 1 tip na zápas, max 3 na sport) a TOP 4–5 v každém sportu zvlášť (dnes `na_sport=2`). Každý tip uložit s pozicí (celková 1–10, ve sportu 1–5) a vyhodnotit úspěšnost po pozicích; do reportu přidat tabulku. Seznam zkrátit, pokud pozice nad 3 neprokáží výsledek.
 - [ ] „Nejjistější dne“ (skupina `jistota`): odhad p je nadsazený (92,1 % skutečně vs 94,2 % odhad, n=139, ROI −3,3 %). Zkalibrovat p pro tuto skupinu.
 - [ ] Basketbal a házená: model (zatím jen tržní p). Až po dokončení sběru celé nabídky.
 - [ ] Fildovy tipy zapnout znovu. Čeká na hinty od uživatele.
