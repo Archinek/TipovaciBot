@@ -1035,3 +1035,21 @@ def test_sporty_budiky_a_sekce_v_reportu():
     h = report_prehled.sporty_budiky(u, {"hokej": {"pouzit": True, "b": 0.93}}, {})
     assert h.count("bud-karta") == 2 and "Hokej" in h and "POUŽITA" in h and "kandidát" in h and "sbírá se" in h
     assert report_prehled.sporty_budiky(None) == "" and report_prehled.sporty_budiky({"sporty": {}}) == ""
+
+
+def test_rozhodni_tip_modelu_se_smerem_v_nazvu_trhu():
+    """Tip modelu má vyber prázdný a směr jen v názvu trhu; dřív zůstal nevyhodnocen a zablokoval Pyramidu."""
+    from bot import vyhodnoceni
+    r = {"trh": "Góly v zápase: více než 2.5", "vyber": "", "zapas": "Alavés - A Coruňa", "sport": "fotbal"}
+    assert vyhodnoceni.rozhodni(r, {"sport": "fotbal", "h": 2, "a": 1})[0] == 1
+    assert vyhodnoceni.rozhodni({**r, "trh": "Góly v zápase: méně než 2.5"}, {"sport": "fotbal", "h": 2, "a": 1})[0] == 0
+    assert vyhodnoceni.rozhodni(r, {"sport": "fotbal", "h": 1, "a": 1})[0] == 0
+
+
+def test_stavy_zapsanych_sazek():
+    import datetime
+    from bot import prehled
+    ted = datetime.datetime(2026, 12, 5, 12, 0)
+    rows = [{"vysledek": "1", "start": "2026-12-05T08:00:00+00:00"}, {"vysledek": "V", "start": "2026-12-04T08:00"},
+            {"vysledek": "", "start": "2026-12-05T20:00:00+00:00"}, {"vysledek": "", "start": "2026-12-01T20:00"}, {"vysledek": "", "start": "chyba"}]
+    assert prehled._stavy(rows, ted) == {"ceka": 1, "zruseno": 1, "nevyhodnoceno": 2}

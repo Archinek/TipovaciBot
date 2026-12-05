@@ -142,6 +142,8 @@ def rozhodni(r, v):
         line = _linie(trh, vyb)
         over = vyb.startswith("+") or any(x in vyb for x in ("vice", "over"))
         under = vyb.startswith("-") or any(x in vyb for x in ("mene", "under"))
+        if not vyb and not (over or under):                       # tip modelu: směr je jen v názvu trhu ("Góly v zápase: více než 2.5")
+            over, under = any(x in trh for x in ("vice nez", "over")), any(x in trh for x in ("mene nez", "under"))
         if line is not None and (over or under) and abs(line * 2 - round(line * 2)) < 1e-9 and line != int(line):
             return int((h + a) > line) if over else int((h + a) < line), f"{h}:{a}"
         return None, "linie"
@@ -241,6 +243,18 @@ def vyhodnot_radky(rows, ted, log=print):
                         r["duvod"] = duvod
                     zbyva2.append((r, s))
             zbyva = zbyva2
+        zbyva3 = []                                         # 3) trh bez přímého výsledku ve Fortuně (např. tipy modelu): rozhodne se z konečného skóre zápasu podle Fortuny
+        for r, s in zbyva:
+            z = nalezni(r)
+            tl = _bez(r["trh"])
+            if z and z.get("h") is not None and z.get("a") is not None and not (r.get("sport") == "hokej" and not any(x in tl for x in ("prodlou", "vcetne"))):
+                y, duvod = rozhodni(r, {"sport": r.get("sport"), "h": z["h"], "a": z["a"], "extra": {}})
+                if y is not None:
+                    r["vysledek"], r["duvod"] = str(y), f"Fortuna skóre {z['h']}:{z['a']}"
+                    hotovo += 1
+                    continue
+            zbyva3.append((r, s))
+        zbyva = zbyva3
         nenalez = sum(1 for r, _ in cek if not nalezni(r) or nalezni(r).get("stub") and not nalezni(r).get("trhy"))
         log(f"   Fortuna: {len(fzap)} zápasů s výsledky, z toho vyhodnoceno {hotovo} sázek; zápas nenalezen (podle id ani názvu a času, nebo bez výsledku v detailu) u {nenalez} z {len(cek)}; dohledáno přímo podle id {len(stuby)}.")
         cek = zbyva

@@ -43,6 +43,28 @@ def _pasmo(r):
     return next((f"{lo:g}–{hi:g}" for lo, hi in ucici.PASMA if lo <= k < hi), "jiné")
 
 
+def _stavy(rows, ted=None):
+    """Rozpad zapsaných sázek: čeká na zápas (start + 5 h je v budoucnu), zrušeno (V), skutečně nevyhodnoceno (zápas skončil, výsledek chybí)."""
+    ted = ted or datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+    c = {"ceka": 0, "zruseno": 0, "nevyhodnoceno": 0}
+    for r in rows:
+        v = r.get("vysledek")
+        if v in ("0", "1"):
+            continue
+        if v == "V":
+            c["zruseno"] += 1
+            continue
+        try:
+            st = datetime.datetime.fromisoformat(r.get("start") or "")
+            if st.tzinfo:
+                st = st.astimezone(datetime.timezone.utc).replace(tzinfo=None)
+        except ValueError:
+            c["nevyhodnoceno"] += 1
+            continue
+        c["ceka" if st + datetime.timedelta(hours=5) >= ted else "nevyhodnoceno"] += 1
+    return c
+
+
 def vypocti(datum, nohy=None, uc=None, cfg=None):
     """-> slovník pro report. datum = datum dnešního reportu (YYYY-MM-DD)."""
     nohy = nohy if nohy is not None else vyhodnoceni.nacti()
@@ -58,6 +80,7 @@ def vypocti(datum, nohy=None, uc=None, cfg=None):
     vcera_skupiny = {SKUPINY.get(s, s): _stat(v) | {"celkem": len(v)} for s, v in vc.items()}
     chyby = sorted((r for r in vcera if r["vysledek"] == "0"), key=lambda r: -float(r["p"]))[:5]
     h = [r for r in vse if r["vysledek"] in ("0", "1")]
+    stavy = _stavy(vse)
     sporty = _podle(vse, lambda r: r["sport"] or "?")
     dny = {r["datum"] for r in h}
     tempo = len(h) / max(1, len(dny)) if h else 0.0
@@ -77,7 +100,7 @@ def vypocti(datum, nohy=None, uc=None, cfg=None):
     seg = overeni.vypocti(vse, cfg)
     return {"segmenty": seg, "segmenty_top": overeni.tabulka(seg), "datum": datum, "vcera_datum": vcera_d, "vcera": vcera_skupiny, "chyby": chyby, "celkem": _stat(vse), "sporty": sporty,
             "skupiny": _podle(nohy, lambda r: SKUPINY.get(r["skupina"].split("+")[0], r["skupina"])),
-            "pasma": _podle(vse, _pasmo), "obdobi": obdobi(datum, vse), "vcera_kat": vcera_kategorie(datum, nohy), "dalsi_meta": dalsi_meta(mety), "zapsano": len(vse), "vyhodnoceno": len(h), "pyramida": pyramida.postup(vyhodnoceni.nacti_tikety(), nohy, cfg), "tempo_den": tempo, "zapasu": n_zap, "dnu": n_dny, "mety": mety}
+            "pasma": _podle(vse, _pasmo), "obdobi": obdobi(datum, vse), "vcera_kat": vcera_kategorie(datum, nohy), "dalsi_meta": dalsi_meta(mety), "zapsano": len(vse), "vyhodnoceno": len(h), "ceka": stavy["ceka"], "zruseno": stavy["zruseno"], "nevyhodnoceno": stavy["nevyhodnoceno"], "pyramida": pyramida.postup(vyhodnoceni.nacti_tikety(), nohy, cfg), "tempo_den": tempo, "zapasu": n_zap, "dnu": n_dny, "mety": mety}
 
 
 def _radek(r):

@@ -16,6 +16,12 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - [x] (5. 12.) Sekce „Učení po sportech“ s budíky (vzorek, skutečná vs čekaná úspěšnost, ROI, stav segmentů, kalibrace p) v reportu v části Učení.
 - [ ] Rozšířit sekci po sportech o vlastní stránku sportu (`reports/sporty/<sport>.html`) a o samostatné ladění prahů a modelu po sportu (YAML sportu).
 
+## Vyhodnocení a Pyramida
+- [x] (5. 12.) Hlavička reportu rozpadá zapsané sázky na vyhodnocené / čeká na zápas / zrušeno / nevyhodnoceno (5. 12.: 467 560 + 150 509 + 15 966 + 14 130 = 648 165).
+- [x] (5. 12.) Tipy modelu se směrem jen v názvu trhu se vyhodnotí; trhy bez výsledku ve Fortuně se rozhodnou z konečného skóre Fortuny (kromě hokeje bez prodloužení). Pyramida stála od 21. 11. na noze Alavés – A Coruña.
+- [ ] Zbývá 14 130 nevyhodnocených (hlavně tenis: vítěz zápasu/setu, gamy, handicapy setů; zápas nenalezen). Prověřit po dalším běhu.
+- [ ] Pojistka: noha tiketu bez výsledku déle než N dní nesmí navždy blokovat Pyramidu.
+
 ## Model a sázení
 - [ ] Žebříčky: TOP 10 napříč sporty (max 1 tip na zápas, max 3 na sport) a TOP 4–5 v každém sportu zvlášť (dnes `na_sport=2`). Každý tip uložit s pozicí (celková 1–10, ve sportu 1–5) a vyhodnotit úspěšnost po pozicích; do reportu přidat tabulku. Seznam zkrátit, pokud pozice nad 3 neprokáží výsledek.
 - [ ] „Nejjistější dne“ (skupina `jistota`): odhad p je nadsazený (92,1 % skutečně vs 94,2 % odhad, n=139, ROI −3,3 %). Zkalibrovat p pro tuto skupinu.
