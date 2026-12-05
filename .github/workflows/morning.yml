@@ -21,6 +21,10 @@ on:
         type: choice
         default: morning
         options: [morning, doplnit_vysledky, resend, sports, settle, backtest, builder, fortuna_probe, vysledky_probe, vysledky_test, fortuna_vysledky, vysledky_fortuna, fortuna]
+      bez_wa:
+        description: "Neposílat WhatsApp (jen vyzkoušet běh a report)"
+        type: boolean
+        default: false
       args:
         description: "backtest: kód ligy (E0) nebo all. builder: soccer_epl|Arsenal|Chelsea|karty>4.5,rohy>9.5|3.4|Rozhodčí"
         type: string
@@ -80,6 +84,7 @@ jobs:
             git push
           fi
       - name: Počkat na zveřejnění reportu a odeslat WhatsApp
+        if: ${{ github.event.inputs.bez_wa != 'true' }}
         env:
           WA_INSTANCE_ID: ${{ secrets.WA_INSTANCE_ID }}
           WA_API_TOKEN: ${{ secrets.WA_API_TOKEN }}
