@@ -357,9 +357,8 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
         + "<h2 id='den'>🎟️ 5) Denní tiket na kurz ~2.00</h2>" + _tab_denni(tik, zona))
     kap = kapital.sekce(kapital.kandidati(univ, jist, [_z_fort(f) for f in vd + fild]), cfg)
     sekce = [("fort", f) for f in vd + fild] + [("univ", c) for c in (univ or [])] + [("univ", c) for c in (jist or [])]
-    analyzy = "".join(_dosad_cas("".join(_analyzy(sekce)), zona)) or "<p class='mut'>Dnes bez rozborů.</p>"
     nav = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#tip'>Tipsport 1.30+</a><a href='#jist'>Nejjistější</a>"
-           "<a href='#den'>Denní tiket</a><a href='#ana'>Analýzy</a><a href='#uc'>Učení</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a></nav>")
+           "<a href='#den'>Denní tiket</a><a href='#uc'>Učení</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a></nav>")
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
@@ -367,7 +366,7 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
              f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>"
              f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
     return (f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
-            f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni)}{kap}{prehled}<h2 id='ana'>📝 Analýzy zápasů</h2>{analyzy}{dalsi}"
+            f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni)}{kap}{prehled}{dalsi}"
             f"<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}</div>{report_prehled.SCRIPT}</body></html>")
 
 def _r_stat(n, s):

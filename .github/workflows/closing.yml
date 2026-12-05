@@ -37,3 +37,11 @@ jobs:
             git pull --rebase -X theirs
             git push
           fi
+      - name: Záloha datových souborů do Release (mimo git)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tar czf ucici.tgz -C data ucici
+          gh release view data-latest >/dev/null 2>&1 || gh release create data-latest --prerelease --title data-latest --notes "Záloha datových souborů bota, přepisuje se po každém běhu."
+          gh release upload data-latest ucici.tgz --clobber

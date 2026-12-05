@@ -211,7 +211,7 @@ def test_report_tip_dne():
     txt = report.wa_ranni("2026-11-06", [], "", "https://x.cz/docs", "Europe/Prague", fort=[f], log_text="📊 Log Fortuny: 1 linií")
     assert "https://x.cz/docs/reports/2026-11-06.html" in txt and len(txt) < 200 and "Log Fortuny" not in txt
     h = report.sestav_report("2026-11-06", [], [], "", {"vše": {"n": 0}}, "Europe/Prague", fort=[])
-    assert "Dnes žádný kandidát" in h and h.index("<h2 id='ana'>") < h.index("<h2 id='pyr'>")                # Pyramida je úplně na konci
+    assert "Dnes žádný kandidát" in h and h.index("<h2 id='uc'>") < h.index("<h2 id='pyr'>")                # Pyramida je úplně na konci
 
 
 def test_jistejsi_a_vklad():
@@ -572,7 +572,7 @@ def test_report_nove_sekce():
     univ = [{"sport": "hokej", "zapas": "P - Q", "liga": "NHL", "start": st, "trh": "Vítěz", "vyber": "Q", "kurz": 1.75, "p": 0.62, "sazej_od": 1.7, "duvera": 6,
              "analyza": {"verdikt": "OK", "duvod": "ok", "text": "Rozbor hokeje."}}]
     h = report.sestav_report("2026-11-12", [], [], "", {"vše": {"n": 0}}, "Europe/Prague", fort=fort, univ=univ, jist=[{**j[0], "duvera": 7}], cfg=cfg)
-    poradi = [h.index(f"<h2 id='{x}'>") for x in ("vd", "fild", "tip", "jist", "den", "ana", "pyr")]
+    poradi = [h.index(f"<h2 id='{x}'>") for x in ("vd", "fild", "tip", "jist", "den", "uc", "pyr")]
     assert poradi == sorted(poradi)                                                              # tabulky -> analýzy -> Pyramida na konci
     assert "Souvislý rozbor." in h and "Rozbor hokeje." in h
 

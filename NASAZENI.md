@@ -3,6 +3,8 @@
 Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na rozhodnutí uživatele.
 
 ## Sběr dat
+- [x] (5. 12.) Záloha `data/ucici` do GitHub Release `data-latest` po každém běhu (morning, closing; `continue-on-error`). Čeká na ověření prvním během; z relace Release vytvořit nelze, vytvoří ho workflow.
+- [ ] Po ověření zálohy: `data/ucici` z gitu (do `.gitignore`), na začátku běhu stáhnout z Release; teprve potom zrušit stropy.
 - [x] Strop na sport místo celodenního limitu 20 000 řádků; trhy se 4–40 možnostmi, kombinace a přesné výsledky ve skupině `ucici_x` (5. 12.).
 - [ ] Zrušit všechny stropy a sbírat celou nabídku všech sportů (uživatel potvrdil, že strop nemá být).
 - [?] Úložiště mimo git: SQLite + GitHub Release `data-latest`, týdenní kopie na OneDrive. Čeká na potvrzení.
@@ -10,7 +12,7 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - [ ] Vyhodnocení den poté pro všechny trhy (hotovo pro dvou/třícestné, ověřit pro `ucici_x`).
 
 ## Report
-- [ ] Odstranit dolní sekci „📝 Analýzy zápasů“ pro zápasy, jejichž analýza už je pod rozkliknutím („Faktory, pro a proti“) v tabulkách nahoře. Před odstraněním ověřit, že každý zápas z dolní sekce má rozbalení nahoře.
+- [x] (5. 12.) Odstraněna dolní sekce „📝 Analýzy zápasů“ pro zápasy, jejichž analýza už je pod rozkliknutím („Faktory, pro a proti“) v tabulkách nahoře. Před odstraněním ověřit, že každý zápas z dolní sekce má rozbalení nahoře.
 - [ ] Sekce po sportech: samostatné ladění prahů a modelů pro každý sport a jeho úspěšnost (n, úspěšnost, p odhad, ROI, stav segmentu).
 
 ## Model a sázení
