@@ -1,49 +1,6 @@
 [
  {
   "turnaj": "Liga Mistrů - Afrika",
-  "home": "MC Alger",
-  "away": "Zamalek SC",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "1. Portugalsko",
-  "home": "Sporting CP",
-  "away": "Maritimo Madeira",
-  "kod_ligy": "P1",
-  "chybi": [
-   "Sporting CP"
-  ]
- },
- {
-  "turnaj": "2. Francie",
-  "home": "Annecy FC",
-  "away": "Lavallois",
-  "kod_ligy": "F2",
-  "chybi": [
-   "Lavallois"
-  ]
- },
- {
-  "turnaj": "1. Německo",
-  "home": "Bayern",
-  "away": "Paderborn",
-  "kod_ligy": "D1",
-  "chybi": [
-   "Bayern"
-  ]
- },
- {
-  "turnaj": "1. Francie",
-  "home": "Toulouse",
-  "away": "PSG",
-  "kod_ligy": "F1",
-  "chybi": [
-   "PSG"
-  ]
- },
- {
-  "turnaj": "Liga Mistrů - Afrika",
   "home": "Maghreb Fes",
   "away": "Al Hilal Omdurman",
   "kod_ligy": null,
@@ -153,6 +110,63 @@
   "kod_ligy": "T1",
   "chybi": [
    "Istanbul Basaksehir"
+  ]
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Wiliet",
+  "away": "Petro de Luanda",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Nouadhibou",
+  "away": "Esperance Tunis",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Colombe Lobo",
+  "away": "Simba SC",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "1. Řecko",
+  "home": "OFI Kreta",
+  "away": "POT Iraklis",
+  "kod_ligy": "G1",
+  "chybi": [
+   "OFI Kreta"
+  ]
+ },
+ {
+  "turnaj": "1. Řecko",
+  "home": "PAOK Thessaloniki",
+  "away": "Volos FC",
+  "kod_ligy": "G1",
+  "chybi": [
+   "Volos FC"
+  ]
+ },
+ {
+  "turnaj": "1. Španělsko",
+  "home": "Bilbao",
+  "away": "Real Madrid",
+  "kod_ligy": "SP1",
+  "chybi": [
+   "Bilbao"
+  ]
+ },
+ {
+  "turnaj": "2. Španělsko",
+  "home": "Sporting Gijón",
+  "away": "Granada",
+  "kod_ligy": "SP2",
+  "chybi": [
+   "Sporting Gijón"
   ]
  }
 ]
