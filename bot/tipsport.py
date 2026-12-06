@@ -237,6 +237,17 @@ def _klic_sportu(s):
     return re.sub(r"[^a-z0-9]+", "", _bez(s))
 
 
+_HEZKY = {"hokej": "Lední hokej", "stolni_tenis": "Stolní tenis", "hazena": "Házená", "americky_fotbal": "Americký fotbal", "sipky": "Šipky", "esport_cs": "Esport: Counter-Strike",
+          "esport_dota2": "Esport: Dota 2", "esport_valorant": "Esport: Valorant", "esport_cod": "Esport: Call of Duty", "esport_lol": "Esport: League of Legends",
+          "esport_wc3": "Esport: Warcraft 3", "esport_aov": "Esport: Arena of Valor", "skoky_na_lyzich": "Skoky na lyžích", "alpske_lyzovani": "Alpské lyžování",
+          "beh_na_lyzich": "Běh na lyžích", "zavody": "Závody"}
+
+
+def hezky_sport(nazev):
+    n = str(nazev)
+    return _HEZKY.get(n.lower(), n.replace("_", " ").capitalize() if "_" in n or n.islower() else n)
+
+
 def _eta(n, min_n, dny):
     """Odhad, kdy sport dosáhne minima vyhodnocených (podle dosavadního tempa). -> (text, datum|None)"""
     if n >= min_n:
@@ -305,7 +316,7 @@ def sekce_html(souhrn, min_n=2000, rucni=None):
         stav = "vzorek splněn: prahy a model se ladí" if n >= min_n else "sbírá se"
         nab_c = d.get("nabidka")
         chips = (f"<span class='chip'>v nabídce: <b>{tis(nab_c)}</b> zápasů</span>" if nab_c else "") + f"<span class='chip'>úpravy modelu: <b>{_e(eta_txt)}</b></span><span class='chip'>stav: <b>{_e(stav)}</b></span>" + chips
-        out.append(f"<div class='bud-karta{'' if n else ' ts-cekani'}'><div class='bud-hlava'><h4>{_e(str(d['nazev']).capitalize())}</h4><span class='mut'>{hlava}</span></div>"
+        out.append(f"<div class='bud-karta{'' if n else ' ts-cekani'}'><div class='bud-hlava'><h4>{_e(hezky_sport(d['nazev']))}</h4><span class='mut'>{hlava}</span></div>"
                    f"<div class='bud-rada'>{b1}{b2}{b3}</div><div class='bud-chips'>{chips}</div></div>")
     a = souhrn.get("analyzy") or {}
     c = a.get("celkem") or {}
