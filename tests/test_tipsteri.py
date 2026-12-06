@@ -1072,3 +1072,27 @@ def test_tipsport_zkrat():
     z = tipsport.zkrat({"zapasy": [{"id": 1, "nameFull": "A - B", "superSport": "Fotbal", "sport": "Fotbal", "competition": "Liga", "dateClosed": "2026-12-06T15:30:00.000+01:00",
                                       "countEventTables": 11, "oppRows": [{"oppsTab": [{"type": "1", "odd": 1.5, "bettingEnabled": True}, {"type": "2", "odd": 2.5, "bettingEnabled": False}]}]}]})
     assert z[0]["start"].startswith("2026-12-06T14:30") and z[0]["hlavni"] == [["1:1.5"]] and not z[0]["dlouhodobe"]
+
+
+def test_tipsport_zpracuj_a_sekce(tmp_path, monkeypatch):
+    import gzip, json
+    from bot import tipsport, config
+    monkeypatch.setattr(config, "DATA", tmp_path / "data")
+    raw = tmp_path / "raw"
+    raw.mkdir()
+    nab = {"zapasy": {"1": {"detail": {"id": 1, "nazev": "A - B", "sport": "Fotbal", "start": "2026-12-06T15:30:00+01:00",
+                                       "tab": [{"n": "Počet žlutých karet v zápasu", "sk": ["Karty"], "o": [[11, "Více než 3.5", 2.0, 1], [12, "Méně než 3.5", 1.8, 1]]}]},
+                              "analyzy": [{"opp": [11], "kurz": 2.1, "aktualni": 2.0, "roi": 12, "trh": "Počet žlutých karet v zápasu"}]}}}
+    vys = {"zapasy": {"1": {"id": 1, "tab": [{"n": "Počet žlutých karet v zápasu", "o": [[11, "Více než 3.5", 2.0, 0, 1], [12, "Méně než 3.5", 1.8, 0, 0]]}]}}}
+    with gzip.open(raw / "tipsport_nabidka_2026-12-06_0600.json.gz", "wt", encoding="utf-8") as f:
+        json.dump(nab, f)
+    with gzip.open(raw / "tipsport_vysledky_2026-12-07_0600.json.gz", "wt", encoding="utf-8") as f:
+        json.dump(vys, f)
+    s = tipsport.zpracuj(raw, log=lambda *_: None)
+    sp = s["sporty"]["Fotbal"]
+    assert sp["n"] == 2 and sp["w"] == 1 and abs(sp["pnl"] - 0.0) < 1e-9 and "karty" in sp["rodiny"]
+    assert s["analyzy"]["celkem"]["n"] == 1 and "ROI ≥10 %" in s["analyzy"]["pasma_roi"]
+    assert tipsport.zpracuj(raw, log=lambda *_: None)["sporty"]["Fotbal"]["n"] == 2          # druhé zpracování nic nepočítá dvakrát
+    h = tipsport.sekce_html(s)
+    assert "Fotbal" in h and "bud" in h and "Analytici" in h
+    assert "rozbíhá" in tipsport.sekce_html({})

@@ -37,8 +37,12 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - [ ] Obnovit kopii databáze na OneDrive (poslední snímek z 27. 11.).
 
 ## Tipsport (nový zdroj, 6. 12.)
-- [x] Zjištěno: z Actions 403 (neobcházet); v prohlížeči jde (strom /rest/offer/v6/sports, soutěže v3, detail zápasu v3/matches/<id> = všechny trhy a skupiny, analýzy /rest/analyses/v1/matches/<id>). Limit: ~1 dotaz za 1,5 s (při 0,3 s přišlo 429).
-- [x] tools/tipsport_sber.py (Playwright + Edge, bez dozoru, Release `tipsport-data`) – NEOTESTOVÁNO na PC.
-- [ ] Domácí PC: nainstalovat, ověřit jeden běh, naplánovat 2×/den (Plánovač úloh Windows).
-- [ ] Bot: stáhnout snímek z Release, uložit s kancelar=tipsport, vyhodnocení z výsledků Tipsportu, zvláštní model a report, měření úspěšnosti autorů analýz (ROI, TOP, trh, sport).
-- [ ] Přenos souborů z vestavěného prohlížeče Claude: druhé stažení se neuložilo (jen první) – bez dozoru nepoužitelné.
+- [x] Zjištěno: z Actions 403 (neobcházet); ve skutečném prohlížeči jde. Rozhraní: strom /rest/offer/v6/sports, soutěže /rest/offer/v3/competitions/<id>/matches, detail zápasu /rest/offer/v3/matches/<id> (všechny trhy a skupiny Vše/Hráči/Góly/Speciály...), výsledky /rest/offer/v3/matches/<id>?fromResults=true (u možností příznak winning), analýzy /rest/analyses/v1/matches/<id>, žebříček /rest/analyses/v1/authors/top?interval=YEAR, profil autora /rest/community/v3/recommended-clients/<id>/history. Tempo ~1 dotaz za 1,5 s (při 0,3 s přišlo 429).
+- [x] tools/tipsport_sber.py (Playwright + Edge, bez dozoru): nabídka s analýzami + výsledky zápasů z posledních dní, nahrává do Release `tipsport-data`. NEOTESTOVÁNO na domácím PC (logika dotazů ověřena v prohlížeči).
+- [x] bot/tipsport.py: stažení snímků z Release, vyhodnocení z výsledků Tipsportu, souhrn po sportech a rodinách trhů (data/tipsport/souhrn.json, jen malý soubor v gitu), sekce „Tipsport“ v reportu s budíky; morning.yml má krok před spuštěním bota.
+- [ ] Domácí PC (HP EliteBook, DESKTOP-ATK2E4V): jednorázově Python + playwright + gh auth, vypnout uspávání (powercfg + víko), test `--max 20`, pak Plánovač úloh denně ~05:00 s `--nahrat`.
+- [ ] Zvláštní model pro Tipsport a pro Fortunu (dva modely): až bude vzorek (min. 2 000 vyhodnocených na sport). Do té doby se jen měří. Report má sekci Tipsport zvlášť; přepínač kanceláří v hlavní části až bude Tipsport mít tipy.
+- [ ] Analytici: souhrn je v reportu (ROI při kurzu zveřejnění vs. aktuální). Rozbor 6. 12. (TOP 30, 5 676 analýz, posledních ~190 u každého): trefa 53 %, ROI +8,1 % při kurzu zveřejnění, kurz se do uzavření zkrátil v průměru o 11,5 % (při aktuálním kurzu zhruba −4 %). Rodiny: fauly +20,5 %, karty +18 %, tenisová esa +13 %, hráč body/asistence +9,6 %, vítěz +7,9 %, střely −0,4 %, hráč gól −10,8 %, rohy −9,7 %. Část vzorku se překrývá s obdobím, podle kterého byli autoři vybráni. Další krok: sázet jen na rodiny, které vycházejí, a ověřit na vlastním kurzu.
+- [ ] Doplnit: použít texty analýz (např. „rozhodčí nad hranicí v 7 z 11 zápasů“) k dohledání ukazatelů, které používají.
+- [ ] Neověřeno: jestli zrušené/void možnosti u Tipsportu mají v results příznak (teď se bere winning=false jako prohra).
+- [x] Přenos souborů z vestavěného prohlížeče Claude: druhé stažení se neuložilo (jen první) – bez dozoru nepoužitelné; proto samostatný skript.
