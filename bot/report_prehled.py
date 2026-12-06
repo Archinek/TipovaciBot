@@ -37,6 +37,8 @@ CSS += """
 .rozc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0 6px}
 .rozc a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--txt);text-decoration:none}
 .rozc a:hover{border-color:var(--acc)}
+.rozc a.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.js .panel{display:none}.js .panel.on{display:block}
 .rozc h3{margin:0 0 6px;font-size:18px}
 .rozc .r{display:flex;justify-content:space-between;font-size:13px;padding:2px 0}
 .rozc .r span:first-child{color:var(--mut)}
