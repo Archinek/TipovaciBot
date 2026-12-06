@@ -59,6 +59,15 @@ tr.skryty,tr.skryty+tr.roz{display:none!important}
 tr.klik{cursor:pointer}tr.klik td:first-child{border-left:3px solid var(--acc)}tr.roz{display:none}tr.roz.on{display:table-row}tr.roz td{background:#10161d;padding:4px 18px 14px;white-space:normal}
 .kdy{white-space:nowrap;font-weight:600}.sipka{color:var(--acc);font-size:12px}
 
+.rozc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0 6px}
+.rozc a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--txt);text-decoration:none}
+.rozc a:hover{border-color:var(--acc)}
+.rozc h3{margin:0 0 6px;font-size:18px}
+.rozc .r{display:flex;justify-content:space-between;font-size:13px;padding:2px 0}
+.rozc .r span:first-child{color:var(--mut)}
+.rozc .pozn{font-size:12px;color:var(--mut);margin-top:6px}
+.bud-karta.ts-cekani{opacity:.92}
+
 .bud-karta{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
 .bud-hlava{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:4px}.bud-hlava h4{margin:0;font-size:16px}
 .bud-rada{display:flex;flex-wrap:wrap;gap:6px 18px}.bud{width:132px;text-align:center}.bsv{width:132px;height:80px;display:block}
