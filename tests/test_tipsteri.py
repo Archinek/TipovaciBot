@@ -572,7 +572,7 @@ def test_report_nove_sekce():
     univ = [{"sport": "hokej", "zapas": "P - Q", "liga": "NHL", "start": st, "trh": "Vítěz", "vyber": "Q", "kurz": 1.75, "p": 0.62, "sazej_od": 1.7, "duvera": 6,
              "analyza": {"verdikt": "OK", "duvod": "ok", "text": "Rozbor hokeje."}}]
     h = report.sestav_report("2026-11-12", [], [], "", {"vše": {"n": 0}}, "Europe/Prague", fort=fort, univ=univ, jist=[{**j[0], "duvera": 7}], cfg=cfg)
-    poradi = [h.index(f"<h2 id='{x}'>") for x in ("vd", "fild", "tip", "jist", "den", "uc", "pyr")]
+    poradi = [h.index(f"<h2 id='{x}'>") for x in ("vd", "fild", "jist", "uc", "tip", "den", "pyr")]       # Fortuna napřed, pak Tipsport (1.30+, tiket, Pyramida)
     assert poradi == sorted(poradi)                                                              # tabulky -> analýzy -> Pyramida na konci
     assert "Souvislý rozbor." in h and "Rozbor hokeje." in h
 
@@ -689,7 +689,7 @@ def test_horni_prehled_vcera_a_rozklik(tmp_path, monkeypatch):
             {"zapas": "Vysoká - Y", "sport": "hokej", "liga": "L", "start": "2026-11-12T19:30:00+00:00", "trh": "Vítěz", "vyber": "Vysoká", "kurz": 1.5, "sazej_od": 1.4, "p": 0.9, "duvera": 8, "analyza": {"text": "Rozbor dvě."}}]
     pyr = [{"kolo": k, "prah": 1.0 + k, "tiket": {"kurz": 1.0 + k, "p": 0.5, "duvera": 5, "hrana": 0.0, "min_celkovy_kurz": 1.0 + k, "noze": [n2]}, "alt": None} for k in range(1, 11)]
     h = report.sestav_report("2026-11-12", [], [], "", {"vše": {"n": 0}}, "Europe/Prague", univ=univ, tik={"denni": None, "pyramida": pyr}, uceni=u)
-    tip = h[h.index("id='tip'"):h.index("id='jist'")]
+    tip = h[h.index("<h2 id='tip'"):h.index("<h2 id='den'")]
     assert tip.index("Vysoká - Y") < tip.index("Nízká - X")                      # nejvyšší pravděpodobnost nahoře
     assert "12.11. 20:30" in tip and "class='klik'" in tip and "Rozbor dvě." in tip and "class='roz'" in tip
     assert h.count("<h3>Kolo ") == 10                                           # Pyramida celá, všech 10 kol

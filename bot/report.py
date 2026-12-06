@@ -355,10 +355,13 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
         + "<h2 id='jist'>🔒 4) Nejjistější dne (libovolný kurz)</h2><p class='mut'>Nejvyšší pravděpodobnost z celé dnešní nabídky, ověřená rozborem. Žádná sázka není stoprocentní.</p>"
         + _kompakt(jist, zona, "Dnes žádná sázka nepřekročila práh jistoty.")
         + "<h2 id='den'>🎟️ 5) Denní tiket na kurz ~2.00</h2>" + _tab_denni(tik, zona))
+    i_tip, i_jist, i_den = (prehled.index(f"<h2 id='{k}'>") for k in ("tip", "jist", "den"))
+    pr_fort = prehled[:i_tip] + prehled[i_jist:i_den]                 # Fortuna: value drop, Fildův tip, nejjistější dne
+    pr_ts = prehled[i_tip:i_jist] + prehled[i_den:]                   # Tipsport (kde se sází): 1.30+, denní tiket
     kap = kapital.sekce(kapital.kandidati(univ, jist, [_z_fort(f) for f in vd + fild]), cfg)
     sekce = [("fort", f) for f in vd + fild] + [("univ", c) for c in (univ or [])] + [("univ", c) for c in (jist or [])]
-    nav = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#tip'>Tipsport 1.30+</a><a href='#jist'>Nejjistější</a>"
-           "<a href='#den'>Denní tiket</a><a href='#uc'>Učení</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a></nav>")
+    nav = ("<nav><a href='#vcera'>Včera</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a><a href='#uc'>Učení</a></nav>")
+    nav_ts = ("<nav><a href='#kap'>Kapitál</a><a href='#tip'>Tipsport 1.30+</a><a href='#den'>Denní tiket</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a><a href='#ts'>Nabídka a budíky</a></nav>")
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
@@ -367,8 +370,10 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
              f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
     ts_sekce = f"<h2 id='ts'>🟦 Tipsport: vlastní nabídka, měřeno zvlášť</h2>{tipsport.sekce_html(tipsport.nacti_souhrn())}"
     return (f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
-            f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1>{_rozcestnik(uceni, cfg)}<div class='panel on' data-k='fortuna'>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni)}<h2 id='fortuna'>🟧 Fortuna: dnešní tipy a tikety</h2>{kap}{prehled}{dalsi}"
-            f"<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}</div><div class='panel' data-k='ts'>{ts_sekce}</div></div>{report_prehled.SCRIPT}{_PANELY_JS}</body></html>")
+            f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1>{_rozcestnik(uceni, cfg)}"
+            f"<div class='panel on' data-k='fortuna'>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni)}<h2 id='fortuna'>🟧 Fortuna: tipy a učení</h2>{pr_fort}{dalsi}</div>"
+            f"<div class='panel' data-k='ts'>{nav_ts}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}</div></div>"
+            f"{report_prehled.SCRIPT}{_PANELY_JS}</body></html>")
 
 
 _PANELY_JS = """<script>(function(){var P=document.querySelectorAll('.panel'),K=document.querySelectorAll('.rozc a');
