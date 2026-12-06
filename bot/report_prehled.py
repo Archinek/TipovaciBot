@@ -132,7 +132,17 @@ def _panel(k, o, aktivni):
             f"<h4>Rozpad podle sportů</h4><div class='mut' style='margin:-4px 0 6px'>Modrá = skutečná úspěšnost, žlutá čárka = čekaná z trhu</div>{bars}</div></div>")
 
 
-def horni(u):
+def pyramida_stav(u):
+    """Malý pruh se stavem Pyramidy (patří k Tipsportu)."""
+    return f"<div class='strip'>{_pyr_bunka(u)}</div>"
+
+
+def _pyr_bunka(u):
+    u = u or {}
+    return (f"<div><span class='s'>Pyramida</span><b>{('kolo ' + str(u['pyramida']['aktualni']['kolo']) + ' z 10' + (' · čeká na výsledek' if u['pyramida']['aktualni'].get('uvizl') else '')) if u.get('pyramida') and u['pyramida'].get('dnu') else '–'}</b></div>")
+
+
+def horni(u, pyramida=False):
     if not u:
         return ""
     ob = u["obdobi"]
@@ -141,7 +151,7 @@ def horni(u):
                   f"<b class='{_tr(ob[k]['stat']['roi']) if ob[k]['stat'].get('n') else ''}'>{_sg(ob[k]['stat']['roi']) if ob[k]['stat'].get('n') else '–'}</b></div>" for k in ("vcera", "7", "30", "vse"))
     m = u["dalsi_meta"]
     meta = f"{tis(m['cil'])} zápasů a {m['min_dny']} dní"
-    strip = (f"<div class='strip'><div><span class='s'>Zapsáno</span><b>{tis(u['zapsano'])}</b></div><div><span class='s'>Vyhodnoceno</span><b>{tis(u['vyhodnoceno'])}</b></div><div><span class='s'>Čeká na zápas</span><b>{tis(u.get('ceka', 0))}</b></div><div><span class='s'>Zrušeno</span><b>{tis(u.get('zruseno', 0))}</b></div><div><span class='s'>Nevyhodnoceno</span><b class='{'neg' if u.get('nevyhodnoceno') else ''}'>{tis(u.get('nevyhodnoceno', 0))}</b></div><div><span class='s'>Pyramida</span><b>{('kolo ' + str(u['pyramida']['aktualni']['kolo']) + ' z 10' + (' · čeká na výsledek' if u['pyramida']['aktualni'].get('uvizl') else '')) if u.get('pyramida') and u['pyramida'].get('dnu') else '–'}</b></div>"
+    strip = (f"<div class='strip'><div><span class='s'>Zapsáno</span><b>{tis(u['zapsano'])}</b></div><div><span class='s'>Vyhodnoceno</span><b>{tis(u['vyhodnoceno'])}</b></div><div><span class='s'>Čeká na zápas</span><b>{tis(u.get('ceka', 0))}</b></div><div><span class='s'>Zrušeno</span><b>{tis(u.get('zruseno', 0))}</b></div><div><span class='s'>Nevyhodnoceno</span><b class='{'neg' if u.get('nevyhodnoceno') else ''}'>{tis(u.get('nevyhodnoceno', 0))}</b></div>{_pyr_bunka(u) if pyramida else ''}"
              f"<div><span class='s'>Úspěšnost (celkem)</span><b>{_pct(cel['uspesnost'], 1) if cel.get('n') else '–'}</b></div><div class='sep'></div>"
              f"<div><span class='s'>ROI podle období</span><div class='roi'>{roi}</div></div><div class='sep'></div><div><span class='s'>Další meta</span><b>{_e(meta)}</b></div></div>")
     tabs = "<div class='tabs'>" + "".join(f"<button data-k='{k}'{' class=on' if k == '7' else ''}>{NAZVY[k]}</button>" for k in ("vcera", "7", "30", "vse")) + "</div>"
@@ -171,8 +181,12 @@ def _chips(s):
             f"<span class='chip'>ROI <b class='{_tr(s['roi'])}'>{_sg(s['roi'])}</b></span>")
 
 
-def vcera(u):
+def vcera(u, cast="vse"):
     vk = (u or {}).get("vcera_kat") or {}
+    if cast == "tipsport":
+        vk = {**vk, "kategorie": []}
+    elif cast == "fortuna":
+        vk = {**vk, "tikety": []}
     if not vk.get("kategorie") and not vk.get("tikety"):
         return "<h2 id='vcera'>🗓️ Včerejší vyhodnocení</h2><p class='mut'>Včera bot nezapsal žádné sázky k vyhodnocení.</p>"
     o = [f"<h2 id='vcera'>🗓️ Včerejší vyhodnocení ({_datum_cz(vk['datum'])})</h2><p class='mut'>Co bot včera poslal a jak to dopadlo. Výsledky bere z API Fortuny; co se zatím nenašlo, je označené jako čekající.</p>"]
