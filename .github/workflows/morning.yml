@@ -20,7 +20,7 @@ on:
         description: "Co spustit"
         type: choice
         default: morning
-        options: [morning, doplnit_vysledky, resend, sports, settle, backtest, builder, fortuna_probe, vysledky_probe, vysledky_test, fortuna_vysledky, vysledky_fortuna, fortuna]
+        options: [morning, report, doplnit_vysledky, resend, sports, settle, backtest, builder, fortuna_probe, vysledky_probe, vysledky_test, fortuna_vysledky, vysledky_fortuna, fortuna]
       bez_wa:
         description: "Neposílat WhatsApp (jen vyzkoušet běh a report)"
         type: boolean

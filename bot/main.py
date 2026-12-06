@@ -488,6 +488,12 @@ def morning(api=None, veto_fn=None, wa_fn=None, ted=None, force=False):
             overeni.oznac(seznam, uceni["segmenty"])
     except Exception as e:
         _log(f"⚠️ Přehled učení selhal: {type(e).__name__}: {e}")
+    try:                                                   # vstupy reportu pro příkaz "report" (přegenerování bez nového běhu bota)
+        (config.DATA / f"report_vstupy_{datum}.json").write_text(json.dumps(
+            {"picks": picks, "vyrazene": vyrazene, "vcera": vcera, "dopl": dopl, "kalib": kalib, "fort": fort, "univ": univ, "tik": tik, "jist": jist, "log_text": log_text},
+            ensure_ascii=False, default=str), encoding="utf-8")
+    except Exception as e:
+        _log(f"⚠️ Vstupy reportu se nepodařilo uložit: {type(e).__name__}: {e}")
     sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl, kalib, fort, univ, tik, jist, uceni, log_text)
     cesta_picks.write_text(json.dumps(
         {"datum": datum, "picks": picks, "vyrazene": vyrazene, "vcera": vcera, "doplnkove": dopl, "fortuna": fort, "univ": univ, "jistoty": jist},
@@ -616,6 +622,24 @@ def main(argv):
         vyhodnoceni.vyhodnot(ted, log=_log)
         _log(f"🧠 Papírové tipy (učení): vyhodnoceno {ucici.vyhodnot(ted, log=_log)}")
         ucici.uloz_kalibraci(log=_log)
+    elif cmd == "report":                                 # jen přegenerovat dnešní report z uložených vstupů (bez nabídky, tipů a WhatsApp)
+        nast = config.nacti_cfg()["nastaveni"]; cfg = config.nacti_cfg()
+        datum = _nyni().astimezone(ZoneInfo(nast["zona"])).strftime("%Y-%m-%d")
+        p = config.DATA / f"report_vstupy_{datum}.json"
+        if not p.exists():
+            _log(f"⚠️ Chybí uložené vstupy reportu ({p.name}); nejdřív musí proběhnout ranní běh.")
+            return
+        v = json.loads(p.read_text(encoding="utf-8"))
+        uceni = None
+        try:
+            from . import prehled, overeni
+            uceni = prehled.vypocti(datum, cfg=cfg)
+            for seznam in (v["univ"], v["jist"], v["fort"]):
+                overeni.oznac(seznam, uceni["segmenty"])
+        except Exception as e:
+            _log(f"⚠️ Přehled učení selhal: {type(e).__name__}: {e}")
+        sestav_vystupy(datum, v["picks"], v["vyrazene"], v["vcera"], store.nacti(), cfg, nast, v["dopl"], v["kalib"], v["fort"], v["univ"], v["tik"], v["jist"], uceni, v["log_text"])
+        _log(f"🔄 Report {datum} přegenerován z uložených vstupů.")
     elif cmd == "poslat_wa":
         poslat_wa_po_zverejneni()
     elif cmd == "postavit_db":
