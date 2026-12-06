@@ -233,37 +233,79 @@ def nacti_rucni(zaklad=None):
     return {}
 
 
+def _klic_sportu(s):
+    return re.sub(r"[^a-z0-9]+", "", _bez(s))
+
+
+def _eta(n, min_n, dny):
+    """Odhad, kdy sport dosáhne minima vyhodnocených (podle dosavadního tempa). -> (text, datum|None)"""
+    if n >= min_n:
+        return "vzorek splněn", None
+    if not n or not dny:
+        return "po prvních výsledcích", None
+    zbyva_dnu = (min_n - n) / (n / dny)
+    kdy = datetime.date.today() + datetime.timedelta(days=int(zbyva_dnu) + 1)
+    return f"za ~{int(zbyva_dnu) + 1} dní ({kdy.day}. {kdy.month}.)", kdy
+
+
+def stav_kancelare(souhrn=None, rucni=None, min_n=2000):
+    """Čísla pro rozcestník reportu: zápasů v nabídce, vyhodnoceno, počet sportů."""
+    souhrn = souhrn if souhrn is not None else nacti_souhrn()
+    rucni = rucni if rucni is not None else nacti_rucni()
+    n = sum(v["n"] for v in (souhrn.get("sporty") or {}).values())
+    nab = (souhrn.get("nabidka") or {}).get("zapasu_v_poslednich_snimcich") or rucni.get("zapasu") or 0
+    sporty = {_klic_sportu(x) for x in list((souhrn.get("sporty") or {}).keys()) + list((rucni.get("sporty") or {}).keys())}
+    return {"vyhodnoceno": n, "nabidka": nab, "sportu": len(sporty), "datum": rucni.get("datum") or souhrn.get("aktualizace")}
+
+
 def sekce_html(souhrn, min_n=2000, rucni=None):
-    """Sekce reportu o Tipsportu: budíky po sportech (vzorek, kalibrace, ROI), rodiny trhů a porovnání analytiků. Bez dat vypíše stav sběru."""
+    """Sekce reportu o Tipsportu: budík pro KAŽDÝ sport nabídky (vzorek, kalibrace, ROI, odhad dne úprav) a porovnání analytiků. I bez výsledků se ukáže každý sport z nabídky."""
     from .report_prehled import _budik, _e, tis
     ok, bad, acc = "var(--ok)", "var(--bad)", "var(--acc)"
-    if not souhrn or not souhrn.get("sporty"):
-        nab = (souhrn or {}).get("nabidka") or {}
-        ruc = rucni if rucni is not None else nacti_rucni()
-        if ruc.get("zapasu"):
-            r = [f"<p class='mut'>Sběr Tipsportu se teprve rozbíhá: vyhodnocení čeká na první výsledky. Poslední sebraná nabídka ({_e(ruc['datum'])}): <b>{tis(ruc['zapasu'])}</b> zápasů s hlavními kurzy a "
-                 f"<b>{tis(ruc['zavodu'])}</b> závodů a dlouhodobých sázek. Úplné trhy (karty, fauly, hráči…) přijdou až s plným sběrem.</p>",
-                 "<div class='w'><table><tr><th>Sport</th><th>Zápasů v nabídce</th></tr>"]
-            for sp, n in sorted(ruc["sporty"].items(), key=lambda x: -x[1]):
-                r.append(f"<tr><td>{_e(sp)}</td><td>{n}</td></tr>")
-            r.append("</table></div>")
-            return "".join(r)
-        return ("<p class='mut'>Sběr Tipsportu se teprve rozbíhá. "
-                + (f"Zatím je v posledních snímcích {tis(nab.get('zapasu_v_poslednich_snimcich', 0))} zápasů, vyhodnocení čeká na první výsledky." if nab else "Zatím nepřišel žádný snímek z domácího PC.") + "</p>")
-    out = ["<p class='mut'>Vlastní nabídka a výsledky Tipsportu (sběr z domácího PC, od 6. 12. 2026). Měří se zvlášť od Fortuny, na všech vyhodnocených příležitostech při kurzu 1,05 až 8. "
-           f"Budíky: vzorek proti minimu ({tis(min_n)}), rozdíl skutečné a čekané úspěšnosti a ROI při stejném vkladu.</p>"]
-    for sport, v in sorted(souhrn["sporty"].items(), key=lambda x: -x[1]["n"]):
-        n = v["n"]
-        if not n:
-            continue
-        us, ce, roi = v["w"] / n, v["impl"] / n, v["pnl"] / n
-        rozdil = (us - ce) * 100
+    souhrn = souhrn or {}
+    ruc = rucni if rucni is not None else nacti_rucni()
+    sp_data = souhrn.get("sporty") or {}
+    nab_sp = {}
+    for nazev, c in (ruc.get("sporty") or {}).items():
+        nab_sp[_klic_sportu(nazev)] = [nazev, c]
+    for nazev, c in ((souhrn.get("nabidka") or {}).get("podle_sportu") or {}).items():
+        nab_sp[_klic_sportu(nazev)] = [nazev, c]
+    vse = {}
+    for nazev, v in sp_data.items():
+        vse[_klic_sportu(nazev)] = {"nazev": nazev, "v": v}
+    for k, (nazev, c) in nab_sp.items():
+        vse.setdefault(k, {"nazev": nazev, "v": None})["nabidka"] = c
+    dny = max(len((souhrn.get("nabidka") or {}).get("dny") or []), 1)
+    out = ["<p class='mut'>Tipsport se měří zvlášť od Fortuny (jiné kurzy a trhy). Každý sport z nabídky má vlastní budíky: <b>vzorek</b> proti minimu "
+           f"({tis(min_n)} vyhodnocených sázek), <b>kalibrace</b> (skutečná − čekaná úspěšnost) a <b>ROI</b> při stejném vkladu. "
+           "Úpravy prahů a modelu pro sport přijdou, až sport dosáhne minima; odhad dne je podle dosavadního tempa sběru.</p>"]
+    if ruc.get("zapasu"):
+        out.append(f"<p class='mut'>Poslední sebraná nabídka ({_e(ruc['datum'])}): <b>{tis(ruc['zapasu'])}</b> zápasů s hlavními kurzy a <b>{tis(ruc['zavodu'])}</b> závodů a dlouhodobých sázek. "
+                   "Úplné trhy (karty, fauly, hráči…) a výsledky přijdou s plným sběrem.</p>")
+    if not vse:
+        out.append("<p class='mut'>Zatím nepřišel žádný snímek z domácího PC.</p>")
+    for k, d in sorted(vse.items(), key=lambda x: -((x[1]["v"] or {}).get("n", 0) * 10000 + (x[1].get("nabidka") or 0))):
+        v = d["v"]
+        n = v["n"] if v else 0
+        eta_txt, _ = _eta(n, min_n, dny)
+        if v and n:
+            us, ce, roi = v["w"] / n, v["impl"] / n, v["pnl"] / n
+            rozdil = (us - ce) * 100
+            b2 = _budik(min(abs(rozdil), 5) / 5, f"{rozdil:+.1f} b.", "skutečná − čekaná", ok if abs(rozdil) < 1 else bad)
+            b3 = _budik((roi + 0.15) / 0.30, f"{roi * 100:+.1f} %", "ROI (stejný vklad)", ok if roi > 0 else bad)
+            rod = sorted(v["rodiny"].items(), key=lambda x: -x[1]["n"])[:6]
+            chips = "".join(f"<span class='chip'>{_e(r)}: <b>{x['n']}</b> · {x['pnl'] / x['n'] * 100:+.0f} %</span>" for r, x in rod if x["n"])
+            hlava = f"{tis(n)} vyhodnocených · {us * 100:.1f} % vyšlo, čekáno {ce * 100:.1f} %"
+        else:
+            b2 = _budik(0, "–", "skutečná − čekaná", acc)
+            b3 = _budik(0, "–", "ROI (stejný vklad)", acc)
+            chips = ""
+            hlava = "čeká na první výsledky"
         b1 = _budik(n / min_n, tis(n), f"vzorek z {tis(min_n)}", ok if n >= min_n else acc)
-        b2 = _budik(min(abs(rozdil), 5) / 5, f"{rozdil:+.1f} b.", "skutečná − čekaná", ok if abs(rozdil) < 1 else bad)
-        b3 = _budik((roi + 0.15) / 0.30, f"{roi * 100:+.1f} %", "ROI (stejný vklad)", ok if roi > 0 else bad)
-        rod = sorted(v["rodiny"].items(), key=lambda x: -x[1]["n"])[:6]
-        chips = "".join(f"<span class='chip'>{_e(k)}: <b>{x['n']}</b> · {x['pnl'] / x['n'] * 100:+.0f} %</span>" for k, x in rod if x["n"])
-        out.append(f"<div class='bud-karta'><div class='bud-hlava'><h4>{_e(str(sport))}</h4><span class='mut'>{tis(n)} vyhodnocených · {us * 100:.1f} % vyšlo, čekáno {ce * 100:.1f} % · {v.get('zapasu', 0)} zápasů</span></div>"
+        stav = "vzorek splněn: prahy a model se ladí" if n >= min_n else "sbírá se"
+        nab_c = d.get("nabidka")
+        chips = (f"<span class='chip'>v nabídce: <b>{tis(nab_c)}</b> zápasů</span>" if nab_c else "") + f"<span class='chip'>úpravy modelu: <b>{_e(eta_txt)}</b></span><span class='chip'>stav: <b>{_e(stav)}</b></span>" + chips
+        out.append(f"<div class='bud-karta{'' if n else ' ts-cekani'}'><div class='bud-hlava'><h4>{_e(str(d['nazev']).capitalize())}</h4><span class='mut'>{hlava}</span></div>"
                    f"<div class='bud-rada'>{b1}{b2}{b3}</div><div class='bud-chips'>{chips}</div></div>")
     a = souhrn.get("analyzy") or {}
     c = a.get("celkem") or {}
@@ -278,6 +320,8 @@ def sekce_html(souhrn, min_n=2000, rucni=None):
             r.append(f"<tr><td>{_e(k)}</td><td>{x['n']}</td><td>{x['w'] / x['n'] * 100:.0f} %</td><td>{x['impl'] / x['n'] * 100:.0f} %</td><td>{x['pnl'] / x['n'] * 100:+.1f} %</td></tr>")
         r.append("</table></div>")
         out.append("".join(r))
+    else:
+        out.append("<p class='mut'>Analytici: sběr tipů autorů k zápasům teprve začne, přehled úspěšnosti se objeví po prvních vyhodnocených.</p>")
     return "".join(out)
 
 

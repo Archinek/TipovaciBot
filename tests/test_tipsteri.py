@@ -1095,7 +1095,7 @@ def test_tipsport_zpracuj_a_sekce(tmp_path, monkeypatch):
     assert tipsport.zpracuj(raw, log=lambda *_: None)["sporty"]["Fotbal"]["n"] == 2          # druhé zpracování nic nepočítá dvakrát
     h = tipsport.sekce_html(s)
     assert "Fotbal" in h and "bud" in h and "Analytici" in h
-    assert "rozbíhá" in tipsport.sekce_html({})
+    assert "Zatím nepřišel žádný snímek" in tipsport.sekce_html({}, rucni={})
 
 
 def test_tipsport_rucni_nabidka_v_sekci(tmp_path):
@@ -1107,4 +1107,4 @@ def test_tipsport_rucni_nabidka_v_sekci(tmp_path):
     r = tipsport.nacti_rucni(tmp_path)
     assert r["zapasu"] == 3 and r["zavodu"] == 1 and r["sporty"]["fotbal"] == 2
     h = tipsport.sekce_html({}, rucni=r)
-    assert "fotbal" in h and "Zápasů v nabídce" in h
+    assert "Fotbal" in h and "Tenis" in h and "úpravy modelu" in h and "čeká na první výsledky" in h
