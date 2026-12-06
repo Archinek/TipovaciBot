@@ -247,6 +247,14 @@ def vyhodnot_radky(rows, ted, log=print):
         for r, s in zbyva:
             z = nalezni(r)
             tl = _bez(r["trh"])
+            if z and r.get("sport") == "fotbal" and z.get("h") is not None and z.get("a") is not None:     # kombinované trhy, přesný výsledek, multiskóre… ze skóre zápasu
+                from . import skore_trhy
+                y = skore_trhy.rozhodni(r["trh"], r["vyber"], r["zapas"], z["h"], z["a"])
+                if y is not None:
+                    r["vysledek"], r["duvod"] = y, f"Fortuna skóre {z['h']}:{z['a']}"
+                    if y != "V":
+                        hotovo += 1
+                    continue
             if z and z.get("h") is not None and z.get("a") is not None and not (r.get("sport") == "hokej" and not any(x in tl for x in ("prodlou", "vcetne"))):
                 y, duvod = rozhodni(r, {"sport": r.get("sport"), "h": z["h"], "a": z["a"], "extra": {}})
                 if y is not None:
