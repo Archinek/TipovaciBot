@@ -139,7 +139,7 @@ def test_veto_a_xss():
         return {k["id"]: ("VETO", "<script>alert(1)</script> chybí brankář", "") for k in top}
     res = bm.morning(api=FakeApi(), veto_fn=veto_fn, wa_fn=lambda t: None, ted=TED)
     assert res["picks"] == [] and len(res["vyrazene"]) == 1
-    html = (config.DOCS / "reports" / "2026-11-04.html").read_text(encoding="utf-8")
+    html = (config.DOCS / "reports" / "2026-11-04_fortuna.html").read_text(encoding="utf-8")
     assert "<script>alert" not in html
 
 
@@ -154,7 +154,7 @@ def test_doplnkove_integrace():
     ver = lambda top, cfg: {k["id"]: ("OK", "", "") for k in top}
     res = bm.morning(api=FakeApi(), veto_fn=ver, wa_fn=odeslano.append, ted=TED)
     assert res is not None
-    html = (config.DOCS / "reports" / "2026-11-04.html").read_text(encoding="utf-8")
+    html = (config.DOCS / "reports" / "2026-11-04_fortuna.html").read_text(encoding="utf-8")
     assert "Doplňkové trhy" in html and "Sázej od" in html and "T3 vs T4" in html
     assert len(odeslano[0]) < 200
     log = dp.nacti_log()

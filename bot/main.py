@@ -515,10 +515,11 @@ def sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl=None, ka
     celkem = store.metriky(rows)
     podle_tieru = store.metriky_podle(rows, "tier")
     podle_sportu = store.metriky_podle(rows, "sport")
-    (config.DOCS / "reports" / f"{datum}.html").write_text(
-        report.sestav_report(datum, picks, vyrazene, vcera, {"vše": celkem, **podle_tieru}, nast["zona"],
-                             dopl=dopl, kalib=kalib, fort=fort, univ=univ, tik=tik, jist=jist, cfg=cfg, uceni=uceni, model_text=model_text),
-        encoding="utf-8")
+    for pripona, cast in (("", "uvod"), ("_fortuna", "fortuna"), ("_tipsport", "tipsport")):
+        (config.DOCS / "reports" / f"{datum}{pripona}.html").write_text(
+            report.sestav_report(datum, picks, vyrazene, vcera, {"vše": celkem, **podle_tieru}, nast["zona"],
+                                 dopl=dopl, kalib=kalib, fort=fort, univ=univ, tik=tik, jist=jist, cfg=cfg, uceni=uceni, model_text=model_text, cast=cast),
+            encoding="utf-8")
 
     doporuceni = {}
     for sport, m in podle_sportu.items():
@@ -530,7 +531,7 @@ def sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl=None, ka
         r.update(doporuceni)
         store.uloz_rezimy(r)
 
-    reporty = sorted((p.stem for p in (config.DOCS / "reports").glob("*.html")), reverse=True)
+    reporty = sorted((p.stem for p in (config.DOCS / "reports").glob("*.html") if "_" not in p.stem), reverse=True)
     (config.DOCS / "index.html").write_text(
         report.sestav_index(reporty, celkem, podle_tieru, podle_sportu, doporuceni), encoding="utf-8")
 

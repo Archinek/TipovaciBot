@@ -340,7 +340,8 @@ def _dosad_cas(text, zona):
     return re.sub(r"\{CAS:([^}]*)\}", lambda m: _cas(m.group(1), zona), text)
 
 
-def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=None, fort=None, univ=None, tik=None, jist=None, cfg=None, uceni=None, model_text=""):
+def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=None, fort=None, univ=None, tik=None, jist=None, cfg=None, uceni=None, model_text="", cast="vse"):
+    """cast: 'uvod' = jen rozcestník kanceláří, 'fortuna' / 'tipsport' = samostatná stránka kanceláře, 'vse' = vše v jednom souboru s přepínačem."""
     vc = f"<div class='box'><b>Včera:</b> {_e(vcera)}</div>" if vcera else ""
     univ = vyber_tip130(univ, zona, cfg)
     vd, fild = vyber_value_drop(fort, cfg), vyber_fild(fort, cfg)
@@ -369,10 +370,22 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
              f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>"
              f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
     ts_sekce = f"<h2 id='ts'>🟦 Tipsport: vlastní nabídka, měřeno zvlášť</h2>{tipsport.sekce_html(tipsport.nacti_souhrn())}"
+    hlava = f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
+    if cast == "uvod":
+        return (hlava + f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1><p class='mut'>Vyber sázkovou kancelář.</p>"
+                f"{_rozcestnik(uceni, cfg, datum)}{vc}</div></body></html>")
+    if cast in ("fortuna", "tipsport"):
+        zpet = f"<a href='{datum}.html'>⬅ Rozcestník</a> · <a href='../index.html'>Archiv</a>"
+        if cast == "fortuna":
+            obsah = f"<h1>🟧 Fortuna · {datum}</h1>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni)}<h2 id='fortuna'>Tipy a učení</h2>{pr_fort}{dalsi}"
+        else:
+            obsah = (f"<h1>🟦 Tipsport · {datum}</h1>{nav_ts}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}"
+                     f"<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}")
+        return hlava + f"<body><div class='c'>{zpet}{obsah}</div>{report_prehled.SCRIPT}</body></html>"
     return (f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
             f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1>{_rozcestnik(uceni, cfg)}"
             f"<div class='panel on' data-k='fortuna'>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni)}<h2 id='fortuna'>🟧 Fortuna: tipy a učení</h2>{pr_fort}{dalsi}</div>"
-            f"<div class='panel' data-k='ts'>{nav_ts}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}</div></div>"
+            f"<div class='panel' data-k='tipsport'>{nav_ts}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}</div></div>"
             f"{report_prehled.SCRIPT}{_PANELY_JS}</body></html>")
 
 
@@ -380,12 +393,12 @@ _PANELY_JS = """<script>(function(){var P=document.querySelectorAll('.panel'),K=
 function ukaz(k,sk){P.forEach(function(p){p.classList.toggle('on',p.dataset.k===k)});K.forEach(function(a){a.classList.toggle('on',a.dataset.k===k)});
  if(sk){var e=document.getElementById(sk);if(e&&e.scrollIntoView)e.scrollIntoView();}}
 K.forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();ukaz(a.dataset.k);history.replaceState(null,'','#'+a.dataset.k);window.scrollTo(0,0);});});
-var h=(location.hash||'').slice(1),k=h==='ts'?'ts':'fortuna';
-if(h&&h!=='fortuna'&&h!=='ts'){var el=document.getElementById(h);var pn=el&&el.closest?el.closest('.panel'):null;if(pn)k=pn.dataset.k;}
+var h=(location.hash||'').slice(1),k=h==='tipsport'?'tipsport':'fortuna';
+if(h&&h!=='fortuna'&&h!=='tipsport'){var el=document.getElementById(h);var pn=el&&el.closest?el.closest('.panel'):null;if(pn)k=pn.dataset.k;}
 ukaz(k,h&&h!=='fortuna'?h:null);})();</script>"""
 
 
-def _rozcestnik(uceni, cfg=None):
+def _rozcestnik(uceni, cfg=None, datum=None):
     """Úvodní rozcestník podle sázkových kanceláří. Další kancelář = další položka v seznamu (název, kotva, řádky stavu)."""
     sp = (uceni or {}).get("sporty") or {}
     n = sum(v["n"] for v in sp.values())
@@ -394,10 +407,10 @@ def _rozcestnik(uceni, cfg=None):
     kancelare = [
         ("🟧 Fortuna", "#fortuna", [("vyhodnocených sázek", f"{n:,}".replace(",", " ")), ("sportů", str(len(sp))), ("ROI (stejný vklad)", (f"{roi * 100:+.1f} %" if roi is not None else "–"))],
          "dnešní tipy, Pyramida, tikety, učení po sportech"),
-        ("🟦 Tipsport", "#ts", [("zápasů v nabídce", f"{ts['nabidka']:,}".replace(",", " ")), ("sportů", str(ts["sportu"])), ("vyhodnocených sázek", f"{ts['vyhodnoceno']:,}".replace(",", " "))],
+        ("🟦 Tipsport", "#tipsport", [("zápasů v nabídce", f"{ts['nabidka']:,}".replace(",", " ")), ("sportů", str(ts["sportu"])), ("vyhodnocených sázek", f"{ts['vyhodnoceno']:,}".replace(",", " "))],
          "vlastní nabídka a výsledky, budíky po sportech, analytici"),
     ]
-    karty = "".join(f"<a href='{h}' data-k='{h[1:]}'><h3>{t}</h3>" + "".join(f"<div class='r'><span>{a}</span><b>{b}</b></div>" for a, b in rad) + f"<div class='pozn'>{pz}</div></a>" for t, h, rad, pz in kancelare)
+    karty = "".join(f"<a href='{(f'{datum}_{h[1:]}.html' if datum else h)}' data-k='{h[1:]}'><h3>{t}</h3>" + "".join(f"<div class='r'><span>{a}</span><b>{b}</b></div>" for a, b in rad) + f"<div class='pozn'>{pz}</div></a>" for t, h, rad, pz in kancelare)
     return f"<div class='rozc'>{karty}</div>"
 
 def _r_stat(n, s):
