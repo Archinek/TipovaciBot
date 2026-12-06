@@ -366,7 +366,7 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
-    dalsi_u = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_tab_uceni(uceni, model_text)}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
+    dalsi_u = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_zdroje_uceni(uceni)}{_tab_uceni(uceni, model_text)}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
                f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
     dalsi_f = f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>"
     dalsi = dalsi_u + dalsi_f
@@ -399,6 +399,19 @@ K.forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault(
 var h=(location.hash||'').slice(1),k=h==='tipsport'?'tipsport':'fortuna';
 if(h&&h!=='fortuna'&&h!=='tipsport'){var el=document.getElementById(h);var pn=el&&el.closest?el.closest('.panel'):null;if(pn)k=pn.dataset.k;}
 ukaz(k,h&&h!=='fortuna'?h:null);})();</script>"""
+
+
+def _zdroje_uceni(uceni):
+    """Zdroje dat pro učení: seznam kanceláří. Další kancelář = další řádek; do společného učení vstupuje, až má dost vyhodnocených sázek."""
+    sp = (uceni or {}).get("sporty") or {}
+    nf = sum(v["n"] for v in sp.values())
+    ts = tipsport.stav_kancelare()
+    radky = [("🟧 Fortuna", nf, "učí se z ní model, prahy a tikety", "aktivní zdroj"),
+             ("🟦 Tipsport", ts["vyhodnoceno"], "měří se zvlášť; do společného učení vstoupí sport po 2 000 vyhodnocených sázkách", "měření" if ts["vyhodnoceno"] else "sběr dat")]
+    tr = "".join(f"<tr><td><b>{k}</b></td><td>{n:,}".replace(",", " ") + f"</td><td>{ro}</td><td>{st}</td></tr>" for k, n, ro, st in radky)
+    return ("<h3>Odkud se bot učí</h3><p class='mut'>Obecný model (jak moc se dá věřit kurzu u daného sportu a typu trhu) se učí ze všech kanceláří dohromady. "
+            "Prahy, tikety a Pyramida se ladí zvlášť pro každou kancelář. Nová kancelář se přidá jako další řádek a nejdřív se jen měří.</p>"
+            f"<div class='w'><table><tr><th>Kancelář</th><th>Vyhodnocených sázek</th><th>Role v učení</th><th>Stav</th></tr>{tr}</table></div>")
 
 
 def _rozcestnik(uceni, cfg=None, datum=None):

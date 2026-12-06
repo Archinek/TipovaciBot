@@ -290,6 +290,12 @@ def sekce_html(souhrn, min_n=2000, rucni=None):
     out = ["<p class='mut'>Tipsport se měří zvlášť od Fortuny (jiné kurzy a trhy). Každý sport z nabídky má vlastní budíky: <b>vzorek</b> proti minimu "
            f"({tis(min_n)} vyhodnocených sázek), <b>kalibrace</b> (skutečná − čekaná úspěšnost) a <b>ROI</b> při stejném vkladu. "
            "Úpravy prahů a modelu pro sport přijdou, až sport dosáhne minima; odhad dne je podle dosavadního tempa sběru.</p>"]
+    celk = sum(((d["v"] or {}).get("n", 0)) for d in vse.values())
+    nej = max([((d["v"] or {}).get("n", 0)) for d in vse.values()] or [0])
+    akt = 3 if nej >= min_n else 2 if celk else 1
+    kroky = [("① Sběr dat", "ukládáme nabídku a výsledky, nic se zatím nevyhodnocuje"), ("② Měření", f"sledujeme, jak se kurzy shodují se skutečností (do {tis(min_n)} vyhodnocených na sport)"),
+             ("③ Vlastní model", f"sport má dost dat: ladí se prahy, tikety a Pyramida pro Tipsport")]
+    out.insert(0, "<div class='faze'>" + "<span class='sip'>›</span>".join(f"<div class='{'on' if i + 1 == akt else 'hotovo' if i + 1 < akt else ''}'><b>{a}</b><small>{b}</small></div>" for i, (a, b) in enumerate(kroky)) + "</div>")
     if ruc.get("zapasu"):
         out.append(f"<p class='mut'>Poslední sebraná nabídka ({_e(ruc['datum'])}): <b>{tis(ruc['zapasu'])}</b> zápasů s hlavními kurzy a <b>{tis(ruc['zavodu'])}</b> závodů a dlouhodobých sázek. "
                    "Úplné trhy (karty, fauly, hráči…) a výsledky přijdou s plným sběrem.</p>")
@@ -316,7 +322,7 @@ def sekce_html(souhrn, min_n=2000, rucni=None):
         stav = "vzorek splněn: prahy a model se ladí" if n >= min_n else "sbírá se"
         nab_c = d.get("nabidka")
         chips = (f"<span class='chip'>v nabídce: <b>{tis(nab_c)}</b> zápasů</span>" if nab_c else "") + f"<span class='chip'>úpravy modelu: <b>{_e(eta_txt)}</b></span><span class='chip'>stav: <b>{_e(stav)}</b></span>" + chips
-        out.append(f"<div class='bud-karta{'' if n else ' ts-cekani'}'><div class='bud-hlava'><h4>{_e(hezky_sport(d['nazev']))}</h4><span class='mut'>{hlava}</span></div>"
+        out.append(f"<div class='bud-karta{'' if n else ' ts-cekani'}'><div class='bud-hlava'><h4>{_e(hezky_sport(d['nazev']))} <span class='fz'>{'③ vlastní model' if n >= min_n else '② měření' if n else '① sběr dat'}</span></h4><span class='mut'>{hlava}</span></div>"
                    f"<div class='bud-rada'>{b1}{b2}{b3}</div><div class='bud-chips'>{chips}</div></div>")
     a = souhrn.get("analyzy") or {}
     c = a.get("celkem") or {}
