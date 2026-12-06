@@ -35,3 +35,10 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 ## Provoz
 - [ ] Cron-job.org: nový GitHub token do záhlaví Authorization (udělá uživatel).
 - [ ] Obnovit kopii databáze na OneDrive (poslední snímek z 27. 11.).
+
+## Tipsport (nový zdroj, 6. 12.)
+- [x] Zjištěno: z Actions 403 (neobcházet); v prohlížeči jde (strom /rest/offer/v6/sports, soutěže v3, detail zápasu v3/matches/<id> = všechny trhy a skupiny, analýzy /rest/analyses/v1/matches/<id>). Limit: ~1 dotaz za 1,5 s (při 0,3 s přišlo 429).
+- [x] tools/tipsport_sber.py (Playwright + Edge, bez dozoru, Release `tipsport-data`) – NEOTESTOVÁNO na PC.
+- [ ] Domácí PC: nainstalovat, ověřit jeden běh, naplánovat 2×/den (Plánovač úloh Windows).
+- [ ] Bot: stáhnout snímek z Release, uložit s kancelar=tipsport, vyhodnocení z výsledků Tipsportu, zvláštní model a report, měření úspěšnosti autorů analýz (ROI, TOP, trh, sport).
+- [ ] Přenos souborů z vestavěného prohlížeče Claude: druhé stažení se neuložilo (jen první) – bez dozoru nepoužitelné.
