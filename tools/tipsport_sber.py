@@ -1,3 +1,5 @@
+# VYŘAZENO 6. 12. 2026: nespouštět. Volá /rest API Tipsportu z automatizovaného prohlížeče, což Tipsport blokuje a neobchází se.
+# Sběr probíhá v naplánovaných úlohách v prohlížeči Claude na domácím PC (viz NASAZENI.md). Soubor zůstává jen jako historie.
 """Sběr nabídky a analýz Tipsportu na domácím PC (Windows), bez dozoru. Spouští se Plánovačem úloh 2x denně.
 
 Proč tady a ne v GitHub Actions: Tipsport z datacenter vrací 403 (ochrana proti botům; neobchází se). Skutečný prohlížeč na domácí IP projde.

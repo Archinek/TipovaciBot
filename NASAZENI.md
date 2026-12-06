@@ -94,4 +94,5 @@ Shrnutí celé relace na domácím PC (HP EliteBook 840 G5).
 - [ ] Vypnout uspávání notebooku nebo nastavit probuzení v 5:55.
 - [ ] Ověřit první ostrý běh 7. 12. (analýzy, NFL, zápasy bez analýz, doběh odspodu).
 - [ ] Napojit `analyzy.csv`, `detaily.csv` a `vysledky.csv` z OneDrive/`data/tipsport_rucne` do bot/tipsport.py (vyhodnocení analytiků a vedlejších trhů).
-- [ ] tools/tipsport_sber.py: oprava kódování výpisu (`sys.stdout.reconfigure(encoding="utf-8")`, pád na ⛔ v cp1250) – neaplikováno.
+- [x] tools/tipsport_sber.py je **vyřazen z používání** (volá `/rest` API z automatizovaného prohlížeče = přesně to, co Tipsport blokuje a co se neobchází). Sběr zůstává v naplánovaných úlohách v prohlížeči Claude na domácím PC. Skript v repozitáři jen jako historie, nespouštět.
+- [ ] Po prvním ostrém běhu 7. 12.: ověřit formát `vysledky.csv`, `vysledky_zavody.csv`, `analyzy.csv`, `detaily.csv` a napsat vyhodnocení 1X2 / analytiků v bot/tipsport.py přímo z těchto CSV (z `data/tipsport_rucne/<datum>/`), ne z Release snímků.
