@@ -46,3 +46,8 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - [ ] Doplnit: použít texty analýz (např. „rozhodčí nad hranicí v 7 z 11 zápasů“) k dohledání ukazatelů, které používají.
 - [ ] Neověřeno: jestli zrušené/void možnosti u Tipsportu mají v results příznak (teď se bere winning=false jako prohra).
 - [x] Přenos souborů z vestavěného prohlížeče Claude: druhé stažení se neuložilo (jen první) – bez dozoru nepoužitelné; proto samostatný skript.
+
+## Modely po kancelářích (rozhodnuto 6. 12.)
+- Jeden kód, oddělená data a měření: každá příležitost nese kancelář (Fortuna / Tipsport). Pravděpodobnostní model (síla týmů, forma…) je společný tam, kde jde o stejné zápasy; **kalibrace p, prahy, výběr trhů a Pyramida/tikety se počítají pro každou kancelář zvlášť** (jiné kurzy a trhy).
+- Tipsport zatím jen měří (sekce v reportu, budíky po sportech, min. vzorek 2 000 na sport). Vlastní prahy a model až bude data; do té doby sázky na Tipsportu nenavrhujeme.
+- Ruční sběr hlavních kurzů z druhého PC (data/tipsport_rucne/<datum>/nabidka.csv, zavody.csv) se zobrazuje v sekci Tipsport; úplné trhy a výsledky až se skriptem tools/tipsport_sber.py.

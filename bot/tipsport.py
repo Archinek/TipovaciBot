@@ -207,12 +207,47 @@ def nacti_souhrn():
         return {}
 
 
-def sekce_html(souhrn, min_n=2000):
+def nacti_rucni(zaklad=None):
+    """Nejnovější ruční sběr hlavních kurzů (data/tipsport_rucne/<datum>/nabidka.csv): {datum, sporty: {sport: zápasů}, zapasu, zavodu}. Bez souboru prázdný výsledek."""
+    import csv
+    import pathlib
+    z = pathlib.Path(zaklad) if zaklad else config.DATA / "tipsport_rucne"
+    try:
+        dny = sorted(d for d in z.iterdir() if d.is_dir())
+    except OSError:
+        return {}
+    for d in reversed(dny):
+        f = d / "nabidka.csv"
+        if not f.exists():
+            continue
+        sporty = {}
+        with open(f, encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                sporty[r.get("sport") or "?"] = sporty.get(r.get("sport") or "?", 0) + 1
+        zav = 0
+        fz = d / "zavody.csv"
+        if fz.exists():
+            with open(fz, encoding="utf-8") as fh:
+                zav = len({r.get("udalost") for r in csv.DictReader(fh)})
+        return {"datum": d.name, "sporty": sporty, "zapasu": sum(sporty.values()), "zavodu": zav}
+    return {}
+
+
+def sekce_html(souhrn, min_n=2000, rucni=None):
     """Sekce reportu o Tipsportu: budíky po sportech (vzorek, kalibrace, ROI), rodiny trhů a porovnání analytiků. Bez dat vypíše stav sběru."""
     from .report_prehled import _budik, _e, tis
     ok, bad, acc = "var(--ok)", "var(--bad)", "var(--acc)"
     if not souhrn or not souhrn.get("sporty"):
         nab = (souhrn or {}).get("nabidka") or {}
+        ruc = rucni if rucni is not None else nacti_rucni()
+        if ruc.get("zapasu"):
+            r = [f"<p class='mut'>Sběr Tipsportu se teprve rozbíhá: vyhodnocení čeká na první výsledky. Poslední sebraná nabídka ({_e(ruc['datum'])}): <b>{tis(ruc['zapasu'])}</b> zápasů s hlavními kurzy a "
+                 f"<b>{tis(ruc['zavodu'])}</b> závodů a dlouhodobých sázek. Úplné trhy (karty, fauly, hráči…) přijdou až s plným sběrem.</p>",
+                 "<div class='w'><table><tr><th>Sport</th><th>Zápasů v nabídce</th></tr>"]
+            for sp, n in sorted(ruc["sporty"].items(), key=lambda x: -x[1]):
+                r.append(f"<tr><td>{_e(sp)}</td><td>{n}</td></tr>")
+            r.append("</table></div>")
+            return "".join(r)
         return ("<p class='mut'>Sběr Tipsportu se teprve rozbíhá. "
                 + (f"Zatím je v posledních snímcích {tis(nab.get('zapasu_v_poslednich_snimcich', 0))} zápasů, vyhodnocení čeká na první výsledky." if nab else "Zatím nepřišel žádný snímek z domácího PC.") + "</p>")
     out = ["<p class='mut'>Vlastní nabídka a výsledky Tipsportu (sběr z domácího PC, od 6. 12. 2026). Měří se zvlášť od Fortuny, na všech vyhodnocených příležitostech při kurzu 1,05 až 8. "

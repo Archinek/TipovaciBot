@@ -1096,3 +1096,15 @@ def test_tipsport_zpracuj_a_sekce(tmp_path, monkeypatch):
     h = tipsport.sekce_html(s)
     assert "Fotbal" in h and "bud" in h and "Analytici" in h
     assert "rozbíhá" in tipsport.sekce_html({})
+
+
+def test_tipsport_rucni_nabidka_v_sekci(tmp_path):
+    from bot import tipsport
+    d = tmp_path / "2026-12-06"
+    d.mkdir()
+    (d / "nabidka.csv").write_text("sport,soutez,zapas,cas,k1,k10,k0,k02,k2,url,id\nfotbal,L,A - B,2026-12-06 13:00,1.6,1.1,3.8,2.3,5.5,u,1\nfotbal,L,C - D,2026-12-06 15:00,1.3,1.0,5.3,3.4,9.0,u,2\ntenis,T,E - F,2026-12-06 16:00,1.5,,,,2.6,u,3\n", encoding="utf-8")
+    (d / "zavody.csv").write_text("sport,soutez,udalost,cas,trh,moznost,kurz,url\nskoky,S,Wisla,2026-12-06 14:20,Vítěz,X,2.7,u\nskoky,S,Wisla,2026-12-06 14:20,Vítěz,Y,5.5,u\n", encoding="utf-8")
+    r = tipsport.nacti_rucni(tmp_path)
+    assert r["zapasu"] == 3 and r["zavodu"] == 1 and r["sporty"]["fotbal"] == 2
+    h = tipsport.sekce_html({}, rucni=r)
+    assert "fotbal" in h and "Zápasů v nabídce" in h
