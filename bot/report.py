@@ -361,30 +361,33 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
     pr_ts = prehled[i_tip:i_jist] + prehled[i_den:]                   # Tipsport (kde se sází): 1.30+, denní tiket
     kap = kapital.sekce(kapital.kandidati(univ, jist, [_z_fort(f) for f in vd + fild]), cfg)
     sekce = [("fort", f) for f in vd + fild] + [("univ", c) for c in (univ or [])] + [("univ", c) for c in (jist or [])]
-    nav = ("<nav><a href='#vcera'>Včera</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a><a href='#uc'>Učení</a></nav>")
+    nav = ("<nav><a href='#vcera'>Včera</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a></nav>")
     nav_ts = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#tip'>Tipsport 1.30+</a><a href='#den'>Denní tiket</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a><a href='#ts'>Nabídka a budíky</a></nav>")
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
-    dalsi = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_tab_uceni(uceni, model_text)}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
-             f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>"
-             f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
+    dalsi_u = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_tab_uceni(uceni, model_text)}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
+               f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
+    dalsi_f = f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>"
+    dalsi = dalsi_u + dalsi_f
     ts_sekce = f"<h2 id='ts'>🟦 Tipsport: vlastní nabídka, měřeno zvlášť</h2>{tipsport.sekce_html(tipsport.nacti_souhrn())}"
     hlava = f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
     if cast == "uvod":
         return (hlava + f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1><p class='mut'>Vyber sázkovou kancelář.</p>"
                 f"{_rozcestnik(uceni, cfg, datum)}{vc}</div></body></html>")
-    if cast in ("fortuna", "tipsport"):
+    if cast in ("fortuna", "tipsport", "uceni"):
         zpet = f"<a href='{datum}.html'>⬅ Rozcestník</a> · <a href='../index.html'>Archiv</a>"
         if cast == "fortuna":
-            obsah = f"<h1>🟧 Fortuna · {datum}</h1>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni, 'fortuna')}<h2 id='fortuna'>Tipy a učení</h2>{pr_fort}{dalsi}"
+            obsah = f"<h1>🟧 Fortuna · {datum}</h1>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni, 'fortuna')}<h2 id='fortuna'>Dnešní tipy</h2>{pr_fort}{dalsi_f}"
+        elif cast == "uceni":
+            obsah = f"<h1>📈 Učení bota · {datum}</h1>{dalsi_u}"
         else:
             obsah = (f"<h1>🟦 Tipsport · {datum}</h1>{nav_ts}{report_prehled.pyramida_stav(uceni)}{report_prehled.vcera(uceni, 'tipsport')}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}"
                      f"<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}")
         return hlava + f"<body><div class='c'>{zpet}{obsah}</div>{report_prehled.SCRIPT}</body></html>"
     return (f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
             f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1>{_rozcestnik(uceni, cfg)}"
-            f"<div class='panel on' data-k='fortuna'>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni, 'fortuna')}<h2 id='fortuna'>🟧 Fortuna: tipy a učení</h2>{pr_fort}{dalsi}</div>"
+            f"<div class='panel on' data-k='fortuna'>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni, 'fortuna')}<h2 id='fortuna'>🟧 Fortuna: tipy a učení</h2>{pr_fort}{dalsi_f}{dalsi_u}</div>"
             f"<div class='panel' data-k='tipsport'>{nav_ts}{report_prehled.pyramida_stav(uceni)}{report_prehled.vcera(uceni, 'tipsport')}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}</div></div>"
             f"{report_prehled.SCRIPT}{_PANELY_JS}</body></html>")
 
@@ -405,10 +408,12 @@ def _rozcestnik(uceni, cfg=None, datum=None):
     roi = (sum(v["roi"] * v["n"] for v in sp.values()) / n) if n else None
     ts = tipsport.stav_kancelare()
     kancelare = [
-        ("🟧 Fortuna", "#fortuna", [("vyhodnocených sázek", f"{n:,}".replace(",", " ")), ("sportů", str(len(sp))), ("ROI (stejný vklad)", (f"{roi * 100:+.1f} %" if roi is not None else "–"))],
-         "dnešní tipy, Pyramida, tikety, učení po sportech"),
+        ("🟧 Fortuna", "#fortuna", [("sportů v učení", str(len(sp))), ("ROI (stejný vklad)", (f"{roi * 100:+.1f} %" if roi is not None else "–"))],
+         "dnešní tipy: value drop, Fildův tip, nejjistější, včerejšek"),
         ("🟦 Tipsport", "#tipsport", [("zápasů v nabídce", f"{ts['nabidka']:,}".replace(",", " ")), ("sportů", str(ts["sportu"])), ("vyhodnocených sázek", f"{ts['vyhodnoceno']:,}".replace(",", " "))],
-         "vlastní nabídka a výsledky, budíky po sportech, analytici"),
+         "Pyramida, tikety, kapitál, vlastní nabídka, budíky po sportech, analytici"),
+        ("📈 Učení bota", "#uceni", [("vyhodnocených sázek", f"{n:,}".replace(",", " ")), ("sportů s modelem", str(len(sp))), ("ROI (stejný vklad)", (f"{roi * 100:+.1f} %" if roi is not None else "–"))],
+         "přehled učení, kalibrace modelu, budíky po sportech, bilance"),
     ]
     karty = "".join(f"<a href='{(f'{datum}_{h[1:]}.html' if datum else h)}' data-k='{h[1:]}'><h3>{t}</h3>" + "".join(f"<div class='r'><span>{a}</span><b>{b}</b></div>" for a, b in rad) + f"<div class='pozn'>{pz}</div></a>" for t, h, rad, pz in kancelare)
     return f"<div class='rozc'>{karty}</div>"

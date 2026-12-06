@@ -515,7 +515,7 @@ def sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl=None, ka
     celkem = store.metriky(rows)
     podle_tieru = store.metriky_podle(rows, "tier")
     podle_sportu = store.metriky_podle(rows, "sport")
-    for pripona, cast in (("", "uvod"), ("_fortuna", "fortuna"), ("_tipsport", "tipsport")):
+    for pripona, cast in (("", "uvod"), ("_fortuna", "fortuna"), ("_tipsport", "tipsport"), ("_uceni", "uceni")):
         (config.DOCS / "reports" / f"{datum}{pripona}.html").write_text(
             report.sestav_report(datum, picks, vyrazene, vcera, {"vše": celkem, **podle_tieru}, nast["zona"],
                                  dopl=dopl, kalib=kalib, fort=fort, univ=univ, tik=tik, jist=jist, cfg=cfg, uceni=uceni, model_text=model_text, cast=cast),
