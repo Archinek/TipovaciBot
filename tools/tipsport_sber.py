@@ -30,11 +30,17 @@ class Blok(Exception):
 
 def get(page, url):
     """GET z kontextu stránky (stejné cookies a hlavičky jako prohlížeč). -> (status, json|None)"""
-    time.sleep(PAUZA)
-    r = page.evaluate("async u => { const r = await fetch(u, {credentials: 'include'}); let j = null; try { j = await r.json() } catch (e) {} return [r.status, j] }", url)
-    if r[0] in (403, 429):
-        raise Blok(f"{r[0]} u {url}")
-    return r[0], r[1]
+    for pokus in range(3):                                 # výpadek 5xx nebo sítě se zkusí znovu; 403/429 končí hned
+        time.sleep(PAUZA * (1 + 2 * pokus))
+        try:
+            r = page.evaluate("async u => { const r = await fetch(u, {credentials: 'include'}); let j = null; try { j = await r.json() } catch (e) {} return [r.status, j] }", url)
+        except Exception:
+            continue
+        if r[0] in (403, 429):
+            raise Blok(f"{r[0]} u {url}")
+        if r[0] < 500:
+            return r[0], r[1]
+    return 0, None
 
 
 def soutezi(strom):
@@ -88,7 +94,7 @@ def sber(vystup, max_zapasu, jen_nove, log=print):
             ids = soutezi(j["data"])
             log(f"soutěží: {len(ids)}")
             prehled = zapasy_soutezi(page, ids, log)
-            cil = [m for m in prehled.values() if not m.get("race") and m["id"] not in uz][:max_zapasu]
+            cil = [m for m in prehled.values() if m["id"] not in uz][:max_zapasu]          # i dlouhodobé sázky (race): kompletní nabídka
             log(f"zápasů: {len(prehled)}, ke stažení detailu: {len(cil)}")
             for k, m in enumerate(cil, 1):
                 st, j = get(page, f"/rest/offer/v3/matches/{m['id']}")
@@ -106,8 +112,13 @@ def sber(vystup, max_zapasu, jen_nove, log=print):
                             break
                         strana += 1
                 data["zapasy"][str(m["id"])] = rec
+                if len(rec["analyzy"]) < j["match"].get("analysesCount", 0):
+                    data.setdefault("neuplne_analyzy", []).append(m["id"])
                 if k % 100 == 0:
                     log(f"detail {k}/{len(cil)}")
+            data["kontrola"] = {"soutezi": len(ids), "zapasu_v_prehledu": len(prehled), "detail_stazen": len(data["zapasy"]), "detail_chybi": [m["id"] for m in cil if str(m["id"]) not in data["zapasy"]][:200],
+                                "analyz": sum(len(r["analyzy"]) for r in data["zapasy"].values())}
+            log(f"kontrola: {data['kontrola']['detail_stazen']}/{len(cil)} detailů, chybí {len(data['kontrola']['detail_chybi'])}, analýz {data['kontrola']['analyz']}")
         except Blok as e:
             data["chyba"] = str(e)
             log(f"⛔ Tipsport nás zastavil ({e}); ukládám, co je hotové")
