@@ -91,6 +91,8 @@ def sber(vystup, max_zapasu, jen_nove, log=print):
         page.wait_for_timeout(4000)
         try:
             st, j = get(page, "/rest/offer/v6/sports?fromResults=false&withLive=false&mySelectionWithLiveMatches=false")
+            sa, ja = get(page, "/rest/analyses/v1/authors/top?interval=YEAR")          # žebříček Top autorů za 365 dní (zisk, ROI, počet analýz, aktivní analýzy)
+            data["top_autori_rok"] = (ja or {}).get("ranking") if sa == 200 else None
             ids = soutezi(j["data"])
             log(f"soutěží: {len(ids)}")
             prehled = zapasy_soutezi(page, ids, log)
