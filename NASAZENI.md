@@ -40,7 +40,7 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - [x] Zjištěno: z Actions 403 (neobcházet); ve skutečném prohlížeči jde. Rozhraní: strom /rest/offer/v6/sports, soutěže /rest/offer/v3/competitions/<id>/matches, detail zápasu /rest/offer/v3/matches/<id> (všechny trhy a skupiny Vše/Hráči/Góly/Speciály...), výsledky /rest/offer/v3/matches/<id>?fromResults=true (u možností příznak winning), analýzy /rest/analyses/v1/matches/<id>, žebříček /rest/analyses/v1/authors/top?interval=YEAR, profil autora /rest/community/v3/recommended-clients/<id>/history. Tempo ~1 dotaz za 1,5 s (při 0,3 s přišlo 429).
 - [x] tools/tipsport_sber.py (Playwright + Edge, bez dozoru): nabídka s analýzami + výsledky zápasů z posledních dní, nahrává do Release `tipsport-data`. NEOTESTOVÁNO na domácím PC (logika dotazů ověřena v prohlížeči).
 - [x] bot/tipsport.py: stažení snímků z Release, vyhodnocení z výsledků Tipsportu, souhrn po sportech a rodinách trhů (data/tipsport/souhrn.json, jen malý soubor v gitu), sekce „Tipsport“ v reportu s budíky; morning.yml má krok před spuštěním bota.
-- [ ] Domácí PC (HP EliteBook, DESKTOP-ATK2E4V): jednorázově Python + playwright + gh auth, vypnout uspávání (powercfg + víko), test `--max 20`, pak Plánovač úloh denně ~05:00 s `--nahrat`.
+- [x] Domácí PC (HP EliteBook, DESKTOP-ATK2E4V): Python 3.12 + playwright, Git, gh (přihlášeno jako Archinek) nainstalováno 6. 12. Test skriptu: **403 i z domácího PC** (headless Edge) → skript nahrazen sběrem v prohlížeči Claude, viz sekce „Tipsport – domácí PC“ níže. Zbývá: vypnout uspávání (powercfg + víko).
 - [ ] Zvláštní model pro Tipsport a pro Fortunu (dva modely): až bude vzorek (min. 2 000 vyhodnocených na sport). Do té doby se jen měří. Report má sekci Tipsport zvlášť; přepínač kanceláří v hlavní části až bude Tipsport mít tipy.
 - [ ] Analytici: souhrn je v reportu (ROI při kurzu zveřejnění vs. aktuální). Rozbor 6. 12. (TOP 30, 5 676 analýz, posledních ~190 u každého): trefa 53 %, ROI +8,1 % při kurzu zveřejnění, kurz se do uzavření zkrátil v průměru o 11,5 % (při aktuálním kurzu zhruba −4 %). Rodiny: fauly +20,5 %, karty +18 %, tenisová esa +13 %, hráč body/asistence +9,6 %, vítěz +7,9 %, střely −0,4 %, hráč gól −10,8 %, rohy −9,7 %. Část vzorku se překrývá s obdobím, podle kterého byli autoři vybráni. Další krok: sázet jen na rodiny, které vycházejí, a ověřit na vlastním kurzu.
 - [ ] Doplnit: použít texty analýz (např. „rozhodčí nad hranicí v 7 z 11 zápasů“) k dohledání ukazatelů, které používají.
@@ -51,3 +51,47 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - Jeden kód, oddělená data a měření: každá příležitost nese kancelář (Fortuna / Tipsport). Pravděpodobnostní model (síla týmů, forma…) je společný tam, kde jde o stejné zápasy; **kalibrace p, prahy, výběr trhů a Pyramida/tikety se počítají pro každou kancelář zvlášť** (jiné kurzy a trhy).
 - Tipsport zatím jen měří (sekce v reportu, budíky po sportech, min. vzorek 2 000 na sport). Vlastní prahy a model až bude data; do té doby sázky na Tipsportu nenavrhujeme.
 - Ruční sběr hlavních kurzů z druhého PC (data/tipsport_rucne/<datum>/nabidka.csv, zavody.csv) se zobrazuje v sekci Tipsport; úplné trhy a výsledky až se skriptem tools/tipsport_sber.py.
+
+## Tipsport – domácí PC, sběr v prohlížeči Claude (relace 6. 12.)
+Shrnutí celé relace na domácím PC (HP EliteBook 840 G5).
+
+### Co platí
+- Sběr Tipsportu běží jako **naplánované úlohy Claude** (aplikace Claude, záložka Code) ve vestavěném prohlížeči, „jako uživatel“: jen veřejné stránky, žádné volání `/rest` API, žádný Python/Playwright, nepřihlašovat se, nic nesázet. Při blokaci zapsat a skončit, nic neobcházet.
+- Úlohy jsou uložené v `C:\Users\uživatel\.claude\scheduled-tasks\<id>\SKILL.md`.
+- Úlohy běží jen když je **PC zapnuté, nespí a aplikace Claude je spuštěná**; zmeškaný běh se doběhne po probuzení. Spotřebovávají **limit použití Claude** – jeden plný ranní běh (nabídka + 30 detailů) dnes vyčerpal zbytek limitu.
+- **Hlavní úložiště: OneDrive** `C:\Users\uživatel\OneDrive\eurotrip\TipovaciBot_Tipsport\<datum>\` (přístupné z druhého PC / druhého bota). Kopie v repozitáři `data/tipsport_rucne/<datum>/`. Úlohy na začátku ověří/spustí OneDrive a na konci čekají na synchronizaci (atribut ReparsePoint), případně OneDrive restartují; výsledek je řádek „OneDrive: synchronizováno / NESYNCHRONIZOVÁNO“ v souhrnu.
+- Git na tomto PC funguje jen ve scratchpadu relace (jinde zákaz zápisu / příliš dlouhé cesty) – úlohy klonují do `<scratchpad>\tb`.
+
+### Úloha `tipsport-nocni-vysledky` (denně 6:00)
+- `/vysledky`, každý sport, jen zápasy „Včera“ → `vysledky.csv` (sport,soutez,zapas,cas,skore,skore_casti), závody → `vysledky_zavody.csv` (sport,soutez,udalost,cas,poradi,zavodnik).
+- Párování s ranní `nabidka.csv` / `zavody.csv`, nespárované do `nesparovane.txt`, souhrn `souhrn_vysledky.txt`.
+
+### Úloha `tipsport-ranni-nabidka` (denně 6:30)
+1. Nabídka s filtrem **Dnes + Bez LIVE zápasů**, sporty z levého menu **odspodu** (volejbal, šipky, … fotbal poslední), URL `/kurzy/<sport>?timeFilter=form.period.today&limit=400` (limit 3000 stránku zamrazil) → `nabidka.csv` (sport,soutez,zapas,cas,k1,k10,k0,k02,k2,url,id).
+2. Závody a dlouhodobé sázky jen z přehledu → `zavody.csv`.
+3. **Analýzy** (před detaily): přehled `/analyzy` s filtrem Dnes + Předzápasové, náhradně `/analyzy?matchId=<id>` → `analyzy.csv` (id_zapasu,sport,soutez,zapas,cas,autor,odznak,autor_zisk,autor_roi,autor_top,stari,tip_trh,tip_moznost,kurz_zadani,kurz_aktualni,vsazeno_kc,duvera,inspirace,url_analyzy,text) a `pocty_analyz.csv` (počet analýz ke každému zápasu, 0 = bez analýzy).
+4. **Úplné detaily** (všechny záložky trhů, „Zobrazit vše“) max. 30 zápasů: (1) všechna NFL, (2) hokej a fotbal nejvyšších soutěží **bez analýzy**, (3) hokej/fotbal s 1–2 analýzami, (4) doplňkové sporty → `detaily.csv` (id,sport,soutez,zapas,cas,skupina,trh,moznost,kurz), zapisuje se na OneDrive po každém zápasu. Kurzy se nikdy nedopočítávají.
+5. **Texty analýz** (max. 1000 znaků, stránka `/analyzy/<slug>/<id>`): všechny analýzy NFL + první 3 u 5 zápasů s nejvíce analýzami.
+6. Uložení na OneDrive (starší soubory přejmenovat s příponou _HHMM), kopie do GitHubu, `souhrn_nabidka.txt`, kontrola synchronizace.
+7. **Doběh odspodu**: další zápasy bez detailu od spodu nabídky nahoru, dokud není hotovo vše nebo nedojde limit; po každém zápasu zápis na OneDrive a řádek „Doběh odspodu: hotovo N…“ v souhrnu.
+
+### Výsledky 6. 12.
+- Ruční snímek: `data/tipsport_rucne_2026-12-06.csv` (731 zápasů, commit 3e78e4d).
+- Test ranní úlohy (12:05–12:25): 671 zápasů, 100 událostí závodů, bez blokace.
+- Test s detaily (13:10–13:27): 614 zápasů, 110 řádků závodů, detaily 30 hokejových zápasů = 22 484 kurzů. Pak došel limit Claude → analýzy a GitHub nedoběhly (proto analýzy přesunuty před detaily a zápis průběžný). Odchylky toho běhu: četl jen záložku „Vše“ a u části zápasů dopočítal chybějící kurz 1/2 (nyní zakázáno).
+- Struktura analýz ověřena na Tottenham – Arsenal (29 analýz, vše na jedné stránce `/analyzy?matchId=8285859`).
+
+### Rozhodnutí a co nejde
+- **API Tipsportu se neobchází**: 403 z Actions i z domácího PC (detekce automatizace, ne IP) → žádný VPN tunel, proxy, převzetí cookies ani skript v otevřené stránce. Hromadné stahování všech vedlejších trhů všech zápasů najednou se nedělá; rozsah je dán prioritami a limitem.
+- **Placené zdroje (prověřeno 6. 12.)**:
+  - Odds-API.io má Tipsport.cz (i iFortuna CZ, Chance.cz), od $65/měs. (2 kanceláře), ale u Tipsportu jen 8 sportů a 9 trhů (hokej 7, fotbal 4 – žádné fauly, střely, rohy, karty, žádné NFL a doplňkové sporty, žádné analýzy); není oficiální partner Tipsportu. Hodí se jen jako náhrada hlavních kurzů pro úsporu limitu.
+  - The Odds API Tipsport ani Fortunu nemá.
+  - Sportradar / Betgenius / TXODDS = B2B smlouvy pro provozovatele, pro projekt nevhodné.
+  - Oficiální cesta: požádat Tipsport o datový přístup.
+- Doporučení: nechat PC zapnuté (spánek ze sítě vypnout, víko „Nedělat nic“) a aplikaci Claude spuštěnou; při potřebě většího rozsahu navýšit plán Claude.
+
+### Otevřené
+- [ ] Vypnout uspávání notebooku nebo nastavit probuzení v 5:55.
+- [ ] Ověřit první ostrý běh 7. 12. (analýzy, NFL, zápasy bez analýz, doběh odspodu).
+- [ ] Napojit `analyzy.csv`, `detaily.csv` a `vysledky.csv` z OneDrive/`data/tipsport_rucne` do bot/tipsport.py (vyhodnocení analytiků a vedlejších trhů).
+- [ ] tools/tipsport_sber.py: oprava kódování výpisu (`sys.stdout.reconfigure(encoding="utf-8")`, pád na ⛔ v cp1250) – neaplikováno.
