@@ -1065,3 +1065,10 @@ def test_najdi_prohozeny_zapas():
     assert n and n["swap"] and (n["h"], n["a"]) == (2, 0)
     assert vf.rozhodni("Vítěz zápasu", "Young Tigeres", n)[0] == "1"
     assert vf.rozhodni("Vítěz zápasu", "1", n)[0] is None
+
+
+def test_tipsport_zkrat():
+    from bot import tipsport
+    z = tipsport.zkrat({"zapasy": [{"id": 1, "nameFull": "A - B", "superSport": "Fotbal", "sport": "Fotbal", "competition": "Liga", "dateClosed": "2026-12-06T15:30:00.000+01:00",
+                                      "countEventTables": 11, "oppRows": [{"oppsTab": [{"type": "1", "odd": 1.5, "bettingEnabled": True}, {"type": "2", "odd": 2.5, "bettingEnabled": False}]}]}]})
+    assert z[0]["start"].startswith("2026-12-06T14:30") and z[0]["hlavni"] == [["1:1.5"]] and not z[0]["dlouhodobe"]
