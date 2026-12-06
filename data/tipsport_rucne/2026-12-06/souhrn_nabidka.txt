@@ -1,0 +1,36 @@
+Tipsport – ranní nabídka 2026-12-06 (sběr cca 12:05–12:25, vestavěný prohlížeč, jen veřejné stránky, bez API)
+
+ZÁPASY (nabidka.csv) – celkem 671 zápasů s kompletními kurzy, u všech url + id
+  fotbal 207, lední hokej 121, basketbal 105, tenis 62, stolní tenis 56,
+  esporty 40 (CS 17, Dota 2 8, Valorant 4, CoD 4, LoL 3, WC3 3, AoV 1),
+  volejbal 29, házená 24, americký fotbal 12, nohejbal 4, florbal 3,
+  šipky 2, bandy 2, rugby 2, snooker 1, šachy 1
+  Bez dnešní nabídky s kurzy: badminton (jediný zápas bez kurzů), squash (nic).
+  Vynecháno: zápasy, které už běžely živě, a řádky bez všech kurzů
+  (např. extrémní favorité s chybějícím kurzem, fotbal Always Ready, Johor DT apod.).
+
+ZÁVODY A DLOUHODOBÉ SÁZKY (zavody.csv) – 100 událostí, 1473 kurzů
+  Plně přečtené stránky událostí (všechny vypsané trhy):
+    Skoky Wisla HS 134 (345 kurzů), Alpské lyžování Beaver Creek obří slalom M (269),
+    F1 VC Abu Dhabi (239), Biatlon Hochfilzen štafeta M (233),
+    Běh na lyžích Trondheim skiatlon Ž (110), ELH 2026/27 celkově (102),
+    Boby Innsbruck čtyřbob M (64), Golf Hero World Challenge (34)
+  Jen z přehledu (1 viditelná možnost / favorit, stránky neotevřeny):
+    40 dostihů (Cork, Dos Hermanas, Huntingdon, Kelso, Pisa, Turffontein),
+    42 dlouhodobých sázek (fotbalové ligy celkově, NHL/NBA/NFL celkově, divize,
+    MVP apod., Maxa liga, slovenská, německá a rakouská liga), 10 kol PUBG / PUBG Mobile.
+
+ULOŽENO
+  OneDrive: C:\Users\uživatel\OneDrive\eurotrip\TipovaciBot_Tipsport\2026-12-06\
+    nabidka.csv, zavody.csv, souhrn_nabidka.txt
+    (starší nabidka.csv z běhu v 10:51 přejmenována na nabidka_1051.csv – zachována)
+  GitHub: Archinek/TipovaciBot, data/tipsport_rucne/2026-12-06/
+
+CO SE NEPODAŘILO / OMEZENÍ
+  - Dostihy a většina dlouhodobých sázek nebyly rozkliknuty (kvůli rozsahu – přes 90 stránek,
+    stránky dlouhodobých sázek obsahují dlouhá fóra); v zavody.csv je jen 1 řádek na událost,
+    trh je označen „jen favorit z přehledu“ / „jen 1 možnost z přehledu“.
+  - NHL „Kanadské body hráče“ a NFL „Postup do play-off“ neměly v přehledu žádnou možnost – vynechány.
+  - Url zápasů jsou sestavené ze jména (slug) + id z odkazů /kurzy/zapas/…; id je ověřené z odkazů,
+    u dostihů Kelso 2–7, Pisa a Turffontein id nezjištěno (url = přehled dostihů).
+  - Žádná blokace ani chyba stránky Tipsportu.
