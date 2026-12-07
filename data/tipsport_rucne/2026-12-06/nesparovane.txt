@@ -1,0 +1,85 @@
+NespĂˇrovanĂ© zĂˇpasy z nabidka.csv (bez vĂ˝sledku ve vysledky.csv):
+Tenis | ATP Rio De Janeiro - antuka(challenger) | Bruno Bruno Vieira Alves Malacarne - Aguilar Cardozo Federico | 2026-12-06 18:00
+Tenis | ATP Rio De Janeiro - antuka(challenger) | Pagotto Victor - Zormann Marcelo | 2026-12-06 18:00
+Tenis | ATP Rio De Janeiro - antuka(challenger) | Bogo Enrique - Cundom Julian | 2026-12-06 20:00
+Tenis | ATP Rio De Janeiro - antuka(challenger) | Tenti Fermin - Wong Tsz Fu | 2026-12-06 20:00
+
+NespĂˇrovanĂ© udĂˇlosti z zavody.csv (bez poĹ™adĂ­/vĂ˝sledku): 78
+Házená | ME 2026 - POL+ROU+CZE+SVK+TUR | ME 2026 - celkově | 2026-12-06 15:30 | /kurzy/zapas/hazena-me-2026-celkove/8780681
+Házená | ME 2026 - POL+ROU+CZE+SVK+TUR | ME 2026 - nejlepší střelkyně Česko | 2026-12-06 18:00 | /kurzy/zapas/hazena-me-2026-nejlepsi-strelkyne-cesko/8839752
+Fotbal | 1. anglická liga | 1.anglická f.l. 2026/2027 - celkově | 2026-12-06 15:00 | /kurzy/zapas/fotbal-1anglicka-fl-20262027-celkove/8058618
+Fotbal | 1. španělská liga | 1.španělská f.l. 2026/2027 - celkově | 2026-12-06 14:00 | /kurzy/zapas/fotbal-1spanelska-fl-20262027-celkove/8087923
+Fotbal | 1. řecká liga | 1. řecká f.l. 2026/2027 – celkově | 2026-12-06 16:30 | /kurzy/zapas/fotbal-1-recka-fl-20262027--celkove/8346977
+Lední hokej | NHL | NHL 2026/2027 - celkově | 2026-12-06 21:00 | /kurzy/zapas/ledni-hokej-nhl-20262027-celkove/8210341
+Lední hokej | NHL | NHL - Metropolitní divize (základní část) | 2026-12-06 21:00 | /kurzy/zapas/ledni-hokej-nhl-metropolitni-divize-zakladni-cast/8361402
+Lední hokej | NHL | NHL - Pacifická divize (základní část) | 2026-12-06 21:00 | /kurzy/zapas/ledni-hokej-nhl-pacificka-divize-zakladni-cast/8361371
+Lední hokej | NHL | Prezidentská trofej | 2026-12-06 21:00 | /kurzy/zapas/ledni-hokej-prezidentska-trofej/8361403
+Lední hokej | NHL | NHL - Centrální divize (základní část) | 2026-12-06 23:00 | /kurzy/zapas/ledni-hokej-nhl-centralni-divize-zakladni-cast/8361392
+Lední hokej | NHL | NHL - Atlantická divize (základní část) | 2026-12-07 01:00 | /kurzy/zapas/ledni-hokej-nhl-atlanticka-divize-zakladni-cast/8361370
+Lední hokej | NHL | Kanadské body hráče (základní část, hráč musí odehrát aspoň 75 zápasů) | 2026-12-07 01:00 | /kurzy/zapas/ledni-hokej-kanadske-body-hrace-zakladni-cast-hrac-musi-odehrat-aspon-75-zapasu/8594050
+Lední hokej | Česká Tipsport extraliga | Tipsport ELH 2026/2027 - celkově | 2026-12-06 15:00 | /kurzy/zapas/ledni-hokej-tipsport-elh-20262027-celkove/8062793
+Lední hokej | Česká Tipsport extraliga | Tipsport ELH 2026/2027 - základní část | 2026-12-06 15:00 | /kurzy/zapas/ledni-hokej-tipsport-elh-20262027-zakladni-cast/8262140
+Lední hokej | Slovenská Tipsport liga | Slovenská Tipsport liga 2026/2027 - celkově | 2026-12-06 15:30 | /kurzy/zapas/ledni-hokej-slovenska-tipsport-liga-20262027-celkove/8371541
+Lední hokej | Slovenská Tipsport liga | Slovenská Tipsport liga 2026/2027 - základní část | 2026-12-06 15:30 | /kurzy/zapas/ledni-hokej-slovenska-tipsport-liga-20262027-zakladni-cast/8371540
+Lední hokej | Česká Maxa liga | Česká Maxa liga 2026/2027 - celkově | 2026-12-06 15:00 | /kurzy/zapas/ledni-hokej-ceska-maxa-liga-20262027-celkove/8366733
+Lední hokej | Česká Maxa liga | Česká Maxa liga 2026/2027 - základní část | 2026-12-06 15:00 | /kurzy/zapas/ledni-hokej-ceska-maxa-liga-20262027-zakladni-cast/8366732
+Lední hokej | Německá liga | Německá h.l. 2026/2027 - celkově | 2026-12-06 14:00 | /kurzy/zapas/ledni-hokej-nemecka-hl-20262027-celkove/8367747
+Lední hokej | Německá liga | Německá h.l. 2026/2027 - základní část | 2026-12-06 14:00 | /kurzy/zapas/ledni-hokej-nemecka-hl-20262027-zakladni-cast/8367748
+Lední hokej | Rakouská liga | Rakouská h.l. 2026/2027 - celkově | 2026-12-06 15:30 | /kurzy/zapas/ledni-hokej-rakouska-hl-20262027-celkove/8406645
+Lední hokej | Rakouská liga | Rakouská h.l. 2026/2027 - základní část | 2026-12-06 15:30 | /kurzy/zapas/ledni-hokej-rakouska-hl-20262027-zakladni-cast/8406644
+Tenis | ATP Nonthaburi - tvrdý p. | Malaszszak Markus - Uchiyama Yasutaka | 2026-12-07 06:50 | /kurzy/zapas/tenis-malaszszak-markus-uchiyama-yasutaka/8851071
+Tenis | ATP Nonthaburi - tvrdý p. | Milic Ognjen - Strombachs Robert | 2026-12-07 06:50 | /kurzy/zapas/tenis-milic-ognjen-strombachs-robert/8851067
+Tenis | ATP Nonthaburi - tvrdý p. | Singh Karan - Bouzige Moerani | 2026-12-07 06:50 | /kurzy/zapas/tenis-singh-karan-bouzige-moerani/8851066
+Basketbal | NBA | NBA 2026/2027 - celkově | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-20262027-celkove/8353518
+Basketbal | NBA | NBA - Atlantická divize (základní část) | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-atlanticka-divize-zakladni-cast/8353469
+Basketbal | NBA | NBA - Centrální divize (základní část) | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-centralni-divize-zakladni-cast/8353470
+Basketbal | NBA | NBA - defenzivní hráč sezony | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-defenzivni-hrac-sezony/8353504
+Basketbal | NBA | NBA - Jihovýchodní divize (základní část) | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-jihovychodni-divize-zakladni-cast/8353471
+Basketbal | NBA | NBA - Jihozápadní divize (základní část) | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-jihozapadni-divize-zakladni-cast/8353474
+Basketbal | NBA | NBA - MVP základní části | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-mvp-zakladni-casti/8353475
+Basketbal | NBA | NBA - nováček sezony | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-novacek-sezony/8353476
+Basketbal | NBA | NBA - Pacifická divize (základní část) | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-pacificka-divize-zakladni-cast/8353473
+Basketbal | NBA | NBA - Severozápadní divize (základní část) | 2026-12-06 21:40 | /kurzy/zapas/basketbal-nba-severozapadni-divize-zakladni-cast/8353472
+Esporty | Call of Duty League | Gentle Mates - Huntsmen | 2026-12-06 20:00 | /kurzy/zapas/esporty-gentle-mates-huntsmen/8853451
+Esporty | Call of Duty League | Cloud9 New York - M80 Boston | 2026-12-06 21:30 | /kurzy/zapas/esporty-cloud9-new-york-m80-boston/8853452
+Esporty | Call of Duty League | Riyadh Falcons - Vancouver Surge | 2026-12-06 23:00 | /kurzy/zapas/esporty-riyadh-falcons-vancouver-surge/8853453
+Esporty | Call of Duty League | Los Angeles Thieves - Gentle Green | 2026-12-07 00:30 | /kurzy/zapas/esporty-los-angeles-thieves-gentle-green/8853454
+Esporty | PUBG Global Championship | Survival Stage – Final Day – Round 4 | 2026-12-06 13:30 | /kurzy/zapas/esporty-survival-stage--final-day--round-4/8853606
+Esporty | PUBG Global Championship | Survival Stage – Final Day – Round 5 | 2026-12-06 14:00 | /kurzy/zapas/esporty-survival-stage--final-day--round-5/8853607
+Esporty | Ancient of Wonders Cup | Lyn - Sok | 2026-12-06 14:00 | /kurzy/zapas/esporty-lyn-sok/8853529
+Esporty | Ancient of Wonders Cup | Starbuck - LabyRinth | 2026-12-06 15:00 | /kurzy/zapas/esporty-starbuck-labyrinth/8852789
+Esporty | PUBG Mobile Global Championship | Last Chance – Round 8 | 2026-12-06 13:30 | /kurzy/zapas/esporty-last-chance--round-8/8853565
+Esporty | PUBG Mobile Global Championship | Last Chance – Round 9 | 2026-12-06 14:00 | /kurzy/zapas/esporty-last-chance--round-9/8853566
+Esporty | PUBG Mobile Global Championship | Last Chance – Round 10 | 2026-12-06 14:30 | /kurzy/zapas/esporty-last-chance--round-10/8853567
+Esporty | PUBG Mobile Global Championship | Last Chance – Round 11 | 2026-12-06 15:00 | /kurzy/zapas/esporty-last-chance--round-11/8853568
+Esporty | PUBG Mobile Global Championship | Last Chance – Round 12 | 2026-12-06 15:30 | /kurzy/zapas/esporty-last-chance--round-12/8853569
+Americký fotbal | NFL | NFL - celkově 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-celkove-20262027/7765406
+Americký fotbal | NFL | NFL defenzivní hráč sezony 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-defenzivni-hrac-sezony-20262027/7765430
+Americký fotbal | NFL | NFL - divize AFC North 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-divize-afc-north-20262027/7765414
+Americký fotbal | NFL | NFL - divize AFC South 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-divize-afc-south-20262027/7765413
+Americký fotbal | NFL | NFL - divize NFC East 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-divize-nfc-east-20262027/7765425
+Americký fotbal | NFL | NFL - divize NFC North 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-divize-nfc-north-20262027/7765424
+Americký fotbal | NFL | NFL - divize NFC South 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-divize-nfc-south-20262027/7765416
+Americký fotbal | NFL | NFL MVP sezony 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-mvp-sezony-20262027/7765427
+Americký fotbal | NFL | NFL ofenzivní hráč sezony 2026/2027 | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-nfl-ofenzivni-hrac-sezony-20262027/7765431
+Americký fotbal | NFL | Postup do play-off (14 týmů v play-off) | 2026-12-06 19:00 | /kurzy/zapas/americky-fotbal-postup-do-play-off-14-tymu-v-play-off/7765408
+Americký fotbal | NFL | NFL - divize AFC West 2026/2027 | 2026-12-06 22:05 | /kurzy/zapas/americky-fotbal-nfl-divize-afc-west-20262027/7765412
+Dostihy | Světový pohár 2026/2027 | Škrt v dostihu | 2026-12-06 13:25 | /kurzy/zapas/dostihy-cork-2-dostih/8847242
+Dostihy | Světový pohár 2026/2027 | Škrt v dostihu | 2026-12-06 13:55 | /kurzy/zapas/dostihy-cork-3-dostih/8847243
+Dostihy | Světový pohár 2026/2027 | Škrt v dostihu | 2026-12-06 14:25 | /kurzy/zapas/dostihy-cork-4-dostih/8847244
+Dostihy | Světový pohár 2026/2027 | Škrt v dostihu | 2026-12-06 14:55 | /kurzy/zapas/dostihy-cork-5-dostih/8847245
+Dostihy | Světový pohár 2026/2027 | Škrt v dostihu | 2026-12-06 16:08 | /kurzy/zapas/dostihy-cork-7-dostih/8847247
+Dostihy | Světový pohár 2026/2027 | Škrt v dostihu | 2026-12-06 16:38 | /kurzy/zapas/dostihy-cork-8-dostih/8847248
+Dostihy | Světový pohár 2026/2027 | Škrt v dostihu | 2026-12-06 13:45 | /kurzy/zapas/dostihy-dos-hermanas-4-dostih/8846432
+Dostihy | Huntingdon | Škrt v dostihu | 2026-12-06 13:45 | /kurzy/zapas/dostihy-huntingdon-2-dostih/8847235
+Dostihy | Huntingdon | Škrt v dostihu | 2026-12-06 14:18 | /kurzy/zapas/dostihy-huntingdon-3-dostih/8847236
+Dostihy | Huntingdon | Škrt v dostihu | 2026-12-06 14:48 | /kurzy/zapas/dostihy-huntingdon-4-dostih/8847237
+Dostihy | Huntingdon | Škrt v dostihu | 2026-12-06 15:20 | /kurzy/zapas/dostihy-huntingdon-5-dostih/8847238
+Dostihy | Kelso | Škrt v dostihu | 2026-12-06 13:30 | /kurzy/zapas/dostihy-pisa-2-dostih/8847914
+Dostihy | Kelso | Škrt v dostihu | 2026-12-06 15:00 | /kurzy/zapas/dostihy-pisa-5-dostih/8847917
+Dostihy | Kelso | Škrt v dostihu | 2026-12-06 15:30 | /kurzy/zapas/dostihy-pisa-6-dostih/8847918
+Dostihy | Kelso | Škrt v dostihu | 2026-12-06 13:25 | /kurzy/zapas/dostihy-turffontein-4-dostih/8846459
+Dostihy | Kelso | Škrt v dostihu | 2026-12-06 14:00 | /kurzy/zapas/dostihy-turffontein-5-dostih/8846460
+Dostihy | Kelso | Škrt v dostihu | 2026-12-06 14:35 | /kurzy/zapas/dostihy-turffontein-6-dostih/8846461
+Dostihy | Kelso | Škrt v dostihu | 2026-12-06 15:15 | /kurzy/zapas/dostihy-turffontein-7-dostih/8846462
+Dostihy | Kelso | Škrt v dostihu | 2026-12-06 15:50 | /kurzy/zapas/dostihy-turffontein-8-dostih/8846463

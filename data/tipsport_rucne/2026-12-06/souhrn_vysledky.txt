@@ -1,0 +1,35 @@
+Tipsport výsledky 2026-12-06 (sběr 2026-12-07 ráno, ručně v prohlížeči, filtr výsledků „2 dny“)
+
+vysledky.csv: 1324 zápasů
+  Fotbal 329, Basketbal 240, Tenis 220, Lední hokej 176, Stolní tenis 105, Volejbal 92, Esporty 58,
+  Házená 49, Nohejbal 16, Americký fotbal 14, Rugby 8, Florbal 7, Bandy 6, Šipky 2, Snooker 1, Šachy 1
+  Poznámky:
+  - Zahrnuty i noční zápasy s časem „Dnes“ (07.12.) z programu 6.12. (NHL, NBA, NFL, AHL apod.; cas = 2026-12-07 HH:MM).
+  - Stolní tenis: jen TT Elite Series v okně ranní nabídky (6.12. 12:59 – 7.12. 04:35); ostatní soutěže (Setka Cup, Ochsenhausen) nesbírány.
+  - Esporty: bez virtuálních eFotbal/eHokej/eBasketbal (nejsou v nabídce); seznam esportů byl nad limitem 400 → CoD, PUBG, Warcraft (Ancient of Wonders) nenačteny.
+  - Odložené/bez výsledku: Den Haag - Excelsior (odloženo), Radnicki Kragujevac - Partizan (bez výsledku na stránce).
+  - Snooker Trump - Wu: skore_casti na stránce zkrácené (uvedeno „… zbytek zkrácen“).
+  - Rugby 7s (Světová série): zapsáno jen 6 viditelných zápasů, výpis mohl být delší.
+
+Ranní nabídka (nabidka.csv): 610 / 614 zápasů má výsledek (523 přesná shoda času, 87 s posunem času do 90 min, u tenisu do 6 h).
+  Bez výsledku 4 tenisové zápasy ATP Rio de Janeiro (na stránce výsledků nejsou) → nesparovane.txt.
+
+vysledky_trhy.csv: 161 řádků, všech 30/30 zápasů z detaily.csv.
+  Obsah = góly z časové osy (pořadí gólu, střelec, stav po gólu, příznak přesilovka/oslabení/prázdná branka).
+  Stránka výsledku NEUKAZUJE v textu, které možnosti vyhrály/prohrály (jen původní kurzy), ani statistiky
+  typu tresty/střely/rohy/karty → tyto trhy chybí, nic neodhadováno.
+
+analyzy.csv: neexistuje (ranní úloha ho nevytvořila) → 0 analýz k vyhodnocení. pocty_analyz.csv také neexistuje.
+
+vysledky_zavody.csv: 20 událostí s pořadím, 271 řádků
+  Alpské lyžování Beaver Creek OS, Biatlon Hochfilzen štafeta M, Boby Innsbruck čtyřbob, Skoky Wisla HS134,
+  F1 VC Abu Dhabi, Golf Hero World Challenge, dostihy: Cork 6, Dos Hermanas 5, Huntingdon 1/6/7, Kelso 2–7, Pisa 3/4/7.
+  Pozor: řádek události v přehledu výsledků ukazuje ranního favorita, ne vítěze – pořadí je ze záložky „pořadí“ v detailu.
+  Pořadí 99/199 = neklasifikován (tak to uvádí stránka).
+Závody z ranní nabídky (zavody.csv): 32 / 110 událostí má výsledek.
+  Bez výsledku: dlouhodobé sázky (vítěz sezony, divize, MVP…) – včera nevyhodnoceny; 19 dostihů zapsaných
+  v nabídce jako „Škrt v dostihu“ (Cork 2–5,7,8, Dos Hermanas 4, Huntingdon 2–5, Pisa 2,5,6, Turffontein 4–8) –
+  kvůli rozsahu nečteny; esportové turnaje PUBG/CoD/Warcraft – nečteny. Seznam v nesparovane.txt.
+
+Uloženo: C:\Users\uživatel\OneDrive\eurotrip\TipovaciBot_Tipsport\2026-12-06\
+  vysledky.csv, vysledky_trhy.csv, vysledky_zavody.csv, nesparovane.txt, souhrn_vysledky.txt
