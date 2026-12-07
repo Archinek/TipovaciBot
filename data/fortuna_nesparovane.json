@@ -1,1 +1,124 @@
-[]
+[
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Qadisiyah",
+  "away": "Al Shamal",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Esteghlal FC",
+  "away": "Neftchi Fargona",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Wasl",
+  "away": "Al Ittihad Jeddah",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Sadd",
+  "away": "Al Quwa Al Jawiya",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Hilal (KSA)",
+  "away": "Al Ain FC (SAE)",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Bayern",
+  "away": "Slavia Praha",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "AS Roma",
+  "away": "Sporting CP",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Viking",
+  "away": "Feyenoord",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Villarreal",
+  "away": "Sabah",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Napoli",
+  "away": "Club Brugge",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Aston Villa",
+  "away": "PSG",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "AEK Atheny",
+  "away": "Galatasaray",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Barcelona",
+  "away": "Man.City",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Man.United",
+  "away": "RB Leipzig",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Q.P.R.",
+  "away": "Wolverhampton",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Q.P.R.",
+   "Wolverhampton"
+  ]
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Ahli Saudi",
+  "away": "Shabab Al Ahli",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Gharafa",
+  "away": "Al Nassr",
+  "kod_ligy": null,
+  "chybi": []
+ }
+]
