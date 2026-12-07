@@ -578,8 +578,9 @@ def resend():
         _log("⚠️ Dnešní picks neexistují.")
         return
     d = json.loads(p.read_text(encoding="utf-8"))
-    report.posli_wa(report.wa_ranni(d["datum"], d["picks"], d.get("vcera", ""),
-                                    config.pages_reports_url(), nast["zona"], dopl=d.get("doplnkove")))
+    ok = report.posli_wa(report.wa_ranni(d["datum"], d["picks"], d.get("vcera", ""),
+                                         config.pages_reports_url(), nast["zona"], dopl=d.get("doplnkove")))
+    _log("📨 WhatsApp: odesláno." if ok else "⚠️ WhatsApp se nepodařilo odeslat (chybí údaje nebo Green API vrátilo chybu).")
 
 
 def sports():
