@@ -357,11 +357,12 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
         + _kompakt(jist, zona, "Dnes žádná sázka nepřekročila práh jistoty.")
         + "<h2 id='den'>🎟️ 5) Denní tiket na kurz ~2.00</h2>" + _tab_denni(tik, zona))
     i_tip, i_jist, i_den = (prehled.index(f"<h2 id='{k}'>") for k in ("tip", "jist", "den"))
-    pr_fort = prehled[:i_tip] + prehled[i_jist:i_den]                 # Fortuna: value drop, Fildův tip, nejjistější dne
+    tip_f = prehled[i_tip:i_jist].replace("<h2 id='tip'>🛡️ 3) Tipsport od kurzu 1.30 (z celé nabídky)</h2>", "<h2 id='tipf'>🛡️ Modelová nabídka od kurzu 1.30 (celá nabídka Fortuny)</h2>", 1)
+    pr_fort = prehled[:i_tip] + tip_f + prehled[i_jist:i_den]                 # Fortuna: value drop, Fildův tip, nejjistější dne
     pr_ts = prehled[i_tip:i_jist] + prehled[i_den:]                   # Tipsport (kde se sází): 1.30+, denní tiket
     kap = kapital.sekce(kapital.kandidati(univ, jist, [_z_fort(f) for f in vd + fild]), cfg)
     sekce = [("fort", f) for f in vd + fild] + [("univ", c) for c in (univ or [])] + [("univ", c) for c in (jist or [])]
-    nav = ("<nav><a href='#vcera'>Včera</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a></nav>")
+    nav = ("<nav><a href='#vcera'>Včera</a><a href='#tipf'>Od kurzu 1.30</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a></nav>")
     nav_ts = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#tip'>Tipsport 1.30+</a><a href='#den'>Denní tiket</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a><a href='#ts'>Nabídka a budíky</a></nav>")
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
