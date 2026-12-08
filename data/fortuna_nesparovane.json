@@ -1,1 +1,152 @@
-[]
+[
+ {
+  "turnaj": "2. Anglie",
+  "home": "Q.P.R.",
+  "away": "Wolverhampton",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Q.P.R.",
+   "Wolverhampton"
+  ]
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Bayern",
+  "away": "Slavia Praha",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "AS Roma",
+  "away": "Sporting CP",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Viking",
+  "away": "Feyenoord",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Villarreal",
+  "away": "Sabah",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Napoli",
+  "away": "Club Brugge",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Aston Villa",
+  "away": "PSG",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "AEK Atheny",
+  "away": "Galatasaray",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Barcelona",
+  "away": "Man.City",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Man.United",
+  "away": "RB Leipzig",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Ahli Saudi",
+  "away": "Shabab Al Ahli",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Gharafa",
+  "away": "Al Nassr",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Betis",
+  "away": "Como",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Slovan Bratislava",
+  "away": "Shakhtar Donetsk",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "PSV Eindhoven",
+  "away": "Atl.Madrid",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Arsenal",
+  "away": "Real Madrid",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Lens",
+  "away": "Bodo Glimt",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "VFB Stuttgart",
+  "away": "Lille",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "LASK",
+  "away": "Fenerbahce",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Liverpool",
+  "away": "FC Porto",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga mistrů",
+  "home": "Dortmund",
+  "away": "Inter Milano",
+  "kod_ligy": null,
+  "chybi": []
+ }
+]
