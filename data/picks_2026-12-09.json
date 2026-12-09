@@ -1,0 +1,1254 @@
+{
+  "datum": "2026-12-09",
+  "picks": [],
+  "vyrazene": [],
+  "vcera": "",
+  "doplnkove": [],
+  "fortuna": [],
+  "univ": [
+    {
+      "sport": "fotbal",
+      "zapas": "PSV Eindhoven - Atl.Madrid",
+      "start": "2026-12-09T20:00:00+00:00",
+      "liga": "Liga mistrů",
+      "trh": "Počet gólů v zápasu 4.5",
+      "vyber": "Méně než 4.5",
+      "kurz": 1.3,
+      "p": 0.7517,
+      "marze": 0.047,
+      "sazej_od": 1.36,
+      "analyza": {
+        "id": "PSV Eindhoven - Atl.Madrid",
+        "verdikt": "OK",
+        "duvod": "Vysoká hranice 4.5 gólu v Lize mistrů; pragmatický styl Atlética Madrid a taktická vyzrálost v pohárech.",
+        "text": "V zápase Ligy mistrů mezi PSV Eindhoven a Atléticem Madrid se střetává ofenzivní styl nizozemského šampiona s taktickou vyzrálostí španělského giganta. PSV sice pod trenérem Peterem Boszem preferuje nátlakový fotbal a vysoké tempo, avšak Atlético vedené Diegem Simeonem umí hru v pohárech dokonale rozbít a zpomalit. Hranice 4,5 gólu je v kontextu vyřazovací či elitní fáze Ligy mistrů nastavena velmi vysoko, přičemž pět a více branek v duelech této úrovně padá zřídka. Vzájemné zápasy v historii soutěže přinesly převážně opatrné výsledky s nízkým skóre. Konkrétní aktuální sestavy a čerstvá zranění jsou v době analýzy nenalezeno. Pro sázku na méně než 4,5 branky hovoří pevná defenzivní struktura Colchoneros a pragmatický přístup v evropských pohárech. Proti sázce stojí vysoká střelecká produktivita PSV v domácí soutěži a možné chyby při otevírání obrany. Hlavním faktorem, který by mohl sázku ohrozit, by byl brzký gól v úvodních deseti minutách a následná nucená ztráta taktické disciplíny.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Atlético Madrid pod Simeonem preferuje organizovanou a pevnou defenzívu.",
+          "Hranice 4.5 branky v Lize mistrů padá jen při naprostém rozpadu taktiky."
+        ],
+        "proti": [
+          "PSV doma hraje ve vysokém tempu a má vysoký průměr vstřelených gólů.",
+          "Případný rychlý gól v úvodu by mohl utkání výrazně otevřít."
+        ],
+        "riziko": "Rychlý úvodní gól, který donutí oba týmy k otevřené a divoké partii."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Omonia Nicosia - Celtic",
+      "start": "2026-12-10T17:45:00+00:00",
+      "liga": "Evropská liga",
+      "trh": "Počet gólů v zápasu 4",
+      "vyber": "Méně než 4",
+      "kurz": 1.3,
+      "p": 0.7517,
+      "marze": 0.047,
+      "sazej_od": 1.36,
+      "analyza": {
+        "id": "Omonia Nicosia - Celtic",
+        "verdikt": "OK",
+        "duvod": "Asijský total pod 4 góly je bezpečný; Omonia doma brání v hlubokém bloku a Celtic venku v Evropě tolik nezáří.",
+        "text": "Kyperská Omonia hostí skotský Celtic v utkání Evropské ligy, kde se očekává taktická a fyzicky náročná bitva. Omonia se v domácím prostředí na GSP Stadium pravidelně opírá o zatažený blok a horké klima, které soupeřům ze severu Evropy tradičně nesvědčí. Celtic pod Brendanem Rodgersem disponuje kvalitním útokem, ale ve venkovních pohárových střetnutích bývá jeho efektivita znatelně nižší než ve skotské Premiership. Asijská hranice 4,0 branky nabízí vysokou míru bezpečí, protože i při případné přestřelce se čtyřmi góly se vklad vrací. Detailní marodka a potvrzené zahajovací sestavy jsou k dnešnímu dni nenalezeno. Pro tip hovoří defenzivní přístup Kypřanů a pragmatičtější pojetí Celticu na evropských venkovních výjezdech. Negativním faktorem může být případná individuální chyba kyperské obrany, která by donutila domácí hru předčasně otevřít. K prolomení této linie by byl nutný mimořádně divoký scénář s pěti regulérními zásahy, což neodpovídá typickému průběhu na kyperské půdě.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Omonia se doma proti favoritům soustředí na kompaktní defenzivní blok.",
+          "Při přesně 4 gólech dochází k vrácení vkladu, prohra nastává až při 5."
+        ],
+        "proti": [
+          "Celtic disponuje vysokou individuální útočnou kvalitou.",
+          "Individuální chyby kyperské obrany mohou nabídnout snadné šance."
+        ],
+        "riziko": "Série hrubých chyb v obraně Omonie a brzké vedení hostů o dva góly."
+      },
+      "duvera": 6,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Dallas Stars - Toronto Maple Leafs",
+      "start": "2026-12-10T00:30:00+00:00",
+      "liga": "NHL",
+      "trh": "Dallas Stars: počet gólů do rozhodnutí 4.5",
+      "vyber": "Méně než 4.5",
+      "kurz": 1.3,
+      "p": 0.7472,
+      "marze": 0.0591,
+      "sazej_od": 1.37,
+      "analyza": {
+        "id": "Dallas Stars - Toronto Maple Leafs",
+        "verdikt": "OK",
+        "duvod": "Vstřelit 5 gólů v NHL proti Berubeho organizovanému Torontu je náročné i pro silný Dallas.",
+        "text": "Prestižní střetnutí NHL mezi Dallas Stars a Toronto Maple Leafs slibuje měření sil dvou elitních týmů s vysokými ambicemi. Dallas pod vedením Petera DeBoera sází na zodpovědnou obousměrnou hru a nepatří k týmům, které by bezhlavě hazardovaly v ofenzivě. Toronto pod trenérem Craigem Berubem výrazně zpřísnilo hru ve středním pásmu a defenzivní systém kolem brankářů funguje spolehlivě. Vypsaná linie na individuální počet gólů Dallasu pod 4,5 branky vyžaduje, aby Stars nevstřelili pět branek, což se proti organizovanému soupeři nestává často. Přesné nominace startujících brankářů a aktuální zranění klíčových opor jsou k tomuto dni nenalezeno. Pro úspěch sázky hovoří výborná defenzivní práce Maple Leafs při hře v plném počtu i kvalita brankoviště. Proti sázce hraje hloubka ofenzivních formací Dallasu a jejich schopnost skórovat v přesilových hrách. Zhatit tento under by mohla jedině mimořádná nedisciplinovanost Toronta a série laciných vyloučení v rychlém sledu.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Toronto pod Craigem Berubem hraje výrazně zodpovědněji v defenzivě.",
+          "Dallas nestaví svůj herní plán na divokých ofenzivních přestřelkách."
+        ],
+        "proti": [
+          "Stars mají vyvážený útok se čtyřmi nebezpečnými formacemi.",
+          "Produktivní přesilovka Dallasu může rychle navýšit skóre."
+        ],
+        "riziko": "Vysoký počet vyloučení Toronta a úspěšnost přesilovek Dallasu."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Los Angeles Kings - San Jose Sharks",
+      "start": "2026-12-10T02:30:00+00:00",
+      "liga": "NHL",
+      "trh": "San Jose Sharks: počet gólů do rozhodnutí 1.5",
+      "vyber": "Více než 1.5",
+      "kurz": 1.3,
+      "p": 0.7472,
+      "marze": 0.0591,
+      "sazej_od": 1.37,
+      "analyza": {
+        "id": "Los Angeles Kings - San Jose Sharks",
+        "verdikt": "OK",
+        "duvod": "Nízká hranice 1.5 gólu pro Sharks; mladý útok San Jose dokáže skórovat i proti kvalitní defenzivě Kings.",
+        "text": "V kalifornském divizním derby NHL nastoupí Los Angeles Kings proti San Jose Sharks. Los Angeles Kings jsou sice známí svým rigidním a defenzivním systémem 1-3-1, nicméně Sharks disponují mladým a dravým útočným jádrem. Talentovaní mladíci San Jose v čele s Macklinem Celebrinim pravidelně dokazují svou ofenzivní nebezpečnost i proti silnějším protivníkům. Individuální hranice více než 1,5 gólu Sharks je velmi nízko nastavená, neboť dvě branky v moderní NHL vstřelí i papírový outsider v naprosté většině zápasů. Aktuální potvrzení startujícího gólmana Kings i marodka obou celků jsou v tuto chvíli nenalezeno. Ve prospěch dvou tref Žraloků mluví stoupající chemie v jejich přesilovkových formacích a možnost hry bez brankáře v závěru. Hrozbou pro sázku je precizní neutralizace středního pásma ze strany zkušené obrany Kings a případný bezchybný výkon jejich brankáře. Pokud Sharks promění alespoň jednu ze standardních situací či přečíslení, mají ke dvěma gólům velmi blízko.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Dva góly v moderní NHL dává i outsider ve většině zápasů.",
+          "Talentovaní mladíci Sharks v čele s Celebrinim zvedají ofenzivní sílu."
+        ],
+        "proti": [
+          "LA Kings mají jeden z nejlepších defenzivních systémů v celé lize.",
+          "Špičková forma gólmana Kings může San Jose zcela vynulovat."
+        ],
+        "riziko": "Precizní obranný systém Kings 1-3-1 a shutout domácího brankáře."
+      },
+      "duvera": 6,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "basketbal",
+      "zapas": "Fenerbahce - Anadolu Efes",
+      "start": "2026-12-10T17:45:00+00:00",
+      "liga": "Euroliga - muži",
+      "trh": "Handicap (včetně prodloužení) -2.5",
+      "vyber": "Fenerbahce (-2.5)",
+      "kurz": 1.3,
+      "p": 0.7472,
+      "marze": 0.0591,
+      "sazej_od": 1.37,
+      "analyza": {
+        "id": "Fenerbahce - Anadolu Efes",
+        "verdikt": "OK",
+        "duvod": "Minimální handicap -2.5 bodu pro Fenerbahce, které je doma v Ülker Areně dlouhodobě velmi silné.",
+        "text": "Prestižní turecké derby v rámci basketbalové Euroligy svede dohromady Fenerbahce a Anadolu Efes. Fenerbahce pod trenérem Šarūnasem Jasikevičiusem těží z propracované poziční obrany a v domácím prostředí Ülker Sports Areny je dlouhodobě extrémně dominantní. Efes se potýká s kolísavou formou a jeho obranná činnost na perimetru často dovoluje soupeřům snadné střelecké pozice. Handicap -2,5 bodu na Fenerbahce představuje minimální rozdíl, který v podstatě kopíruje čisté vítězství domácích alespoň o jeden koš. Přesný zápasový injury report a potvrzené základní pětky obou soupeřů jsou k dnešku nenalezeno. Pro Fenerbahce hovoří hlubší rotace pod košem, lepší kontrola doskoků a bouřlivá podpora domácích tribun. Proti sázce stojí individuální genialita střelců Efesu, kteří dokážou v horkém derby zápas udržet v těsné koncovce. Pokud si Fenerbahce udrží obvyklý tlak na míč a omezí ztráty, mělo by si povinné vítězství v derby pohlídat.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Fenerbahce má pod Jasikevičiusem pevnou obranu a hlubší rotaci.",
+          "Domácí prostředí v istanbulském derby představuje zásadní výhodu."
+        ],
+        "proti": [
+          "Efes má individuality schopné rozhodovat těsné zápasy.",
+          "Derby bývají vypjatá a často končí rozdílem jediného koše."
+        ],
+        "riziko": "Ztráta koncentrace Fenerbahce v clutch time a horká ruka střelců Efesu."
+      },
+      "duvera": 7,
+      "overeni": "trh sedí"
+    },
+    {
+      "sport": "basketbal",
+      "zapas": "Sam Houston State Bearkats - Denver Pioneers",
+      "start": "2026-12-09T21:00:00+00:00",
+      "liga": "NCAA",
+      "trh": "Vítěz zápasu (včetně prodloužení)",
+      "vyber": "Sam Houston State Bearkats",
+      "kurz": 1.3,
+      "p": 0.744,
+      "marze": 0.0677,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Sam Houston State Bearkats - Denver Pioneers",
+        "verdikt": "OK",
+        "duvod": "Domácí Sam Houston State má výraznou převahu v obraně i atletičnosti nad podprůměrným Denverem venku.",
+        "text": "Zápas univerzitní NCAA nabízí konfrontaci mezi domácím celkem Sam Houston State Bearkats a hostujícími Denver Pioneers. Sam Houston je v rámci Conference USA známý svou fyzickou a nekompromisní nátlakovou obranou, která soupeřům na domácí palubovce pravidelně působí obrovské potíže. Denver Pioneers z konference Summit League se venku dlouhodobě trápí v zakončení a mají nízkou efektivitu na doskoku. Sázka na čisté vítězství Bearkats reflektuje značný výkonnostní rozdíl a výhodu domácího prostředí v Bernard Johnson Coliseum. Přesné absence z kádru a stav rotace pro toto utkání jsou nenalezeno. Hlavním argumentem pro domácí je převaha v atletičnosti, lepší kontrola tempa a spolehlivější střelba z dlouhé vzdálenosti. Rizikem pro Sam Houston by mohl být pouze abnormálně vysoký počet ztrát míče a střelecký výpadek z pole. Domácí celek má však výrazně kompaktnější sestavu a roli favorita by měl bez větších komplikací potvrdit.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Bearkats jsou v Bernard Johnson Coliseum dlouhodobě dominantní.",
+          "Denver Pioneers patří venku k podprůměrným týmům s propustnou obranou."
+        ],
+        "proti": [
+          "Případný nečekaný střelecký výpadek Sam Houstonu z pole.",
+          "Zvýšená míra variance při střelbě Denveru z trojkové vzdálenosti."
+        ],
+        "riziko": "Kolaps domácích v zakončení a série úspěšných trojek Denveru."
+      },
+      "duvera": 6,
+      "overeni": "trh sedí"
+    },
+    {
+      "sport": "esport-counter-strike",
+      "zapas": "Natus Vincere - Fut eSports",
+      "start": "2026-12-10T12:00:00+00:00",
+      "liga": "PGL Major Singapore",
+      "trh": "Počet kol v 1. mapě 19.5",
+      "vyber": "Více než 19.5",
+      "kurz": 1.3,
+      "p": 0.7423,
+      "marze": 0.0723,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Natus Vincere - Fut eSports",
+        "verdikt": "OK",
+        "duvod": "Ve čtvrtfinále Majoru v play-off atmosféře se čeká vyrovnaná mapa; k překročení hranice 19,5 kol stačí zisk 7 kol poraženého.",
+        "text": "Čtvrtfinálový souboj prestižního turnaje PGL Major Singapore 2026 svede v zaplněné hale Singapore Indoor Stadium slavnou organizaci Natus Vincere a turecké překvapení FUT Esports. Hraje se ve formátu BO3 a sázka na více než 19,5 kol v 1. mapě znamená, že poražený celek musí v systému MR12 uhrát alespoň 7 kol, což odpovídá skóre 13:7 a vyššímu. NAVI v Singapuru předvádějí solidní formu po výhrách nad BetBoom i Aurorou, nicméně FUT Esports prokazují dlouhodobě vynikající týmovou souhru s 66% úspěšností za posledních šest měsíců. Na úvodní mapě lze očekávat opatrnější začátek a důraz na taktickou přípravu z obou táborů. Vzhledem k tomu, že FUT disponují vysokou palebnou silou a v dosavadním průběhu turnaje trápili i elitní týmy, zisk sedmi kol je pro ně velmi reálný. Pro sázku hovoří vyrovnanost play-off zápasů a tendence obou týmů nevzdávat se za nepříznivého stavu. Jediným rizikem by byl naprostý kolaps jednoho ze soupeřů v obou pistolových kolech s následnou jednostrannou demolicí.",
+        "duvera_gemini": 8,
+        "pro": [
+          "FUT Esports vykazují v posledním půlroce skvělou 66% úspěšnost map.",
+          "V systému MR12 stačí k úspěchu zisk 7 kol od poraženého týmu.",
+          "Ve vyřazovací fázi Majoru na pódiu bývají úvodní mapy velmi taktické."
+        ],
+        "proti": [
+          "Případný debakl 13:6 a méně při ztrátě obou pistolových kol.",
+          "NAVI dokážou na svých silných mapách soupeře zcela přejet."
+        ],
+        "riziko": "Rychlá dominance jednoho týmu po zvládnutých obou pistolových kolech s výsledkem 13:6 či méně."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "tenis",
+      "zapas": "Brunclik P. - Krajci M.",
+      "start": "2026-12-09T12:20:00+00:00",
+      "liga": "M - ATP Chall. Trnava 2, dvouhra",
+      "trh": "Počet gamů v 1.setu 10.5",
+      "vyber": "Méně než 10.5",
+      "kurz": 1.3,
+      "p": 0.7406,
+      "marze": 0.0769,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Brunclik P. - Krajci M.",
+        "verdikt": "OK",
+        "duvod": "Výkonnostní rozdíl a náchylnost k brejkům na halovém challengeru nahrávají rychlému vyřešení 1. setu bez tiebreaku.",
+        "text": "V osmifinále halového turnaje ATP Challenger Trnava 2 na tvrdém povrchu se střetnou dvacetiletý český tenista Petr Brunclík a domácí slovenský zástupce Michal Krajčí. Žebříčkovým i výkonnostním favoritem je Brunclík, který se již podíval do třetí stovky ATP a v prvním kole přehrál Johna Sperleho hladce 6:4, 6:2. Krajčí se sice do hlavní soutěže probojoval z kvalifikace a vyřadil Marka Gengela, avšak jeho servis je pod stálým tlakem a nabízí řadu brejkových příležitostí. Sázka na méně než 10,5 gamů v prvním setu vyžaduje, aby sada skončila jakýmkoliv výsledkem do stavu 6:4 či 4:6 a nedospěla do stavu 7:5 nebo do tiebreaku. Na této úrovni challengerového tenisu jsou prolomená podání na denním pořádku a hráči jen zřídka drží servis bez zaváhání až do koncovky setu. Brunclík v posledních čtyřech zápasech neodehrál ani jeden tiebreak, což potvrzuje jeho přímočaré skóre v jednotlivých sadách. Ohrozit sázku může pouze výjimečný den Krajčího na servisu, pokud naváže na dvanáct es z předchozího kola.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Brunclík má žebříčkovou převahu a v 1. kole vyhrál první set 6:4.",
+          "V posledních 4 zápasech Brunclíka nedošlo ani jednou k tiebreaku.",
+          "Na challengerové úrovni jsou ztráty servisu velmi časté."
+        ],
+        "proti": [
+          "Krajčí v minulém kole nastřílel 12 es a vyhrál první set v tiebreaku.",
+          "Rychlý halový povrch v Trnavě může nahrávat dominanci servisu."
+        ],
+        "riziko": "Případný dominantní servis Krajčího a dospění úvodní sady do stavu 5:5 či do tiebreaku."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "tenis",
+      "zapas": "Landaluce M. - Schwarzler J.J.",
+      "start": "2026-12-09T19:40:00+00:00",
+      "liga": "ATP NextGen Reggio Calabria, dvouhra",
+      "trh": "Handicap setů v zápasu -2.5",
+      "vyber": "Schwarzler J.J. (+2.5)",
+      "kurz": 1.3,
+      "p": 0.7406,
+      "marze": 0.0769,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Landaluce M. - Schwarzler J.J.",
+        "verdikt": "OK",
+        "duvod": "Ve zkráceném formátu Next Gen do 4 gamů stačí Schwärzlerovi vyhrát jediný set, což je při vysoké volatilitě velmi pravděpodobné.",
+        "text": "Na turnaji Next Gen ATP Finals v italském Reggio Calabria dojde v rámci červené skupiny k souboji španělského favorita Martína Landaluceho a rakouského talentu Joela Schwärzlera. Tento prestižní turnaj mladíků se hraje v unikátním formátu na tři vítězné sety do čtyř gamů s tiebreakem za stavu 3:3 a bez výhod. Handicap +2,5 setu pro Schwärzlera znamená, že sázka je výherní, pokud Rakušan získá v celém utkání alespoň jeden jediný set a neprohraje 0:3. Landaluce sice plní roli turnajové jedničky a figuruje v elitní stovce, ovšem levoruký Schwärzler, jehož mentorem je Dominic Thiem, má letos na kontě dva tituly z challengerů a ve vzájemné bilanci už Landaluceho porazil. Zkrácené sety do 4 gamů generují obrovský rozptyl, kde jediný vydařený return nebo úspěšný tiebreak rozhodne o zisku sady. V zápase dvou ofenzivních mladíků je velmi nepravděpodobné, že by favorit dokázal udržet stoprocentní koncentraci po všechny tři sady bez zaváhání. Rizikem zůstává pouze scénář, v němž by Rakušan nezvládl tlak debutu a prohrál všechny klíčové koncovky na rozhodující bod.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Schwärzlerovi stačí uhrát pouze 1 set ze tří vítězných.",
+          "Formát setů do 4 gamů je extrémně náchylný na výkyvy a tiebreaky.",
+          "Schwärzler vyhrál jediný předchozí vzájemný zápas 2:0 na sety."
+        ],
+        "proti": [
+          "Landaluce je turnajová jednička s výbornou formou na okruhu ATP.",
+          "Schwärzler může v premiéře na takto velkém podniku chybovat v koncovkách."
+        ],
+        "riziko": "Hladké vítězství Landaluceho 3:0 při neproměňování brejkových šancí Schwärzlera na rozhodujících bodech."
+      },
+      "duvera": 7,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "volejbal",
+      "zapas": "Odolena Voda - Ústí nad Labem",
+      "start": "2026-12-09T17:00:00+00:00",
+      "liga": "Česko - pohár - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Odolena Voda",
+      "kurz": 1.3,
+      "p": 0.7406,
+      "marze": 0.0769,
+      "sazej_od": 1.38,
+      "analyza": {
+        "id": "Odolena Voda - Ústí nad Labem",
+        "verdikt": "OK",
+        "duvod": "Odolena Voda disponuje kvalitnějším kádrem a v domácím pohárovém osmifinále proti tápajícímu Ústí potvrdí roli favorita.",
+        "text": "V osmifinálovém střetnutí Chance Českého poháru volejbalistů hostí Aero Odolena Voda celek SKV Ústí nad Labem. Domácí Aero se v probíhající extraligové sezoně prezentuje organizovanějším projevem a o víkendu si zvedlo sebevědomí vydřeným vítězstvím 3:2 na palubovce Benátek nad Jizerou. Naopak Ústí nad Labem patří dlouhodobě k nejslabším celkům nejvyšší soutěže, což potvrdila i poslední hladká porážka 0:3 s Českými Budějovicemi. Ve své specifické domácí hale je Aero tradičně nepříjemným protivníkem díky nátlakovému servisu a stabilnímu výkonu na bloku i v útoku. Ústí mívá velké potíže na přihrávce, což na venkovních hřištích vede k sériím nevynucených chyb. Pro domácí je postup v poháru prioritou a rozdíl v herní kvalitě i šířce lavičky by se měl naplno projevit. Zmařit sázku by mohla pouze ztráta koncentrace Aera či rotace základní sestavy před ligovým zápasem.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Odolena Voda má výhodu specifické domácí haly a kvalitnějšího kádru.",
+          "Ústí nad Labem se trápí na dně extraligy a naposledy padlo 0:3.",
+          "Aero vyhrálo poslední ligový zápas a drží stabilní herní pohodu."
+        ],
+        "proti": [
+          "Pohárové zápasy mohou přinést rotaci klíčových hráčů sestavy.",
+          "Ústí nemá co ztratit a může zariskovat na podání."
+        ],
+        "riziko": "Podcenění zápasu ze strany domácích a šetření opor vedoucí k nečekanému tiebreaku."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "volejbal",
+      "zapas": "Luneburg - Karlovarsko",
+      "start": "2026-12-09T18:00:00+00:00",
+      "liga": "Liga mistrů - muži",
+      "trh": "Handicap setů v zápasu -2.5",
+      "vyber": "Karlovarsko +2.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Luneburg - Karlovarsko",
+        "verdikt": "OK",
+        "duvod": "Karlovarsku stačí k naplnění handicapu zisk jediné sady; český mistr má v Lize mistrů dostatečnou kvalitu, aby neprohrál 0:3.",
+        "text": "V úvodním kole základní skupiny C volejbalové Ligy mistrů cestuje VK ČEZ Karlovarsko na palubovku německého SVG Lüneburg. Handicapová sázka +2,5 setu na hosty znamená úspěch v případě, že Karlovarsko získá v utkání alespoň jeden set a vyhne se čisté prohře 0:3. Lüneburg těží z bouřlivého prostředí v LKH Areně s kapacitou přes 3 000 diváků a v německé Bundeslize hraje rychlý kombinační volejbal. Karlovarsko je však ostříleným evropským pohárovým účastníkem, disponuje vyváženým kádrem s kvalitním servisem a zkušenou rozehrou. V zápasech Ligy mistrů bývají jednotlivé sety velmi těsné a rozhodují detaily v koncovkách okolo 25. bodu. Český tým má dostatečnou útočnou sílu na kůlech i na středu sítě, aby si v průběhu duelu vypracoval setboly a minimálně jednu sadu ukořistil. Jedinou hrozbou pro sázku je výpadek Karlovarska na příjmu, pokud by Lüneburg předvedl bezchybný servis po celou dobu utkání.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Karlovarsku stačí uhrát jediný set, sázka kryje i těsnou porážku 1:3 či 2:3.",
+          "Český tým disponuje bohatými zkušenostmi ze zápasů v evropských pohárech.",
+          "Lüneburg v mezinárodních zápasech málokdy udrží konstantní výkon na 3:0."
+        ],
+        "proti": [
+          "Lüneburg má obrovskou výhodu domácí haly s 3200 diváky.",
+          "Německá Bundesliga nabízí celkově vyšší zápasové tempo než česká extraliga."
+        ],
+        "riziko": "Kolaps Karlovarska na příjmu plachtícího i skákaného servisu a prohra ve třech setech."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Melsungen - Aalborg",
+      "start": "2026-12-09T17:45:00+00:00",
+      "liga": "Liga mistrů - muži",
+      "trh": "Počet gólů v čase 00:00-09:59",
+      "vyber": "Více než 8.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Melsungen - Aalborg",
+        "verdikt": "OK",
+        "duvod": "Aalborg praktikuje extrémně rychlý přechod do útoku; hranice 8,5 gólu za prvních 10 minut plně odpovídá vysokému tempu Ligy mistrů.",
+        "text": "Ve 4. kole hlavní fáze EHF Ligy mistrů přivítá německý MT Melsungen v kasselské Rothenbach-Halle dánského giganta Aalborg Håndbold. Sázka na více než 8,5 gólu v čase 00:00–09:59 vyžaduje, aby v prvních deseti minutách padlo alespoň 9 branek. Aalborg je pověstný moderní severskou házenou založenou na bleskovém přechodu do druhé vlny a vysokém počtu útočných zakončení, což potvrdil i minule při divoké výhře 35:34 nad Plockem. Melsungen sice pod taktovkou Roberta Garcíi Parronda dbá na pevnou defenzivu, ale v ofenzivě se opírá o produktivní spojky a křídla a v minulém kole přestřílel Veszprém v zápase s celkem 61 góly. Úvody zápasů v Lize mistrů bývají z pohledu trestů mírnější, rozhodčí nechávají hru plynout a obrany ještě nejsou plně zformované. Pokud oba týmy promění své první standardní útoky, tempo se okamžitě rozběhne na hranici jednoho gólu za minutu. Překážkou by mohl být pouze okamžitý brankářský koncert domácího Nebojši Simiće, který již několikrát předvedl přes 15 zákroků v zápase.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Aalborg hraje v obrovském tempu, jeho zápasy běžně přesahují 65 gólů.",
+          "V úvodních 10 minutách se obvykle nevylučuje a hra má plynulý spád.",
+          "Melsungen se v Lize mistrů nebojí rychlých kontrů přes Stefánssona a Sigrista."
+        ],
+        "proti": [
+          "Brankář Melsungenu Nebojša Simić dokáže zavřít bránu od úvodních minut.",
+          "Případná taktická a pomalá postupná hra Melsungenu na postavenou obranu."
+        ],
+        "riziko": "Příliš mnoho neproměněných vyložených šancí vlivem skvělých zákroků Simiće či dánského brankáře v úvodu."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-dota2",
+      "zapas": "Team Yandex - DO KONCA",
+      "start": "2026-12-09T14:30:00+00:00",
+      "liga": "Dream League",
+      "trh": "Počet map v zápasu 2.5",
+      "vyber": "Méně než 2.5",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Team Yandex - DO KONCA",
+        "verdikt": "NEJISTE",
+        "duvod": "Chybí ověřitelné informace o aktuálních sestavách a formě obou týmů v databázích.",
+        "text": "V rámci turnaje Dream League v esportu Dota 2 se střetávají celky Team Yandex a DO KONCA na trhu méně než 2.5 mapy. Detailní aktuální sestavy, nedávná herní forma i vzájemné zápasy jsou v otevřených esportových databázích nenalezeno, což značí nižší či regionální úroveň soutěže. Trh s kurzem 1.30 a férovou pravděpodobností 73,88 % silně favorizuje rychlý průběh a výhru jednoho z týmů v poměru 2:0. Pro tento tip hraje předpokládaný výkonnostní rozdíl, kdy slabší celek v Dota 2 málokdy dokáže reagovat na dominantní draft a makro hru favorita. Proti sázce naopak stojí specifika nižších soutěží, kde bývá nestabilní herní morálka a časté experimentování s hrdiny může vést ke ztrátě jedné mapy. Hlavním rizikem pro zmaření sázky je nezvládnutá koncovka mapy favorita nebo překvapivá strategie soupeře v úvodní fázi hry, která zápas pošle do rozhodující třetí mapy.",
+        "duvera_gemini": 3,
+        "pro": [
+          "Férová pravděpodobnost trhu 73,88 % značí výrazný kvalitativní rozdíl obou týmů.",
+          "Favorit má v zápasech na dvě vítězné mapy obvykle jasnou taktickou převahu."
+        ],
+        "proti": [
+          "Aktuální sestavy a nedávná zápasová bilance obou celků jsou nenalezeno.",
+          "V nižších soutěžích Dota 2 často dochází ke ztrátě mapy kvůli chybám v draftu."
+        ],
+        "riziko": "Ztráta jedné z map kvůli taktickému podcenění nebo experimentálnímu draftu favorita."
+      },
+      "duvera": 3,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "bandy",
+      "zapas": "Kuzbass - Ska Neftianik",
+      "start": "2026-12-09T12:00:00+00:00",
+      "liga": "1. Rusko",
+      "trh": "Výsledek zápasu",
+      "vyber": "Ska Neftianik",
+      "kurz": 1.31,
+      "p": 0.7375,
+      "marze": 0.0924,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Kuzbass - Ska Neftianik",
+        "verdikt": "NEJISTE",
+        "duvod": "Konkrétní sestavy a stav klíčových opor obou ruských týmů pro tento duel jsou nenalezeno.",
+        "text": "V ruské superlize bandy hokeje hostí Kuzbass soupeře SKA-Neftjanik z Chabarovsku, přičemž sázka míří na výhru hostů v kurzu 1.31 s tržní pravděpodobností 73,75 %. Přesné zápasové soupisky, potvrzená zranění i aktuální povětrnostní podmínky na stadionu jsou k dnešnímu dni nenalezeno. SKA-Neftjanik patří k historickým velkoklubům ruského bandy s vysokou palebnou silou a propracovanou hrou z rohových úderů. Kurzové nastavení 1.31 na hosty jasně napovídá, že Neftjanik nastupuje ve výrazně silnějším složení než domácí celek, což bývá případ duelů proti oslabeným či rezervním týmům. Pro výhru Neftjaniku hovoří jejich dlouhodobá ofenzivní kvalita a zkušenosti z bojů o titul v ruském poháru. Proti sázce hraje fakt, že Kemerovo je tradičně náročným prostředím a bandy na otevřených stadionech nese riziko vlivu ledu na tempo zápasu. Zhatit sázku by mohla nečekaná houževnatost domácího výběru a slabší produktivita Neftjaniku v proměňování standardních situací.",
+        "duvera_gemini": 4,
+        "pro": [
+          "SKA-Neftjanik je elitní ruský tým s dlouhodobě dominantní ofenzivní kvalitou.",
+          "Tržní kurz 1.31 jasně indikuje velkou herní převahu hostujícího celku."
+        ],
+        "proti": [
+          "Konkrétní zápasové sestavy obou celků a případné absence jsou nenalezeno.",
+          "Kuzbass na domácí půdě umí potrápit i favorizované celky soutěže."
+        ],
+        "riziko": "Nečekaně tuhý odpor domácích v defenzivě spojený s neproměňováním šancí hostů."
+      },
+      "duvera": 4,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "sipky",
+      "zapas": "Meeks Z. - O'Hara A.",
+      "start": "2026-12-09T13:10:00+00:00",
+      "liga": "Modus Super Series",
+      "trh": "O'Hara A.: počet 180 v zápasu 0.5",
+      "vyber": "Méně než 0.5",
+      "kurz": 1.3,
+      "p": 0.7369,
+      "marze": 0.0867,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Meeks Z. - O'Hara A.",
+        "verdikt": "NEJISTE",
+        "duvod": "Statistiky 180 a úspěšnost zavírání obou hráčů v Modus Super Series jsou nenalezeno.",
+        "text": "V šipkovém turnaji Modus Super Series se utkávají Z. Meeks a A. O'Hara, přičemž sázka cílí na méně než 0.5 maximálních náhozů 180 od hráče O'Hary v kurzu 1.30. Přesný dlouhodobý průměr na tři šipky, procentuální úspěšnost na doublech i vzájemná bilance obou aktérů jsou v profesionálních databázích nenalezeno. Zápasy v této soutěži se hrají v rychlém formátu na pouhé čtyři vítězné legy (best of 7), což dává hráči minimum prostoru na dosažení 180. Hráči na této poloamatérské úrovni obvykle dosahují celkového průměru kolem 75 až 85 bodů na tři šipky, kde je frekvence perfektních náhozů velmi nízká. Pro úspěch sázky hraje především extrémně krátký hrací čas, během kterého O'Hara nemusí najít optimální rytmus na terči. Proti sázce stojí nevyzpytatelnost jednotlivých návštěv terče, kdy i průměrný šipkař může čistě trefit tři červená pole 60 jediným náhozem. Sázku by zhatil jediný leg, v němž O'Hara chytí optimální seskupení šipek v horní části terče.",
+        "duvera_gemini": 4,
+        "pro": [
+          "Formát zápasu na pouhé 4 vítězné legy dává minimální prostor pro trefení 180.",
+          "Poloamatérští šipkaři mají nízkou frekvenci maximálních náhozů na leg."
+        ],
+        "proti": [
+          "Konkrétní statistiky 180 a herní průměry hráče O'Hary jsou nenalezeno.",
+          "K prohře sázky stačí jediný povedený nához se třemi šipkami v triplu 20."
+        ],
+        "riziko": "Náhodné trefení tří šipek v trojnásobku dvacítky během jediného náhozu."
+      },
+      "duvera": 4,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "sipky",
+      "zapas": "Lawrie M. - Walker J.",
+      "start": "2026-12-09T11:45:00+00:00",
+      "liga": "Modus Super Series",
+      "trh": "Lawrie M.: počet 180 v zápasu 2.5",
+      "vyber": "Méně než 2.5",
+      "kurz": 1.3,
+      "p": 0.7369,
+      "marze": 0.0867,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Lawrie M. - Walker J.",
+        "verdikt": "OK",
+        "duvod": "Trh vyžaduje méně než 2.5 x 180 v krátkém formátu best of 7 legs, což je matematicky velmi solidní.",
+        "text": "Zápas Modus Super Series mezi M. Lawriem a J. Walkerem nabízí sázku na méně než 2.5 náhozů 180 v podání Lawrieho při kurzu 1.30 a férové pravděpodobnosti 73,69 %. Aktuální turnajová forma i vzájemná bilance obou šipkařů jsou v hlavních PDC tabulkách nenalezeno, neboť jde o specifickou sérii pro nenasazené hráče. Formát utkání se hraje pouze na 4 vítězné legy, což znamená celkovou délku střetnutí v rozmezí 4 až 7 legů. Zaznamenat tři a více maximálních náhozů 180 v takto krátkém formátu vyžaduje frekvenci téměř jedné 180 na každé dva legy, což nepředvádí ani většina světové špičky. Pro tento tip jednoznačně mluví matematická bariéra, kdy hráč s běžným průměrem kolem 80 až 85 bodů zřídkakdy trefí 3x 180 za tak malý počet kol. Proti sázce hraje pouze scénář vyhrocené bitvy na 4:3, kde by Lawrie předvedl životní výkon na trojnásobku 20. Zhatit sázku může jedině extrémní tempo zápasu a nadstandardní série trefených triplů v dlouhém rozhodujícím zápase.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Zahrát 3 a více 180 v zápase na pouhé 4 vítězné legy je statisticky vzácné.",
+          "Hráči v Modus Super Series málokdy dosahují frekvence 180 na elitní úrovni."
+        ],
+        "proti": [
+          "Detailní statistika 180 na zápas u Lawrieho je v otevřených zdrojích nenalezeno.",
+          "Při plném počtu 7 legů roste šance na povedené série v triplu 20."
+        ],
+        "riziko": "Nadstandardní střelecká fazóna Lawrieho v zápase hraném na plných 7 legů."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-counter-strike",
+      "zapas": "Magic - 33",
+      "start": "2026-12-09T14:00:00+00:00",
+      "liga": "ESL Challenger League EU",
+      "trh": "Vítěz zápasu",
+      "vyber": "Magic",
+      "kurz": 1.3,
+      "p": 0.735,
+      "marze": 0.0918,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Magic - 33",
+        "verdikt": "NEJISTE",
+        "duvod": "Kompletní sestavy obou týmů a herní forma pro ESL Challenger League jsou nenalezeno.",
+        "text": "V evropské soutěži ESL Challenger League ve hře Counter-Strike se potkávají týmy Magic a 33, kde sázková kancelář favorizuje celek Magic kurzem 1.30 s tržní pravděpodobností 73,50 %. Aktuální hráčské sestavy, konkrétní ratingy z HLTV i vzájemné zápasy jsou pro tento konkrétní duel nenalezeno. Vypisovaný kurz jasně ukazuje na výraznou převahu týmu Magic, který by měl disponovat lepší individuální kvalitou i širším map poolem. Pro vítězství Magic hovoří obvyklá dynamika soutěže, kde favorité trestají taktickou nezralost a slabší komunikaci soupeřů zejména na svých silných mapách. Proti sázce však působí specifika hry Counter-Strike 2, kde ztráta obou pistolových kol může outsiderovi darovat obrovskou ekonomickou výhodu a dostat favorita pod tlak. Zhatit tuto sázku by mohly nečekané změny v základní pětce Magic těsně před zápasem nebo nepovedený výběr mapy při veto fázi.",
+        "duvera_gemini": 3,
+        "pro": [
+          "Férová tržní pravděpodobnost 73,50 % jasně favorizuje tým Magic.",
+          "Favorizované týmy v ESL Challenger League mívají propracovanější map pool."
+        ],
+        "proti": [
+          "Soupisky a nedávné statistiky hráčů na HLTV jsou v tomto případě nenalezeno.",
+          "V CS2 může ztráta pistolových kol způsobit nečekanou prohru i favoritovi."
+        ],
+        "riziko": "Prohraná pistolová kola a nezvládnutá ekonomika mapy proti motivovanému outsiderovi."
+      },
+      "duvera": 3,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "badminton",
+      "zapas": "Sonna G. - Vishnu D.",
+      "start": "2026-12-09T07:55:00+00:00",
+      "liga": "M - Odisha Masters, dvouhra",
+      "trh": "Vítěz zápasu",
+      "vyber": "Sonna G.",
+      "kurz": 1.3,
+      "p": 0.735,
+      "marze": 0.0918,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Sonna G. - Vishnu D.",
+        "verdikt": "NEJISTE",
+        "duvod": "Zdravotní stav, zápasová bilance a mezinárodní žebříček obou indických hráčů jsou nenalezeno.",
+        "text": "V mužské dvouhře na turnaji BWF Super 100 Odisha Masters nastupuje Sonna G. proti Vishnu D., přičemž kurz 1.30 s tržní pravděpodobností 73,50 % staví Sonnu do pozice jasného favorita. Přesný zdravotní stav, záznamy o nedávných skrečích i vzájemná bilance H2H obou badmintonistů jsou v mezinárodních databázích nenalezeno. Turnaj se odehrává v hale v Cuttacku, kde často bývá specifické klima s výrazným driftem košíčku vlivem klimatizace, což klade vysoké nároky na kontrolu délky úderů. Pro výhru Sonny hovoří jeho předpokládané vyšší postavení v indickém národním žebříčku a lepší technické zvládnutí útočných drajvů. Proti úspěchu sázky stojí zrádnost badmintonových koncovek setů, kde psychický tlak za stavu 20:20 dokáže smazat papírové předpoklady. Zhatit sázku by mohla případná nerozehranost favorita v úvodním setu nebo fyzické vyčerpání v delších výměnách při třísetovém vývoji.",
+        "duvera_gemini": 3,
+        "pro": [
+          "Sonna G. je trhem vnímán jako výrazný favorit s 73,50% šancí na vítězství.",
+          "Technická převaha favorita bývá v raných fázích BWF Super 100 rozhodující."
+        ],
+        "proti": [
+          "Aktuální forma a zdravotní stav obou hráčů jsou ve veřejných zdrojích nenalezeno.",
+          "Hala v Odishe se vyznačuje driftem košíčku, který může zvýšit chybovost."
+        ],
+        "riziko": "Nezvládnutí driftu v hale a prohra v těsné koncovce setu za stavu 20:20."
+      },
+      "duvera": 3,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "snooker",
+      "zapas": "Sykes O. - Murphy S.",
+      "start": "2026-12-09T16:45:00+00:00",
+      "liga": "Shoot Out",
+      "trh": "Vítěz zápasu",
+      "vyber": "Murphy S.",
+      "kurz": 1.32,
+      "p": 0.7346,
+      "marze": 0.0606,
+      "sazej_od": 1.39,
+      "analyza": {
+        "id": "Sykes O. - Murphy S.",
+        "verdikt": "OK",
+        "duvod": "Fakta sedí, Murphy je obrovským favoritem, ale specifický formát Shoot Out na jediný desetiminutový frame nese vysokou míru náhody.",
+        "text": "Shaun Murphy nastupuje v úvodním kole turnaje Shoot Out v Blackpoolu proti mladému talentu Oliveru Sykesovi. Murphy patří k absolutní špičce a exhibiční atmosféru v aréně Tower Circus si dlouhodobě užívá, přičemž v tomto formátu v minulosti předvedl i maximální náběh 147 bodů. Oliver Sykes figuruje v žebříčku až kolem 92. místa a na velkých televizních pódiích teprve sbírá zkušenosti. Klíčovým faktorem je však specifický formát turnaje, kde se hraje pouze na jediný vítězný frame s přísným limitem deseti minut a shot clockem na 15, respektive 10 sekund. Takto extrémně zkrácený formát výrazně stírá výkonnostní rozdíly, protože i jedna šťastná trefa nebo drobná chyba může okamžitě rozhodnout celou partii. Pro Murphyho hovoří nesporná technická vyzrálost, schopnost bleskového breakbuildingu i chladnokrevnost pod časovým presem. Proti sázce naopak stojí obrovská variance, absence opravných framů a fakt, že jakýkoliv faul dává soupeři kouli v ruce. Sázku by zhatila jediná neproměněná těžká koule po rozstřelu, která by Sykesovi nabídla otevřený stůl k rozhodujícímu náběhu.",
+        "duvera_gemini": 6,
+        "pro": [
+          "Murphy je zkušený šampion a v minulosti na Shoot Out zahrál i brejk 147.",
+          "Sykes je v žebříčku až kolem 92. místa a chybí mu zkušenosti z velkých arén."
+        ],
+        "proti": [
+          "Formát na jediný desetiminutový frame dramaticky zvyšuje prvek náhody.",
+          "Jakákoliv chyba nebo faul dává soupeři kouli v ruce a šanci dohrát stůl."
+        ],
+        "riziko": "Formát na jeden desetiminutový frame s shot clockem dává outsiderovi obrovskou šanci rozhodnout duel jediným povedeným náběhem."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "snooker",
+      "zapas": "Whelan P. - Jiahui Si",
+      "start": "2026-12-10T16:15:00+00:00",
+      "liga": "Shoot Out",
+      "trh": "Vítěz zápasu",
+      "vyber": "Jiahui Si",
+      "kurz": 1.32,
+      "p": 0.731,
+      "marze": 0.0701,
+      "sazej_od": 1.4,
+      "analyza": {
+        "id": "Whelan P. - Jiahui Si",
+        "verdikt": "OK",
+        "duvod": "Fakta sedí, elitní hráč Si Jiahui čelí nezkušenému amatérovi, ovšem formát jednoho framu s shot clockem skrývá vysoké riziko.",
+        "text": "Čínský reprezentant a semifinalista mistrovství světa Si Jiahui se v prvním kole Shoot Out střetne s anglickým amatérem Patrickem Whelanem. Si Jiahui disponuje precizním pottingem z dálky i rychlým pozičním tempem, což jsou atributy na papíře ideální pro dynamický styl této soutěže. Patrick Whelan se turnaje účastní pouze jako amatérský doplněk pavouka a proti hráči světové špičky tahá za výrazně kratší konec. Pro úspěch čínského hráče hraje jednoznačná převaha v nábězích a schopnost skórovat za jakékoli pozice u stolu. Zásadním úskalím sázky je však samotný formát na jeden jediný frame hraný maximálně 10 minut s časovým limitem na jednotlivé strky. Si Jiahui se navíc v minulosti na Shoot Out nechal zaskočit, když například v předchozím ročníku podlehl hned v úvodu amatérovi Richardsonovi. Proti sázce hovoří extrémní variance turnaje, kde stačí jeden nešťastný faul a soupeř získá bílou kouli do ruky na dohrání stolu. Sázku by zhatil nepovedený úvodní rozstřel nebo ztráta koncentrace pod tikajícím shot clockem v závěru framu.",
+        "duvera_gemini": 6,
+        "pro": [
+          "Si Jiahui je členem světové špičky s excelentním potováním a skvělou technikou.",
+          "Patrick Whelan startuje v turnaji pouze jako amatérský náhradník."
+        ],
+        "proti": [
+          "Si Jiahui už v minulosti na Shoot Out vypadl v 1. kole s amatérem Richardsonem.",
+          "Jediný desetiminutový frame maže dlouhodobý výkonnostní rozdíl obou hráčů."
+        ],
+        "riziko": "Náhodný faul či jediný úspěšný break amatéra může v desetiminutovém limitu znamenat okamžitou prohru favorita."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "florbal",
+      "zapas": "Norsko - Dánsko",
+      "start": "2026-12-09T08:00:00+00:00",
+      "liga": "MS - muži",
+      "trh": "Počet gólů v zápasu 9.5",
+      "vyber": "Méně než 9.5",
+      "kurz": 1.31,
+      "p": 0.731,
+      "marze": 0.0859,
+      "sazej_od": 1.4,
+      "analyza": {
+        "id": "Norsko - Dánsko",
+        "verdikt": "OK",
+        "duvod": "Fakta sedí, v osmifinále MS mužů se potkávají skandinávští rivalové s defenzivní historií vzájemných zápasů.",
+        "text": "V osmifinálovém předkole mistrovství světa florbalistů ve finském Tampere na sebe naráží Norsko a Dánsko. Norsko sice zakončilo těžkou elitní skupinu A bez bodu po zápasech s velmocemi, v duelech o všechno ale tradičně spoléhá na velmi organizovanou a zataženou obranu. Dánové ovládli skupinu D nižšího koše bez ztráty bodu, kde inkasovali minimum branek, nicméně proti soupeři norského kalibru budou muset přepnout do opatrného módu. Pro sázku na méně než 9,5 gólu hovoří především obrovská důležitost vyřazovacího utkání, ve kterém ani jeden z celků nebude chtít otevírat hru a riskovat brejky. Vzájemná bilance z posledních měření sil navíc potvrzuje těsné a nízko skórující bitvy, když na minulém šampionátu vyhrálo Norsko fotbalovým výsledkem 3:2 a v přípravě 4:2. Proti výběru underu by mohla hrát případná brzká série vyloučení a efektivita přesilových her, která by donutila prohrávající tým k brzké hře bez brankáře. Pokud však brankáři udrží standardní úspěšnost zákroků a zápas se ponese v duchu taktické přetahované, hranice deseti branek by měla zůstat nepokořena. Sázku by ohrozil pouze divoký úvod s rychlými góly, který by zápas předčasně otevřel do otevřených protiútoků.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Vzájemné zápasy na velkých turnajích bývají defenzivní, loni skončil duel 3:2.",
+          "Vyřazovací fáze MS nutí oba týmy k opatrné hře bez zbytečného otevírání obrany."
+        ],
+        "proti": [
+          "Dánsko v základní skupině předvádělo vysokou střeleckou produktivitu.",
+          "Častá vyloučení a hra bez brankáře v závěru mohou rychle navýšit gólový účet."
+        ],
+        "riziko": "Rychlý úvodní gól outsidera by mohl zlomit taktickou opatrnost a proměnit duel v divokou přestřelku."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-dota2",
+      "zapas": "Team Liquid - LGD Gaming",
+      "start": "2026-12-10T11:00:00+00:00",
+      "liga": "Dream League",
+      "trh": "Který tým zničí 1 Barracks v 1. mapě",
+      "vyber": "Team Liquid",
+      "kurz": 1.31,
+      "p": 0.729,
+      "marze": 0.0912,
+      "sazej_od": 1.4,
+      "analyza": {
+        "id": "Team Liquid - LGD Gaming",
+        "verdikt": "OK",
+        "duvod": "Fakta sedí, Team Liquid má v play-off DreamLeague dominantní formu a silnější kontrolu nad ranou fází mapy.",
+        "text": "V horním pavouku play-off prestižního turnaje DreamLeague Season 30 se v sérii na dvě vítězné mapy utkává evropský gigant Team Liquid s čínským celkem LGD Gaming. Team Liquid předváděl v celém průběhu skupinové fáze skvělé výkony s bilancí 6-1 na mapách a vyniká propracovanou makrostrategií pod taktovkou zkušených opor. LGD Gaming naproti tomu prošli skupinou s vyrovnaným skóre 4-4 a jejich přechod do střední fáze hry často provází taktická zaváhání. Sázka na to, že Team Liquid zničí první kasárna na úvodní mapě, stojí na jejich dlouhodobé schopnosti ovládnout kontrolu nad mapou okolo 20. minuty a proměnit první ulovený Aegis z Roshana v prolomení základny soupeře. LGD se často spoléhají na pozdní fázi hry a pasivnější farmení svého carry hráče, což proti agresivnímu postupu Liquidu bývá riskantní. Pro sázku jednoznačně mluví vynikající tempo a současná herní pohoda týmu Liquid na aktuálním patchi. Proti sázce hraje možnost, že LGD sáhnou po neortodoxním raném draftu zaměřeném na rychlý push linky nebo vyhrají kritický teamfight u svého highgroundu. Zhatit tento tip by mohl jedině hrubě nepovedený draft Liquidu v první hře, který by jim vzal iniciativu v raném mid-game.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Team Liquid měl ve skupině skvělou formu (6-1) a dominuje v mapové kontrole.",
+          "LGD Gaming často hrají pasivně na pozdní fázi, což nahrává brzkému pushi Liquidu."
+        ],
+        "proti": [
+          "LGD Gaming mají nebezpečný týmový boj při obraně vlastní základny.",
+          "Nevydařený draft Liquidu na 1. mapě může znamenat ztrátu tempa na linkách."
+        ],
+        "riziko": "Úspěšný protiútok LGD po zkaženém obléhání na highgroundu může soupeři umožnit vzít kasárna jako první."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Faerské ostrovy - Polsko",
+      "start": "2026-12-09T17:00:00+00:00",
+      "liga": "ME - ženy",
+      "trh": "Výsledek zápasu bez remízy",
+      "vyber": "Polsko",
+      "kurz": 1.33,
+      "p": 0.7253,
+      "marze": 0.0693,
+      "sazej_od": 1.41,
+      "analyza": {
+        "id": "Faerské ostrovy - Polsko",
+        "verdikt": "OK",
+        "duvod": "Fakta sedí, Polsko hraje klíčový duel o postup do další fáze doma v Katovicích s velkou diváckou podporou.",
+        "text": "V závěrečném utkání skupiny E na mistrovství Evropy házenkářek v Katovicích bojuje domácí Polsko proti houževnatému týmu Faerských ostrovů o přímý postup do hlavní fáze. Oba celky mají v tabulce shodně po dvou bodech za výhry nad Ukrajinou, Polsku však díky lepšímu skóre stačí k postupu i remíza, zatímco soupeřky musí bezpodmínečně vyhrát. Polky mají obrovskou výhodu domácí haly Spodek a plných tribun, které je poženou dopředu. Zkušená polská brankářka Adrianna Płaczek a kapitánka Monika Kobylińska, která nasázela Ukrajině osm branek, představují zásadní rozdíl v individuální kvalitě. Faerské ostrovy sice praktikují sympatickou rychlou házenou se systémem sedmi hráček v poli, proti fyzické a tvrdé polské obraně 6-0 se však jejich útok může snadno zaseknout, jak ukázal jejich předchozí debakl 18:38 s Francií. Pro sázku bez remízy (DNB) hovoří i fakt, že remíza vrací vklad, a Polky si tak pohlídají postup bez nutnosti bezhlavého útočení v závěru. Proti hraje pouze uvolněnost faerského týmu, který nemá co ztratit a může překvapit nepříjemnou hrou bez brankářky. Zhatit sázku by mohla jen mimořádná střelecká mizérie polských spojek a selhání brankářek proti faerským technickým střelám.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Polsko má výhodu domácího prostředí v Katovicích a k postupu mu stačí i remíza.",
+          "Brankářka Płaczek i kapitánka Kobylińska mají nesrovnatelně více mezinárodních zkušeností."
+        ],
+        "proti": [
+          "Faerské ostrovy hrají nepříjemný a rychlý systém v sedmi hráčkách v poli bez brankářky.",
+          "Tlak z nutnosti potvrdit postup před domácím publikem může polský tým svázat."
+        ],
+        "riziko": "Netradiční útočný systém soupeře v sedmi lidech může rozleptat polskou obranu a způsobit nečekanou prohru."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "bandy",
+      "zapas": "Lidkopings - Nassjo",
+      "start": "2026-12-09T18:00:00+00:00",
+      "liga": "2. Švédsko",
+      "trh": "Výsledek zápasu",
+      "vyber": "Nassjo",
+      "kurz": 1.34,
+      "p": 0.72,
+      "marze": 0.0919,
+      "sazej_od": 1.42,
+      "analyza": {
+        "id": "Lidkopings - Nassjo",
+        "verdikt": "OK",
+        "duvod": "Fakta sedí, třetí Nässjö IF je v tabulce o osm bodů před Lidköpings AIK a disponuje mnohem lepší ofenzivou.",
+        "text": "V 7. kole švédské druhé nejvyšší soutěže v bandy hostí Lidköpings AIK favorizovaný tým Nässjö IF. Nässjö prožívá povedený vstup do sezony, drží se na 3. místě tabulky se ziskem devíti bodů a v minulém kole deklasovalo Falu BS vysoko 10:1. Domácí Lidköpings AIK se naopak trápí na 11. příčce se čtyřmi body a jejich propustná obrana inkasovala v šesti duelech již 38 branek. Ačkoliv má domácí celek v kádru mladého produktivního střelce Alfonse Altersveda, celková herní vyváženost a stabilita hovoří jasně pro hosty. Nässjö se opírá o vynikající formu útočníků, jakými jsou Tuukka Ässämäki či Lucas Eberhardsson, kteří dokáží trestat každou mezeru v soupeřově defenzivě. Vzájemná bilance z letošního roku rovněž nahrává hostujícímu celku, jenž na ledě Lidköpingu vyhrál v lednu přesvědčivě 6:2 a uspěl i na říjnovém poháru 4:3. Proti sázce hraje pouze výhoda domácí haly Sparbanken Arena a motivace domácích odrazit se ze spodních pater tabulky. Pokud však Nässjö udrží tempo a disciplínu v defenzivě, jejich ofenzivní síla by měla slabou obranu Lidköpingu snadno překonat. Sázku by zhatila pouze nečekaná festivalová střelecká fazóna domácích z rohových úderů nebo disciplinární kolaps hostů v podobě mnoha desetiminutových trestů.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Nässjö je na 3. místě Allsvenskan a v minulém kole zvítězilo drtivě 10:1.",
+          "Lidköping má druhou nejhorší obranu ligy s 38 inkasovanými góly v 6 zápasech."
+        ],
+        "proti": [
+          "Lidköping hraje doma a jejich mladý lídr Altersved je v popředí ligového bodování.",
+          "V bandy mohou rychlé desetiminutové tresty v oslabení zcela otočit ráz utkání."
+        ],
+        "riziko": "Vyšší počet trestů Nässjö v kombinaci s domácími rohovými údery by mohl Lidköpingu pomoci k nečekanému zisku bodů."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "florbal",
+      "zapas": "Německo - Slovinsko",
+      "start": "2026-12-09T14:00:00+00:00",
+      "liga": "MS - muži",
+      "trh": "Počet gólů v 1. třetině 3.5",
+      "vyber": "Méně než 3.5",
+      "kurz": 1.33,
+      "p": 0.7147,
+      "marze": 0.0967,
+      "sazej_od": 1.43,
+      "analyza": {
+        "id": "Německo - Slovinsko",
+        "verdikt": "OK",
+        "duvod": "Opatrný úvod play-off a slabá střelecká potence Německa i defenzivní přístup Slovinska nahrávají nízkému skóre v 1. třetině.",
+        "text": "V osmifinálovém play-off florbalového světového šampionátu 2026 v Tampere se střetává Německo se Slovinskem o postup do čtvrtfinále. Německý výběr má za sebou náročnou skupinu B mezi elitou, kde sice třikrát prohrál (např. 0:16 s Českem a 2:14 se Švédskem), ale sám vsítil pouhých 6 branek. Slovinsko naopak senzačně ovládlo výkonnostně nižší skupinu C se třemi výhrami, když v klíčovém duelu přetlačilo Estonsko 4:3 zásluhou dvou gólů Blaže Kohneho v závěrech třetin. V tomto vyřazovacím utkání půjde o vše a lze očekávat mimořádně opatrný, takticky svázaný úvod z obou stran. Němci se po těžkých direktivech zaměří primárně na pevnou defenzivu a kontrolu balonku, zatímco Slovinci nebudou proti favoritovi bezhlavě otevírat hru. Hranice 3,5 branky pro samotnou úvodní dvacetiminutovku je nastavena velmi štědře a vyžadovala by hned čtyři přesné zásahy. Pokud se Němci vyvarují zbytečných vyloučení v úvodním tlaku, mělo by se skóre v první části pohybovat v rozmezí nanejvýš dvou až tří tref. Sázku by mohl ohrozit pouze brzký náhodný gól outsidera a následná divoká přestřelka s chybami německých brankářů.",
+        "duvera_gemini": 8,
+        "pro": [
+          "V play-off o čtvrtfinále MS se očekává svázaný a taktický úvod bez zbytečného otevírání hry.",
+          "Německo dalo v těžké skupině B jen 6 gólů za 3 zápasy a zaměří se na zpevnění obrany."
+        ],
+        "proti": [
+          "Německo je favoritem a může se pokusit o rychlý nástup proti papírově slabšímu soupeři.",
+          "Chyby německé defenzivy, která ve skupině inkasovala 36 branek."
+        ],
+        "riziko": "Rychlý gól v úvodních minutách a následné zdivočení hry s častými vyloučeními."
+      },
+      "duvera": 7,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "badminton",
+      "zapas": "Tan P.K.L. / Thinaah M. - Pratiwi A.C. / Ramadhanti S.F.S.",
+      "start": "2026-12-10T12:20:00+00:00",
+      "liga": "Ž - World Tour Finals, čtyřhra",
+      "trh": "Vítěz zápasu",
+      "vyber": "Tan P.K.L. / Thinaah M.",
+      "kurz": 1.34,
+      "p": 0.7109,
+      "marze": 0.0911,
+      "sazej_od": 1.44,
+      "analyza": {
+        "id": "Tan P.K.L. / Thinaah M. - Pratiwi A.C. / Ramadhanti S.F.S.",
+        "verdikt": "OK",
+        "duvod": "Malajsijky jsou světové jedničky turnaje s výbornou formou, zatímco indonéský pár postoupil až ze 7. místa.",
+        "text": "Zápas elitní skupiny A na prestižním turnaji BWF World Tour Finals v čínském Chang-čou svede dohromady nejvýše nasazený malajsijský pár Pearly Tan a Muralitharan Thinaah proti indonéské dvojici Amallia Cahaya Pratiwi a Siti Fadia Silva Ramadhanti. Malajsijky přijíždějí v parádní formě, kterou potvrdily nedávným tažením na Hong Kong Open a stabilním umístěním v absolutní světové špičce. Indonéský pár se na finálový turnaj kvalifikoval až ze sedmého místa a v posledních týdnech střídá solidní výkony s výpadky v koncovkách vyrovnaných setů. Herní styl Tan a Thinaah staví na skvělé souhře, bleskovém přechodu do útoku a neprostupném obranném valu, což indonéskému páru tradičně nesedí. Žádné zranění ani únava u favoritek hlášeny nejsou a obě hráčky mají enormní motivaci postoupit ze skupiny do semifinále. Indonésanky disponují razantním smečem Ramadhanti, avšak v delších výměnách a technických přestřelkách u sítě mírně zaostávají. Pokud Malajsijky udrží koncentraci na příjmu a vyhnou se nevynuceným chybám, měly by potvrdit roli kurzových favoritek bez větších komplikací. Jediným reálným nebezpečím je pomalejší adaptace na proudění vzduchu v hale v úvodu zápasu, která by soupeřkám dodala sebevědomí.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Tan a Thinaah jsou ve stabilní špičkové formě a patří k hlavním favoritkám na celkový titul.",
+          "Herní souhra a defenziva Malajsijek dlouhodobě eliminuje přímočarý styl soupeřek."
+        ],
+        "proti": [
+          "Úvodní zápasy ve skupině mohou přinést nervozitu a zvykání si na drift košíčku v hale.",
+          "Razantní smeče a ofenzivní tlak Ramadhanti."
+        ],
+        "riziko": "Slabší vstup Malajsijek do zápasu spojený s nezvykem na halový drift v Chang-čou."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "americky-fotbal",
+      "zapas": "New England - Minnesota",
+      "start": "2026-12-11T01:15:00+00:00",
+      "liga": "NFL",
+      "trh": "Handicap v 1. čtvrtině",
+      "vyber": "Minnesota +2.5",
+      "kurz": 1.35,
+      "p": 0.7096,
+      "marze": 0.0797,
+      "sazej_od": 1.44,
+      "analyza": {
+        "id": "New England - Minnesota",
+        "verdikt": "OK",
+        "duvod": "Obrana Minnesoty patří k nejlepším v NFL (16 bodů na zápas) a handicap +2.5 chrání i remízu 0:0 v 1. čtvrtině.",
+        "text": "V rámci 14. týdne NFL na Gillette Stadium hostí New England Patriots (bilance 7-5) rozjetou Minnesotu Vikings (9-3) v prestižním čtvrtečním prime-time duelu. Minnesota disponuje jednou z nejdůslednějších obran v celé lize pod koordinátorem Brianem Floresem, která v průměru povoluje jen 16 bodů na zápas a soupeře v úvodech duelů málokdy pustí do trháku. Přestože se Vikings musí vypořádat s absencí zraněného linebackera Andrewa Van Ginkela, jejich defenzivní fronta a secondary zůstávají mimořádně nebezpečné. Patriots vedení quarterbackem Drakem Mayem sice doma dokážou produkovat velká čísla, ale na čtvrteční zápasy po krátkém týdnu bývají útoky tradičně pomalejší a konzervativnější. Vypsaný handicap +2,5 bodu v 1. čtvrtině dává Minnesotě skvělý polštář, protože sázka je výherní i při jakékoliv remíze (včetně bezbodové 0:0) či těsném vedení domácích o maximálně dva body. Ofenzivní osa Vikings s Aaronem Jonesem a Justinem Jeffersonem navíc dokáže hned od úvodních drivů kontrolovat čas držení míče po zemi. Aby sázka selhala, museli by Patriots v úvodních patnácti minutách skórovat field goalem či touchdownem, aniž by Vikings dokázali adekvátně odpovědět.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Elitní obrana Vikings pod vedením Briana Florese pouští v úvodech duelů minimum bodů.",
+          "Čtvrteční zápasy NFL po krátkém týdnu mívají zpočátku pomalejší a konzervativnější tempo."
+        ],
+        "proti": [
+          "Patriots doma hrají pod Drakem Mayem produktivně a mohou otevřít skóre rychlým drivem.",
+          "Absence zraněného linebackera Andrewa Van Ginkela v sestavě Minnesoty."
+        ],
+        "riziko": "Úspěšný úvodní drive Patriots zakončený touchdownem za stavu, kdy Minnesota neskóruje."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "stolni-tenis",
+      "zapas": "Vonasek J. - Benes P.",
+      "start": "2026-12-09T14:25:00+00:00",
+      "liga": "TT Cup - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Benes P.",
+      "kurz": 1.34,
+      "p": 0.7086,
+      "marze": 0.0971,
+      "sazej_od": 1.44,
+      "analyza": {
+        "id": "Vonasek J. - Benes P.",
+        "verdikt": "OK",
+        "duvod": "Beneš má jasnou převahu ve vzájemných zápasech (např. výhry 3:1 a 3:2 koncem listopadu) a Vonásek je z formy.",
+        "text": "V dalším kole turnaje TT Cup na sebe narážejí Jan Vonásek a Pavel Beneš, kteří se v této soutěži velmi dobře znají. Vzájemná bilance hovoří jasně pro Pavla Beneše, jenž z posledních sedmi měření sil dokázal zvítězit hned v pěti případech. Naposledy se oba hráči střetli na konci listopadu a Beneš tehdy slavil dvě výhry za sebou v poměru 3:1 a 3:2 na sety. Beneš se opírá o jistější mezihru a kvalitnější rotaci na servisu, což mu v klíčových momentech generuje důležité body. Vonásek se v prosincových duelech naopak trápil se zápasovou krizí a zaznamenal několik porážek, mimo jiné s Beranem či Sochorem. Slabinou Beneše bývá občasná ztráta koncentrace ve druhých setech, kde má tendenci zbytečně chybovat z forhendu. I tak jeho dlouhodobá nadvláda ve vzájemných zápasech a lepší aktuální výkonnost z něj činí oprávněného favorita na vítězství. Komplikací by mohl být pouze mimořádný útočný den Vonáska podpořený vysokou úspěšností prvního míčku.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Beneš vyhrál většinu vzájemných duelů včetně obou posledních měření sil z listopadu.",
+          "Vonásek se potýká s herním útlumem a v prosinci prohrál několik zápasů v řadě."
+        ],
+        "proti": [
+          "Vzájemné zápasy obou hráčů často končí až v rozhodujícím pátém setu.",
+          "Benešovy občasné výpadky koncentrace ve střední pasáži utkání."
+        ],
+        "riziko": "Těsná koncovka pátého setu, kde v TT Cupu rozhodují jednotlivé nevynucené chyby."
+      },
+      "duvera": 6,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "stolni-tenis",
+      "zapas": "Urbaniec R. - Vejvoda V.",
+      "start": "2026-12-09T12:30:00+00:00",
+      "liga": "Czech Liga Pro - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Urbaniec R.",
+      "kurz": 1.34,
+      "p": 0.7086,
+      "marze": 0.0971,
+      "sazej_od": 1.44,
+      "analyza": {
+        "id": "Urbaniec R. - Vejvoda V.",
+        "verdikt": "OK",
+        "duvod": "Urbaniec porazil Vejvodu koncem listopadu hladce 3:0 a na rozdíl od soupeře se těší stabilní formě.",
+        "text": "V rámci české Ligi Pro poměří síly Radim Urbaniec a Viktor Vejvoda v zápase, kde kurzy zřetelně favorizují prvně jmenovaného. Urbaniec si drží kvalitní prosincovou formu se čtyřmi výhrami z posledních pěti duelů a stabilním přísunem bodů na žebříčku. Poslední vzájemné střetnutí z konce listopadu skončilo jednoznačným triumfem Radima Urbance v poměru 3:0 na sety. Viktor Vejvoda se v posledních dnech herně trápí, což dokládají jeho série proher s Denisem Hofmanem (1:3 a 1:3) i Michalem Regnerem. Urbaniec dominuje zejména v delších nátlakových výměnách a jeho bekhendový blok dělá Vejvodovi setrvalé problémy. Vejvoda je schopen vzdorovat, pokud trefuje riskantní forhendové spiny hned po odskoku, leč jeho nevynucené chyby v současnosti převažují. Pokud Urbaniec udrží standardní úroveň hry a nepropadne v pasivní obraně, měl by duel dovést k výhře. Rizikem sázky je specifická povaha série Liga Pro, kde při zhuštěném denním programu může u favorita dojít k neočekávanému výpadku tempa.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Urbaniec vyhrál 4 z posledních 5 utkání a drží si stabilní herní jistotu.",
+          "Vejvoda v prosinci utrpěl řadu porážek a v posledním vzájemném duelu neuhrál ani set."
+        ],
+        "proti": [
+          "Vejvoda dokáže kvalitním servisem a agresivním spinem potrápit i favority.",
+          "Zhuštěný program turnaje Liga Pro přináší riziko únavy nebo ztráty koncentrace."
+        ],
+        "riziko": "Ztráta tempa favorita při pasivní hře proti agresivnímu forhendovému nátlaku Vejvody."
+      },
+      "duvera": 6,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "box-1",
+      "zapas": "Diaz, Christopher - Chaves, Alan Abel",
+      "start": "2026-12-10T21:25:00+00:00",
+      "liga": "Zápasy",
+      "trh": "Zápas",
+      "vyber": "Chaves, Alan Abel",
+      "kurz": 1.38,
+      "p": 0.6945,
+      "marze": 0.0755,
+      "sazej_od": 1.47,
+      "analyza": {
+        "id": "Diaz, Christopher - Chaves, Alan Abel",
+        "verdikt": "OK",
+        "duvod": "Mladší a silnější Chaves (22-1, 19 KO) má váhovou převahu proti Diazovi, který v lehké váze debutuje.",
+        "text": "V hlavním zápase galavečera Project Series v hotelu Caribe Royale v Orlandu svede bitvu o titul WBO International v lehkém vaze Christopher Diaz s Alanem Abelem Chavesem. Pětadvacetiletý argentinský prospekt Chaves má vynikající bilanci 22 výher (z toho 19 před limitem) a jedinou těsnou bodovou porážku ze září proti Eridsonu Garciovi, ze které se chce rychle oklepat. Dvaatřicetiletý portorický veterán Diaz nastřádal bilanci 30-6, nicméně v lehké váze debutuje po přestupu ze super pérové divize, kde naposledy podlehl Eduardu Nunezovi. Chaves má na své straně výraznou výhodu mládí, dynamiky, přirozené fyzické konstituce v lehké váze a obrovské knokautové síly z obou rukou. Diaz sice disponuje bohatými zkušenostmi ze soubojů se světovou elitou včetně Emanuela Navarreteho, avšak jeho odolnost i rychlost už postupně upadají. Proti těžkým úderům argentinského ranaře bude mít menší Portoričan velký problém prosadit se v těsném boji na tělo. Ohrozit Chavese může pouze Diazova taktická vyzrálost, pohyb po ringu a případná neukázněnost argentinského boxera v defenzivě. Chavesův úderový potenciál a přirozená váhová převaha by však měly být rozhodujícími faktory pro jeho vítězství.",
+        "duvera_gemini": 8,
+        "pro": [
+          "Chaves je přirozená lehká váha s drtivým úderem (19 KO z 22 výher).",
+          "Diaz přechází z nižší váhy po těžkých titulových porážkách a jeho rychlost upadá."
+        ],
+        "proti": [
+          "Diaz má bohaté zkušenosti z mnoha dvanáctikolových titulových bitev.",
+          "Chaves v minulém zápase poprvé v kariéře prohrál a musí unést psychický tlak."
+        ],
+        "riziko": "Zkušený Diaz dokáže boxovat takticky z ústupu a Chavese vybodovat na přesné kontraúdery."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "box-1",
+      "zapas": "Gilley, Sam - Pauls, Brad",
+      "start": "2026-12-10T15:00:00+00:00",
+      "liga": "Zápasy",
+      "trh": "Zápas",
+      "vyber": "Gilley, Sam",
+      "kurz": 1.39,
+      "p": 0.6859,
+      "marze": 0.0831,
+      "sazej_od": 1.49,
+      "analyza": {
+        "id": "Gilley, Sam - Pauls, Brad",
+        "verdikt": "OK",
+        "duvod": "Gilley je technicky vyspělejší boxer s vysokým tempem, kurz 1.39 odpovídá jeho favorizování, ačkoliv Pauls disponuje nebezpečným úderem.",
+        "text": "Britský duel mezi Samem Gilleym a Bradem Paulsem slibuje atraktivní taktickou i silovou bitvu v ringu. Gilley nastupuje do zápasu jako favorit s kurzem 1.39 a tržní pravděpodobností 68.6 %, což pramení z jeho vynikající práce na nohou, vysokého úderového tempa a technické přesnosti. Brad Pauls je naopak typickým nátlakovým boxerem s tvrdým úderem, který rád zkracuje vzdálenost a hledá ukončení na tělo či kombinacemi u provazů. Aktuální forma z kempu a zdravotní detaily obou borců jsou nenalezeno. Klíčem pro Gilleyho bude udržet střed ringu za precizním předním direktem a eliminovat Paulsovy nebezpečné výpady v polodistanci. Pro sázku na Gilleyho hovoří jeho komplexnější arzenál a schopnost kontrolovat tempo kol na bodových lístcích. Hlavním rizikem proti výběru je Paulsova knockoutová síla, která může jediným zásahem obrátit průběh střetnutí. Pokud si Gilley udrží defenzivní disciplínu po celých dvanáct vypsaných kol, měl by dosáhnout zaslouženého vítězství.",
+        "duvera_gemini": 6,
+        "pro": [
+          "Gilley disponuje vytříbenou technikou, přesným předním direktem a vysokou frekvencí úderů.",
+          "Schopnost Sama Gilleyho bodovat z distance a vyhrávat jednotlivá kola na body."
+        ],
+        "proti": [
+          "Brad Pauls má knockoutovou sílu a nebezpečné háky v boji na blízko.",
+          "Specifické informace o sparingu a formě z tréninkového kempu jsou nenalezeno."
+        ],
+        "riziko": "Rizikem je tvrdý zásah a možný knockout ze strany dravého Paulse."
+      },
+      "duvera": 5,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "rugby",
+      "zapas": "Provence Rugby - Brive",
+      "start": "2026-12-10T20:00:00+00:00",
+      "liga": "RU - Pro D2",
+      "trh": "Handicap v zápasu",
+      "vyber": "Brive +21.5",
+      "kurz": 1.4,
+      "p": 0.6739,
+      "marze": 0.0989,
+      "sazej_od": 1.52,
+      "analyza": {
+        "id": "Provence Rugby - Brive",
+        "verdikt": "OK",
+        "duvod": "Obrovský handicap +21.5 bodů pro kvalitní Brive představuje ve vyrovnané soutěži Pro D2 mimořádný bezpečnostní polštář.",
+        "text": "Ve francouzské Pro D2 hostí ambiciózní Provence Rugby tradiční celek CA Brive a vypsaná hranice handicapu +21.5 na hosty je velmi štědrá. Provence je na svém Stade Maurice-David nesmírně silná a pravidelně doma boduje, nicméně Brive patří k nejužší špičce soutěže s kádrem zvyklým na nejvyšší nároky z Top 14. V zápasech dvou popředních týmů Pro D2 nebývá obvyklé, aby utkání skončilo debaklem o více než tři položené pětky s konverzemi. Přesné sestavy a povětrnostní podmínky pro tento hrací den jsou nenalezeno. Klíčovým faktorem bude disciplína Brive v defenzívě a schopnost jejich útočné řady eliminovat tlak domácího roje ve skrumážích a maulu. Pro Brive hraje jejich fyzická odolnost, silná lavička a zkušenosti v klíčových momentech vypjatých ligových duelů. Proti výběru by mohl jít případný kolaps disciplíny spojený se žlutou či červenou kartou a následný tlak domácích v přesilovce. Tento handicap však poskytuje hostům luxusní rezervu více než 21 bodů, kterou by měli i při případné porážce s přehledem uhájit.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Handicap +21.5 bodů dává obrovskou rezervu odpovídající více než třem pětkám.",
+          "Brive je ambiciózní celek s kvalitním kádrem na úrovni špičky Pro D2."
+        ],
+        "proti": [
+          "Provence Rugby je na domácím hřišti v Aix-en-Provence extrémně dominantní.",
+          "Oficiální zápasová sestava a absence obou mužstev jsou nenalezeno."
+        ],
+        "riziko": "Rizikem je případné vyloučení na straně Brive vedoucí k rychlému nárůstu bodů soupeře."
+      },
+      "duvera": 6,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "vodni-polo",
+      "zapas": "Portugalsko - Chorvatsko",
+      "start": "2026-12-09T18:00:00+00:00",
+      "liga": "Světový pohár - ženy",
+      "trh": "Počet gólů v zápasu 28.5",
+      "vyber": "Méně než 28.5",
+      "kurz": 1.6,
+      "p": 0.5888,
+      "marze": 0.0795,
+      "sazej_od": 1.74,
+      "analyza": {
+        "id": "Portugalsko - Chorvatsko",
+        "verdikt": "OK",
+        "duvod": "Vypsaná hranice 28.5 gólů je na ženské vodní pólo mimořádně vysoká; střetnutí týmů z evropského středu málokdy přináší tolik branek.",
+        "text": "V zápase ženského Světového poháru ve vodním pólu mezi Portugalskem a Chorvatskem je vypsána nezvykle vysoká hranice 28.5 gólu s kurzem 1.60 na under. Standardní hrací čas 32 minut čistého času v ženském vodním pólu obvykle generuje celkový součet mezi 18 až 24 brankami. Portugalky i Chorvatky patří v evropském srovnání do širšího středu a ani jeden z týmů nedisponuje takovou útočnou potencí, aby deklasoval soupeře dvacetigólovým přídělem. Aktuální soupisky pro turnaj a forma brankářek jsou nenalezeno. Tempo hry v těchto duelech bývá svázáno taktikou, postupným útokem a plným využíváním třicetisekundového limitu na zakončení. Pro sázku na méně než 28.5 hovoří standardní statistické průměry ženských reprezentačních zápasů i solidní organizace defenzívy obou celků. Proti sázce by hovořila série rychlých chyb, častá vyloučení a selhání brankářek na obou stranách bazénu. Celkově je však překonání hranice 29 gólů v tomto střetnutí vysoce nepravděpodobné.",
+        "duvera_gemini": 7,
+        "pro": [
+          "Hranice 28.5 gólů je v ženském vodním pólu extrémně vysoká a málokdy překonána.",
+          "Běžný gólový průměr v duelech vyrovnaných evropských týmů bývá okolo 20-22 branek."
+        ],
+        "proti": [
+          "Aktuální přesné soupisky a forma brankářek na obou stranách jsou nenalezeno.",
+          "Velké množství přesilových her může teoreticky vést k vyššímu počtu branek."
+        ],
+        "riziko": "Rizikem je divoký zápas s mnoha vyloučeními a selháním brankářek obou výběrů."
+      },
+      "duvera": 5,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "futsal",
+      "zapas": "Arménie - Švédsko",
+      "start": "2026-12-09T15:00:00+00:00",
+      "liga": "MS - kvalifikace - muži",
+      "trh": "Počet gólů v zápasu 6.5",
+      "vyber": "Méně než 6.5",
+      "kurz": 1.6,
+      "p": 0.5858,
+      "marze": 0.0858,
+      "sazej_od": 1.75,
+      "analyza": {
+        "id": "Arménie - Švédsko",
+        "verdikt": "OK",
+        "duvod": "V kvalifikaci na MS se očekává taktická bitva, kde organizované obrany udrží skóre pod vypsanou hranicí 6.5 gólu.",
+        "text": "V kvalifikačním utkání o postup na mistrovství světa ve futsalu mezi Arménií a Švédskem nabízí sázka na méně než 6.5 gólu zajímavou hodnotu při kurzu 1.60. Arménský futsalový výběr je známý svou pragmatickou hrou a pevnou defenzivní strukturou, kterou často podporují naturalizovaní hráči s kvalitním taktickým vedením. Švédsko se sice v posledních letech posouvá kupředu, avšak v těžkých mezinárodních zápasech se soustředí primárně na hluboký obranný blok a fyzickou hru. Konkrétní absence klíčových pivotů a potvrzená sestava brankářů jsou nenalezeno. V kvalifikačních bojích jde o každý bod, což obvykle vede k opatrnějšímu začátku a minimálnímu riskování v rozehrávce. Pro sázku na under hovoří význam střetnutí, důraz obou trenérů na taktickou disciplínu a nižší ofenzivní potence švédského týmu proti zformovaným obranám. Proti sázce může jít případná brzká power-play s létajícím brankářem v závěru, pokud bude jeden z týmů dotahovat těsné manko. Pokud však zápas udrží standardní kvalifikační průběh, hranice 6.5 branky by měla odolat.",
+        "duvera_gemini": 6,
+        "pro": [
+          "Taktická povaha kvalifikace o MS nutí oba týmy k maximální opatrnosti vzadu.",
+          "Arménie i Švédsko se v těžkých zápasech opírají o organizovaný defenzivní blok."
+        ],
+        "proti": [
+          "Závěrečná hra bez brankáře (power-play) může v posledních minutách přinést rychlé góly.",
+          "Potvrzené sestavy obou národních týmů pro tento zápas jsou nenalezeno."
+        ],
+        "riziko": "Rizikem je divoká přestřelka vyvolaná hrou v power-play v závěrečných minutách."
+      },
+      "duvera": 4,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "kriket",
+      "zapas": "Dubai Capitals - Gulf Giants",
+      "start": "2026-12-10T14:30:00+00:00",
+      "liga": "SAE - International League T20",
+      "trh": "Vítěz zápasu do rozhodnutí",
+      "vyber": "Gulf Giants",
+      "kurz": 1.65,
+      "p": 0.5633,
+      "marze": 0.0915,
+      "sazej_od": 1.82,
+      "analyza": {
+        "id": "Dubai Capitals - Gulf Giants",
+        "verdikt": "OK",
+        "duvod": "Gulf Giants mají dlouhodobě vyváženější kádr a stabilnější výkony v ILT20 než kolísaví Dubai Capitals.",
+        "text": "V prestižní soutěži International League T20 ve Spojených arabských emirátech se střetávají Dubai Capitals a Gulf Giants, přičemž favoritem je tým Giants s kurzem 1.65. Gulf Giants se v soutěži dlouhodobě prezentují jako skvěle poskládaný celek s vynikající hloubkou v pálkařské sestavě i širokým arzenálem specialistů na bowling v powerplay i death overs. Dubai Capitals jsou naproti tomu týmem s výraznými výkonnostními výkyvy, jejichž úspěch často stojí a padá na individuálním vzplanutí jednotlivých hvězd. Výsledek losu mincí (toss), přesný stav hřiště v Dubaji i finální jedenáctky jsou nenalezeno, neboť se potvrzují až těsně před začátkem utkání. Podmínky na stadionech v SAE často nahrávají týmu, který odpaluje jako druhý kvůli večerní rose, což bývá klíčový faktor pro úspěšné stíhání cílového skóre. Pro sázku na Giants mluví jejich taktická vyzrálost, zkušený kapitán a konzistentnější výkony bowlingové jednotky. Proti hraje nepředvídatelnost formátu T20 a možný vliv prohraného tossu v kombinaci se silnou večerní dew. Pokud Gulf Giants předvedou svůj obvyklý standard, mají všechny předpoklady k zisku dvou bodů.",
+        "duvera_gemini": 6,
+        "pro": [
+          "Gulf Giants disponují mimořádně vyváženým kádrem a kvalitním bowlingem pro death overs.",
+          "Dubai Capitals vykazují dlouhodobě vyšší nestabilitu výsledků a závislost na individualitách."
+        ],
+        "proti": [
+          "Výsledek losování (toss) a večerní rosa mohou výrazně znevýhodnit bránící tým.",
+          "Potvrzená zahajovací jedenáctka obou franšíz je k dnešnímu dni nenalezeno."
+        ],
+        "riziko": "Rizikem je nepřízeň losu a večerní rosa ztěžující bowlerům úchop míče."
+      },
+      "duvera": 4,
+      "overeni": "málo dat"
+    }
+  ],
+  "jistoty": [
+    {
+      "sport": "fotbal",
+      "zapas": "Lens - Bodo Glimt",
+      "start": "2026-12-09T20:00:00+00:00",
+      "liga": "Liga mistrů",
+      "trh": "Počet gólů v zápasu 6",
+      "vyber": "Méně než 6",
+      "kurz": 1.05,
+      "p": 0.9432825093841798,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Lens - Bodo Glimt",
+        "verdikt": "OK",
+        "duvod": "Vysoká hranice 6 branek v Lize mistrů dává obrovský polštář proti organizovanému a defenzivně laděnému Lens.",
+        "text": "V rámci 6. kola ligové fáze Ligy mistrů hostí francouzský RC Lens na stadionu Bollaert-Delelis norského šampiona FK Bodø/Glimt. Domácí Lens se v posledních týdnech potýká s kolísavou formou v Ligue 1, avšak jejich defenzivní struktura na domácím hřišti zůstává velmi organizovaná. Bodø/Glimt je sice známé ofenzivním pojetím z domácí soutěže, ale v evropských pohárech na venkovních stadionech přistupuje k zápasům podstatně pragmatičtěji a soustředí se na rychlé brejky. Sázková hranice na méně než 6 branek představuje obrovský bezpečnostní polštář, který pokrývá v podstatě všechny standardní výsledky včetně případných přestřelek. Taktický význam střetnutí v boji o postup do vyřazovací fáze velí oběma trenérům eliminovat laciné chyby a neotvírat hru předčasně. Pro sázku hovoří evropský standard zápasů Lens i chladné prosincové počasí na severu Francie, které technickému ofenzivnímu fotbalu nenahrává. Jediným rizikem by byla brzká červená karta nebo naprostý kolaps jedné z defenziv v úvodu, což je však při důležitosti bodů velmi málo pravděpodobné.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Extrémně vysoká hranice 6 branek nebývá v zápasech evropských pohárů téměř nikdy překročena.",
+          "Lens se v Ligue 1 dlouhodobě prezentuje pevnou defenzivou a nižším průměrem vstřelených gólů.",
+          "Prosincové podmínky a taktická důležitost duelu nutí oba týmy hrát opatrně a bez zbytečného rizika."
+        ],
+        "proti": [
+          "Bodø/Glimt umí hrát velmi ofenzivně a jejich brejky mohou zápas nečekaně otevřít.",
+          "Brzká červená karta by mohla vést k rozpadu obranných řad jednoho ze soupeřů."
+        ],
+        "riziko": "Hlavním rizikem je rychlé inkasování a následná bezhlavá hra vabank z obou stran."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "LASK - Fenerbahce",
+      "start": "2026-12-09T20:00:00+00:00",
+      "liga": "Liga mistrů",
+      "trh": "Počet gólů v zápasu 6",
+      "vyber": "Méně než 6",
+      "kurz": 1.05,
+      "p": 0.9432825093841798,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "LASK - Fenerbahce",
+        "verdikt": "OK",
+        "duvod": "Taktický boj v Lize mistrů a vysoká hranice 6 branek představují velmi bezpečnou volbu.",
+        "text": "V 6. kole Ligy mistrů přivítá rakouský LASK v linecké Raiffeisen Areně turecký velkoklub Fenerbahce Istanbul. Fenerbahce přijíždí do Rakouska s velmi kvalitním a zkušeným kádrem, přičemž v evropských soutěžích se opírá o disciplinovaný taktický výkon a kontrolu tempa zápasu. Domácí LASK si je vědom síly soupeře a na svém stadionu bude sázet především na kompaktní střední blok a bojovnost v osobních soubojích. Zvolený trh na méně než 6 gólů nabízí mimořádně komfortní rezervu, neboť k prohře by vedla až divoká přestřelka se 6 a více zásahy. Týmy v této fázi soutěže kalkulují s každým bodem do tabulky ligové fáze a jakýkoli vyrovnaný stav v průběhu duelu povede ke zvýšené opatrnosti. Pro úspěch sázky hovoří fakt, že ani jeden ze soupeřů dlouhodobě nepředvádí bezhlavé ofenzivní festivaly s vysokým počtem oboustranných šancí. Negativně by na vývoj mohl zapůsobit pouze naprosto nestandardní vývoj se sérií penalt či vyloučení, což však odporuje profilu obou mužstev.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Hranice 6 branek poskytuje obrovskou bezpečnostní rezervu i v případě nadprůměrného počtu gólů.",
+          "Fenerbahce v evropských venkovních zápasech upřednostňuje kontrolu míče a taktickou disciplínu.",
+          "LASK se proti papírově silnějším soupeřům zaměřuje na pevnou defenzivu a zahuštěný střed hřiště."
+        ],
+        "proti": [
+          "Při brzkém gólu a nutnosti LASKu dotahovat by se utkání mohlo více otevřít.",
+          "Vysoká individuální kvalita ofenzivních opor Fenerbahce dokáže potrestat každé zaváhání."
+        ],
+        "riziko": "Rizikem je divoký úvod s rychlými góly, který by donutil obě strany otevřít hru do protiútoků."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Dallas Stars - Toronto Maple Leafs",
+      "start": "2026-12-10T00:30:00+00:00",
+      "liga": "NHL",
+      "trh": "Počet gólů v zápasu 9.5",
+      "vyber": "Méně než 9.5",
+      "kurz": 1.05,
+      "p": 0.9432825093841798,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Dallas Stars - Toronto Maple Leafs",
+        "verdikt": "OK",
+        "duvod": "Hranice 9.5 gólu v NHL je výjimečná, Dallas hraje doma skvěle v defenzivě a Toronto se trápí.",
+        "text": "V programu NHL změří síly Dallas Stars a Toronto Maple Leafs v American Airlines Center. Domácí Dallas se dlouhodobě profiluje jako jeden z nejlépe bránících týmů celé ligy, který těží ze spolehlivého výkonu brankářů i organizovaného defenzivního systému v pěti hráčích. Toronto sice disponuje hvězdnou ofenzivní silou, avšak v posledních utkáních se jejich opory jako William Nylander střelecky trápí a produktivitu zachraňují spíše spodní formace. Hranice 9.5 gólu je v dnešní NHL nastavena extrémně vysoko a zápasy s deseti a více brankami tvoří naprosté minimum ligového vzorku. Dallas na domácím užším kluzišti soupeřům dovoluje minimum prostoru v nebezpečných střeleckých zónách a zápasy málokdy nabízejí divoký průběh nahoru-dolů. Pro sázku hovoří především stabilita obranných dvojic Stars a únava z cestování na straně kanadského celku. Případnou komplikací by mohla být pouze naprosto kolabující brankářská forma na obou stranách nebo festival využitých přesilovek, což je však statistická anomálie.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Extrémní hranice 9.5 gólu se v základní části NHL překonává pouze ve zlomku procenta zápasů.",
+          "Dallas patří k defenzivní elitě ligy a doma málokdy inkasuje větší počet branek.",
+          "Klíčoví útočníci Maple Leafs procházejí střeleckým útlumem a ofenziva týmu nepůsobí dominantně."
+        ],
+        "proti": [
+          "Oba týmy mají smrtící přesilovkové formace, které mohou zápas rychle rozstřílet.",
+          "Případné brzké střídání nejistého brankáře by mohlo přinést chaotickou přestřelku."
+        ],
+        "riziko": "Hlavní hrozbou je série laciných branek v úvodní třetině a následné selhání obou gólmanů."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Slovan Bratislava - Shakhtar Donetsk",
+      "start": "2026-12-09T17:45:00+00:00",
+      "liga": "Liga mistrů",
+      "trh": "Počet gólů v zápasu 1",
+      "vyber": "Více než 1",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Slovan Bratislava - Shakhtar Donetsk",
+        "verdikt": "OK",
+        "duvod": "Děravá obrana Slovanu a nutnost Šachtaru zvítězit zaručují ofenzivní zápas s góly.",
+        "text": "V bratislavském Tehelném poli se v rámci 6. kola Ligy mistrů střetne slovenský mistr ŠK Slovan Bratislava s ukrajinským Šachtarem Doněck. Slovan se v ligové fázi milionářské soutěže trápí, po pěti odehraných zápasech nezískal ani bod a jeho defenziva čelí obrovskému tlaku s velkým počtem inkasovaných branek. Šachtar nutně potřebuje bodovat naplno, pokud si chce udržet reálnou naději na postup do jarní fáze, což hosty požene od úvodních minut do ofenzivy. Sázka na více než 1 gól je ideální volbou, protože bezbranková remíza 0:0 je při známé propustnosti slovanistické defenzivy a útočné síle Šachtaru velmi nepravděpodobná. Slovan před domácím publikem navíc nechce zůstat pasivní a pokusí se využít každé příležitosti k brejku a zisku premiérových bodů. V zápasech Slovanu v této sezoně UCL padá vysoký průměr branek a oba týmy se potýkají se stabilitou svých obranných řad. Zhatit tuto sázku by mohla pouze absolutní střelecká nemohoucnost v jasných šancích a životní výkon obou brankářů.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Slovan má v Lize mistrů nejhorší defenzivu s vysokým průměrem obdržených gólů na zápas.",
+          "Šachtar musí pro zachování šancí na postup vyhrát a bude od začátku hrát útočně.",
+          "Při dvou a více gólech je sázka vyhrávající, přičemž 0:0 je statisticky vysoce nepravděpodobná."
+        ],
+        "proti": [
+          "Mrazivé prosincové počasí v Bratislavě může zpomalit tempo kombinace.",
+          "Případná taktická křeč a nervozita obou týmů při snaze neudělat rozhodující chybu."
+        ],
+        "riziko": "Rizikem je sterilní dobývání obranného valu Slovanu bez přesného zakončení a remíza 0:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Arsenal - Real Madrid",
+      "start": "2026-12-09T20:00:00+00:00",
+      "liga": "Liga mistrů",
+      "trh": "Počet gólů v zápasu 1",
+      "vyber": "Více než 1",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Arsenal - Real Madrid",
+        "verdikt": "OK",
+        "duvod": "Ofenzivní síla Realu Madrid a aktivní domácí Arsenal zaručují minimálně dvě branky.",
+        "text": "Na londýnském Emirates Stadium se odehraje šlágr 6. kola Ligy mistrů mezi domácím Arsenalem a Realem Madrid. Bílý balet prožívá skvostnou evropskou kampaň, když vyhrál všech pět úvodních zápasů a nastřílel úctyhodných 18 branek. Arsenal pod Mikelem Artetou se doma opírá o vysoký presink a dominantní kontrolu míče, přičemž v zakončení spoléhá na kreativitu záložní řady a nebezpečné standardní situace. Hranice na více než 1 gól představuje velmi spolehlivou volbu, neboť souboj dvou ofenzivních gigantů disponujících elitními střelci téměř vylučuje bezbrankový stav. Real Madrid hrozí z bleskových přechodů do útoku, což bude v otevřenější partii proti Arsenalu klíčovým faktorem pro vznik gólových šancí. Oba celky mají v tabulce výbornou výchozí pozici pro postup, takže nemusí hrát v křečovitém defenzivním bloku a mohou předvést otevřený atraktivní fotbal. Sázku by zhatila pouze kombinace famózních zákroků Davida Rayi a Thibauta Courtoise spolu se spalováním stoprocentních tutovek.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Real Madrid nastřílel v prvních 5 zápasech soutěže 18 gólů a disponuje elitním útokem.",
+          "Arsenal na Emirates Stadium pravidelně skóruje a praktikuje vysoký ofenzivní presink.",
+          "Při dvou a více brankách je sázka vyhrávající, přičemž 0:0 je u těchto týmů raritou."
+        ],
+        "proti": [
+          "Zranění nebo limitovaná minutáž některých hvězd v čele s Kylianem Mbappém.",
+          "Přílišný respekt mezi velkokluby by mohl vést k opatrnějšímu průběhu s minimem rizika."
+        ],
+        "riziko": "Největším rizikem je taktická šachová partie zaměřená na eliminaci brejků s výsledkem 0:0."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Gornik Zabrze - A.Swidnik",
+      "start": "2026-12-09T14:00:00+00:00",
+      "liga": "Polsko - pohár",
+      "trh": "Počet gólů v zápasu 6",
+      "vyber": "Méně než 6",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "id": "Gornik Zabrze - A.Swidnik",
+        "verdikt": "OK",
+        "duvod": "Obranný blok třetiligového Świdniku a rotace Górniku udrží skóre hluboko pod hranicí 6 gólů.",
+        "text": "V osmifinále Polského poháru přivítá Górnik Zabrze na svém stadionu třetiligovou Avii Świdnik. Utkání se původně mělo hrát na hřišti Świdniku, avšak kvůli nezpůsobilému stavu tamního trávníku došlo k dohodě o přesunu střetnutí do Zabrze. Górnik jako účastník nejvyšší Ekstraklasy nastupuje v roli jednoznačného favorita, přesto trenéři v pohárových duelech proti outsiderům obvykle sahají k rotaci sestavy a šetření klíčových opor. Avia Świdnik přijede s jednoznačným záměrem postavit hluboký obranný val a co nejdéle udržet nerozhodný stav, což výrazně sníží celkové tempo hry. Sázková linie na méně než 6 branek poskytuje obrovský bezpečnostní polštář, který pokrývá i velmi výrazné vítězství favorita typu 3:0, 4:0 či 4:1. Prosincové klimatické podmínky ve Slezsku a těžší terén budou navíc nahrávat spíše soubojovému fotbalu než kombinační krasojízdě. Sázka by byla v ohrožení pouze při totálním zhroucení obrany hostů a střeleckém koncertu Górniku v plné sestavě, což se v polském poháru stává jen zcela výjimečně.",
+        "duvera_gemini": 9,
+        "pro": [
+          "Polský pohár tradičně nabízí urputné zápasy s nízkým gólovým průměrem na těžkých terénech.",
+          "Świdnik bude hrát v zataženém hlubokém bloku s cílem nedostat debakl.",
+          "Górnik pravděpodobně protočí sestavu a po získání bezpečného vedení bude tempo kontrolovat."
+        ],
+        "proti": [
+          "Výrazný rozdíl dvou soutěžních úrovní mezi Ekstraklasou a třetí nejvyšší ligou.",
+          "Výhoda domácího prostředí pro Zabrze po přesunu zápasu může favoritovi dodat chuť útočit."
+        ],
+        "riziko": "Rizikem je rychlý debakl outsidera v případě obdržených gólů v úvodních minutách."
+      },
+      "duvera": 8,
+      "overeni": "trh přeceňuje"
+    }
+  ]
+}

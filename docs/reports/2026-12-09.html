@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>
+:root{color-scheme:dark;--bg:#0b0f14;--card:#141a22;--card2:#1a222c;--txt:#e8eef5;--mut:#8f9bab;--line:#2a3441;--acc:#5aa9ff;--ok:#34c76b;--bad:#ff5c57;--warn:#e0a82e;--box:#14233a;--r:12px}
+*{box-sizing:border-box}
+body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:0;background:var(--bg);color:var(--txt)}
+.c{max-width:1040px;margin:0 auto;padding:12px 14px 60px}
+h1{font-size:26px;margin:14px 0 4px;letter-spacing:-.3px}
+h2{font-size:19px;margin:34px 0 10px;padding:10px 14px;background:linear-gradient(90deg,var(--card2),transparent);border-left:4px solid var(--acc);border-radius:6px;scroll-margin-top:64px}
+h3{font-size:16px;margin:22px 0 4px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.mut{color:var(--mut);font-size:13px}
+.txt{line-height:1.65;text-align:left;max-width:75ch}
+p{margin:8px 0}
+details{margin:8px 0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 12px}summary{cursor:pointer;color:var(--mut)}
+.w{overflow-x:auto;margin:8px 0;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 12px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line)}
+th{background:var(--card2);color:var(--mut);font-size:11.5px;text-transform:uppercase;letter-spacing:.5px;font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}tbody tr:hover td,tr:hover td{background:#18212c}
+.box{background:var(--box);border-left:4px solid var(--acc);padding:10px 14px;border-radius:8px;margin:14px 0}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 0;background:linear-gradient(var(--bg) 80%,transparent);margin:0 -2px}
+nav a{white-space:nowrap;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px;color:var(--txt)}
+nav a:hover{border-color:var(--acc);text-decoration:none}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.kpi b{display:block;font-size:24px;line-height:1.1}.kpi span{color:var(--mut);font-size:12px}
+.pill{display:inline-block;min-width:52px;text-align:center;padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px;border:1px solid transparent}
+.pg{background:#12301f;color:var(--ok);border-color:#1f5a36}.py{background:#33290d;color:var(--warn);border-color:#5b4a14}.pr{background:#341616;color:var(--bad);border-color:#5e2626}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px;min-width:90px}.bar i{display:block;height:100%;background:var(--acc)}
+.ana{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:4px 18px 12px;margin:14px 0}
+.ana h3{margin-top:14px}
+.live{color:var(--ok);font-weight:bold}.paper{color:var(--mut)}.ok{color:var(--ok)}.veto{color:var(--bad)}.nej{color:var(--warn)}
+@media(max-width:640px){body{font-size:14px}.c{padding:8px 8px 40px}h1{font-size:21px}th,td{padding:7px 8px}.ana{padding:2px 12px 10px}}
+
+.strip{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:14px;margin:12px 0}
+.strip .s{color:var(--mut);font-size:12px;display:block}.strip b{font-size:16px}.sep{width:1px;height:30px;background:var(--line)}
+.roi{display:flex;gap:14px}
+.tabs{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;margin:4px 0 12px}
+.tabs button{all:unset;cursor:pointer;padding:6px 16px;border-radius:999px;font-size:13px;color:var(--mut)}.tabs button.on{background:var(--acc);color:#06121f;font-weight:700}
+.grid{display:grid;grid-template-columns:minmax(260px,1fr) 1.6fr;gap:14px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}.card h4{font-size:14px;margin:0 0 10px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.donut{width:170px;height:170px;display:block;margin:4px auto}.dn{font-size:28px;font-weight:700;fill:var(--txt)}.ds{font-size:9px;fill:var(--mut)}
+.legend{font-size:13px;margin-top:8px}.legend div{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px solid var(--line)}.legend div:last-child{border:0}
+.big{font-size:40px;font-weight:800;line-height:1}.big small{font-size:14px;font-weight:500;color:var(--mut)}
+.kp{display:flex;gap:22px;flex-wrap:wrap;margin:8px 0 14px}.kp div span{display:block;color:var(--mut);font-size:12px}.kp div b{font-size:20px}
+.sr{padding:8px 0;border-bottom:1px solid var(--line)}.sr:last-child{border:0}.sn{font-weight:600}.sv{font-size:13px;margin-top:3px}
+.bar2{position:relative;height:10px;background:var(--line);border-radius:5px;margin-top:5px}.bar2 i{display:block;height:100%;background:var(--acc);border-radius:5px}.bar2 b{position:absolute;top:-3px;width:2px;height:16px;background:var(--warn)}
+.kolace{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.kol{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px}.kol.akt{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}.kn{font-weight:700;font-size:13px;text-align:center}.kol .donut{width:110px;height:110px;margin:6px auto}.kz{display:flex;justify-content:space-between;font-size:12px;margin-top:6px}.kol .bar{margin-top:3px}.kol .mut{margin-top:8px;font-size:11.5px;text-align:center}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+.js .per{display:none}.js .per.on{display:block}
+.cat{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin:22px 0 6px}.cat h3{font-size:16px;margin:0}
+.chip{font-size:12px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mut)}.chip b{color:var(--txt)}
+.v{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:700;font-size:12.5px;white-space:nowrap}
+.vw{background:#12301f;color:var(--ok);border:1px solid #1f5a36}.vl{background:#341616;color:var(--bad);border:1px solid #5e2626}.vv{background:#2a2a2a;color:var(--mut);border:1px solid #444}.vp{background:#14233a;color:var(--acc);border:1px solid #28466f}
+td .m{color:var(--acc);font-weight:600}td .sp{color:var(--mut);font-size:12px}
+tr.skryty,tr.skryty+tr.roz{display:none!important}
+.filtr{margin:8px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px}.filtr .chip{all:unset;cursor:pointer;padding:5px 14px;border-radius:999px;border:1px solid #2a3441;color:var(--mut)}.filtr .chip.on{background:var(--acc);color:#06121f;font-weight:700;border-color:var(--acc)}.filtr input{background:#10161d;color:inherit;border:1px solid #2a3441;border-radius:6px;padding:3px 6px}
+.pyr{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.pyr div{min-width:44px;text-align:center;padding:8px 6px;border-radius:8px;border:1px solid #2a3441;color:var(--mut);font-weight:700}
+.pyr .ok{background:#16351f;border-color:#34c76b;color:#34c76b}.pyr .cur{background:var(--acc);color:#06121f;border-color:var(--acc)}.pyr small{display:block;font-weight:400;font-size:10px}
+tr.klik{cursor:pointer}tr.klik td:first-child{border-left:3px solid var(--acc)}tr.roz{display:none}tr.roz.on{display:table-row}tr.roz td{background:#10161d;padding:4px 18px 14px;white-space:normal}
+.kdy{white-space:nowrap;font-weight:600}.sipka{color:var(--acc);font-size:12px}
+
+.rozc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0 6px}
+.rozc a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--txt);text-decoration:none}
+.rozc a:hover{border-color:var(--acc)}
+.faze{display:flex;align-items:stretch;gap:6px;margin:10px 0;flex-wrap:wrap}.faze>div{flex:1;min-width:170px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;opacity:.6}.faze>div b{display:block}.faze small{color:var(--mut);font-size:12px}.faze .on{opacity:1;background:var(--acc);border-color:var(--acc);color:#06121f}.faze .on small{color:#06121f}.faze .hotovo{opacity:1;border-color:var(--ok)}.faze .sip{align-self:center;color:var(--mut)}.fz{font-size:11px;font-weight:600;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:2px 8px;margin-left:6px;color:var(--mut);vertical-align:middle}
+.rozc a.on{background:var(--acc);border-color:var(--acc);color:#06121f}.rozc a.on h3,.rozc a.on .r,.rozc a.on .r span,.rozc a.on .pozn{color:#06121f}
+.js .panel{display:none}.js .panel.on{display:block}
+.rozc h3{margin:0 0 6px;font-size:18px}
+.rozc .r{display:flex;justify-content:space-between;font-size:13px;padding:2px 0}
+.rozc .r span:first-child{color:var(--mut)}
+.rozc .pozn{font-size:12px;color:var(--mut);margin-top:6px}
+.bud-karta.ts-cekani{opacity:.92}
+
+.bud-karta{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+.bud-hlava{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:4px}.bud-hlava h4{margin:0;font-size:16px}
+.bud-rada{display:flex;flex-wrap:wrap;gap:6px 18px}.bud{width:132px;text-align:center}.bsv{width:132px;height:80px;display:block}
+.bt{font-size:15px;font-weight:700;fill:var(--txt)}.bp{font-size:11.5px;color:var(--mut);margin-top:-6px}
+.bud-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+</style></head><body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report 2026-12-09</h1><p class='mut'>Vyber sázkovou kancelář.</p><div class='rozc'><a href='2026-12-09_fortuna.html' data-k='fortuna'><h3>🟧 Fortuna</h3><div class='r'><span>sportů v učení</span><b>27</b></div><div class='r'><span>ROI (stejný vklad)</span><b>-12.3 %</b></div><div class='pozn'>dnešní tipy: value drop, Fildův tip, nejjistější, včerejšek</div></a><a href='2026-12-09_tipsport.html' data-k='tipsport'><h3>🟦 Tipsport</h3><div class='r'><span>zápasů v nabídce</span><b>671</b></div><div class='r'><span>sportů</span><b>22</b></div><div class='r'><span>vyhodnocených sázek</span><b>0</b></div><div class='pozn'>Pyramida, tikety, kapitál, vlastní nabídka, budíky po sportech, analytici</div></a><a href='2026-12-09_uceni.html' data-k='uceni'><h3>📈 Učení bota</h3><div class='r'><span>vyhodnocených sázek</span><b>723 787</b></div><div class='r'><span>sportů s modelem</span><b>27</b></div><div class='r'><span>ROI (stejný vklad)</span><b>-12.3 %</b></div><div class='pozn'>přehled učení, kalibrace modelu, budíky po sportech, bilance</div></a></div></div></body></html>
