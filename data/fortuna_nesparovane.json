@@ -1,77 +1,5 @@
 [
  {
-  "turnaj": "Liga mistrů",
-  "home": "Betis",
-  "away": "Como",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga mistrů",
-  "home": "Slovan Bratislava",
-  "away": "Shakhtar Donetsk",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga mistrů",
-  "home": "PSV Eindhoven",
-  "away": "Atl.Madrid",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga mistrů",
-  "home": "Arsenal",
-  "away": "Real Madrid",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga mistrů",
-  "home": "Lens",
-  "away": "Bodo Glimt",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga mistrů",
-  "home": "VFB Stuttgart",
-  "away": "Lille",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga mistrů",
-  "home": "LASK",
-  "away": "Fenerbahce",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga mistrů",
-  "home": "Liverpool",
-  "away": "FC Porto",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga mistrů",
-  "home": "Dortmund",
-  "away": "Inter Milano",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "1. Španělsko",
-  "home": "Vallecano",
-  "away": "Bilbao",
-  "kod_ligy": "SP1",
-  "chybi": [
-   "Bilbao"
-  ]
- },
- {
   "turnaj": "Evropská liga",
   "home": "Salzburg",
   "away": "Sparta Praha",
@@ -322,5 +250,41 @@
   "away": "Ajax",
   "kod_ligy": null,
   "chybi": []
+ },
+ {
+  "turnaj": "2. Francie",
+  "home": "Lavallois",
+  "away": "Dunkerque",
+  "kod_ligy": "F2",
+  "chybi": [
+   "Lavallois"
+  ]
+ },
+ {
+  "turnaj": "1. Belgie",
+  "home": "Genk",
+  "away": "Leuven",
+  "kod_ligy": "B1",
+  "chybi": [
+   "Leuven"
+  ]
+ },
+ {
+  "turnaj": "2. Německo",
+  "home": "Bielefeld",
+  "away": "K lautern",
+  "kod_ligy": "D2",
+  "chybi": [
+   "K lautern"
+  ]
+ },
+ {
+  "turnaj": "1. Turecko",
+  "home": "Corum FK",
+  "away": "Amed SK",
+  "kod_ligy": "T1",
+  "chybi": [
+   "Amed SK"
+  ]
  }
 ]
