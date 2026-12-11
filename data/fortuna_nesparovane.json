@@ -1,257 +1,5 @@
 [
  {
-  "turnaj": "Evropská liga",
-  "home": "Salzburg",
-  "away": "Sparta Praha",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Bournemouth",
-  "away": "Plzeň",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Marseille",
-  "away": "Celta Vigo",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Hap.Beer Sheva",
-  "away": "Juventus",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Ararat Armenia",
-  "away": "Nijmegen",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Rennes",
-  "away": "Dinamo Zagreb",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Omonia Nicosia",
-  "away": "Celtic",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Jag.Bialystok",
-  "away": "Crystal Palace",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "AC Milan",
-  "away": "Sunderland",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Anderlecht",
-  "away": "Hoffenheim",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Lyon",
-  "away": "St.Gilloise",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "SL Benfica",
-  "away": "OFI Kreta",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "AZ Alkmaar",
-  "away": "Sturm Graz",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Real Sociedad",
-  "away": "SCU Torreense",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Lech Poznaň",
-  "away": "Ferencváros",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "NK Celje",
-  "away": "Olympiakos",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Leverkusen",
-  "away": "Besiktas",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Evropská liga",
-  "home": "Levski Sofia",
-  "away": "Lilleström",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Trabzonspor",
-  "away": "Jablonec",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Kairat Almaty",
-  "away": "Univ.Craiova",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "FC Kodaň",
-  "away": "Lugano",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Lincoln Red",
-  "away": "Midtjylland",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "SK Brann",
-  "away": "SC Braga",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Iberia 1999",
-  "away": "CZ Beograd",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Freiburg",
-  "away": "Panathinaikos",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Hearts",
-  "away": "Borac Banja Luka",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Thun",
-  "away": "Gent",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Getafe",
-  "away": "Inter Escaldes",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Riga FC",
-  "away": "Atalanta",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Kuopion PS",
-  "away": "CSKA Sofia",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Mjällby",
-  "away": "Pafos",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "AGF Aarhus",
-  "away": "Twente Enschede",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Hajduk Split",
-  "away": "Nordsjaeland",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Egnatia",
-  "away": "Kauno Žalgiris",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Brighton",
-  "away": "Monaco",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Truidense",
-  "away": "Ajax",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
   "turnaj": "2. Francie",
   "home": "Lavallois",
   "away": "Dunkerque",
@@ -285,6 +33,78 @@
   "kod_ligy": "T1",
   "chybi": [
    "Amed SK"
+  ]
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "Gil Vicente FC",
+  "away": "Sporting CP",
+  "kod_ligy": "P1",
+  "chybi": [
+   "Sporting CP"
+  ]
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Wolverhampton",
+  "away": "Millwall",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Wolverhampton"
+  ]
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Q.P.R.",
+  "away": "Watford",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Q.P.R."
+  ]
+ },
+ {
+  "turnaj": "1. Německo",
+  "home": "M gladbach",
+  "away": "Frankfurt",
+  "kod_ligy": "D1",
+  "chybi": [
+   "Frankfurt"
+  ]
+ },
+ {
+  "turnaj": "1. Belgie",
+  "home": "Waregem",
+  "away": "St.Liege",
+  "kod_ligy": "B1",
+  "chybi": [
+   "St.Liege"
+  ]
+ },
+ {
+  "turnaj": "1. Francie",
+  "home": "PSG",
+  "away": "Paris FC",
+  "kod_ligy": "F1",
+  "chybi": [
+   "PSG"
+  ]
+ },
+ {
+  "turnaj": "1. Nizozemsko",
+  "home": "Utrecht",
+  "away": "Sittard",
+  "kod_ligy": "N1",
+  "chybi": [
+   "Sittard"
+  ]
+ },
+ {
+  "turnaj": "2. Německo",
+  "home": "Kiel",
+  "away": "Hannover 96",
+  "kod_ligy": "D2",
+  "chybi": [
+   "Kiel"
   ]
  }
 ]
