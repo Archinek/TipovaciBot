@@ -92,7 +92,7 @@ def zaloguj(datum, univ, tik, jist=None, vd=None, fild=None):
         nove += 1
 
     for n in univ or []:
-        pridej(n, "vyber")
+        pridej(n, {"1.50": "vyber150", "1.80": "vyber180"}.get(n.get("pasmo"), "vyber"))
     for n in jist or []:
         pridej(n, "jistota")
     for n in vd or []:
