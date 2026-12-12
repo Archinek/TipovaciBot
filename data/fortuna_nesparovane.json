@@ -1,23 +1,5 @@
 [
  {
-  "turnaj": "1. Portugalsko",
-  "home": "Gil Vicente FC",
-  "away": "Sporting CP",
-  "kod_ligy": "P1",
-  "chybi": [
-   "Sporting CP"
-  ]
- },
- {
-  "turnaj": "1. Belgie",
-  "home": "Waregem",
-  "away": "St.Liege",
-  "kod_ligy": "B1",
-  "chybi": [
-   "St.Liege"
-  ]
- },
- {
   "turnaj": "1. Anglie",
   "home": "Sunderland",
   "away": "Nottingham",
