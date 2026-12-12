@@ -166,8 +166,8 @@ fortuna:
   max_zapasu: 0          # 0 = bez limitu
   univerzalni:           # žebříček z celé nabídky bez modelu (jen p trhu; zisk nezaručuje)
     na_sport: 2
-    min_kurz: 1.30
-    max_kurz: 2.00
+    min_kurz: 1.02         # 12. 12. (uživatel): rozhoduje jistota (p), ne výše kurzu; dřívější práh 1.30 neměl odvozený důvod
+    max_kurz: 99
     min_p: 0.60
     max_marze: 0.10
     min_p_slabsi: 0.54
@@ -226,7 +226,7 @@ tikety:                  # denní tiket na kurz ~2.00 a Pyramida (skládání z 
 
 # Uspořádání reportu (bot/report.py): sekce a jejich prahy.
 report:
-  tip130_max_na_den: 10      # tabulka Tipsport 1.30+: nejvýš tolik nejpravděpodobnějších příležitostí na každý den
+  tip130_max_na_den: 10      # tabulka Tipsport podle jistoty: nejvýš tolik nejpravděpodobnějších příležitostí na každý den
   value_drop_max: 5          # Value drop: největší hrana modelu proti trhu (tam, kde se kurz nejspíš sníží)
   fild_min_kurz: 1.80        # Fildův tip: statistické trhy (rohy, střely, fauly, karty) s kurzem od ...
   fild_max: 5

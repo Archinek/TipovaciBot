@@ -15,8 +15,8 @@ MILNIKY = [
     (2000, 14, "smí se upravit pravděpodobnost podle kalibrace a ladit výběr sázek"),
     (6000, 30, "ladit prahy (min. pravděpodobnost, pásma kurzu) a váhy modelu"),
 ]
-KATEGORIE = [("valuedrop", "💧", "1) Value drop"), ("fild", "🎯", "2) Fildův tip"), ("vyber", "🛡️", "3) Tipsport od kurzu 1.30"), ("jistota", "🔒", "4) Nejjistější dne")]
-SKUPINY = {"valuedrop": "Value drop", "fild": "Fildův tip", "vyber": "Tipsport od 1.30", "jistota": "Nejjistější dne", "tiket": "Denní tiket", "pyramida": "Pyramida"}
+KATEGORIE = [("valuedrop", "💧", "1) Value drop"), ("fild", "🎯", "2) Fildův tip"), ("vyber", "🛡️", "3) Tipsport podle jistoty"), ("jistota", "🔒", "4) Nejjistější dne")]
+SKUPINY = {"valuedrop": "Value drop", "fild": "Fildův tip", "vyber": "Tipsport podle jistoty", "jistota": "Nejjistější dne", "tiket": "Denní tiket", "pyramida": "Pyramida"}
 
 
 def _stat(rows):

@@ -237,7 +237,7 @@ def _mistni(iso, zona):
 
 
 def vyber_tip130(univ, zona, cfg=None):
-    """Tabulka 1.30+: nejvýš `tip130_max_na_den` příležitostí na místní kalendářní den, nejpravděpodobnější napřed."""
+    """Tabulka podle jistoty (jakýkoli kurz): nejvýš `tip130_max_na_den` příležitostí na místní kalendářní den, nejpravděpodobnější napřed."""
     n = int(((cfg or {}).get("report") or {}).get("tip130_max_na_den", 10))
     dny = {}
     for c in sorted(univ or [], key=lambda c: -c["p"]):
@@ -351,21 +351,21 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
         + _kompakt([_z_fort(f) for f in vd], zona, "Dnes žádný kandidát s dostatečnou hranou.") + h2h
         + "<h2 id='fild'>🎯 2) Fildův tip</h2><p class='mut'>Statistické trhy (rohy, střely, fauly, karty) s kurzem od %.2f; to, co se skutečně hraje.</p>" % float(((cfg or {}).get("report") or {}).get("fild_min_kurz", 1.80))
         + _kompakt([_z_fort(f) for f in fild], zona, "Dnes žádná statistická příležitost s tak vysokým kurzem a hranou.")
-        + "<h2 id='tip'>🛡️ 3) Tipsport od kurzu 1.30 (z celé nabídky)</h2><p class='mut'>Nejvýš %d nejpravděpodobnějších na každý den, seřazeno od nejvyšší pravděpodobnosti. Kliknutím na řádek se rozbalí rozbor zápasu, tlačítky a časem lze filtrovat den a hodiny. Pravděpodobnost je u sportů bez modelu jen férový trh.</p>" % int(((cfg or {}).get("report") or {}).get("tip130_max_na_den", 10))
+        + "<h2 id='tip'>🛡️ 3) Tipsport podle jistoty (z celé nabídky, jakýkoli kurz)</h2><p class='mut'>Nejvýš %d nejpravděpodobnějších na každý den, seřazeno od nejvyšší pravděpodobnosti. Kliknutím na řádek se rozbalí rozbor zápasu, tlačítky a časem lze filtrovat den a hodiny. Pravděpodobnost je u sportů bez modelu jen férový trh.</p>" % int(((cfg or {}).get("report") or {}).get("tip130_max_na_den", 10))
         + (_filtr130(univ, zona) if univ else "") + "<div id='t130'>" + _kompakt(univ, zona, "Žádný kandidát.") + "</div>"
         + "<h2 id='jist'>🔒 4) Nejjistější dne (libovolný kurz)</h2><p class='mut'>Nejvyšší pravděpodobnost z celé dnešní nabídky, ověřená rozborem. Žádná sázka není stoprocentní.</p>"
         + _kompakt(jist, zona, "Dnes žádná sázka nepřekročila práh jistoty.")
         + "<h2 id='den'>🎟️ 5) Denní tiket na kurz ~2.00</h2>" + _tab_denni(tik, zona))
     i_tip, i_jist, i_den = (prehled.index(f"<h2 id='{k}'>") for k in ("tip", "jist", "den"))
-    tip_f = prehled[i_tip:i_jist].replace("<h2 id='tip'>🛡️ 3) Tipsport od kurzu 1.30 (z celé nabídky)</h2>", "<h2 id='tipf'>🛡️ Modelová nabídka od kurzu 1.30 (celá nabídka Fortuny)</h2>", 1)
+    tip_f = prehled[i_tip:i_jist].replace("<h2 id='tip'>🛡️ 3) Tipsport podle jistoty (z celé nabídky, jakýkoli kurz)</h2>", "<h2 id='tipf'>🛡️ Modelová nabídka podle jistoty (celá nabídka Fortuny, jakýkoli kurz)</h2>", 1)
     pr_fort = prehled[:i_tip] + tip_f + prehled[i_jist:i_den]                 # Fortuna: value drop, Fildův tip, nejjistější dne
-    pr_ts = prehled[i_tip:i_jist] + prehled[i_den:]                   # Tipsport (kde se sází): 1.30+, denní tiket
+    pr_ts = prehled[i_tip:i_jist] + prehled[i_den:]                   # Tipsport (kde se sází): podle jistoty, denní tiket
     kap = kapital.sekce(kapital.kandidati(univ, jist, [_z_fort(f) for f in vd + fild]), cfg)
     sekce = [("fort", f) for f in vd + fild] + [("univ", c) for c in (univ or [])] + [("univ", c) for c in (jist or [])]
-    nav = ("<nav><a href='#vcera'>Včera</a><a href='#tipf'>Od kurzu 1.30</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a></nav>")
-    nav_ts = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#tip'>Tipsport 1.30+</a><a href='#den'>Denní tiket</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a><a href='#ts'>Nabídka a budíky</a></nav>")
+    nav = ("<nav><a href='#vcera'>Včera</a><a href='#tipf'>Podle jistoty</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a></nav>")
+    nav_ts = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#tip'>Tipsport podle jistoty</a><a href='#den'>Denní tiket</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a><a href='#ts'>Nabídka a budíky</a></nav>")
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
-        (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
+        (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport podle jistoty"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
     dalsi_u = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_zdroje_uceni(uceni)}{_tab_uceni(uceni, model_text)}{prediktory.html(uceni, kalibrace_p.stav(), tipsport.stav_kancelare())}{_ligy_blok()}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
                f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
