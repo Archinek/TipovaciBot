@@ -1,41 +1,5 @@
 [
  {
-  "turnaj": "2. Francie",
-  "home": "Lavallois",
-  "away": "Dunkerque",
-  "kod_ligy": "F2",
-  "chybi": [
-   "Lavallois"
-  ]
- },
- {
-  "turnaj": "1. Belgie",
-  "home": "Genk",
-  "away": "Leuven",
-  "kod_ligy": "B1",
-  "chybi": [
-   "Leuven"
-  ]
- },
- {
-  "turnaj": "2. Německo",
-  "home": "Bielefeld",
-  "away": "K lautern",
-  "kod_ligy": "D2",
-  "chybi": [
-   "K lautern"
-  ]
- },
- {
-  "turnaj": "1. Turecko",
-  "home": "Corum FK",
-  "away": "Amed SK",
-  "kod_ligy": "T1",
-  "chybi": [
-   "Amed SK"
-  ]
- },
- {
   "turnaj": "1. Portugalsko",
   "home": "Gil Vicente FC",
   "away": "Sporting CP",
@@ -105,6 +69,87 @@
   "kod_ligy": "D2",
   "chybi": [
    "Kiel"
+  ]
+ },
+ {
+  "turnaj": "1. Anglie",
+  "home": "Sunderland",
+  "away": "Nottingham",
+  "kod_ligy": "E0",
+  "chybi": [
+   "Nottingham"
+  ]
+ },
+ {
+  "turnaj": "1. Řecko",
+  "home": "AEK Atheny",
+  "away": "Volos FC",
+  "kod_ligy": "G1",
+  "chybi": [
+   "Volos FC"
+  ]
+ },
+ {
+  "turnaj": "1. Německo",
+  "home": "Bremen",
+  "away": "Leverkusen",
+  "kod_ligy": "D1",
+  "chybi": [
+   "Bremen"
+  ]
+ },
+ {
+  "turnaj": "1. Německo",
+  "home": "Hoffenheim",
+  "away": "Bayern",
+  "kod_ligy": "D1",
+  "chybi": [
+   "Bayern"
+  ]
+ },
+ {
+  "turnaj": "1. Španělsko",
+  "home": "A Coruňa",
+  "away": "Bilbao",
+  "kod_ligy": "SP1",
+  "chybi": [
+   "Bilbao"
+  ]
+ },
+ {
+  "turnaj": "1. Belgie",
+  "home": "Gent",
+  "away": "Truidense",
+  "kod_ligy": "B1",
+  "chybi": [
+   "Truidense"
+  ]
+ },
+ {
+  "turnaj": "2. Německo",
+  "home": "Fürth",
+  "away": "Wolfsburg",
+  "kod_ligy": "D2",
+  "chybi": [
+   "Fürth"
+  ]
+ },
+ {
+  "turnaj": "1. Turecko",
+  "home": "Caykur Rizespor",
+  "away": "Istanbul Basaksehir",
+  "kod_ligy": "T1",
+  "chybi": [
+   "Istanbul Basaksehir"
+  ]
+ },
+ {
+  "turnaj": "2. Španělsko",
+  "home": "Eibar",
+  "away": "Sporting Gijón",
+  "kod_ligy": "SP2",
+  "chybi": [
+   "Sporting Gijón"
   ]
  }
 ]
