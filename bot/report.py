@@ -367,12 +367,12 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
-    dalsi_u = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_zdroje_uceni(uceni)}{_tab_uceni(uceni, model_text)}{prediktory.html(uceni, kalibrace_p.stav(), tipsport.stav_kancelare())}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
+    dalsi_u = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_zdroje_uceni(uceni)}{_tab_uceni(uceni, model_text)}{prediktory.html(uceni, kalibrace_p.stav(), tipsport.stav_kancelare())}{_ligy_blok()}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
                f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
     dalsi_f = f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>"
     dalsi = dalsi_u + dalsi_f
     ts_sekce = f"<h2 id='ts'>🟦 Tipsport: vlastní nabídka, měřeno zvlášť</h2>{tipsport.sekce_html(tipsport.nacti_souhrn())}"
-    hlava = f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
+    hlava = f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}{report_prehled.TRIDENI_CSS}</style></head>"
     if cast == "uvod":
         return (hlava + f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1><p class='mut'>Vyber sázkovou kancelář.</p>"
                 f"{_rozcestnik(uceni, cfg, datum)}{vc}</div></body></html>")
@@ -385,12 +385,12 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
         else:
             obsah = (f"<h1>🟦 Tipsport · {datum}</h1>{nav_ts}{report_prehled.pyramida_stav(uceni)}{report_prehled.vcera(uceni, 'tipsport')}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}"
                      f"<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}")
-        return hlava + f"<body><div class='c'>{zpet}{obsah}</div>{report_prehled.SCRIPT}</body></html>"
-    return (f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head>"
+        return hlava + f"<body><div class='c'>{zpet}{obsah}</div>{report_prehled.SCRIPT}{report_prehled.TRIDENI_JS}</body></html>"
+    return (f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}{report_prehled.TRIDENI_CSS}</style></head>"
             f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1>{_rozcestnik(uceni, cfg)}"
             f"<div class='panel on' data-k='fortuna'>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni, 'fortuna')}<h2 id='fortuna'>🟧 Fortuna: tipy a učení</h2>{pr_fort}{dalsi_f}{dalsi_u}</div>"
             f"<div class='panel' data-k='tipsport'>{nav_ts}{report_prehled.pyramida_stav(uceni)}{report_prehled.vcera(uceni, 'tipsport')}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}</div></div>"
-            f"{report_prehled.SCRIPT}{_PANELY_JS}</body></html>")
+            f"{report_prehled.SCRIPT}{report_prehled.TRIDENI_JS}{_PANELY_JS}</body></html>")
 
 
 _PANELY_JS = """<script>(function(){var P=document.querySelectorAll('.panel'),K=document.querySelectorAll('.rozc a');
@@ -400,6 +400,14 @@ K.forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault(
 var h=(location.hash||'').slice(1),k=h==='tipsport'?'tipsport':'fortuna';
 if(h&&h!=='fortuna'&&h!=='tipsport'){var el=document.getElementById(h);var pn=el&&el.closest?el.closest('.panel'):null;if(pn)k=pn.dataset.k;}
 ukaz(k,h&&h!=='fortuna'?h:null);})();</script>"""
+
+
+def _ligy_blok():
+    try:
+        from . import ucici
+        return prediktory.ligy_html(ucici.vsechny_radky())
+    except Exception:
+        return ""
 
 
 def _zdroje_uceni(uceni):
@@ -490,7 +498,7 @@ def _tab_uceni(u, model_text=""):
 def sestav_index(reporty, celkem, podle_tieru, podle_sportu, doporuceni):
     arch = "".join(f"<li><a href='reports/{_e(r)}.html'>{_e(r)}</a></li>" for r in reporty) or "<li>zatím nic</li>"
     dnes = f"<p><a href='reports/{_e(reporty[0])}.html'><b>🔥 Dnešní report ({_e(reporty[0])})</b></a></p>" if reporty else ""
-    return f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}</style></head><body><div class='c'><h1>🤖 TIPOVACI_BOT</h1>{dnes}<h2>Celkem</h2>{_tab_metriky({'vše': celkem})}<h2>Podle sportu</h2>{_tab_metriky(podle_sportu)}<h2>Archiv</h2><ul>{arch}</ul></div></body></html>"
+    return f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}{report_prehled.TRIDENI_CSS}</style></head><body><div class='c'><h1>🤖 TIPOVACI_BOT</h1>{dnes}<h2>Celkem</h2>{_tab_metriky({'vše': celkem})}<h2>Podle sportu</h2>{_tab_metriky(podle_sportu)}<h2>Archiv</h2><ul>{arch}</ul></div></body></html>"
 
 def _wa_doplnkove(zapasy, zona, max_zapasu=3):
     r = ["", "🧩 *MODEL & BUILDERY*:"]

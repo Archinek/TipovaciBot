@@ -80,3 +80,44 @@ def html(u, kal=None, ts=None):
     return ("<h3>Prediktory modelu</h3><p class='mut'>Co bot při tipování zohledňuje a co mu zatím chybí. Koláč ukazuje, kolik dat už je k dispozici; "
             "stav říká, jestli se prediktor teprve sbírá, měří, nebo už mění pravděpodobnost v modelu.</p>"
             f"<div class='kolace'>{''.join(karty)}</div>")
+
+
+def ligy(rows, top=20, cil=2000):
+    """Podle (sport, liga): unikátní vyhodnocené zápasy (sázky na jeden zápas jsou závislé) a počet dnů dat; nejlidnatější ligy napřed."""
+    import collections
+    g = collections.defaultdict(lambda: {"z": set(), "dny": set()})
+    for r in rows:
+        if r.get("vysledek") in ("0", "1") and r.get("liga"):
+            x = g[(r["sport"], r["liga"])]
+            x["z"].add((r["zapas"], (r.get("start") or "")[:10]))
+            x["dny"].add(r["datum"])
+    out = []
+    for (sport, liga), x in g.items():
+        out.append({"sport": sport, "liga": liga, "zapasu": len(x["z"]), "dny": len(x["dny"])})
+    out.sort(key=lambda v: -v["zapasu"])
+    return out[:top], len(out), sum(1 for v in out if v["zapasu"] >= cil)
+
+
+def potrebny_vzorek(odchylka_pb, sd=0.45, z=3.0):
+    """Kolik nezávislých zápasů je potřeba, aby se odchylka úspěšnosti od čekané (v procentních bodech) lišila od šumu o `z` směrodatných odchylek."""
+    return int(round((z * sd / (odchylka_pb / 100.0)) ** 2))
+
+
+def ligy_html(rows, cil=2000):
+    horni, celkem, splnilo = ligy(rows, cil=cil)
+    if not horni:
+        return ""
+    sk = "".join(f"<tr><td>{o} procentní body</td><td>{potrebny_vzorek(o):,}".replace(",", " ") + " zápasů</td></tr>" for o in (3, 2, 1))
+    tr = ""
+    for v in horni:
+        den = v["zapasu"] / max(1, v["dny"])
+        eta = "splněno" if v["zapasu"] >= cil else (f"asi {int((cil - v['zapasu']) / den)} dní" if den > 0 else "—")
+        tr += (f"<tr><td>{_e(v['sport'].capitalize())}</td><td>{_e(v['liga'])}</td><td>{v['zapasu']}</td>"
+               f"<td><div class='bar'><i style='width:{min(100, v['zapasu'] / cil * 100):.0f}%'></i></div></td><td>{_e(eta)}</td></tr>")
+    uvod = (f"(ne sázky). Z {celkem} lig jich {cil:,} zápasů".replace(",", " ") + f" zatím dosáhlo {splnilo}"
+            + (", proto liga zatím nedostane vlastní úpravu modelu; sdílí kalibraci sportu.</p>" if not splnilo else ".</p>"))
+    return ("<h3>Vzorek podle ligy</h3><p class='mut'>Úroveň sportu nestačí: každá liga se chová jinak a ve sportu je jich desítky. Počítají se nezávislé vyhodnocené zápasy "
+            + uvod +
+            "<div class='w'><table><tr><th>Sport</th><th>Liga</th><th>Zápasů</th><th>Postup</th><th>Odhad do cíle</th></tr>" + tr + "</table></div>"
+            "<h4>Kolik zápasů je potřeba</h4><p class='mut'>Aby šlo s jistotou (3 směrodatné odchylky) odlišit odchylku trhu od náhody:</p>"
+            f"<div class='w'><table><tr><th>Odchylka od trhu</th><th>Potřebný vzorek</th></tr>{sk}</table></div>")

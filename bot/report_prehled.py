@@ -54,6 +54,24 @@ CSS += """
 .bud-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 """
 
+TRIDENI_CSS = "th.trid{cursor:pointer;user-select:none;white-space:nowrap}th.trid:hover{color:var(--acc)}th.trid i{font-style:normal;opacity:.35;margin-left:4px;font-size:11px}th.trid.asc i,th.trid.desc i{opacity:1;color:var(--acc)}"
+TRIDENI_JS = """<script>(function(){
+function cislo(t){var m=(t||'').replace(/\\u00a0| /g,'').replace(',','.').match(/-?\\d+(\\.\\d+)?/);return m?parseFloat(m[0]):null}
+function klic(tr,i){if(i===0&&tr.dataset&&tr.dataset.s)return tr.dataset.s;var c=tr.cells[i];if(!c)return '';var t=c.textContent.trim();var n=cislo(t);return n===null?t.toLowerCase():n}
+function porovnej(a,b){if(typeof a==='number'&&typeof b==='number')return a-b;if(typeof a==='number')return -1;if(typeof b==='number')return 1;return String(a).localeCompare(String(b),'cs')}
+document.querySelectorAll('table').forEach(function(t){
+ var rows=Array.prototype.slice.call(t.rows);if(rows.length<4)return;var hr=rows[0];if(!hr.querySelector('th'))return;
+ Array.prototype.forEach.call(hr.cells,function(th,i){if(th.colSpan>1)return;th.classList.add('trid');th.insertAdjacentHTML('beforeend','<i>\\u21C5</i>');
+  th.addEventListener('click',function(){
+   var dir=th.classList.contains('asc')?-1:1;
+   Array.prototype.forEach.call(hr.cells,function(x){x.classList.remove('asc','desc');var m=x.querySelector('i');if(m)m.textContent='\\u21C5'});
+   th.classList.add(dir===1?'asc':'desc');th.querySelector('i').textContent=dir===1?'\\u25B2':'\\u25BC';
+   var body=Array.prototype.slice.call(t.rows,1),grp=[];
+   body.forEach(function(tr){if(tr.classList.contains('roz')&&grp.length){grp[grp.length-1].push(tr)}else grp.push([tr])});
+   grp.sort(function(a,b){return dir*porovnej(klic(a[0],i),klic(b[0],i))});
+   var tb=hr.parentNode;grp.forEach(function(g){g.forEach(function(tr){tb.appendChild(tr)})});
+  })})})})();</script>"""
+
 SCRIPT = """<script>
 document.documentElement.classList.add('js');
 document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){

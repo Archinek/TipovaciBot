@@ -7,11 +7,13 @@ Stav k 5. 12. 2026. [x] = nasazeno, [ ] = domluveno, čeká, [?] = čeká na roz
 - [ ] Po ověření zálohy: `data/ucici` z gitu (do `.gitignore`), na začátku běhu stáhnout z Release; teprve potom zrušit stropy.
 - [x] Strop na sport místo celodenního limitu 20 000 řádků; trhy se 4–40 možnostmi, kombinace a přesné výsledky ve skupině `ucici_x` (5. 12.).
 - [ ] Zrušit všechny stropy a sbírat celou nabídku všech sportů (uživatel potvrdil, že strop nemá být).
-- [?] Úložiště mimo git: SQLite + GitHub Release `data-latest`, týdenní kopie na OneDrive. Čeká na potvrzení.
-- [?] Sběr 2× denně (ráno a před zápasy) kvůli pohybu kurzů.
+- [x] Úložiště mimo git (rozhodnuto 12. 12., uživatel nechal na nás a povolil OneDrive): hlavní kopie = GitHub Release `data-latest` (záloha už běží v morning.yml, automaticky); týdenní kopie na OneDrive stáhne druhý notebook naplánovanou úlohou z Release. Zbývá: úloha na druhém PC a odebrat `data/ucici` z gitu (po ověření zálohy).
+- [x] ZRUŠENO 12. 12. (uživatel): sběr jen jednou ráno. Pořadí v ranním běhu: nejdřív vyhodnotit včerejšek (výsledky), hned potom stáhnout dnešní nabídku. Uzavírací kurzy (closing.yml) zůstávají kvůli CLV.
 - [ ] Vyhodnocení den poté pro všechny trhy (hotovo pro dvou/třícestné, ověřit pro `ucici_x`).
 
 ## Report
+- [x] Řazení tabulek šipkami v hlavičce (čas, tip, kurz, pravděpodobnost, důvěra…), rozbor zápasu zůstává u svého řádku (12. 12.).
+- [x] Přehled prediktorů a vzorek podle ligy na stránce Učení bota (12. 12.). Zjištění: žádná liga nemá ani 600 zápasů (max. 506), 2 000 zápasů na ligu potrvá měsíce až rok; liga proto sdílí kalibraci sportu, dokud nebude dost dat. 2 000 stačí jen na odchylku 3 b., na 2 b. je potřeba ~4 000 a na 1 b. ~16 000 zápasů.
 - [x] (5. 12.) Odstraněna dolní sekce „📝 Analýzy zápasů“ pro zápasy, jejichž analýza už je pod rozkliknutím („Faktory, pro a proti“) v tabulkách nahoře. Před odstraněním ověřit, že každý zápas z dolní sekce má rozbalení nahoře.
 - [x] (5. 12.) Sekce „Učení po sportech“ s budíky (vzorek, skutečná vs čekaná úspěšnost, ROI, stav segmentů, kalibrace p) v reportu v části Učení.
 - [ ] Rozšířit sekci po sportech o vlastní stránku sportu (`reports/sporty/<sport>.html`) a o samostatné ladění prahů a modelu po sportu (YAML sportu).
