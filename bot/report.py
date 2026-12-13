@@ -374,14 +374,16 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
     pr_ts = prehled[i_tip:i_jist] + prehled[i_den:]                   # Tipsport (kde se sází): pásma 1.30+, denní tiket
     kap = kapital.sekce(kapital.kandidati(univ, jist, [_z_fort(f) for f in vd + fild]), cfg)
     sekce = [("fort", f) for f in vd + fild] + [("univ", c) for c in (univ or [])] + [("univ", c) for c in (jist or [])]
-    nav = ("<nav><a href='#vcera'>Včera</a><a href='#tipf'>Od 1.30 / 1.50 / 1.80</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a></nav>")
+    nav = ("<nav><a href='#vcera'>Včera</a><a href='#tipf'>Od 1.30 / 1.50 / 1.80</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a><a href='#predf'>Prediktory</a></nav>")
     nav_ts = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#tip'>Tipsport 1.30+</a><a href='#den'>Denní tiket</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a><a href='#ts'>Nabídka a budíky</a></nav>")
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
     dalsi_u = (f"<h2 id='uc'>📈 Učení bota: přehled a postup</h2>{_zdroje_uceni(uceni)}{_tab_uceni(uceni, model_text)}{prediktory.html(uceni, kalibrace_p.stav(), tipsport.stav_kancelare())}{_ligy_blok()}{report_prehled.sporty_budiky(uceni, kalibrace_p.stav(), cfg)}"
                f"<details><summary><b>Dosavadní bilance</b></summary>{_tab_metriky(celkem)}</details>")
-    dalsi_f = f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>"
+    dalsi_f = (f"<h2 id='predf'>🧠 Prediktory modelu</h2>{prediktory.html(uceni, kalibrace_p.stav(), tipsport.stav_kancelare())}"
+               f"<details><summary><b>Seznam lig a kolik mají vzorků</b></summary>{_ligy_blok()}</details>"
+               f"<details><summary><b>Doplňkové trhy (model)</b></summary>{_tab_doplnkove(dopl, kalib, zona)}</details>")
     dalsi = dalsi_u + dalsi_f
     ts_sekce = f"<h2 id='ts'>🟦 Tipsport: vlastní nabídka, měřeno zvlášť</h2>{tipsport.sekce_html(tipsport.nacti_souhrn())}"
     hlava = f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}{report_prehled.TRIDENI_CSS}</style></head>"
