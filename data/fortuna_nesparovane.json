@@ -79,5 +79,23 @@
   "chybi": [
    "Sporting Gijón"
   ]
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "SL Benfica",
+  "away": "SC Braga",
+  "kod_ligy": "P1",
+  "chybi": [
+   "SC Braga"
+  ]
+ },
+ {
+  "turnaj": "1. Řecko",
+  "home": "AE Kifisia",
+  "away": "OFI Kreta",
+  "kod_ligy": "G1",
+  "chybi": [
+   "OFI Kreta"
+  ]
  }
 ]
