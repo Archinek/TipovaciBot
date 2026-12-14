@@ -11,23 +11,23 @@
       "sport": "fotbal",
       "home_fd": "Hull",
       "away_fd": "Tottenham",
-      "noha_klic": "fauly|23.5|under|",
+      "noha_klic": "fauly|24.5|under|",
       "home": "Hull",
       "away": "Tottenham",
       "start": "2026-12-14T20:00:00+00:00",
       "liga": "1. Anglie",
       "kod": "E0",
-      "trh": "Fauly: méně než 23.5",
+      "trh": "Fauly: méně než 24.5",
       "typ": "fauly",
-      "linie": 23.5,
+      "linie": 24.5,
       "strana": "under",
-      "kurz_fortuna": 2.0,
-      "p_model": 0.572,
-      "p_trh": 0.463,
-      "p": 0.5175,
-      "edge": 0.035,
-      "sazej_od": 2.0,
-      "fair": 1.93,
+      "kurz_fortuna": 1.75,
+      "p_model": 0.6466,
+      "p_trh": 0.537,
+      "p": 0.5918,
+      "edge": 0.0357,
+      "sazej_od": 1.75,
+      "fair": 1.69,
       "mu": [
         1.42,
         1.16
@@ -219,16 +219,16 @@
         ],
         "vzajemne": []
       },
-      "skore": 0.021,
+      "skore": 0.0213,
       "rodina": "Fotbal: fauly",
-      "vklad_pct": 0.88,
+      "vklad_pct": 1.19,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, analýza je jen z dat bota.",
         "souhrn": "Domácí v posledních 9 zápasech: góly 1.22:1.11, rohy 4.11, fauly 11.0, žluté 2.67. Hosté: góly 1.1:1.0, rohy 7.7, fauly 13.4, žluté 1.8. Průměr ligy na zápas: {'goly': 2.74, 'rohy': 9.92, 'fauly': 21.96, 'karty': 3.81}.",
         "text": "Domácí v posledních 9 zápasech: góly 1.22:1.11, rohy 4.11, fauly 11.0, žluté 2.67. Hosté: góly 1.1:1.0, rohy 7.7, fauly 13.4, žluté 1.8. Průměr ligy na zápas: {'goly': 2.74, 'rohy': 9.92, 'fauly': 21.96, 'karty': 3.81}.",
         "pro": [
-          "Fauly: méně než 23.5: model 57 % vs. trh 46 %, hrana +3.5 %."
+          "Fauly: méně než 24.5: model 65 % vs. trh 54 %, hrana +3.6 %."
         ],
         "proti": [
           "Kontextová fakta (rozhodčí, hřiště, počasí, sestavy, zranění) nebyla ověřena."
@@ -431,9 +431,132 @@
         "komentare_k_trhum": []
       },
       "overeni": "trh přeceňuje"
+    },
+    {
+      "zapas": "Atalanta - Genoa",
+      "zapas_id": "ufo:mtch:1yj-00i",
+      "sport": "fotbal",
+      "home_fd": "Atalanta",
+      "away_fd": "Genoa",
+      "noha_klic": "goly_dom|1.5|under|",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "start": "2026-12-14T17:30:00+00:00",
+      "liga": "1. Itálie",
+      "kod": "I1",
+      "trh": "Góly domácích: méně než 1.5",
+      "typ": "goly_dom",
+      "linie": 1.5,
+      "strana": "under",
+      "kurz_fortuna": 2.07,
+      "p_model": 0.5585,
+      "p_trh": 0.4416,
+      "p": 0.5001,
+      "edge": 0.0352,
+      "sazej_od": 2.06,
+      "fair": 2.0,
+      "mu": [
+        1.5,
+        1.42
+      ],
+      "data": {
+        "liga_prumer_na_zapas": {
+          "goly": 2.58,
+          "rohy": 8.99,
+          "fauly": 24.61,
+          "karty": 3.6
+        },
+        "domaci": {
+          "zapasu": 10,
+          "posledni": [
+            "12.10. D Venezia 3:1",
+            "18.10. V Milan 2:3",
+            "25.10. D Frosinone 4:4",
+            "29.10. V Fiorentina 2:2",
+            "02.11. D Parma 0:3"
+          ],
+          "goly_pro": 1.6,
+          "goly_proti": 2.0,
+          "rohy_pro": 4.2,
+          "rohy_proti": 5.6,
+          "fauly_pro": 10.0,
+          "fauly_proti": 9.2,
+          "zlute_pro": 0.9,
+          "zlute_proti": 1.2
+        },
+        "hoste": {
+          "zapasu": 10,
+          "posledni": [
+            "10.10. D Fiorentina 2:1",
+            "17.10. V Roma 0:2",
+            "25.10. D Venezia 1:0",
+            "28.10. D Juventus 2:0",
+            "01.11. V Lecce 2:1"
+          ],
+          "goly_pro": 1.0,
+          "goly_proti": 1.4,
+          "rohy_pro": 4.2,
+          "rohy_proti": 5.8,
+          "fauly_pro": 9.4,
+          "fauly_proti": 12.0,
+          "zlute_pro": 2.2,
+          "zlute_proti": 1.6
+        },
+        "rozhodci_v_lize": [],
+        "vzajemne": [
+          "21.12.2025 Genoa 0:1, žluté 3, fauly 30, rohy 16",
+          "02.05.2026 Atalanta 0:0, žluté 3, fauly 24, rohy 8"
+        ]
+      },
+      "skore": 0.0162,
+      "rodina": "Fotbal: góly",
+      "vklad_pct": 0.82,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, analýza je jen z dat bota.",
+        "souhrn": "Domácí v posledních 10 zápasech: góly 1.6:2.0, rohy 4.2, fauly 10.0, žluté 0.9. Hosté: góly 1.0:1.4, rohy 4.2, fauly 9.4, žluté 2.2. Průměr ligy na zápas: {'goly': 2.58, 'rohy': 8.99, 'fauly': 24.61, 'karty': 3.6}.",
+        "text": "Domácí v posledních 10 zápasech: góly 1.6:2.0, rohy 4.2, fauly 10.0, žluté 0.9. Hosté: góly 1.0:1.4, rohy 4.2, fauly 9.4, žluté 2.2. Průměr ligy na zápas: {'goly': 2.58, 'rohy': 8.99, 'fauly': 24.61, 'karty': 3.6}.",
+        "pro": [
+          "Góly domácích: méně než 1.5: model 56 % vs. trh 44 %, hrana +3.5 %."
+        ],
+        "proti": [
+          "Kontextová fakta (rozhodčí, hřiště, počasí, sestavy, zranění) nebyla ověřena."
+        ],
+        "riziko": "Nezjištěna sestava a zranění.",
+        "komentare_k_trhum": []
+      },
+      "tip_dne": 3,
+      "overeni": "trh přeceňuje"
     }
   ],
   "univ": [
+    {
+      "sport": "fotbal",
+      "zapas": "Hull - Tottenham",
+      "start": "2026-12-14T20:00:00+00:00",
+      "liga": "1. Anglie",
+      "trh": "Počet gólů v zápasu 1.5",
+      "vyber": "Více než 1.5",
+      "kurz": 1.3,
+      "p": 0.7517,
+      "marze": 0.047,
+      "pasmo": "1.30",
+      "sazej_od": 1.36,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Tottenham (Výsledek zápasu) má podle férové pravděpodobnosti trhu (bez marže) 54 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 54 % při kurzu 1.82."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 5,
+      "overeni": "trh přeceňuje"
+    },
     {
       "sport": "basketbal",
       "zapas": "Detroit Pistons - Brooklyn Nets",
@@ -462,66 +585,12 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "fotbal",
-      "zapas": "Atalanta - Genoa",
-      "start": "2026-12-14T17:30:00+00:00",
-      "liga": "1. Itálie",
-      "trh": "Počet gólů v zápasu 2",
-      "vyber": "Více než 2",
-      "kurz": 1.3,
-      "p": 0.7503,
-      "marze": 0.0509,
-      "pasmo": "1.30",
-      "sazej_od": 1.36,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Atalanta (Výsledek zápasu) má podle férové pravděpodobnosti trhu (bez marže) 54 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 54 % při kurzu 1.81."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 5,
-      "overeni": "trh přeceňuje"
-    },
-    {
-      "sport": "fotbal",
-      "zapas": "Hull - Tottenham",
-      "start": "2026-12-14T20:00:00+00:00",
-      "liga": "1. Anglie",
-      "trh": "Počet gólů v zápasu 1.5",
-      "vyber": "Více než 1.5",
-      "kurz": 1.3,
-      "p": 0.7503,
-      "marze": 0.0509,
-      "pasmo": "1.30",
-      "sazej_od": 1.36,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Více než 1.5 (Počet gólů v zápasu 1.5) má podle férové pravděpodobnosti trhu (bez marže) 75 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 75 % při kurzu 1.3."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 5,
-      "overeni": "trh přeceňuje"
-    },
-    {
-      "sport": "basketbal",
-      "zapas": "Virtus Bologna - Lyon Villeurbanne",
-      "start": "2026-12-15T19:30:00+00:00",
-      "liga": "Euroliga - muži",
-      "trh": "Handicap (včetně prodloužení) -13.5",
-      "vyber": "Lyon Villeurbanne (+13.5)",
+      "sport": "hokej",
+      "zapas": "Kiekko Espoo - Jukurit",
+      "start": "2026-12-14T16:30:00+00:00",
+      "liga": "1. Finsko",
+      "trh": "Počet gólů v zápasu 3.5",
+      "vyber": "Více než 3.5",
       "kurz": 1.3,
       "p": 0.7472,
       "marze": 0.0591,
@@ -530,7 +599,7 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Lyon Villeurbanne (+13.5) (Handicap (včetně prodloužení) -13.5) má podle férové pravděpodobnosti trhu (bez marže) 75 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Více než 3.5 (Počet gólů v zápasu 3.5) má podle férové pravděpodobnosti trhu (bez marže) 75 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 75 % při kurzu 1.3."
         ],
@@ -558,33 +627,6 @@
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
         "text": "Výběr Man.City (Který tým dá 1. gól v 2. poločasu) má podle férové pravděpodobnosti trhu (bez marže) 75 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 75 % při kurzu 1.3."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 5,
-      "overeni": "trh přeceňuje"
-    },
-    {
-      "sport": "hokej",
-      "zapas": "Kiekko Espoo - Jukurit",
-      "start": "2026-12-14T16:30:00+00:00",
-      "liga": "1. Finsko",
-      "trh": "Počet gólů v zápasu 3.5",
-      "vyber": "Více než 3.5",
-      "kurz": 1.3,
-      "p": 0.7456,
-      "marze": 0.0633,
-      "pasmo": "1.30",
-      "sazej_od": 1.37,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Více než 3.5 (Počet gólů v zápasu 3.5) má podle férové pravděpodobnosti trhu (bez marže) 75 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 75 % při kurzu 1.3."
         ],
@@ -651,30 +693,30 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "hokej",
-      "zapas": "Ilves - Hameenlinna",
-      "start": "2026-12-15T16:30:00+00:00",
-      "liga": "1. Finsko",
-      "trh": "Počet gólů do rozhodnutí 3.5",
-      "vyber": "Více než 3.5",
-      "kurz": 1.3,
-      "p": 0.744,
-      "marze": 0.0677,
+      "sport": "basketbal",
+      "zapas": "Fenerbahce - Hapoel Tel Aviv",
+      "start": "2026-12-15T19:15:00+00:00",
+      "liga": "Euroliga - muži",
+      "trh": "Vítěz zápasu (včetně prodloužení)",
+      "vyber": "Fenerbahce",
+      "kurz": 1.31,
+      "p": 0.7434,
+      "marze": 0.0532,
       "pasmo": "1.30",
       "sazej_od": 1.38,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Více než 3.5 (Počet gólů do rozhodnutí 3.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Fenerbahce (Vítěz zápasu (včetně prodloužení)) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 74 % při kurzu 1.3."
+          "Tržní pravděpodobnost 74 % při kurzu 1.31."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
         ],
         "riziko": "Nezjištěná sestava a zranění."
       },
-      "duvera": 5,
+      "duvera": 4,
       "overeni": "trh přeceňuje"
     },
     {
@@ -705,21 +747,21 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "hokej",
-      "zapas": "Zhlobin - HC Aviator Baranovichi",
-      "start": "2026-12-14T14:55:00+00:00",
-      "liga": "1. Bělorusko",
-      "trh": "Výsledek zápasu",
-      "vyber": "Zhlobin",
+      "sport": "fotbal",
+      "zapas": "Espanyol - Celta Vigo",
+      "start": "2026-12-14T20:00:00+00:00",
+      "liga": "1. Španělsko",
+      "trh": "Počet faulů v zápasu 29.5",
+      "vyber": "Méně než 29.5",
       "kurz": 1.3,
-      "p": 0.7425,
-      "marze": 0.0973,
+      "p": 0.7423,
+      "marze": 0.0723,
       "pasmo": "1.30",
       "sazej_od": 1.38,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Zhlobin (Výsledek zápasu) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Méně než 29.5 (Počet faulů v zápasu 29.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 74 % při kurzu 1.3."
         ],
@@ -730,6 +772,60 @@
       },
       "duvera": 4,
       "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Ilves - Hameenlinna",
+      "start": "2026-12-15T16:30:00+00:00",
+      "liga": "1. Finsko",
+      "trh": "Počet gólů do rozhodnutí 3.5",
+      "vyber": "Více než 3.5",
+      "kurz": 1.3,
+      "p": 0.7423,
+      "marze": 0.0723,
+      "pasmo": "1.30",
+      "sazej_od": 1.38,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Více než 3.5 (Počet gólů do rozhodnutí 3.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 74 % při kurzu 1.3."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 4,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Maďarsko - Dánsko",
+      "start": "2026-12-14T19:00:00+00:00",
+      "liga": "ME - ženy",
+      "trh": "Výsledek 2. poločasu",
+      "vyber": "Dánsko",
+      "kurz": 1.3,
+      "p": 0.7419,
+      "marze": 0.0965,
+      "pasmo": "1.30",
+      "sazej_od": 1.38,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr -4.5 (Jorgensen Kristina: Počet gólů) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 52 % při kurzu 1.8."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 4,
+      "overeni": "trh sedí"
     },
     {
       "sport": "snooker",
@@ -759,12 +855,39 @@
       "overeni": "málo dat"
     },
     {
+      "sport": "hokej",
+      "zapas": "Žilina - Košice",
+      "start": "2026-12-15T16:30:00+00:00",
+      "liga": "1. Slovensko",
+      "trh": "Počet gólů do rozhodnutí 3.5",
+      "vyber": "Více než 3.5",
+      "kurz": 1.3,
+      "p": 0.7406,
+      "marze": 0.0769,
+      "pasmo": "1.30",
+      "sazej_od": 1.38,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Více než 3.5 (Počet gólů do rozhodnutí 3.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 74 % při kurzu 1.3."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 4,
+      "overeni": "trh přeceňuje"
+    },
+    {
       "sport": "basketbal",
-      "zapas": "Anadolu Efes - Partizan Beograd",
-      "start": "2026-12-15T17:15:00+00:00",
+      "zapas": "Maccabi Tel Aviv - Žalgiris Kaunas",
+      "start": "2026-12-15T17:00:00+00:00",
       "liga": "Euroliga - muži",
-      "trh": "Handicap (včetně prodloužení) -10.5",
-      "vyber": "Partizan Beograd (+10.5)",
+      "trh": "Handicap (včetně prodloužení) 7.5",
+      "vyber": "Maccabi Tel Aviv (+7.5)",
       "kurz": 1.31,
       "p": 0.7401,
       "marze": 0.0619,
@@ -773,7 +896,7 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Partizan Beograd (+10.5) (Handicap (včetně prodloužení) -10.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Maccabi Tel Aviv (+7.5) (Handicap (včetně prodloužení) 7.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 74 % při kurzu 1.31."
         ],
@@ -786,12 +909,12 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "tenis",
-      "zapas": "Malaszszak M. - Sharipov M.",
-      "start": "2026-12-14T08:30:00+00:00",
-      "liga": "M - ATP Chall. Nonthaburi 4, dvouhra",
-      "trh": "Malaszszak M.: vyhraje alespoň set",
-      "vyber": "Ne",
+      "sport": "hazena",
+      "zapas": "Černá Hora - Rumunsko",
+      "start": "2026-12-14T14:00:00+00:00",
+      "liga": "ME - ženy",
+      "trh": "Bude vstřelen gól z posledního sedmimetrového hodu",
+      "vyber": "Ano",
       "kurz": 1.3,
       "p": 0.7388,
       "marze": 0.0817,
@@ -800,7 +923,34 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Ne (Malaszszak M.: vyhraje alespoň set) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Rumunsko +2.5 (Handicap v 1. poločasu) má podle férové pravděpodobnosti trhu (bez marže) 63 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 63 % při kurzu 1.5."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 4,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Chorvatsko - Německo",
+      "start": "2026-12-15T19:30:00+00:00",
+      "liga": "ME - ženy",
+      "trh": "Bude vstřelen gól z prvního sedmimetrového hodu",
+      "vyber": "Ano",
+      "kurz": 1.3,
+      "p": 0.7388,
+      "marze": 0.0817,
+      "pasmo": "1.30",
+      "sazej_od": 1.39,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Ano (Bude vstřelen gól z prvního sedmimetrového hodu) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 74 % při kurzu 1.3."
         ],
@@ -810,7 +960,7 @@
         "riziko": "Nezjištěná sestava a zranění."
       },
       "duvera": 4,
-      "overeni": "trh přeceňuje"
+      "overeni": "málo dat"
     },
     {
       "sport": "futsal",
@@ -828,33 +978,6 @@
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
         "text": "Výběr Rijeka -1.5 (Handicap v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 52 % při kurzu 1.8."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 4,
-      "overeni": "málo dat"
-    },
-    {
-      "sport": "hazena",
-      "zapas": "Černá Hora - Rumunsko",
-      "start": "2026-12-14T14:00:00+00:00",
-      "liga": "ME - ženy",
-      "trh": "Bude vstřelen gól z posledního sedmimetrového hodu",
-      "vyber": "Ano",
-      "kurz": 1.3,
-      "p": 0.7388,
-      "marze": 0.0817,
-      "pasmo": "1.30",
-      "sazej_od": 1.39,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr - 3.5 (Počet dvouminutových trestů Rumunsko) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 52 % při kurzu 1.8."
         ],
@@ -908,9 +1031,9 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Boscardin Dias P. (-1.5) (Handicap setů v zápasu -1.5) má podle férové pravděpodobnosti trhu (bez marže) 63 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Tosetto R. (+3.5) (Handicap gamů v 1. setu -3.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 63 % při kurzu 1.5."
+          "Tržní pravděpodobnost 74 % při kurzu 1.3."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -949,11 +1072,11 @@
     },
     {
       "sport": "tenis",
-      "zapas": "Singh Karan - Strombachs R.",
-      "start": "2026-12-14T08:40:00+00:00",
-      "liga": "M - ATP Chall. Nonthaburi 4, dvouhra",
-      "trh": "Handicap gamů v 1. setu 2.5",
-      "vyber": "Singh Karan (+2.5)",
+      "zapas": "Garland J. - Nguyen Tan L.",
+      "start": "2026-12-14T12:50:00+00:00",
+      "liga": "Ž - WTA Limoges, dvouhra",
+      "trh": "Počet gamů v 1.setu 9.5",
+      "vyber": "Méně než 9.5",
       "kurz": 1.3,
       "p": 0.7369,
       "marze": 0.0867,
@@ -962,7 +1085,7 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Singh Karan (+2.5) (Handicap gamů v 1. setu 2.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Méně než 9.5 (Počet gamů v 1.setu 9.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 74 % při kurzu 1.3."
         ],
@@ -975,12 +1098,12 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "sipky",
-      "zapas": "Smith Ross - Rodriguez Rusty J.",
-      "start": "2026-12-14T21:15:00+00:00",
-      "liga": "PDC Mistrovství světa",
-      "trh": "Smith Ross: počet 180 v zápasu 3.5",
-      "vyber": "Více než 3.5",
+      "sport": "tenis",
+      "zapas": "Moriya H. - Jones Maximus",
+      "start": "2026-12-15T04:10:00+00:00",
+      "liga": "M - ATP Chall. Nonthaburi 4, dvouhra",
+      "trh": "Počet gamů v 1.setu 10.5",
+      "vyber": "Méně než 10.5",
       "kurz": 1.3,
       "p": 0.7369,
       "marze": 0.0867,
@@ -989,7 +1112,7 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Více než 3.5 (Smith Ross: počet 180 v zápasu 3.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Méně než 10.5 (Počet gamů v 1.setu 10.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 74 % při kurzu 1.3."
         ],
@@ -999,7 +1122,7 @@
         "riziko": "Nezjištěná sestava a zranění."
       },
       "duvera": 4,
-      "overeni": "trh sedí"
+      "overeni": "trh přeceňuje"
     },
     {
       "sport": "sipky",
@@ -1084,11 +1207,11 @@
     },
     {
       "sport": "sipky",
-      "zapas": "Searle R. - Sykes T.",
-      "start": "2026-12-15T15:45:00+00:00",
+      "zapas": "Smith Ross - Rodriguez Rusty J.",
+      "start": "2026-12-14T21:15:00+00:00",
       "liga": "PDC Mistrovství světa",
-      "trh": "Searle R.: počet 180 v zápasu 5.5",
-      "vyber": "Méně než 5.5",
+      "trh": "Smith Ross: počet 180 v zápasu 3.5",
+      "vyber": "Více než 3.5",
       "kurz": 1.3,
       "p": 0.735,
       "marze": 0.0918,
@@ -1097,7 +1220,7 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Méně než 5.5 (Searle R.: počet 180 v zápasu 5.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Více než 3.5 (Smith Ross: počet 180 v zápasu 3.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 74 % při kurzu 1.3."
         ],
@@ -1111,11 +1234,11 @@
     },
     {
       "sport": "sipky",
-      "zapas": "Reyes C. - Self A.",
-      "start": "2026-12-15T19:15:00+00:00",
+      "zapas": "Cross R. - Coulson D.",
+      "start": "2026-12-14T20:15:00+00:00",
       "liga": "PDC Mistrovství světa",
-      "trh": "Reyes C.: počet 180 v zápasu 5.5",
-      "vyber": "Méně než 5.5",
+      "trh": "Coulson D.: počet 180 v zápasu 2.5",
+      "vyber": "Více než 2.5",
       "kurz": 1.3,
       "p": 0.735,
       "marze": 0.0918,
@@ -1124,7 +1247,7 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Méně než 5.5 (Reyes C.: počet 180 v zápasu 5.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Více než 2.5 (Coulson D.: počet 180 v zápasu 2.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 74 % při kurzu 1.3."
         ],
@@ -1137,23 +1260,23 @@
       "overeni": "trh sedí"
     },
     {
-      "sport": "stolni-tenis",
-      "zapas": "Treshchetka Mykola - Dunas Mykhailo",
-      "start": "2026-12-14T08:25:00+00:00",
-      "liga": "Setka Cup - muži",
-      "trh": "Handicap bodů v 1. setu",
-      "vyber": "Treshchetka Mykola +3.5",
+      "sport": "sipky",
+      "zapas": "Huybrechts K. - Muramatsu H.",
+      "start": "2026-12-14T19:15:00+00:00",
+      "liga": "PDC Mistrovství světa",
+      "trh": "Počet 180 v zápasu 5.5",
+      "vyber": "Více než 5.5",
       "kurz": 1.3,
-      "p": 0.733,
-      "marze": 0.0971,
+      "p": 0.735,
+      "marze": 0.0918,
       "pasmo": "1.30",
-      "sazej_od": 1.4,
+      "sazej_od": 1.39,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Dunas Mykhailo -3.5 (Handicap bodů v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 50 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Více než 5.5 (Počet 180 v zápasu 5.5) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 50 % při kurzu 1.81."
+          "Tržní pravděpodobnost 74 % při kurzu 1.3."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -1161,7 +1284,34 @@
         "riziko": "Nezjištěná sestava a zranění."
       },
       "duvera": 4,
-      "overeni": "málo dat"
+      "overeni": "trh sedí"
+    },
+    {
+      "sport": "volejbal",
+      "zapas": "Gorky - Novosibirsk",
+      "start": "2026-12-15T16:00:00+00:00",
+      "liga": "1. Rusko - muži",
+      "trh": "Vítěz 1. setu",
+      "vyber": "Novosibirsk",
+      "kurz": 1.3,
+      "p": 0.735,
+      "marze": 0.0918,
+      "pasmo": "1.30",
+      "sazej_od": 1.39,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Novosibirsk (Vítěz 1. setu) má podle férové pravděpodobnosti trhu (bez marže) 74 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 74 % při kurzu 1.3."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 4,
+      "overeni": "trh přeceňuje"
     },
     {
       "sport": "americky-fotbal",
@@ -1232,9 +1382,9 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr NEXVOID +2.5 (Handicap kol v 2. mapě) má podle férové pravděpodobnosti trhu (bez marže) 61 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Avengers +1.5 (Handicap map v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 73 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 61 % při kurzu 1.54."
+          "Tržní pravděpodobnost 73 % při kurzu 1.31."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -1245,23 +1395,23 @@
       "overeni": "málo dat"
     },
     {
-      "sport": "hazena",
-      "zapas": "Maďarsko - Dánsko",
-      "start": "2026-12-14T19:00:00+00:00",
-      "liga": "ME - ženy",
-      "trh": "Výsledek 2. poločasu",
-      "vyber": "Dánsko",
-      "kurz": 1.33,
-      "p": 0.7257,
-      "marze": 0.09,
+      "sport": "volejbal",
+      "zapas": "Fluminense - Brasilia Volei",
+      "start": "2026-12-14T21:30:00+00:00",
+      "liga": "1. Brazílie - ženy",
+      "trh": "Vítěz 1. setu",
+      "vyber": "Fluminense",
+      "kurz": 1.32,
+      "p": 0.7251,
+      "marze": 0.0854,
       "pasmo": "1.30",
       "sazej_od": 1.41,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr - 3.5 (Počet dvouminutových trestů Maďarsko) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Fluminense (Vítěz 1. setu) má podle férové pravděpodobnosti trhu (bez marže) 73 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 52 % při kurzu 1.8."
+          "Tržní pravděpodobnost 73 % při kurzu 1.32."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -1269,7 +1419,34 @@
         "riziko": "Nezjištěná sestava a zranění."
       },
       "duvera": 4,
-      "overeni": "trh sedí"
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "esport-counter-strike",
+      "zapas": "Metizport - Fire Flux eSports",
+      "start": "2026-12-14T14:00:00+00:00",
+      "liga": "ESL Challenger League EU",
+      "trh": "Vítěz 2. mapy",
+      "vyber": "Metizport",
+      "kurz": 1.32,
+      "p": 0.7251,
+      "marze": 0.0854,
+      "pasmo": "1.30",
+      "sazej_od": 1.41,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Fire Flux eSports +1.5 (Handicap map v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 51 % při kurzu 1.8."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 4,
+      "overeni": "málo dat"
     },
     {
       "sport": "esport-counter-strike",
@@ -1299,23 +1476,23 @@
       "overeni": "málo dat"
     },
     {
-      "sport": "esport-counter-strike",
-      "zapas": "Lunacy - Spectre",
-      "start": "2026-12-14T09:00:00+00:00",
-      "liga": "European Pro League",
-      "trh": "Handicap kol v 3. mapě",
-      "vyber": "Lunacy +3.5",
-      "kurz": 1.33,
-      "p": 0.717,
-      "marze": 0.0909,
+      "sport": "stolni-tenis",
+      "zapas": "Kaisler V. - Ruzicka Jan",
+      "start": "2026-12-14T12:35:00+00:00",
+      "liga": "TT Cup - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Ruzicka Jan",
+      "kurz": 1.32,
+      "p": 0.7208,
+      "marze": 0.0966,
       "pasmo": "1.30",
-      "sazej_od": 1.43,
+      "sazej_od": 1.42,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Lunacy (Vítěz 1. kola v 1. mapě) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Ruzicka Jan (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 72 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 51 % při kurzu 1.81."
+          "Tržní pravděpodobnost 72 % při kurzu 1.32."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -1323,34 +1500,7 @@
         "riziko": "Nezjištěná sestava a zranění."
       },
       "duvera": 4,
-      "overeni": "málo dat"
-    },
-    {
-      "sport": "kriket",
-      "zapas": "ACT Meteors - New South Wales Breakers",
-      "start": "2026-12-14T23:00:00+00:00",
-      "liga": "Austrálie - National Cricket League ženy",
-      "trh": "Vítěz zápasu do rozhodnutí",
-      "vyber": "New South Wales Breakers",
-      "kurz": 1.33,
-      "p": 0.717,
-      "marze": 0.0909,
-      "pasmo": "1.30",
-      "sazej_od": 1.43,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr New South Wales Breakers (Vítěz zápasu do rozhodnutí) má podle férové pravděpodobnosti trhu (bez marže) 72 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 72 % při kurzu 1.33."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 4,
-      "overeni": "málo dat"
+      "overeni": "trh přeceňuje"
     },
     {
       "sport": "esport-dota2",
@@ -1461,23 +1611,50 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "volejbal",
-      "zapas": "Fluminense - Brasilia Volei",
-      "start": "2026-12-14T21:30:00+00:00",
-      "liga": "1. Brazílie - ženy",
-      "trh": "Vítěz 1. setu",
-      "vyber": "Fluminense",
-      "kurz": 1.35,
-      "p": 0.7049,
-      "marze": 0.0916,
+      "sport": "stolni-tenis",
+      "zapas": "Stepien M. - Gola P.",
+      "start": "2026-12-14T12:00:00+00:00",
+      "liga": "TT Cup - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Stepien M.",
+      "kurz": 1.34,
+      "p": 0.7086,
+      "marze": 0.0971,
       "pasmo": "1.30",
-      "sazej_od": 1.45,
+      "sazej_od": 1.44,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Fluminense (Vítěz 1. setu) má podle férové pravděpodobnosti trhu (bez marže) 70 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Stepien M. (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 71 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 70 % při kurzu 1.35."
+          "Tržní pravděpodobnost 71 % při kurzu 1.34."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 4,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "stolni-tenis",
+      "zapas": "Vicherek P. - Lisztwan J.",
+      "start": "2026-12-14T15:15:00+00:00",
+      "liga": "TT Cup - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Vicherek P.",
+      "kurz": 1.34,
+      "p": 0.7086,
+      "marze": 0.0971,
+      "pasmo": "1.30",
+      "sazej_od": 1.44,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Vicherek P. (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 71 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 71 % při kurzu 1.34."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -1515,60 +1692,6 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "stolni-tenis",
-      "zapas": "Vicherek P. - Lisztwan J.",
-      "start": "2026-12-14T15:15:00+00:00",
-      "liga": "TT Cup - muži",
-      "trh": "Vítěz zápasu",
-      "vyber": "Vicherek P.",
-      "kurz": 1.35,
-      "p": 0.7024,
-      "marze": 0.0979,
-      "pasmo": "1.30",
-      "sazej_od": 1.46,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Vicherek P. (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 70 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 70 % při kurzu 1.35."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 4,
-      "overeni": "trh přeceňuje"
-    },
-    {
-      "sport": "volejbal",
-      "zapas": "Sesc RJ Flamengo - Praia Clube",
-      "start": "2026-12-15T00:00:00+00:00",
-      "liga": "1. Brazílie - ženy",
-      "trh": "Vítěz zápasu",
-      "vyber": "Sesc RJ Flamengo",
-      "kurz": 1.36,
-      "p": 0.6988,
-      "marze": 0.0924,
-      "pasmo": "1.30",
-      "sazej_od": 1.46,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Sesc RJ Flamengo (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 70 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 70 % při kurzu 1.36."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 4,
-      "overeni": "trh sedí"
-    },
-    {
       "sport": "hazena",
       "zapas": "Norsko - Španělsko",
       "start": "2026-12-14T16:30:00+00:00",
@@ -1583,9 +1706,9 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr + 0.5 (Počet neproměněných sedmimetrových hodů Španělsko) má podle férové pravděpodobnosti trhu (bez marže) 69 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Více než 27.5 (Počet gólů v 1. poločasu 27.5) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 69 % při kurzu 1.38."
+          "Tržní pravděpodobnost 52 % při kurzu 1.8."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -1623,33 +1746,6 @@
       "overeni": "málo dat"
     },
     {
-      "sport": "stolni-tenis",
-      "zapas": "Srnka J. - Rein T.",
-      "start": "2026-12-14T12:55:00+00:00",
-      "liga": "TT Cup - muži",
-      "trh": "Vítěz zápasu",
-      "vyber": "Srnka J.",
-      "kurz": 1.39,
-      "p": 0.6803,
-      "marze": 0.0968,
-      "pasmo": "1.30",
-      "sazej_od": 1.5,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Srnka J. (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 68 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 68 % při kurzu 1.39."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 3,
-      "overeni": "trh přeceňuje"
-    },
-    {
       "sport": "kriket",
       "zapas": "Otago Volts - Northern Knights (NZ)",
       "start": "2026-12-14T21:30:00+00:00",
@@ -1667,60 +1763,6 @@
         "text": "Výběr Northern Knights (NZ) (Vítěz zápasu do rozhodnutí) má podle férové pravděpodobnosti trhu (bez marže) 67 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 67 % při kurzu 1.42."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 3,
-      "overeni": "málo dat"
-    },
-    {
-      "sport": "hazena",
-      "zapas": "Chorvatsko - Německo",
-      "start": "2026-12-15T19:30:00+00:00",
-      "liga": "ME - ženy",
-      "trh": "Chorvatsko počet gólů v zápasu 19.5",
-      "vyber": "Více než 19.5",
-      "kurz": 1.43,
-      "p": 0.6619,
-      "marze": 0.0899,
-      "pasmo": "1.30",
-      "sazej_od": 1.55,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Více než 19.5 (Chorvatsko počet gólů v zápasu 19.5) má podle férové pravděpodobnosti trhu (bez marže) 66 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 66 % při kurzu 1.43."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 3,
-      "overeni": "trh sedí"
-    },
-    {
-      "sport": "esport-dota2",
-      "zapas": "Level UP - 4Pirates",
-      "start": "2026-12-14T11:00:00+00:00",
-      "liga": "CIS Battle",
-      "trh": "Handicap map v zápasu",
-      "vyber": "Level UP +1.5",
-      "kurz": 1.43,
-      "p": 0.6613,
-      "marze": 0.0915,
-      "pasmo": "1.30",
-      "sazej_od": 1.55,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr 4Pirates (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 60 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 60 % při kurzu 1.57."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -1785,75 +1827,75 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "basketbal",
-      "zapas": "LA Lakers - New Orleans Pelicans",
-      "start": "2026-12-15T03:00:00+00:00",
-      "liga": "NBA",
-      "trh": "Handicap (včetně prodloužení) -2.5",
-      "vyber": "LA Lakers (-2.5)",
-      "kurz": 1.5,
-      "p": 0.6446,
-      "marze": 0.0513,
-      "pasmo": "1.50",
-      "sazej_od": 1.59,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Více než 226.5 (Počet bodů (včetně prodloužení) 226.5) má podle férové pravděpodobnosti trhu (bez marže) 53 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 53 % při kurzu 1.8."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 3,
-      "overeni": "trh přeceňuje"
-    },
-    {
-      "sport": "basketbal",
-      "zapas": "Boston Celtics - Washington Wizards",
-      "start": "2026-12-15T00:30:00+00:00",
-      "liga": "NBA",
-      "trh": "Počet bodů (včetně prodloužení) 207.5",
-      "vyber": "Více než 207.5",
-      "kurz": 1.5,
-      "p": 0.6446,
-      "marze": 0.0513,
-      "pasmo": "1.50",
-      "sazej_od": 1.59,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Více než 207.5 (Počet bodů (včetně prodloužení) 207.5) má podle férové pravděpodobnosti trhu (bez marže) 64 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 64 % při kurzu 1.5."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 3,
-      "overeni": "trh přeceňuje"
-    },
-    {
       "sport": "fotbal",
-      "zapas": "Juventus - Monza",
-      "start": "2026-12-14T19:45:00+00:00",
-      "liga": "1. Itálie",
-      "trh": "Gustavo Miguel Pereira Sousa Varela - počet střel",
-      "vyber": "2+",
+      "zapas": "Hull - Tottenham",
+      "start": "2026-12-14T20:00:00+00:00",
+      "liga": "1. Anglie",
+      "trh": "Počet gólů v zápasu 3",
+      "vyber": "Méně než 3",
       "kurz": 1.5,
-      "p": 0.6414,
-      "marze": 0.0588,
+      "p": 0.6446,
+      "marze": 0.0513,
       "pasmo": "1.50",
-      "sazej_od": 1.6,
+      "sazej_od": 1.59,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr 2+ (Gustavo Miguel Pereira Sousa Varela - počet střel) má podle férové pravděpodobnosti trhu (bez marže) 64 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Tottenham (Výsledek zápasu) má podle férové pravděpodobnosti trhu (bez marže) 54 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 54 % při kurzu 1.82."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 3,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Philadelphia Flyers - Florida Panthers",
+      "start": "2026-12-15T00:00:00+00:00",
+      "liga": "NHL",
+      "trh": "Počet gólů v zápasu 6.5",
+      "vyber": "Méně než 6.5",
+      "kurz": 1.5,
+      "p": 0.6446,
+      "marze": 0.0513,
+      "pasmo": "1.50",
+      "sazej_od": 1.59,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Florida Panthers (Který tým dá 1. gól v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 52 % při kurzu 1.8."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 3,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "basketbal",
+      "zapas": "Orlando Magic - Philadelphia 76ers",
+      "start": "2026-12-15T00:00:00+00:00",
+      "liga": "NBA",
+      "trh": "Handicap (včetně prodloužení) -3.5",
+      "vyber": "Philadelphia 76ers (+3.5)",
+      "kurz": 1.5,
+      "p": 0.6446,
+      "marze": 0.0513,
+      "pasmo": "1.50",
+      "sazej_od": 1.59,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Philadelphia 76ers (+3.5) (Handicap (včetně prodloužení) -3.5) má podle férové pravděpodobnosti trhu (bez marže) 64 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 64 % při kurzu 1.5."
         ],
@@ -1864,6 +1906,60 @@
       },
       "duvera": 3,
       "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "basketbal",
+      "zapas": "Charlotte Hornets - Toronto Raptors",
+      "start": "2026-12-15T00:00:00+00:00",
+      "liga": "NBA",
+      "trh": "Počet bodů (včetně prodloužení) 204.5",
+      "vyber": "Více než 204.5",
+      "kurz": 1.5,
+      "p": 0.6446,
+      "marze": 0.0513,
+      "pasmo": "1.50",
+      "sazej_od": 1.59,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Více než 204.5 (Počet bodů (včetně prodloužení) 204.5) má podle férové pravděpodobnosti trhu (bez marže) 64 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 64 % při kurzu 1.5."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 3,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "esport-dota2",
+      "zapas": "Level UP - 4Pirates",
+      "start": "2026-12-14T11:00:00+00:00",
+      "liga": "CIS Battle",
+      "trh": "Handicap map v zápasu",
+      "vyber": "Level UP +1.5",
+      "kurz": 1.47,
+      "p": 0.6418,
+      "marze": 0.0901,
+      "pasmo": "1.30",
+      "sazej_od": 1.59,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr 4Pirates (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 62 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 62 % při kurzu 1.51."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 3,
+      "overeni": "málo dat"
     },
     {
       "sport": "hokej",
@@ -1881,33 +1977,6 @@
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
         "text": "Výběr Méně než 3.5 (Montreal Canadiens: počet gólů v zápasu 3.5) má podle férové pravděpodobnosti trhu (bez marže) 64 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 64 % při kurzu 1.5."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 3,
-      "overeni": "trh přeceňuje"
-    },
-    {
-      "sport": "hokej",
-      "zapas": "Slovan Bratislava - Poprad",
-      "start": "2026-12-15T17:30:00+00:00",
-      "liga": "1. Slovensko",
-      "trh": "Handicap do rozhodnutí -1.5",
-      "vyber": "Poprad (+1.5)",
-      "kurz": 1.5,
-      "p": 0.6372,
-      "marze": 0.0683,
-      "pasmo": "1.50",
-      "sazej_od": 1.61,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Poprad (+1.5) (Handicap do rozhodnutí -1.5) má podle férové pravděpodobnosti trhu (bez marže) 64 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 64 % při kurzu 1.5."
         ],
@@ -2001,23 +2070,50 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "hazena",
-      "zapas": "Maďarsko - Dánsko",
-      "start": "2026-12-14T19:00:00+00:00",
-      "liga": "ME - ženy",
-      "trh": "Hojlund Mie: Počet gólů",
-      "vyber": "+2.5",
+      "sport": "tenis",
+      "zapas": "Zhang Shuai - Avdeeva J.",
+      "start": "2026-12-15T09:00:00+00:00",
+      "liga": "Ž - WTA Limoges, dvouhra",
+      "trh": "Handicap setů v zápasu -1.5",
+      "vyber": "Zhang Shuai (-1.5)",
       "kurz": 1.5,
-      "p": 0.6313,
-      "marze": 0.0816,
+      "p": 0.6321,
+      "marze": 0.0799,
       "pasmo": "1.50",
       "sazej_od": 1.62,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr - 3.5 (Počet dvouminutových trestů Maďarsko) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Zhang Shuai (-1.5) (Handicap setů v zápasu -1.5) má podle férové pravděpodobnosti trhu (bez marže) 63 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 52 % při kurzu 1.8."
+          "Tržní pravděpodobnost 63 % při kurzu 1.5."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 3,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Černá Hora - Rumunsko",
+      "start": "2026-12-14T14:00:00+00:00",
+      "liga": "ME - ženy",
+      "trh": "Handicap v 1. poločasu",
+      "vyber": "Rumunsko +2.5",
+      "kurz": 1.5,
+      "p": 0.6321,
+      "marze": 0.0799,
+      "pasmo": "1.50",
+      "sazej_od": 1.62,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Rumunsko +2.5 (Handicap v 1. poločasu) má podle férové pravděpodobnosti trhu (bez marže) 63 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 63 % při kurzu 1.5."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2029,11 +2125,11 @@
     },
     {
       "sport": "hazena",
-      "zapas": "Černá Hora - Rumunsko",
-      "start": "2026-12-14T14:00:00+00:00",
+      "zapas": "Maďarsko - Dánsko",
+      "start": "2026-12-14T19:00:00+00:00",
       "liga": "ME - ženy",
-      "trh": "Marsenic Anastasija: Počet gólů",
-      "vyber": "-1.5",
+      "trh": "Vamos Petra: Počet gólů",
+      "vyber": "+4.5",
       "kurz": 1.5,
       "p": 0.6313,
       "marze": 0.0816,
@@ -2042,7 +2138,7 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr - 3.5 (Počet dvouminutových trestů Rumunsko) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr -4.5 (Jorgensen Kristina: Počet gólů) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 52 % při kurzu 1.8."
         ],
@@ -2082,23 +2178,23 @@
       "overeni": "málo dat"
     },
     {
-      "sport": "tenis",
-      "zapas": "Boscardin Dias P. - Tosetto R.",
-      "start": "2026-12-14T21:30:00+00:00",
-      "liga": "M - ATP Chall. Blumenau, dvouhra",
-      "trh": "Handicap setů v zápasu -1.5",
-      "vyber": "Boscardin Dias P. (-1.5)",
+      "sport": "vodni-polo",
+      "zapas": "Austrálie - Nizozemsko",
+      "start": "2026-12-14T14:30:00+00:00",
+      "liga": "Světový pohár - ženy",
+      "trh": "Počet gólů v zápasu 22.5",
+      "vyber": "Více než 22.5",
       "kurz": 1.5,
-      "p": 0.6282,
-      "marze": 0.0886,
+      "p": 0.6305,
+      "marze": 0.0833,
       "pasmo": "1.50",
-      "sazej_od": 1.63,
+      "sazej_od": 1.62,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Boscardin Dias P. (-1.5) (Handicap setů v zápasu -1.5) má podle férové pravděpodobnosti trhu (bez marže) 63 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Austrálie+1.5 (Handicap v 1. poločasu) má podle férové pravděpodobnosti trhu (bez marže) 50 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 63 % při kurzu 1.5."
+          "Tržní pravděpodobnost 50 % při kurzu 1.85."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2106,7 +2202,7 @@
         "riziko": "Nezjištěná sestava a zranění."
       },
       "duvera": 3,
-      "overeni": "trh přeceňuje"
+      "overeni": "málo dat"
     },
     {
       "sport": "sipky",
@@ -2137,11 +2233,11 @@
     },
     {
       "sport": "sipky",
-      "zapas": "Smith M. - Klinge B.",
-      "start": "2026-12-14T22:15:00+00:00",
+      "zapas": "Reyes C. - Self A.",
+      "start": "2026-12-15T19:15:00+00:00",
       "liga": "PDC Mistrovství světa",
       "trh": "Handicap setů v zápasu",
-      "vyber": "Smith M. +1.5",
+      "vyber": "Self A. +1.5",
       "kurz": 1.5,
       "p": 0.6282,
       "marze": 0.0886,
@@ -2150,7 +2246,7 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Smith M. +1.5 (Handicap setů v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 63 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Self A. +1.5 (Handicap setů v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 63 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 63 % při kurzu 1.5."
         ],
@@ -2244,6 +2340,87 @@
       "overeni": "trh přeceňuje"
     },
     {
+      "sport": "stolni-tenis",
+      "zapas": "Hejda Jr V. - Sochor D.",
+      "start": "2026-12-14T12:20:00+00:00",
+      "liga": "TT Cup - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Sochor D.",
+      "kurz": 1.5,
+      "p": 0.6233,
+      "marze": 0.0996,
+      "pasmo": "1.50",
+      "sazej_od": 1.64,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Sochor D. (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 62 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 62 % při kurzu 1.5."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 3,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "stolni-tenis",
+      "zapas": "Balcar F. - Cerny Jiri",
+      "start": "2026-12-14T16:20:00+00:00",
+      "liga": "TT Cup - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Cerny Jiri",
+      "kurz": 1.5,
+      "p": 0.6233,
+      "marze": 0.0996,
+      "pasmo": "1.50",
+      "sazej_od": 1.64,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Cerny Jiri (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 62 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 62 % při kurzu 1.5."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 3,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "esport-dota2",
+      "zapas": "Level UP - 4Pirates",
+      "start": "2026-12-14T11:00:00+00:00",
+      "liga": "CIS Battle",
+      "trh": "Vítěz zápasu",
+      "vyber": "4Pirates",
+      "kurz": 1.51,
+      "p": 0.6223,
+      "marze": 0.0914,
+      "pasmo": "1.50",
+      "sazej_od": 1.64,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr 4Pirates (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 62 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 62 % při kurzu 1.51."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 3,
+      "overeni": "málo dat"
+    },
+    {
       "sport": "esport-counter-strike",
       "zapas": "Fnatic - VELQOR",
       "start": "2026-12-14T14:00:00+00:00",
@@ -2272,11 +2449,11 @@
     },
     {
       "sport": "esport-counter-strike",
-      "zapas": "NEXVOID - Avengers",
-      "start": "2026-12-15T10:00:00+00:00",
-      "liga": "ESL Challenger League Asia",
-      "trh": "Handicap kol v 2. mapě",
-      "vyber": "NEXVOID +2.5",
+      "zapas": "Metizport - Fire Flux eSports",
+      "start": "2026-12-14T14:00:00+00:00",
+      "liga": "ESL Challenger League EU",
+      "trh": "Handicap kol v 1. mapě",
+      "vyber": "Fire Flux eSports +4.5",
       "kurz": 1.54,
       "p": 0.6103,
       "marze": 0.0879,
@@ -2285,9 +2462,9 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr NEXVOID +2.5 (Handicap kol v 2. mapě) má podle férové pravděpodobnosti trhu (bez marže) 61 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Fire Flux eSports +1.5 (Handicap map v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 61 % při kurzu 1.54."
+          "Tržní pravděpodobnost 51 % při kurzu 1.8."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2298,23 +2475,23 @@
       "overeni": "málo dat"
     },
     {
-      "sport": "stolni-tenis",
-      "zapas": "Treshchetka Mykola - Dunas Mykhailo",
-      "start": "2026-12-14T08:25:00+00:00",
-      "liga": "Setka Cup - muži",
-      "trh": "Vítěz zápasu",
-      "vyber": "Dunas Mykhailo",
-      "kurz": 1.53,
-      "p": 0.6102,
-      "marze": 0.098,
+      "sport": "vodni-polo",
+      "zapas": "Rusko - Řecko",
+      "start": "2026-12-14T19:45:00+00:00",
+      "liga": "Světový pohár - ženy",
+      "trh": "Počet gólů v zápasu 22.5",
+      "vyber": "Více než 22.5",
+      "kurz": 1.55,
+      "p": 0.6096,
+      "marze": 0.0799,
       "pasmo": "1.50",
       "sazej_od": 1.68,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Dunas Mykhailo -3.5 (Handicap bodů v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 50 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Více než 23.5 (Počet gólů v zápasu 23.5) má podle férové pravděpodobnosti trhu (bez marže) 50 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 50 % při kurzu 1.81."
+          "Tržní pravděpodobnost 50 % při kurzu 1.85."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2322,34 +2499,7 @@
         "riziko": "Nezjištěná sestava a zranění."
       },
       "duvera": 2,
-      "overeni": "trh přeceňuje"
-    },
-    {
-      "sport": "stolni-tenis",
-      "zapas": "Filipek M. - Marat F.",
-      "start": "2026-12-14T08:25:00+00:00",
-      "liga": "TT Cup - muži",
-      "trh": "Vítěz zápasu",
-      "vyber": "Marat F.",
-      "kurz": 1.53,
-      "p": 0.6102,
-      "marze": 0.098,
-      "pasmo": "1.50",
-      "sazej_od": 1.68,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Marat F. (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 61 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 61 % při kurzu 1.53."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 2,
-      "overeni": "trh přeceňuje"
+      "overeni": "málo dat"
     },
     {
       "sport": "kriket",
@@ -2460,23 +2610,23 @@
       "overeni": "málo dat"
     },
     {
-      "sport": "esport-dota2",
-      "zapas": "Level UP - 4Pirates",
+      "sport": "pozemni-hokej",
+      "zapas": "Nizozemsko - Belgie",
       "start": "2026-12-14T11:00:00+00:00",
-      "liga": "CIS Battle",
-      "trh": "Vítěz zápasu",
-      "vyber": "4Pirates",
-      "kurz": 1.57,
-      "p": 0.5966,
-      "marze": 0.0894,
+      "liga": "Pro League - ženy",
+      "trh": "Počet gólů v zápasu 3.5",
+      "vyber": "Více než 3.5",
+      "kurz": 1.61,
+      "p": 0.5846,
+      "marze": 0.0798,
       "pasmo": "1.50",
-      "sazej_od": 1.71,
+      "sazej_od": 1.75,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr 4Pirates (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 60 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Více než 4.5 (Počet gólů v zápasu 4.5) má podle férové pravděpodobnosti trhu (bez marže) 46 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 60 % při kurzu 1.57."
+          "Tržní pravděpodobnost 46 % při kurzu 2.0."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2494,8 +2644,8 @@
       "trh": "Výsledek zápasu",
       "vyber": "Atalanta",
       "kurz": 1.81,
-      "p": 0.5382,
-      "marze": 0.0437,
+      "p": 0.5392,
+      "marze": 0.0406,
       "pasmo": "1.80",
       "sazej_od": 1.9,
       "analyza": {
@@ -2504,6 +2654,33 @@
         "text": "Výběr Atalanta (Výsledek zápasu) má podle férové pravděpodobnosti trhu (bez marže) 54 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 54 % při kurzu 1.81."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "fotbal",
+      "zapas": "Hull - Tottenham",
+      "start": "2026-12-14T20:00:00+00:00",
+      "liga": "1. Anglie",
+      "trh": "Výsledek zápasu",
+      "vyber": "Tottenham",
+      "kurz": 1.82,
+      "p": 0.5361,
+      "marze": 0.0408,
+      "pasmo": "1.80",
+      "sazej_od": 1.91,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Tottenham (Výsledek zápasu) má podle férové pravděpodobnosti trhu (bez marže) 54 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 54 % při kurzu 1.82."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2539,33 +2716,6 @@
       },
       "duvera": 1,
       "overeni": "málo dat"
-    },
-    {
-      "sport": "hokej",
-      "zapas": "Philadelphia Flyers - Florida Panthers",
-      "start": "2026-12-15T00:00:00+00:00",
-      "liga": "NHL",
-      "trh": "Počet gólů do rozhodnutí 5.5",
-      "vyber": "Více než 5.5",
-      "kurz": 1.8,
-      "p": 0.531,
-      "marze": 0.0506,
-      "pasmo": "1.80",
-      "sazej_od": 1.93,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Více než 5.5 (Počet gólů do rozhodnutí 5.5) má podle férové pravděpodobnosti trhu (bez marže) 53 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 53 % při kurzu 1.8."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 1,
-      "overeni": "trh přeceňuje"
     },
     {
       "sport": "basketbal",
@@ -2622,23 +2772,23 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "fotbal",
-      "zapas": "Espanyol - Celta Vigo",
-      "start": "2026-12-14T20:00:00+00:00",
-      "liga": "1. Španělsko",
-      "trh": "Výsledek zápasu bez remízy",
-      "vyber": "Espanyol",
-      "kurz": 1.81,
-      "p": 0.5282,
-      "marze": 0.05,
+      "sport": "hokej",
+      "zapas": "San Jose Sharks - Vancouver Canucks",
+      "start": "2026-12-15T03:00:00+00:00",
+      "liga": "NHL",
+      "trh": "Který tým dá 1. gól v 2. třetině",
+      "vyber": "San Jose Sharks",
+      "kurz": 1.8,
+      "p": 0.5265,
+      "marze": 0.0809,
       "pasmo": "1.80",
       "sazej_od": 1.94,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Espanyol (Výsledek zápasu bez remízy) má podle férové pravděpodobnosti trhu (bez marže) 53 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr San Jose Sharks (Který tým dá 1. gól v 2. třetině) má podle férové pravděpodobnosti trhu (bez marže) 53 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 53 % při kurzu 1.81."
+          "Tržní pravděpodobnost 53 % při kurzu 1.8."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2650,22 +2800,22 @@
     },
     {
       "sport": "hokej",
-      "zapas": "San Jose Sharks - Vancouver Canucks",
-      "start": "2026-12-15T03:00:00+00:00",
+      "zapas": "Philadelphia Flyers - Florida Panthers",
+      "start": "2026-12-15T00:00:00+00:00",
       "liga": "NHL",
-      "trh": "Který tým dá 1. gól v 2. třetině",
-      "vyber": "San Jose Sharks",
-      "kurz": 1.81,
-      "p": 0.5237,
-      "marze": 0.0803,
+      "trh": "Který tým dá 1. gól v zápasu",
+      "vyber": "Florida Panthers",
+      "kurz": 1.8,
+      "p": 0.5217,
+      "marze": 0.0732,
       "pasmo": "1.80",
-      "sazej_od": 1.95,
+      "sazej_od": 1.96,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr San Jose Sharks (Který tým dá 1. gól v 2. třetině) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Florida Panthers (Který tým dá 1. gól v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 52 % při kurzu 1.81."
+          "Tržní pravděpodobnost 52 % při kurzu 1.8."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2730,6 +2880,60 @@
       "overeni": "trh přeceňuje"
     },
     {
+      "sport": "hazena",
+      "zapas": "Norsko - Španělsko",
+      "start": "2026-12-14T16:30:00+00:00",
+      "liga": "ME - ženy",
+      "trh": "Počet gólů v 1. poločasu 27.5",
+      "vyber": "Více než 27.5",
+      "kurz": 1.8,
+      "p": 0.5167,
+      "marze": 0.0791,
+      "pasmo": "1.80",
+      "sazej_od": 1.98,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Více než 27.5 (Počet gólů v 1. poločasu 27.5) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 52 % při kurzu 1.8."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "trh sedí"
+    },
+    {
+      "sport": "hazena",
+      "zapas": "Maďarsko - Dánsko",
+      "start": "2026-12-14T19:00:00+00:00",
+      "liga": "ME - ženy",
+      "trh": "Jorgensen Kristina: Počet gólů",
+      "vyber": "-4.5",
+      "kurz": 1.8,
+      "p": 0.5152,
+      "marze": 0.0819,
+      "pasmo": "1.80",
+      "sazej_od": 1.98,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr -4.5 (Jorgensen Kristina: Počet gólů) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 52 % při kurzu 1.8."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "trh sedí"
+    },
+    {
       "sport": "futsal",
       "zapas": "Novo Vrijeme - Rijeka",
       "start": "2026-12-14T17:15:00+00:00",
@@ -2745,60 +2949,6 @@
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
         "text": "Výběr Rijeka -1.5 (Handicap v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 52 % při kurzu 1.8."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 1,
-      "overeni": "málo dat"
-    },
-    {
-      "sport": "hazena",
-      "zapas": "Maďarsko - Dánsko",
-      "start": "2026-12-14T19:00:00+00:00",
-      "liga": "ME - ženy",
-      "trh": "Počet dvouminutových trestů Maďarsko",
-      "vyber": "- 3.5",
-      "kurz": 1.8,
-      "p": 0.5152,
-      "marze": 0.0819,
-      "pasmo": "1.80",
-      "sazej_od": 1.98,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr - 3.5 (Počet dvouminutových trestů Maďarsko) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 52 % při kurzu 1.8."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 1,
-      "overeni": "málo dat"
-    },
-    {
-      "sport": "hazena",
-      "zapas": "Černá Hora - Rumunsko",
-      "start": "2026-12-14T14:00:00+00:00",
-      "liga": "ME - ženy",
-      "trh": "Počet dvouminutových trestů Rumunsko",
-      "vyber": "- 3.5",
-      "kurz": 1.8,
-      "p": 0.5152,
-      "marze": 0.0819,
-      "pasmo": "1.80",
-      "sazej_od": 1.98,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr - 3.5 (Počet dvouminutových trestů Rumunsko) má podle férové pravděpodobnosti trhu (bez marže) 52 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 52 % při kurzu 1.8."
         ],
@@ -2838,23 +2988,23 @@
       "overeni": "málo dat"
     },
     {
-      "sport": "tenis",
-      "zapas": "Pigato L. - Laboutkova A.",
-      "start": "2026-12-14T14:50:00+00:00",
-      "liga": "Ž - WTA Limoges, dvouhra",
-      "trh": "Součet gamů v zápasu",
-      "vyber": "Lichý",
-      "kurz": 1.84,
-      "p": 0.5131,
-      "marze": 0.0616,
+      "sport": "pozemni-hokej",
+      "zapas": "Španělsko - Německo",
+      "start": "2026-12-14T16:00:00+00:00",
+      "liga": "Pro League - ženy",
+      "trh": "Počet gólů v zápasu 3.5",
+      "vyber": "Více než 3.5",
+      "kurz": 1.81,
+      "p": 0.5136,
+      "marze": 0.0788,
       "pasmo": "1.80",
       "sazej_od": 1.99,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Lichý (Součet gamů v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Více než 3.5 (Počet gólů v zápasu 3.5) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 51 % při kurzu 1.84."
+          "Tržní pravděpodobnost 51 % při kurzu 1.81."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2862,7 +3012,7 @@
         "riziko": "Nezjištěná sestava a zranění."
       },
       "duvera": 1,
-      "overeni": "trh přeceňuje"
+      "overeni": "málo dat"
     },
     {
       "sport": "volejbal",
@@ -2894,7 +3044,7 @@
     {
       "sport": "tenis",
       "zapas": "Arnaboldi F. - Willwerth B.",
-      "start": "2026-12-14T12:30:00+00:00",
+      "start": "2026-12-14T12:50:00+00:00",
       "liga": "M - ATP Chall. Guanzate, dvouhra",
       "trh": "Počet gamů v 1.setu 9.5",
       "vyber": "Více než 9.5",
@@ -2909,6 +3059,33 @@
         "text": "Výběr Více než 9.5 (Počet gamů v 1.setu 9.5) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 51 % při kurzu 1.81."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "tenis",
+      "zapas": "Pigato L. - Laboutkova A.",
+      "start": "2026-12-14T15:10:00+00:00",
+      "liga": "Ž - WTA Limoges, dvouhra",
+      "trh": "Součet gamů v zápasu",
+      "vyber": "Lichý",
+      "kurz": 1.85,
+      "p": 0.5115,
+      "marze": 0.0587,
+      "pasmo": "1.80",
+      "sazej_od": 2.0,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Lichý (Součet gamů v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 51 % při kurzu 1.85."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -2947,11 +3124,11 @@
     },
     {
       "sport": "sipky",
-      "zapas": "Feiertag T. - Viinikainen K.",
-      "start": "2026-12-14T10:00:00+00:00",
-      "liga": "Modus Super Series",
-      "trh": "Vítěz 1. legu v 1.setu",
-      "vyber": "Feiertag T.",
+      "zapas": "Soutar A. - Merkx A.",
+      "start": "2026-12-15T14:45:00+00:00",
+      "liga": "PDC Mistrovství světa",
+      "trh": "Handicap 180 v zápasu",
+      "vyber": "Merkx A.+0.5",
       "kurz": 1.8,
       "p": 0.5109,
       "marze": 0.0903,
@@ -2960,7 +3137,34 @@
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Feiertag T. (Vítěz 1. legu v 1.setu) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Merkx A.+0.5 (Handicap 180 v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 51 % při kurzu 1.8."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "esport-counter-strike",
+      "zapas": "Metizport - Fire Flux eSports",
+      "start": "2026-12-14T14:00:00+00:00",
+      "liga": "ESL Challenger League EU",
+      "trh": "Handicap map v zápasu",
+      "vyber": "Fire Flux eSports +1.5",
+      "kurz": 1.8,
+      "p": 0.5109,
+      "marze": 0.0903,
+      "pasmo": "1.80",
+      "sazej_od": 2.0,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Fire Flux eSports +1.5 (Handicap map v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 51 % při kurzu 1.8."
         ],
@@ -2980,70 +3184,16 @@
       "trh": "Pittsburgh počet bodů v zápasu včetně prodloužení 15.5",
       "vyber": "Více než 15.5",
       "kurz": 1.82,
-      "p": 0.5091,
-      "marze": 0.0814,
+      "p": 0.5106,
+      "marze": 0.0786,
       "pasmo": "1.80",
-      "sazej_od": 2.01,
+      "sazej_od": 2.0,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
         "text": "Výběr Více než 15.5 (Pittsburgh počet bodů v zápasu včetně prodloužení 15.5) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 51 % při kurzu 1.82."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 1,
-      "overeni": "málo dat"
-    },
-    {
-      "sport": "americky-fotbal",
-      "zapas": "Tulsa Golden Hurricane - Kennesaw State Owls",
-      "start": "2026-12-15T22:30:00+00:00",
-      "liga": "NCAA",
-      "trh": "Handicap včetně prodloužení",
-      "vyber": "Kennesaw State Owls +6.5",
-      "kurz": 1.81,
-      "p": 0.5078,
-      "marze": 0.0901,
-      "pasmo": "1.80",
-      "sazej_od": 2.01,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Kennesaw State Owls +6.5 (Handicap včetně prodloužení) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 51 % při kurzu 1.81."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 1,
-      "overeni": "málo dat"
-    },
-    {
-      "sport": "esport-counter-strike",
-      "zapas": "Lunacy - Spectre",
-      "start": "2026-12-14T09:00:00+00:00",
-      "liga": "European Pro League",
-      "trh": "Vítěz 1. kola v 1. mapě",
-      "vyber": "Lunacy",
-      "kurz": 1.81,
-      "p": 0.5078,
-      "marze": 0.0901,
-      "pasmo": "1.80",
-      "sazej_od": 2.01,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Lunacy (Vítěz 1. kola v 1. mapě) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 51 % při kurzu 1.81."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -3069,6 +3219,33 @@
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
         "text": "Výběr G2 Ares (Vítěz 1. kola v 3. mapě) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 51 % při kurzu 1.81."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "americky-fotbal",
+      "zapas": "Tulsa Golden Hurricane - Kennesaw State Owls",
+      "start": "2026-12-15T22:30:00+00:00",
+      "liga": "NCAA",
+      "trh": "Handicap včetně prodloužení",
+      "vyber": "Kennesaw State Owls +6.5",
+      "kurz": 1.81,
+      "p": 0.5078,
+      "marze": 0.0901,
+      "pasmo": "1.80",
+      "sazej_od": 2.01,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Kennesaw State Owls +6.5 (Handicap včetně prodloužení) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 51 % při kurzu 1.81."
         ],
@@ -3109,6 +3286,33 @@
     },
     {
       "sport": "stolni-tenis",
+      "zapas": "Rinderer D. - Mendes E.",
+      "start": "2026-12-14T17:30:00+00:00",
+      "liga": "Challenger Series - dvouhra - muži",
+      "trh": "Vítěz zápasu",
+      "vyber": "Rinderer D.",
+      "kurz": 1.8,
+      "p": 0.5064,
+      "marze": 0.099,
+      "pasmo": "1.80",
+      "sazej_od": 2.02,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Rinderer D. (Vítěz zápasu) má podle férové pravděpodobnosti trhu (bez marže) 51 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 51 % při kurzu 1.8."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "stolni-tenis",
       "zapas": "Szotek D. - Prikasky L.",
       "start": "2026-12-14T13:30:00+00:00",
       "liga": "Czech Liga Pro - muži",
@@ -3135,23 +3339,50 @@
       "overeni": "trh přeceňuje"
     },
     {
-      "sport": "stolni-tenis",
-      "zapas": "Treshchetka Mykola - Dunas Mykhailo",
-      "start": "2026-12-14T08:25:00+00:00",
-      "liga": "Setka Cup - muži",
-      "trh": "Handicap bodů v zápasu",
-      "vyber": "Dunas Mykhailo -3.5",
-      "kurz": 1.81,
-      "p": 0.5032,
-      "marze": 0.0989,
+      "sport": "vodni-polo",
+      "zapas": "Austrálie - Nizozemsko",
+      "start": "2026-12-14T14:30:00+00:00",
+      "liga": "Světový pohár - ženy",
+      "trh": "Handicap v 1. poločasu",
+      "vyber": "Austrálie+1.5",
+      "kurz": 1.85,
+      "p": 0.5,
+      "marze": 0.0811,
       "pasmo": "1.80",
-      "sazej_od": 2.03,
+      "sazej_od": 2.04,
       "analyza": {
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Dunas Mykhailo -3.5 (Handicap bodů v zápasu) má podle férové pravděpodobnosti trhu (bez marže) 50 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "text": "Výběr Austrálie+1.5 (Handicap v 1. poločasu) má podle férové pravděpodobnosti trhu (bez marže) 50 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
-          "Tržní pravděpodobnost 50 % při kurzu 1.81."
+          "Tržní pravděpodobnost 50 % při kurzu 1.85."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "vodni-polo",
+      "zapas": "Rusko - Řecko",
+      "start": "2026-12-14T19:45:00+00:00",
+      "liga": "Světový pohár - ženy",
+      "trh": "Počet gólů v zápasu 23.5",
+      "vyber": "Více než 23.5",
+      "kurz": 1.85,
+      "p": 0.5,
+      "marze": 0.0811,
+      "pasmo": "1.80",
+      "sazej_od": 2.04,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Více než 23.5 (Počet gólů v zápasu 23.5) má podle férové pravděpodobnosti trhu (bez marže) 50 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 50 % při kurzu 1.85."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -3206,6 +3437,33 @@
         "text": "Výběr Dubai Capitals (Vítěz zápasu do rozhodnutí) má podle férové pravděpodobnosti trhu (bez marže) 47 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 47 % při kurzu 1.94."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 1,
+      "overeni": "málo dat"
+    },
+    {
+      "sport": "pozemni-hokej",
+      "zapas": "Nizozemsko - Belgie",
+      "start": "2026-12-14T13:30:00+00:00",
+      "liga": "Pro League - muži",
+      "trh": "Počet gólů v zápasu 4.5",
+      "vyber": "Více než 4.5",
+      "kurz": 2.0,
+      "p": 0.4594,
+      "marze": 0.078,
+      "pasmo": "1.80",
+      "sazej_od": 2.23,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Více než 4.5 (Počet gólů v zápasu 4.5) má podle férové pravděpodobnosti trhu (bez marže) 46 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 46 % při kurzu 2.0."
         ],
         "proti": [
           "Fakta o zápase nebyla ověřena."
@@ -3272,32 +3530,6 @@
     },
     {
       "sport": "hokej",
-      "zapas": "Philadelphia Flyers - Florida Panthers",
-      "start": "2026-12-15T00:00:00+00:00",
-      "liga": "NHL",
-      "trh": "Počet gólů v zápasu 9.5",
-      "vyber": "Méně než 9.5",
-      "kurz": 1.05,
-      "p": 0.9432825093841798,
-      "zdroj": "trh",
-      "sazej_od": 1.09,
-      "analyza": {
-        "verdikt": "NEOVERENO",
-        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
-        "text": "Výběr Méně než 9.5 (Počet gólů v zápasu 9.5) má podle férové pravděpodobnosti trhu (bez marže) 94 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
-        "pro": [
-          "Tržní pravděpodobnost 94 % při kurzu 1.05."
-        ],
-        "proti": [
-          "Fakta o zápase nebyla ověřena."
-        ],
-        "riziko": "Nezjištěná sestava a zranění."
-      },
-      "duvera": 6,
-      "overeni": "trh přeceňuje"
-    },
-    {
-      "sport": "hokej",
       "zapas": "Montreal Canadiens - Edmonton Oilers",
       "start": "2026-12-15T00:30:00+00:00",
       "liga": "NHL",
@@ -3311,6 +3543,32 @@
         "verdikt": "NEOVERENO",
         "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
         "text": "Výběr Více než 2.5 (Počet gólů v zápasu 2.5) má podle férové pravděpodobnosti trhu (bez marže) 94 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
+        "pro": [
+          "Tržní pravděpodobnost 94 % při kurzu 1.05."
+        ],
+        "proti": [
+          "Fakta o zápase nebyla ověřena."
+        ],
+        "riziko": "Nezjištěná sestava a zranění."
+      },
+      "duvera": 6,
+      "overeni": "trh přeceňuje"
+    },
+    {
+      "sport": "hokej",
+      "zapas": "Philadelphia Flyers - Florida Panthers",
+      "start": "2026-12-15T00:00:00+00:00",
+      "liga": "NHL",
+      "trh": "Počet gólů v zápasu 9.5",
+      "vyber": "Méně než 9.5",
+      "kurz": 1.05,
+      "p": 0.9415914399164564,
+      "zdroj": "trh",
+      "sazej_od": 1.09,
+      "analyza": {
+        "verdikt": "NEOVERENO",
+        "duvod": "Gemini kontrola neproběhla, k dispozici je jen tržní pravděpodobnost.",
+        "text": "Výběr Méně než 9.5 (Počet gólů v zápasu 9.5) má podle férové pravděpodobnosti trhu (bez marže) 94 %. Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
         "pro": [
           "Tržní pravděpodobnost 94 % při kurzu 1.05."
         ],
