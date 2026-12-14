@@ -305,9 +305,9 @@ def test_casove_limity():
 def test_modely_a_priorita():
     import os
     os.environ.pop("GEMINI_MODEL", None)
-    assert config.gemini_modely() == ["gemini-3.8-flash"]
+    assert config.gemini_modely() == ["gemini-3.8-flash", "gemini-3.1-pro-preview"]
     os.environ["GEMINI_MODEL"] = "muj-model"
-    assert config.gemini_modely()[0] == "muj-model" and len(config.gemini_modely()) == 2
+    assert config.gemini_modely()[0] == "muj-model" and len(config.gemini_modely()) == 3
     os.environ.pop("GEMINI_MODEL")
     pr = fortuna._prio_turnaj
     assert pr({"name": "Francie - Ligue 1", "sportSeoName": "fotbal"}) == 0
