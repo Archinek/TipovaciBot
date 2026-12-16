@@ -1,1 +1,128 @@
-[]
+[
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Atalanta",
+  "away": "Mjällby",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Jablonec",
+  "away": "Iberia 1999",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Univ.Craiova",
+  "away": "FC Kodaň",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "CSKA Sofia",
+  "away": "Thun",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Panathinaikos",
+  "away": "Brighton",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "SC Braga",
+  "away": "Egnatia",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Kauno Žalgiris",
+  "away": "Freiburg",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "CZ Beograd",
+  "away": "Trabzonspor",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Gent",
+  "away": "SK Brann",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Inter Escaldes",
+  "away": "AGF Aarhus",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Lugano",
+  "away": "Truidense",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Monaco",
+  "away": "Lincoln Red",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Borac Banja Luka",
+  "away": "Riga FC",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Twente Enschede",
+  "away": "Kairat Almaty",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Ajax",
+  "away": "Getafe",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Midtjylland",
+  "away": "Hajduk Split",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Pafos",
+  "away": "Hearts",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Konferenční liga",
+  "home": "Nordsjaeland",
+  "away": "Kuopion PS",
+  "kod_ligy": null,
+  "chybi": []
+ }
+]
