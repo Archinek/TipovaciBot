@@ -210,8 +210,23 @@ def rozsir_univ(univ, cfg, vola_gemini=None, davka=6, vlaken=3):
     vysl = {c["zapas"]: _zaklad_univ(c) for c in univ}
     klic = config.env("GEMINI_API_KEY")
     if klic or vola_gemini:
+        # Ověřuje se jen to, co se opravdu zobrazí a sází: nejpravděpodobnější sázky v každém pásmu kurzu (ostatní zůstanou
+        # s tržní pravděpodobností) a nic, co už dnes mělo verdikt (cache), aby opakovaný běh neplatil dvakrát.
+        n_max = int(((cfg.get("analyza") or {}).get("univ_max_na_pasmo", 12)))
+        vybrane, pocty = [], {}
+        for c in sorted(univ, key=lambda c: -c["p"]):
+            pasmo = c.get("pasmo") or "1.30"
+            if pocty.get(pasmo, 0) < n_max:
+                pocty[pasmo] = pocty.get(pasmo, 0) + 1
+                vybrane.append(c)
+        cache = {} if vola_gemini else _nacti_cache()
+        for c in vybrane:
+            v = cache.get(_klic_cache(c))
+            if v and v.get("verdikt") in VERDIKTY:
+                vysl[c["zapas"]] = v
+        k_overeni = [c for c in vybrane if _klic_cache(c) not in cache]
         polozky = [{"id": c["zapas"], "zapas": c["zapas"], "sport": c.get("sport"), "liga": c.get("liga"), "start_utc": c.get("start"),
-                    "trh": c["trh"], "vyber": c["vyber"], "kurz": c["kurz"], "p_trhu": c["p"]} for c in univ]
+                    "trh": c["trh"], "vyber": c["vyber"], "kurz": c["kurz"], "p_trhu": c["p"]} for c in k_overeni]
         davky = [polozky[i:i + davka] for i in range(0, len(polozky), davka)]
 
         def _jedna(d):
@@ -221,13 +236,18 @@ def rozsir_univ(univ, cfg, vola_gemini=None, davka=6, vlaken=3):
             from google import genai
             from google.genai import types
             client = genai.Client(api_key=klic)
-            for model in config.gemini_modely():
+            import time
+            model = config.gemini_modely()[0]
+            for pokus, pauza in enumerate((0, 20, 60), 1):               # 503 (přetížení) a timeout bývají krátkodobé
+                time.sleep(pauza)
                 try:
                     r = config.s_limitem(lambda: client.models.generate_content(
                         model=model, contents=prompt, config=types.GenerateContentConfig(tools=[{"google_search": {}}])), 300)
                     return r.text or ""
                 except Exception as e:
-                    print(f"⚠️ Rozbor výběru přes {model} selhal: {type(e).__name__}: {e}")
+                    print(f"⚠️ Rozbor výběru přes {model} selhal (pokus {pokus}/3): {type(e).__name__}: {str(e)[:120]}")
+                    if "503" not in str(e) and "UNAVAILABLE" not in str(e) and not isinstance(e, TimeoutError):
+                        break                                          # jiná chyba (kredit, klíč): opakování by jen stálo peníze
             return None
 
         print(f"🔎 Rozbor výběru z celé nabídky: {len(polozky)} sázek v {len(davky)} dávkách (paralelně {vlaken}).")
@@ -241,14 +261,43 @@ def rozsir_univ(univ, cfg, vola_gemini=None, davka=6, vlaken=3):
                 for v in data.get("vysledky", []):
                     if v.get("id") in vysl and v.get("verdikt") in VERDIKTY:
                         vysl[v["id"]] = {**v, "verdikt": v["verdikt"]}
+                        for c in k_overeni:
+                            if c["zapas"] == v["id"]: cache[_klic_cache(c)] = vysl[v["id"]]
             except (ValueError, TypeError) as e:
                 print(f"⚠️ Odpověď rozboru výběru nešla přečíst: {e}")
+        if not vola_gemini:
+            _uloz_cache(cache)
     platne, vyrazene = [], []
     for c in univ:
         c["analyza"] = vysl[c["zapas"]]
         c["duvera"] = tipsteri.duvera_10_univ(c, c["analyza"])
         (vyrazene if c["analyza"].get("verdikt") == "VETO" else platne).append(c)
     return platne, vyrazene
+
+
+def _klic_cache(c):
+    return f"{c['zapas']}|{c['trh']}|{c['vyber']}"
+
+
+def _cache_soubor():
+    import datetime
+    return config.DATA / f"gemini_cache_{datetime.date.today().isoformat()}.json"
+
+
+def _nacti_cache():
+    try:
+        return json.loads(_cache_soubor().read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _uloz_cache(cache):
+    try:
+        for f in config.DATA.glob("gemini_cache_*.json"):                # staré dny se mažou
+            if f != _cache_soubor(): f.unlink()
+        _cache_soubor().write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+    except OSError:
+        pass
 
 
 def _bezpecne(fn, x):

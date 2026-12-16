@@ -64,5 +64,5 @@ def gemini_modely():
     """Modely Gemini v pořadí pokusů. GEMINI_MODEL (proměnná repozitáře) má přednost; názvy se u Google mění,
     starší 2.5 modely už pro nové účty vrací 404 (hláška doporučila 3.1-pro-preview a 3.8-flash)."""
     vlastni = env("GEMINI_MODEL", "")
-    out = [m for m in (vlastni, "gemini-3.8-flash", "gemini-3.1-pro-preview") if m]   # druhý model jako záloha při 503 (přetížení)
+    out = [m for m in (vlastni, "gemini-3.8-flash") if m]
     return list(dict.fromkeys(out))
