@@ -124,5 +124,42 @@
   "away": "Kuopion PS",
   "kod_ligy": null,
   "chybi": []
+ },
+ {
+  "turnaj": "1. Německo",
+  "home": "Bayern",
+  "away": "Bremen",
+  "kod_ligy": "D1",
+  "chybi": [
+   "Bayern",
+   "Bremen"
+  ]
+ },
+ {
+  "turnaj": "1. Belgie",
+  "home": "Antwerp",
+  "away": "Leuven",
+  "kod_ligy": "B1",
+  "chybi": [
+   "Leuven"
+  ]
+ },
+ {
+  "turnaj": "2. Německo",
+  "home": "Energie Cottbus",
+  "away": "Kiel",
+  "kod_ligy": "D2",
+  "chybi": [
+   "Kiel"
+  ]
+ },
+ {
+  "turnaj": "1. Turecko",
+  "home": "Amed SK",
+  "away": "Göztepe",
+  "kod_ligy": "T1",
+  "chybi": [
+   "Amed SK"
+  ]
  }
 ]
