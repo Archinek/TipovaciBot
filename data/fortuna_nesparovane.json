@@ -1,127 +1,15 @@
 [
  {
-  "turnaj": "Konferenční liga",
-  "home": "Atalanta",
-  "away": "Mjällby",
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Pyramids",
+  "away": "Al Hilal Omdurman",
   "kod_ligy": null,
   "chybi": []
  },
  {
-  "turnaj": "Konferenční liga",
-  "home": "Jablonec",
-  "away": "Iberia 1999",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Univ.Craiova",
-  "away": "FC Kodaň",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "CSKA Sofia",
-  "away": "Thun",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Panathinaikos",
-  "away": "Brighton",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "SC Braga",
-  "away": "Egnatia",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Kauno Žalgiris",
-  "away": "Freiburg",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "CZ Beograd",
-  "away": "Trabzonspor",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Gent",
-  "away": "SK Brann",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Inter Escaldes",
-  "away": "AGF Aarhus",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Lugano",
-  "away": "Truidense",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Monaco",
-  "away": "Lincoln Red",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Borac Banja Luka",
-  "away": "Riga FC",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Twente Enschede",
-  "away": "Kairat Almaty",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Ajax",
-  "away": "Getafe",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Midtjylland",
-  "away": "Hajduk Split",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Pafos",
-  "away": "Hearts",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Konferenční liga",
-  "home": "Nordsjaeland",
-  "away": "Kuopion PS",
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Esperance Tunis",
+  "away": "Petro de Luanda",
   "kod_ligy": null,
   "chybi": []
  },
@@ -160,6 +48,88 @@
   "kod_ligy": "T1",
   "chybi": [
    "Amed SK"
+  ]
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "RSB Berkane",
+  "away": "Simba SC",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Club Africain",
+  "away": "MC Alger",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Zamalek SC",
+  "away": "Young Africans",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "Liga Mistrů - Afrika",
+  "home": "Maghreb Fes",
+  "away": "Horoya",
+  "kod_ligy": null,
+  "chybi": []
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Norwich",
+  "away": "Wolverhampton",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Wolverhampton"
+  ]
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Wrexham",
+  "away": "Q.P.R.",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Q.P.R."
+  ]
+ },
+ {
+  "turnaj": "1. Řecko",
+  "home": "Volos FC",
+  "away": "APO Levadiakos",
+  "kod_ligy": "G1",
+  "chybi": [
+   "Volos FC"
+  ]
+ },
+ {
+  "turnaj": "1. Německo",
+  "home": "Leverkusen",
+  "away": "Frankfurt",
+  "kod_ligy": "D1",
+  "chybi": [
+   "Frankfurt"
+  ]
+ },
+ {
+  "turnaj": "1. Nizozemsko",
+  "home": "Sittard",
+  "away": "Sparta Rotterdam",
+  "kod_ligy": "N1",
+  "chybi": [
+   "Sittard"
+  ]
+ },
+ {
+  "turnaj": "1. Turecko",
+  "home": "Istanbul Basaksehir",
+  "away": "BB Erzurumspor",
+  "kod_ligy": "T1",
+  "chybi": [
+   "Istanbul Basaksehir"
   ]
  }
 ]
