@@ -28,42 +28,6 @@
   "chybi": []
  },
  {
-  "turnaj": "2. Anglie",
-  "home": "Norwich",
-  "away": "Wolverhampton",
-  "kod_ligy": "E1",
-  "chybi": [
-   "Wolverhampton"
-  ]
- },
- {
-  "turnaj": "2. Anglie",
-  "home": "Wrexham",
-  "away": "Q.P.R.",
-  "kod_ligy": "E1",
-  "chybi": [
-   "Q.P.R."
-  ]
- },
- {
-  "turnaj": "1. Řecko",
-  "home": "Volos FC",
-  "away": "APO Levadiakos",
-  "kod_ligy": "G1",
-  "chybi": [
-   "Volos FC"
-  ]
- },
- {
-  "turnaj": "1. Německo",
-  "home": "Leverkusen",
-  "away": "Frankfurt",
-  "kod_ligy": "D1",
-  "chybi": [
-   "Frankfurt"
-  ]
- },
- {
   "turnaj": "1. Nizozemsko",
   "home": "Sittard",
   "away": "Sparta Rotterdam",
