@@ -1,43 +1,6 @@
 [
  {
   "turnaj": "Liga Mistrů - Afrika",
-  "home": "RSB Berkane",
-  "away": "Simba SC",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga Mistrů - Afrika",
-  "home": "Club Africain",
-  "away": "MC Alger",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga Mistrů - Afrika",
-  "home": "Zamalek SC",
-  "away": "Young Africans",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga Mistrů - Afrika",
-  "home": "Maghreb Fes",
-  "away": "Horoya",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "1. Nizozemsko",
-  "home": "Sittard",
-  "away": "Sparta Rotterdam",
-  "kod_ligy": "N1",
-  "chybi": [
-   "Sittard"
-  ]
- },
- {
-  "turnaj": "Liga Mistrů - Afrika",
   "home": "Colombe Lobo",
   "away": "Orlando Pirates",
   "kod_ligy": null,
@@ -111,6 +74,15 @@
   "kod_ligy": "SP2",
   "chybi": [
    "Sporting Gijón"
+  ]
+ },
+ {
+  "turnaj": "1. Španělsko",
+  "home": "Bilbao",
+  "away": "Betis",
+  "kod_ligy": "SP1",
+  "chybi": [
+   "Bilbao"
   ]
  }
 ]
