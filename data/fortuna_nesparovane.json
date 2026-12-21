@@ -1,88 +1,29 @@
 [
  {
-  "turnaj": "Liga Mistrů - Afrika",
-  "home": "Colombe Lobo",
-  "away": "Orlando Pirates",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "Liga Mistrů - Afrika",
-  "home": "Wiliet",
-  "away": "Nouadhibou",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
-  "turnaj": "1. Anglie",
-  "home": "Nottingham",
-  "away": "Everton",
-  "kod_ligy": "E0",
-  "chybi": [
-   "Nottingham"
-  ]
- },
- {
-  "turnaj": "1. Řecko",
-  "home": "OFI Kreta",
-  "away": "Kalamata",
-  "kod_ligy": "G1",
-  "chybi": [
-   "OFI Kreta"
-  ]
- },
- {
-  "turnaj": "1. Belgie",
-  "home": "Truidense",
-  "away": "Kortrijk",
-  "kod_ligy": "B1",
-  "chybi": [
-   "Truidense"
-  ]
- },
- {
-  "turnaj": "1. Belgie",
-  "home": "St.Liege",
-  "away": "Anderlecht",
-  "kod_ligy": "B1",
-  "chybi": [
-   "St.Liege"
-  ]
- },
- {
-  "turnaj": "2. Německo",
-  "home": "Hannover 96",
-  "away": "K lautern",
-  "kod_ligy": "D2",
-  "chybi": [
-   "K lautern"
-  ]
- },
- {
-  "turnaj": "2. Německo",
-  "home": "Darmstadt 98",
-  "away": "Fürth",
-  "kod_ligy": "D2",
-  "chybi": [
-   "Fürth"
-  ]
- },
- {
-  "turnaj": "2. Španělsko",
-  "home": "Sporting Gijón",
-  "away": "Leganes",
-  "kod_ligy": "SP2",
-  "chybi": [
-   "Sporting Gijón"
-  ]
- },
- {
   "turnaj": "1. Španělsko",
   "home": "Bilbao",
   "away": "Betis",
   "kod_ligy": "SP1",
   "chybi": [
    "Bilbao"
+  ]
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "SC Braga",
+  "away": "Académico Viseu",
+  "kod_ligy": "P1",
+  "chybi": [
+   "SC Braga"
+  ]
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "Sporting CP",
+  "away": "Estoril Praia",
+  "kod_ligy": "P1",
+  "chybi": [
+   "Sporting CP"
   ]
  }
 ]
