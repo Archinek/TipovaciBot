@@ -76,10 +76,13 @@ def zaloguj(datum, univ, tik, jist=None, vd=None, fild=None):
     rows = nacti()
     mam = {r["id"]: r for r in rows}
     nove = 0
+    kontext_nove = []
 
     def pridej(n, skupina):
         nonlocal nove
         i = _id(datum, n)
+        if n.get("analyza") and not any(x[0] == i for x in kontext_nove):
+            kontext_nove.append((i, n))
         if i in mam:
             if skupina not in mam[i]["skupina"].split("+"):
                 mam[i]["skupina"] += "+" + skupina
@@ -108,6 +111,11 @@ def zaloguj(datum, univ, tik, jist=None, vd=None, fild=None):
                 for n in ((k.get(kl) or {}).get("noze") or []):
                     pridej(n, "pyramida")
     uloz(rows)
+    try:
+        from . import kontext
+        kontext.zapis(datum, kontext_nove)
+    except Exception as e:
+        print(f"   ⚠️ Log kontextu selhal: {type(e).__name__}: {e}")
     try:
         _zaloguj_tikety(datum, tik)
     except Exception as e:

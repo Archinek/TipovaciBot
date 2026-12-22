@@ -180,10 +180,14 @@ def _prompt_univ(polozky):
         "- verdikt: VETO jen při potvrzeném tvrdém faktu proti sázce (klíčový hráč chybí, zápas odložen/zrušen, odstoupení, "
         "zjevně jiný zápas než v nabídce), OK když fakta sedí, NEJISTE když chybí klíčové informace.\n"
         "- 'duvera_gemini': celé číslo 1-10, jak moc ověřená fakta podporují výběr (1 = fakta proti / nic neověřeno, 10 = vše sedí).\n"
+        "- 'kontext': strukturovaně a přesně podle povolených hodnot (nic nevymýšlej, co nenajdeš, dej 'neznamo'); slouží k tomu, aby se bot později učil z výsledků.\n"
         "- 'pro' a 'proti': 2-4 konkrétní věty (max 160 znaků).\n\n"
         'Odpověz POUZE čistým JSON bez Markdownu:\n'
         '{"vysledky":[{"id":"<id>","verdikt":"OK|VETO|NEJISTE","duvod":"max 160 znaků","text":"rozbor 6-10 vět",'
-        '"duvera_gemini":6,"pro":["..."],"proti":["..."],"riziko":"hlavní riziko v jedné větě"}]}\n\n'
+        '"duvera_gemini":6,"pro":["..."],"proti":["..."],"riziko":"hlavní riziko v jedné větě",'
+        '"kontext":{"zraneni_vyber":"nikdo|klicovy_chybi|vice_klicovych|neznamo","zraneni_soupere":"nikdo|klicovy_chybi|vice_klicovych|neznamo",'
+        '"zmena_na_lavicce":"ano|ne|neznamo","motivace_vyber":"vysoka|stredni|nizka|neznamo","motivace_soupere":"vysoka|stredni|nizka|neznamo",'
+        '"pozice_vyber":"číslo místa v tabulce nebo prázdné","pozice_soupere":"číslo nebo prázdné","zdroj":"krátce odkud"}}]}\n\n'
         "SÁZKY:\n" + json.dumps(polozky, ensure_ascii=False)
     )
 

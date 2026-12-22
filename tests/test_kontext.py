@@ -1,0 +1,10 @@
+from bot import kontext
+
+
+def test_kontext_zapis_a_doplneni(tmp_path, monkeypatch):
+    monkeypatch.setattr(kontext, "CESTA", tmp_path / "k.csv")
+    n = {"sport": "fotbal", "analyza": {"verdikt": "OK", "duvera_gemini": 7, "kontext": {"zraneni_vyber": "nikdo", "motivace_vyber": "vysoka"}}}
+    kontext.zapis("2026-12-22", [("a", n)])
+    kontext.zapis("2026-12-22", [("a", {"sport": "fotbal", "analyza": {"verdikt": "OK", "kontext": {"zmena_na_lavicce": "ne"}}})])
+    r = kontext.nacti()["a"]
+    assert r["zraneni_vyber"] == "nikdo" and r["zmena_na_lavicce"] == "ne" and r["verdikt"] == "OK"
