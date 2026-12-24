@@ -96,3 +96,85 @@ id,datum,sport,verdikt,duvera_gemini,zraneni_vyber,zraneni_soupere,zmena_na_lavi
 2026-12-23|Bremerhaven - Ingolstadt|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-23,hokej,OK,9,nikdo,vice_klicovych,ne,vysoka,vysoka,3,7,"Sportschau, Tipstop"
 2026-12-23|Langnau - Lugano|Lugano počet gólů v zápasu 0.5|Více než 0.5,2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,8,5,"Flashscore, scltigers.ch"
 2026-12-23|Iserlohn - Eisbären Berlín|Handicap v zápasu -2.5|Eisbären Berlín (+2.5),2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,2,11,"Eisbaeren.de, iserlohn-roosters.de"
+2026-12-24|Gaziantep FK - Balikesirspor|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"Flashscore, Oddspedia"
+2026-12-24|Ceramica Cleopatra - AL Ahly SC (EGY)|Počet gólů v zápasu 1.5|Více než 1.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,4,2,"Flashscore, Forebet, FotMob"
+2026-12-24|Ironi Modiin - Hap.Ramat Gan|Počet gólů v zápasu 4|Méně než 4,2026-12-24,fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,,,Izraelský fotbalový svaz a statistiky State Cupu
+2026-12-24|Maccabi Ironi Kiryat Malakhi - Ironi Tiberias|Maccabi Ironi Kiryat Malakhi počet gólů 1.5|Méně než 1.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,stredni,vysoka,,,"Sofascore, Flashscore"
+"2026-12-24|Paul, Jake - Doumbe, Cedric|Počet kol 4.5|Více než 4.5",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog"
+2026-12-24|Magnitogorsk - Omsk|Omsk počet gólů v zápasu 1.5|Více než 1.5,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,4,2,KHL.ru zápasové statistiky a přehled H2H
+2026-12-24|Minnesota Timberwolves - Oklahoma City Thunder|Minnesota Timberwolves vyhraje oba poločasy|Ne,2026-12-24,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,6,1,"NBA.com, ESPN"
+2026-12-24|Sibirskie Snaipery U20 - JHC Molot  U20|Sibirskie Snaipery U20: počet gólů v zápasu 5.5|Méně než 5.5,2026-12-24,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,9,3,"MHL.khl.ru, EliteProspects"
+2026-12-24|Olimpiya Kirovo-Chepetsk - CSK VVS Samara|CSK VVS Samara počet gólů v zápasu 2.5|Méně než 2.5,2026-12-24,hokej,OK,7,neznamo,neznamo,ne,stredni,stredni,33,28,"VHLru.ru, Flashscore"
+2026-12-24|HC Magnitka Magnitogorsk - Dinamo Petrohrad|Počet gólů do rozhodnutí 5.5|Méně než 5.5,2026-12-24,hokej,OK,7,neznamo,neznamo,ne,vysoka,vysoka,14,9,"VHLru.ru, Flashscore"
+2026-12-24|Beijing Royal Fighters - Qingdao|Vítěz zápasu (včetně prodloužení)|Beijing Royal Fighters,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,9,"CBA League, Sofascore"
+2026-12-24|Hanam City - SK Hawks|Výsledek 1. poločasu bez remízy|SK Hawks,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore"
+2026-12-24|Philadelphia - Houston|Výsledek zápasu|Houston,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR"
+2026-12-24|Chicago - Green Bay|Počet bodů v 1. čtvrtině 6.5|Více než 6.5,2026-12-24,americky-fotbal,NEOVERENO,,,,,,,,,
+2026-12-24|Seattle - LA Rams|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-24,americky-fotbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,3,2,Fox Sports / NFL.com
+2026-12-24|Denver - Buffalo|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-24,americky-fotbal,NEOVERENO,,,,,,,,,
+2026-12-24|Hebei - Dalian Wenti|Vítěz zápasu (včetně prodloužení)|Hebei,2026-12-24,basketbal,NEOVERENO,,,,,,,,,
+2026-12-24|New York Knicks - San Antonio Spurs|San Antonio Spurs vyhraje oba poločasy|Ne,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP"
+2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Vítěz zápasu|Incheon Heunkung Pink,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky
+2026-12-24|Hrekh Iurii - Slozka Viktor|Handicap bodů v 1. setu|Slozka Viktor +3.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Vantuch T. - Foltynek J.|Vítěz zápasu|Vantuch T.,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Foltynek J. - Zigmund Daniel|Vítěz zápasu|Foltynek J.,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Incheon City - Doosan|Výsledek 1. poločasu bez remízy|Incheon City,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League)
+2026-12-24|Kartseva A. / Zyryanova A. - Soke D. / Turkmen D.|Vítěz zápasu|Soke D. / Turkmen D.,2026-12-24,tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Jones R. - Zick S.|Vítěz 1. setu|Jones R.,2026-12-24,tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Omarkhanov A. - Dugardin R.|Handicap setů v zápasu -1.5|Dugardin R. (+1.5),2026-12-24,tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Lipeiko Oleksandr - Karpenko Oleh|Počet bodů v 1. setu 19.5|Méně než 19.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
+2026-12-24|KB Star - Daejeon Bluefangs|Počet setů v zápasu 4.5|Méně než 4.5,2026-12-24,volejbal,NEOVERENO,,,,,,,,,
+2026-12-24|Zero Tenacity - Legends|Handicap map v zápasu|Legends +1.5,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,
+2026-12-24|Sabalenka A. - Osaka N.|Vítěz zápasu|Sabalenka A.,2026-12-24,tenis,NEOVERENO,,,,,,,,,
+2026-12-24|New York Knicks - San Antonio Spurs|Vítěz zápasu (včetně prodloužení)|San Antonio Spurs,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP"
+2026-12-24|Golden State Warriors - Denver Nuggets|Počet bodů (včetně prodloužení) 242.5|Méně než 242.5,2026-12-24,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NBA.com / ESPN
+2026-12-24|Philadelphia - Houston|Výsledek 1. poločasu|Houston,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR"
+2026-12-24|Fakel Novy Urengoy - Kemerovo|Počet setů v zápasu 4.5|Méně než 4.5,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy
+2026-12-24|Young27 - LUNTIKI|Vítěz zápasu|LUNTIKI,2026-12-24,esport-counter-strike,NEOVERENO,,,,,,,,,
+2026-12-24|Seattle - LA Rams|Handicap v 1. poločasu|LA Rams +5.5,2026-12-24,americky-fotbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,3,2,Fox Sports / NFL.com
+2026-12-24|Mac.Netanya - Hap.Kfar Saba|Počet gólů v zápasu 4|Méně než 4,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,IFA / Flashscore
+2026-12-24|Al Ittihad Al Sakandary - Zed FC|Počet gólů v 1. poločasu 1|Méně než 1,2026-12-24,fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,5,Sofascore / Flashscore
+2026-12-24|Shanghai - Dynamo Moskva|Počet gólů do rozhodnutí 4.5|Více než 4.5,2026-12-24,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,3,KHL oficiální zápasová data a H2H statistiky
+2026-12-24|Nižněkamsk - AK Bars Kazaň|Handicap v zápasu -0.5|AK Bars Kazaň (+0.5),2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,3,Oficiální web KHL.ru a klubové soupisky
+2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Vítěz 1. setu|Incheon Heunkung Pink,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky
+2026-12-24|Neterda R. - Martin J.|Vítěz zápasu|Neterda R.,2026-12-24,stolni-tenis,OK,7,neznamo,neznamo,neznamo,stredni,stredni,,,TT Cup oficiální statistiky a H2H databáze
+2026-12-24|Fakel Novy Urengoy - Kemerovo|Vítěz zápasu|Kemerovo,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy
+2026-12-24|Derco M. - Kolek D.|Vítěz zápasu|Kolek D.,2026-12-24,stolni-tenis,OK,7,neznamo,neznamo,neznamo,stredni,stredni,,,Czech Liga Pro zápasová databáze
+2026-12-24|Garnevska V. - Snigireva A.|Vítěz zápasu|Snigireva A.,2026-12-24,tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Collignon K. - Abibsi M.A.|Vítěz zápasu|Abibsi M.A.,2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,stredni,,,ITF Monastir profily a H2H statistiky
+2026-12-24|Zero Tenacity - Legends|Vítěz zápasu|Zero Tenacity,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,
+"2026-12-24|Thibeault, Tammara - Watpool, Melinda|Počet kol 8.5|Více než 8.5",2026-12-24,box-1,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,4,"BoxRec, CBC Sports, Max Boxing"
+2026-12-24|Hanam City - SK Hawks|Poločas s nejvyšším počtem gólů|2,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore"
+2026-12-24|Incheon City - Doosan|Poločas s nejvyšším počtem gólů|2,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League)
+2026-12-24|N.Generacija - Norilsky Nickel|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,
+2026-12-24|KPRF Moskva - Kristall|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,
+"2026-12-24|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog"
+2026-12-24|Melbourne Renegades - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Melbourne Renegades,2026-12-24,kriket,NEOVERENO,,,,,,,,,
+2026-12-24|New York Knicks - San Antonio Spurs|Počet bodů (včetně prodloužení) 213.5|Více než 213.5,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP"
+2026-12-24|LA Lakers - Philadelphia 76ers|Handicap (včetně prodloužení) -4.5|Philadelphia 76ers (+4.5),2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,3,2,"NBA.com, Covers, Bet365"
+2026-12-24|UNLV Rebels - San Diego State Aztecs|Výsledek 1. poločasu|UNLV Rebels,2026-12-24,americky-fotbal,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,"OG.com Hawai'i Bowl Preview, Sportsgambler"
+2026-12-24|Philadelphia - Houston|Houston počet bodů v zápasu včetně prodloužení 21.5|Méně než 21.5,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR"
+2026-12-24|Hap.Azor - Maccabi Ironi Kiryat Gat|Každý z týmů dá gól v zápasu|Ano,2026-12-24,fotbal,NEJISTE,5,neznamo,neznamo,neznamo,vysoka,vysoka,,,"Flashscore, Sofascore, footballdatabase.eu"
+"2026-12-24|Thibeault, Tammara - Watpool, Melinda|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-24,box-1,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,4,"BoxRec, CBC Sports, Max Boxing"
+2026-12-24|Matsuda Ryuki - M Rifqi F.|Počet gamů v zápasu 21.5|Více než 21.5,2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,,,ITF Tennis & Flashscore turnajová data Bali
+2026-12-24|Collignon K. - Abibsi M.A.|Handicap gamů v zápasu 2.5|Abibsi M.A. (-2.5),2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,stredni,,,ITF Monastir profily a H2H statistiky
+2026-12-24|Ironi Modiin - Hap.Ramat Gan|Počet gólů v zápasu 3|Více než 3,2026-12-24,fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,,,Izraelský fotbalový svaz a statistiky State Cupu
+2026-12-24|Nižněkamsk - AK Bars Kazaň|Vítěz zápasu do rozhodnutí|AK Bars Kazaň,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,3,Oficiální web KHL.ru a klubové soupisky
+2026-12-24|Magnitogorsk - Omsk|Omsk: počet gólů do rozhodnutí 2.5|Více než 2.5,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,4,2,KHL.ru zápasové statistiky a přehled H2H
+2026-12-24|Incheon City - Doosan|Součet gólů v zápasu|Sudý,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League)
+2026-12-24|Hanam City - SK Hawks|Součet gólů v zápasu|Sudý,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore"
+2026-12-24|Hrekh Iurii - Slozka Viktor|Handicap bodů v zápasu|Hrekh Iurii -4.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Lipeiko Oleksandr - Karpenko Oleh|Počet bodů v 1. setu 18.5|Méně než 18.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
+2026-12-24|Fakel Novy Urengoy - Kemerovo|Počet bodů v zápasu 184.5|+ 184.5,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy
+2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Počet bodů v zápasu 177.5|+ 177.5,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky
+2026-12-24|Tzms Tula - Tyumen|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,
+2026-12-24|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,
+2026-12-24|Melbourne Renegades - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Hobart Hurricanes,2026-12-24,kriket,NEOVERENO,,,,,,,,,
+"2026-12-24|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ne",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog"
+2026-12-24|Zero Tenacity - Legends|Počet map v zápasu 2.5|Více než 2.5,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,
+2026-12-24|Shanghai - Dynamo Moskva|Počet gólů do rozhodnutí 2.5|Více než 2.5,2026-12-24,hokej,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,KHL / Sofascore
+2026-12-24|Petrojet - Future|Počet gólů v zápasu 4.5|Méně než 4.5,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,Sofascore / Flashscore
+2026-12-24|Hapoel Acre FC - Mac.Ahi Nazareth|Počet gólů v zápasu 1|Více než 1,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,TotalCorner / SoccerVital
+2026-12-24|Hap.Azor - Maccabi Ironi Kiryat Gat|Počet gólů v zápasu 1|Více než 1,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,AiScore / Flashscore
+2026-12-24|Al Ittihad Al Sakandary - Zed FC|Počet gólů v 1. poločasu 2|Méně než 2,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,5,6,Flashscore / Sofascore
+2026-12-24|Ceramica Cleopatra - AL Ahly SC (EGY)|Počet gólů v zápasu 0.5|Více než 0.5,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,Flashscore / FotMob
