@@ -34,5 +34,30 @@
   "chybi": [
    "Leuven"
   ]
+ },
+ {
+  "turnaj": "1. Anglie",
+  "home": "Man.United",
+  "away": "Nottingham",
+  "kod_ligy": "E0",
+  "chybi": [
+   "Nottingham"
+  ]
+ },
+ {
+  "turnaj": "1. Belgie",
+  "home": "Anderlecht",
+  "away": "Truidense",
+  "kod_ligy": "B1",
+  "chybi": [
+   "Truidense"
+  ]
+ },
+ {
+  "turnaj": "Liga Mistrů - Asie",
+  "home": "Al Nassr",
+  "away": "Al Wasl",
+  "kod_ligy": null,
+  "chybi": []
  }
 ]
