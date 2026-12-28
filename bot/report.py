@@ -119,6 +119,8 @@ def _analyza_html(an):
     if fak: o.append(f"<ul>{fak}</ul>")
     if an.get("pro"): o.append("<p><b>Pro:</b></p><ul>" + "".join(f"<li>{_e(x)}</li>" for x in an["pro"]) + "</ul>")
     if an.get("proti"): o.append("<p><b>Proti / riziko:</b></p><ul>" + "".join(f"<li>{_e(x)}</li>" for x in an["proti"]) + "</ul>")
+    ab = (an.get("kontext") or {}).get("absence")
+    if isinstance(ab, list) and ab: o.append("<p class='mut'><b>Absence:</b> " + _e("; ".join(str(x) for x in ab[:8])) + "</p>")
     if an.get("riziko"): o.append(f"<p class='mut'>Hlavní riziko: {_e(an['riziko'])}</p>")
     return "".join(o)
 

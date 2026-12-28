@@ -7,7 +7,7 @@ import sys
 
 CESTA = pathlib.Path(__file__).resolve().parent.parent / "data" / "kontext.csv"
 POLE = ["id", "datum", "sport", "verdikt", "duvera_gemini", "zraneni_vyber", "zraneni_soupere", "zmena_na_lavicce",
-        "motivace_vyber", "motivace_soupere", "pozice_vyber", "pozice_soupere", "zdroj"]
+        "motivace_vyber", "motivace_soupere", "pozice_vyber", "pozice_soupere", "zdroj", "absence"]
 ZNAKY = ["verdikt", "zraneni_vyber", "zraneni_soupere", "zmena_na_lavicce", "motivace_vyber", "motivace_soupere"]
 
 
@@ -19,7 +19,8 @@ def _radek(i, datum, n):
             "zraneni_soupere": k.get("zraneni_soupere") or "", "zmena_na_lavicce": k.get("zmena_na_lavicce") or "",
             "motivace_vyber": k.get("motivace_vyber") or "", "motivace_soupere": k.get("motivace_soupere") or "",
             "pozice_vyber": k.get("pozice_vyber") or "", "pozice_soupere": k.get("pozice_soupere") or "",
-            "zdroj": str(k.get("zdroj") or "")[:120]}
+            "zdroj": str(k.get("zdroj") or "")[:120],
+            "absence": " | ".join(str(x)[:60] for x in (k.get("absence") or [])[:8]) if isinstance(k.get("absence"), list) else ""}
 
 
 def nacti():

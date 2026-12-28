@@ -181,13 +181,17 @@ def _prompt_univ(polozky):
         "zjevně jiný zápas než v nabídce), OK když fakta sedí, NEJISTE když chybí klíčové informace.\n"
         "- 'duvera_gemini': celé číslo 1-10, jak moc ověřená fakta podporují výběr (1 = fakta proti / nic neověřeno, 10 = vše sedí).\n"
         "- 'kontext': strukturovaně a přesně podle povolených hodnot (nic nevymýšlej; 'nikdo' u zranění smíš napsat JEN když ti zdroj výslovně uvádí soupisku či seznam absencí a nikdo z hráčů v něm nechybí, jinak vždy 'neznamo'; stejně 'ne' u zmeny_na_lavicce jen s důkazem); slouží k tomu, aby se bot později učil z výsledků.\n"
-        "- 'pro' a 'proti': 2-4 konkrétní věty (max 160 znaků).\n\n"
+        "- 'pro' a 'proti': 2-4 konkrétní věty (max 160 znaků).\n"
+        "- ABSENCE: u každého zápasu NEJDŘÍV dohledej aktuální absence a nejisté starty obou týmů (Livesport, web klubu či ligy, zpravodajství) "
+        "a vypiš je do kontext.absence; chybí-li klíčový hráč (hlavní střelec, centr, brankář, hlavní obránce, u NFL quarterback) nebo víc "
+        "hráčů základní sestavy, uveď to v riziku a zahrň do důvěry. Nenašel-li jsi seznam absencí, napiš 'neznamo', nikdy ne 'nikdo'.\n\n"
         'Odpověz POUZE čistým JSON bez Markdownu:\n'
         '{"vysledky":[{"id":"<id>","verdikt":"OK|VETO|NEJISTE","duvod":"max 160 znaků","text":"rozbor 6-10 vět",'
         '"duvera_gemini":6,"pro":["..."],"proti":["..."],"riziko":"hlavní riziko v jedné větě",'
         '"kontext":{"zraneni_vyber":"nikdo|klicovy_chybi|vice_klicovych|neznamo","zraneni_soupere":"nikdo|klicovy_chybi|vice_klicovych|neznamo",'
         '"zmena_na_lavicce":"ano|ne|neznamo","motivace_vyber":"vysoka|stredni|nizka|neznamo","motivace_soupere":"vysoka|stredni|nizka|neznamo",'
-        '"pozice_vyber":"číslo místa v tabulce nebo prázdné","pozice_soupere":"číslo nebo prázdné","zdroj":"krátce odkud"}}]}\n\n'
+        '"pozice_vyber":"číslo místa v tabulce nebo prázdné","pozice_soupere":"číslo nebo prázdné","zdroj":"krátce odkud",'
+        '"absence":["Příjmení – tým – důvod (zranění/reprezentace/trest), max 8 nejdůležitějších"]}}]}\n\n'
         "SÁZKY:\n" + json.dumps(polozky, ensure_ascii=False)
     )
 
@@ -198,6 +202,24 @@ def _zaklad_univ(c):
                     "Kontextová fakta (forma, sestavy, zranění, program) nebyla ověřena.",
             "pro": [f"Tržní pravděpodobnost {c['p'] * 100:.0f} % při kurzu {c['kurz']}."], "proti": ["Fakta o zápase nebyla ověřena."],
             "riziko": "Nezjištěná sestava a zranění."}
+
+
+def uprav_podle_absenci(a):
+    """Absence klíčových hráčů snižují důvěru: klíčový hráč chybí -> max 6, více klíčových -> max 5; verdikt OK s více absencemi
+    u vybraného týmu přejde na NEJISTE. Bez uvedených absencí se nic nemění (neznámo != nikdo)."""
+    k = a.get("kontext") or {}
+    zr = [k.get("zraneni_vyber"), k.get("zraneni_soupere")]
+    try:
+        d = int(a.get("duvera_gemini"))
+    except (TypeError, ValueError):
+        return a
+    strop = 5 if "vice_klicovych" in zr else 6 if "klicovy_chybi" in zr else 10
+    if d > strop:
+        a["duvera_gemini"] = strop
+        a["absence_upravila_duveru"] = d
+    if k.get("zraneni_vyber") == "vice_klicovych" and a.get("verdikt") == "OK":
+        a["verdikt"] = "NEJISTE"
+    return a
 
 
 def rozsir_univ(univ, cfg, vola_gemini=None, davka=6, vlaken=3):
@@ -264,7 +286,7 @@ def rozsir_univ(univ, cfg, vola_gemini=None, davka=6, vlaken=3):
                 data = json.loads(text[text.find("{"): text.rfind("}") + 1])
                 for v in data.get("vysledky", []):
                     if v.get("id") in vysl and v.get("verdikt") in VERDIKTY:
-                        vysl[v["id"]] = {**v, "verdikt": v["verdikt"]}
+                        vysl[v["id"]] = uprav_podle_absenci({**v, "verdikt": v["verdikt"]})
                         for c in k_overeni:
                             if c["zapas"] == v["id"]: cache[_klic_cache(c)] = vysl[v["id"]]
             except (ValueError, TypeError) as e:
