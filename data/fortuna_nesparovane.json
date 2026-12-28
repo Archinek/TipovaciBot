@@ -1,36 +1,38 @@
 [
  {
-  "turnaj": "1. Anglie",
-  "home": "Man.United",
-  "away": "Nottingham",
-  "kod_ligy": "E0",
-  "chybi": [
-   "Nottingham"
-  ]
- },
- {
-  "turnaj": "1. Belgie",
-  "home": "Anderlecht",
-  "away": "Truidense",
-  "kod_ligy": "B1",
-  "chybi": [
-   "Truidense"
-  ]
- },
- {
-  "turnaj": "Liga Mistrů - Asie",
-  "home": "Al Nassr",
-  "away": "Al Wasl",
-  "kod_ligy": null,
-  "chybi": []
- },
- {
   "turnaj": "1. Portugalsko",
   "home": "Maritimo Madeira",
   "away": "SC Braga",
   "kod_ligy": "P1",
   "chybi": [
    "SC Braga"
+  ]
+ },
+ {
+  "turnaj": "1. Portugalsko",
+  "home": "SL Benfica",
+  "away": "Sporting CP",
+  "kod_ligy": "P1",
+  "chybi": [
+   "Sporting CP"
+  ]
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Swansea",
+  "away": "Q.P.R.",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Q.P.R."
+  ]
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Watford",
+  "away": "Wolverhampton",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Wolverhampton"
   ]
  }
 ]
