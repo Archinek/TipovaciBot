@@ -218,3 +218,17 @@ kapital:                      # doporučené vklady podle vlastního kapitálu (
 pyramida:                     # postup bota v Pyramidě (simulace podle pravidel Tipsportu nad zalogovanými tikety kol 1–10)
   od: 2026-11-20              # simulace počítá jen dny od tohoto data (dřívější tikety kvůli chybějícím výsledkům neodpovídaly)
   soubezne: 1                 # kolik Pyramid se hraje najednou (Tipsport dovoluje až 5; paralelní Pyramidy hrají stejné tikety)
+
+kombinator:                   # Kombinátor (KOM): návrh tiketu jen z tipů s ověřením OK; v reportu jen ve vhodný den (bot/kombinator.py)
+  zapnuto: true
+  min_duvera_gemini: 7        # důvěra rozboru po úpravě podle absencí
+  min_kandidatu: 8            # aspoň tolik tipů OK z různých zápasů
+  min_silnych: 4              # z nich aspoň tolik s p >= silne_p
+  silne_p: 0.60
+  tipsport_srazka: 0.12       # odhad Tipsport kurzu z kurzu Fortuny
+  min_skupin: 4
+  max_skupin: 7               # Tipsport dovoluje 2–15 skupin; vklad roste jako 2^N
+  jednotka_kc: 10             # vklad na jednu kombinaci (doporučení)
+  min_ev: -0.12               # kombinátor nemá kladnou očekávanou hodnotu; vhodný den = nejméně nevýhodný návrh
+  min_p_navrat: 0.30          # pravděpodobnost, že tiket vrátí aspoň celý vklad
+  max_p_nic: 0.10             # pravděpodobnost nulové výplaty

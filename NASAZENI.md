@@ -98,3 +98,14 @@ Shrnutí celé relace na domácím PC (HP EliteBook 840 G5).
 - [ ] Napojit `analyzy.csv`, `detaily.csv` a `vysledky.csv` z OneDrive/`data/tipsport_rucne` do bot/tipsport.py (vyhodnocení analytiků a vedlejších trhů).
 - [x] tools/tipsport_sber.py je **vyřazen z používání** (volá `/rest` API z automatizovaného prohlížeče = přesně to, co Tipsport blokuje a co se neobchází). Sběr zůstává v naplánovaných úlohách v prohlížeči Claude na domácím PC. Skript v repozitáři jen jako historie, nespouštět.
 - [ ] Po prvním ostrém běhu 7. 12.: ověřit formát `vysledky.csv`, `vysledky_zavody.csv`, `analyzy.csv`, `detaily.csv` a napsat vyhodnocení 1X2 / analytiků v bot/tipsport.py přímo z těchto CSV (z `data/tipsport_rucne/<datum>/`), ne z Release snímků.
+
+## Kombinátor (KOM), nasazeno 29. 12. 2026
+- **Modul** `bot/kombinator.py`; konfigurace `kombinator:` v `sporty.yaml`; evidence `data/kombinator.csv`; testy `tests/test_kombinator.py`.
+- **Vstup**: jen tipy s ověřením **OK** (Gemini) z hlavní nabídky (1.30/1.50/1.80) a z „nejjistější dne“, důvěra rozboru po úpravě podle absencí ≥ 7, jedna noha na zápas, bez handicapů a slabých sportů (šipky, dota2, bandy, bojové sporty, esporty).
+- **Skupiny**: noha s odhadem Tipsport kurzu ≥ 1.25 je samostatná skupina, nižší se párují (AKO, musí vyjít obě), max. 2 nohy na sport. Hledá se nejlepší podmnožina 4–7 skupin a nejnižší počet skupin v kombinaci (kmin) s vkladem 1 jednotka na každou kombinaci.
+- **Matematika** (ověřeno na tiketu Tipsportu): vklad 1 na všechny kombinace → výplata Π(1+kurz vyšlých skupin) − 1; při vkladu jen na kombinace po ≥ kmin skupinách Σ e_j. Rozpis chyb se počítá přesně ze všech 2^N výsledků. Maximální čistá výhra 10 mil. Kč (Herní plán § 8), skupin 2–15, příležitostí max. 60 (nápověda Tipsportu), vklad roste jako 2^N − 1 (15 skupin = 32 767 Kč při 1 Kč na kombinaci).
+- **Vhodný den**: aspoň 8 tipů OK z různých zápasů (4 s p ≥ 60 %), a nejlepší návrh má návratnost ≥ −12 %, pravděpodobnost návratu vkladu ≥ 30 % a nulové výplaty ≤ 10 %. V takový den je pruh „DNES JE VHODNÝ DEN PRO KOMBINÁTOR“ na rozcestníku a stránce Tipsport, sekce Kombinátor (skupiny, vklady, rozpis chyb) a řádek ve WhatsApp. Jinak jen krátká poznámka v sekci proč ne.
+- **Poctivé upozornění**: každá noha má záporný očekávaný výnos (marže), kombinátor jen mění rozložení rizika. Na datech z 26.–28. 12. vychází nejlepší návrh s návratností kolem −10 % a vrací vklad jen při bezchybném průchodu (~32 %). Evidence ukáže, jestli se skutečnost shoduje s očekáváním.
+- **Vyhodnocení**: `kombinator.vyhodnot()` při ranním běhu doplní výsledek navržených tiketů z `data/nohy.csv` (počet chyb, výplata, návratnost). Sázku vkládá uživatel sám.
+- [ ] Po ~30 vyhodnocených návrzích porovnat skutečnou návratnost s očekávanou a podle toho upravit prahy (`min_ev`, `min_p_navrat`) a odhad `tipsport_srazka`.
+- [ ] Volitelně: konstanty (jistá noha opakovaná ve všech kombinacích), nelineární rozdělení vkladů mezi typy kombinací.

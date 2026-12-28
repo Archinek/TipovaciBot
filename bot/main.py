@@ -468,6 +468,16 @@ def morning(api=None, veto_fn=None, wa_fn=None, ted=None, force=False):
     except Exception as e:
         _log(f"⚠️ Tikety selhaly: {type(e).__name__}: {e}")
 
+    kom = None
+    try:                                                              # Kombinátor (KOM): jen z tipů s ověřením OK; upozornění v reportu jen ve vhodný den
+        from . import kombinator, vyhodnoceni as _vh
+        kombinator.vyhodnot(_vh.nacti())
+        kom = kombinator.navrhni(univ, jist, cfg)
+        kombinator.zaloguj(datum, kom)
+        _log(f"🎰 Kombinátor: {'VHODNÝ DEN' if kom['vhodny'] else 'dnes nevhodný'} ({kom['kandidatu']} tipů OK). {kom['duvod']}")
+    except Exception as e:
+        _log(f"⚠️ Kombinátor selhal: {type(e).__name__}: {e}")
+
     try:
         from . import vyhodnoceni
         _log(f"🗂️ Sázky ze všech sportů: +{vyhodnoceni.zaloguj(datum, univ, tik, jist, vd=[report._z_fort(f) | {"sport": f.get("sport") or ""} for f in report.vyber_value_drop(fort, cfg)], fild=[report._z_fort(f) | {"sport": f.get("sport") or ""} for f in report.vyber_fild(fort, cfg)])} nových do evidence.")
@@ -490,16 +500,16 @@ def morning(api=None, veto_fn=None, wa_fn=None, ted=None, force=False):
         _log(f"⚠️ Přehled učení selhal: {type(e).__name__}: {e}")
     try:                                                   # vstupy reportu pro příkaz "report" (přegenerování bez nového běhu bota)
         (config.DATA / f"report_vstupy_{datum}.json").write_text(json.dumps(
-            {"picks": picks, "vyrazene": vyrazene, "vcera": vcera, "dopl": dopl, "kalib": kalib, "fort": fort, "univ": univ, "tik": tik, "jist": jist, "log_text": log_text},
+            {"picks": picks, "vyrazene": vyrazene, "vcera": vcera, "dopl": dopl, "kalib": kalib, "fort": fort, "univ": univ, "tik": tik, "jist": jist, "log_text": log_text, "kom": kom},
             ensure_ascii=False, default=str), encoding="utf-8")
     except Exception as e:
         _log(f"⚠️ Vstupy reportu se nepodařilo uložit: {type(e).__name__}: {e}")
-    sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl, kalib, fort, univ, tik, jist, uceni, log_text)
+    sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl, kalib, fort, univ, tik, jist, uceni, log_text, kom=kom)
     cesta_picks.write_text(json.dumps(
-        {"datum": datum, "picks": picks, "vyrazene": vyrazene, "vcera": vcera, "doplnkove": dopl, "fortuna": fort, "univ": univ, "jistoty": jist},
+        {"datum": datum, "picks": picks, "vyrazene": vyrazene, "vcera": vcera, "doplnkove": dopl, "fortuna": fort, "univ": univ, "jistoty": jist, "kombinator": kom},
         ensure_ascii=False, indent=2), encoding="utf-8")
 
-    text = report.wa_ranni(datum, picks, vcera, config.pages_reports_url(), nast["zona"], dopl=dopl, fort=fort, log_text=log_text, univ=univ, tik=tik, jist=jist)
+    text = report.wa_ranni(datum, picks, vcera, config.pages_reports_url(), nast["zona"], dopl=dopl, fort=fort, log_text=log_text, univ=univ, tik=tik, jist=jist, kom=kom)
     if config.env("ODLOZIT_WA") == "1":                              # workflow pošle zprávu až po uložení dat a zveřejnění reportu (příkaz poslat_wa)
         (config.ROOT / "wa_cekajici.txt").write_text(text, encoding="utf-8")
         _log("📨 WhatsApp zpráva odložena: odešle se po zveřejnění reportu.")
@@ -508,7 +518,7 @@ def morning(api=None, veto_fn=None, wa_fn=None, ted=None, force=False):
     return {"picks": picks, "vyrazene": vyrazene, "celkem": celkem}
 
 
-def sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl=None, kalib=None, fort=None, univ=None, tik=None, jist=None, uceni=None, model_text=""):
+def sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl=None, kalib=None, fort=None, univ=None, tik=None, jist=None, uceni=None, model_text="", kom=None):
     config.DOCS.mkdir(parents=True, exist_ok=True)
     (config.DOCS / "reports").mkdir(exist_ok=True)
     (config.DOCS / ".nojekyll").touch()
@@ -518,7 +528,7 @@ def sestav_vystupy(datum, picks, vyrazene, vcera, rows, cfg, nast, dopl=None, ka
     for pripona, cast in (("", "uvod"), ("_fortuna", "fortuna"), ("_tipsport", "tipsport"), ("_uceni", "uceni")):
         (config.DOCS / "reports" / f"{datum}{pripona}.html").write_text(
             report.sestav_report(datum, picks, vyrazene, vcera, {"vše": celkem, **podle_tieru}, nast["zona"],
-                                 dopl=dopl, kalib=kalib, fort=fort, univ=univ, tik=tik, jist=jist, cfg=cfg, uceni=uceni, model_text=model_text, cast=cast),
+                                 dopl=dopl, kalib=kalib, fort=fort, univ=univ, tik=tik, jist=jist, cfg=cfg, uceni=uceni, model_text=model_text, cast=cast, kom=kom),
             encoding="utf-8")
 
     doporuceni = {}
@@ -579,7 +589,7 @@ def resend():
         return
     d = json.loads(p.read_text(encoding="utf-8"))
     ok = report.posli_wa(report.wa_ranni(d["datum"], d["picks"], d.get("vcera", ""),
-                                         config.pages_reports_url(), nast["zona"], dopl=d.get("doplnkove")))
+                                         config.pages_reports_url(), nast["zona"], dopl=d.get("doplnkove"), kom=d.get("kombinator")))
     _log("📨 WhatsApp: odesláno." if ok else "⚠️ WhatsApp se nepodařilo odeslat (chybí údaje nebo Green API vrátilo chybu).")
 
 
@@ -640,7 +650,14 @@ def main(argv):
                 overeni.oznac(seznam, uceni["segmenty"])
         except Exception as e:
             _log(f"⚠️ Přehled učení selhal: {type(e).__name__}: {e}")
-        sestav_vystupy(datum, v["picks"], v["vyrazene"], v["vcera"], store.nacti(), cfg, nast, v["dopl"], v["kalib"], v["fort"], v["univ"], v["tik"], v["jist"], uceni, v["log_text"])
+        kom = v.get("kom")
+        if kom is None:                                   # starší vstupy bez kombinátoru: dopočítá se z uložených tipů
+            try:
+                from . import kombinator
+                kom = kombinator.navrhni(v["univ"], v["jist"], cfg)
+            except Exception as e:
+                _log(f"⚠️ Kombinátor selhal: {type(e).__name__}: {e}")
+        sestav_vystupy(datum, v["picks"], v["vyrazene"], v["vcera"], store.nacti(), cfg, nast, v["dopl"], v["kalib"], v["fort"], v["univ"], v["tik"], v["jist"], uceni, v["log_text"], kom=kom)
         _log(f"🔄 Report {datum} přegenerován z uložených vstupů.")
     elif cmd == "poslat_wa":
         poslat_wa_po_zverejneni()

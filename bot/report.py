@@ -205,6 +205,67 @@ def _tab_pyramida(tik, zona):
         r.append(f"<h3>Kolo {k['kolo']} <span class='mut'>(min. kurz {k['prah']:.2f})</span></h3>" + _tabulka_tiketu(k["tiket"], zona, "Hlavní tiket") + _tabulka_tiketu(k.get("alt"), zona, "Alternativa (jiné zápasy)"))
     return "".join(r)
 
+def _kczk(x):
+    return f"{x:,.0f}".replace(",", " ")
+
+
+def kom_banner(kom):
+    """Výrazný pruh jen ve dnech, kdy je kombinátor vhodný."""
+    if not kom or not kom.get("vhodny"):
+        return ""
+    t = kom["tiket"]
+    return (f"<div class='box' style='border-left:6px solid #2e9d57;background:#eaf7ee'><b>🎰 DNES JE VHODNÝ DEN PRO KOMBINÁTOR</b> "
+            f"<span class='mut'>({t['skupin']} skupin, vklad od {_kczk(t['cena_kc'])} Kč; <a href='#kom'>návrh tiketu</a>)</span></div>")
+
+
+def _kom_html(kom, zona):
+    if not kom:
+        return ""
+    t = kom.get("tiket")
+    if not kom.get("vhodny"):
+        d = _e(kom.get("duvod") or "")
+        return f"<h2 id='kom'>🎰 Kombinátor (KOM)</h2><p class='mut'>Dnes není vhodný den: {d}</p>"
+    r = ["<h2 id='kom'>🎰 Kombinátor (KOM): DNES JE VHODNÝ DEN</h2>",
+         f"<p><b>{_e(kom['duvod'])}</b></p>",
+         "<p class='mut'>Návrh je jen z tipů s ověřením <b>OK</b> (bez handicapů a slabých sportů, bez klíčových absencí). Kombinátor nezvyšuje očekávaný výnos: každá noha má o marži horší kurz, "
+         "mění se jen rozložení rizika. Sázku vkládáš sám na Tipsportu (typ KOM, Maxikombi).</p>"]
+    skup = ["<div class='w'><table><tr><th>Skupina</th><th>Zápas</th><th>Tip</th><th>Kurz Fortuna → odhad Tipsport</th><th>p</th></tr>"]
+    for g in t["skupiny"]:
+        n = len(g["nohy"])
+        for i, x in enumerate(g["nohy"]):
+            kg = f"<td rowspan='{n}'><b>{g['pismeno']}</b><br><span class='mut'>kurz {g['o']:.2f}, p {g['p'] * 100:.0f} %</span></td>" if i == 0 else ""
+            cas = _cas(x["start"], zona) if x.get("start") else ""
+            skup.append(f"<tr>{kg}<td>{_e(x['zapas'])}<br><span class='mut'>{_e(x.get('liga') or '')} · {cas}</span></td><td>{_e(x['vyber'] or x['trh'])}</td>"
+                        f"<td>{x['kurz_fortuna']:.2f} → {x['kurz_tipsport']:.2f}</td><td>{x['p'] * 100:.0f} %</td></tr>")
+    skup.append("</table></div>")
+    r.append("".join(skup))
+    j = t["jednotka_kc"]
+    typy = ", ".join(f"{x['pocet']}× kombinace po {x['k']} {'skupině' if x['k'] == 1 else 'skupinách'}" for x in t["typy"])
+    r.append(f"<p><b>Vklady:</b> {_kczk(j)} Kč na každou kombinaci ({typy}). Celkový vklad <b>{_kczk(t['cena_kc'])} Kč</b>, nejvyšší výplata <b>{_kczk(t['max_vyplata'])} Kč</b> "
+             f"(všechny skupiny vyjdou, pravděpodobnost {t['p_vse'] * 100:.0f} %). Částku lze vynásobit, výplaty rostou stejně. Maximální čistá výhra na Tipsportu je 10 mil. Kč.</p>")
+    rows = "".join(f"<tr><td>{x['chyb']}</td><td>{x['p'] * 100:.0f} %</td><td>{_kczk(x['min']) if round(x['min']) == round(x['max']) else _kczk(x['min']) + ' – ' + _kczk(x['max'])} Kč</td>"
+                   f"<td>{'zisk' if x['min'] >= t['cena_kc'] else ('vrácení vkladu až zisk' if x['max'] >= t['cena_kc'] else 'ztráta')}</td></tr>" for x in t["rozpis_chyb"])
+    r.append(f"<details open><summary><b>Rozpis možných chyb</b> (stejně jako na tiketu Tipsportu)</summary><div class='w'><table><tr><th>Chyb</th><th>Pravděpodobnost</th><th>Výplata</th><th>Výsledek</th></tr>{rows}</table></div></details>")
+    try:
+        from . import kombinator
+        s = kombinator.souhrn()
+        if s["navrzeno"]:
+            v = s["vhodne"]
+            r.append(f"<p class='mut'>Evidence: navrženo {s['navrzeno']} tiketů, vyhodnoceno {s['vse']['n']}"
+                     + (f", ve vhodné dny průměrná návratnost {v['navratnost'] * 100:+.0f} % (očekáváno {v['ocekavano'] * 100:+.0f} %)" if v["n"] else "") + ".</p>")
+    except Exception:
+        pass
+    return "".join(r)
+
+
+def _wa_kom(kom):
+    if not kom or not kom.get("vhodny"):
+        return []
+    t = kom["tiket"]
+    return ["", f"🎰 *DNES JE VHODNÝ DEN PRO KOMBINÁTOR*: {t['skupin']} skupin, vklad {t['cena_kc']:.0f} Kč při {t['jednotka_kc']:.0f} Kč na kombinaci, "
+                f"vrátí vklad s pravděpodobností {t['p_navrat'] * 100:.0f} %. Detail v reportu (Tipsport)."]
+
+
 def _wa_tikety(tik, zona):
     from . import tikety
     if not tik: return []
@@ -354,9 +415,10 @@ def _dosad_cas(text, zona):
     return re.sub(r"\{CAS:([^}]*)\}", lambda m: _cas(m.group(1), zona), text)
 
 
-def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=None, fort=None, univ=None, tik=None, jist=None, cfg=None, uceni=None, model_text="", cast="vse"):
+def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=None, fort=None, univ=None, tik=None, jist=None, cfg=None, uceni=None, model_text="", cast="vse", kom=None):
     """cast: 'uvod' = jen rozcestník kanceláří, 'fortuna' / 'tipsport' = samostatná stránka kanceláře, 'vse' = vše v jednom souboru s přepínačem."""
     vc = f"<div class='box'><b>Včera:</b> {_e(vcera)}</div>" if vcera else ""
+    kom_b, kom_h = kom_banner(kom), _kom_html(kom, zona)
     univ = vyber_tip130(univ, zona, cfg)
     vd, fild = vyber_value_drop(fort, cfg), vyber_fild(fort, cfg)
     h2h = ("<p><b>H2H (srovnání knih):</b></p>" + _tab_picks(picks, zona)) if picks else ""
@@ -373,11 +435,11 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
     i_tip, i_jist, i_den = (prehled.index(f"<h2 id='{k}'>") for k in ("tip", "jist", "den"))
     tip_f = prehled[i_tip:i_jist].replace("<h2 id='tip'>🛡️ 3) Tipsport od kurzu 1.30, 1.50 a 1.80 (z celé nabídky)</h2>", "<h2 id='tipf'>🛡️ Modelová nabídka od kurzu 1.30, 1.50 a 1.80 (celá nabídka Fortuny)</h2>", 1)
     pr_fort = prehled[:i_tip] + tip_f + prehled[i_jist:i_den]                 # Fortuna: value drop, Fildův tip, nejjistější dne
-    pr_ts = prehled[i_tip:i_jist] + prehled[i_den:]                   # Tipsport (kde se sází): pásma 1.30+, denní tiket
+    pr_ts = kom_h + prehled[i_tip:i_jist] + prehled[i_den:]                   # Tipsport (kde se sází): pásma 1.30+, denní tiket
     kap = kapital.sekce(kapital.kandidati(univ, jist, [_z_fort(f) for f in vd + fild]), cfg)
     sekce = [("fort", f) for f in vd + fild] + [("univ", c) for c in (univ or [])] + [("univ", c) for c in (jist or [])]
     nav = ("<nav><a href='#vcera'>Včera</a><a href='#tipf'>Od 1.30 / 1.50 / 1.80</a><a href='#vd'>Value drop</a><a href='#fild'>Fildův tip</a><a href='#jist'>Nejjistější</a><a href='#predf'>Prediktory</a></nav>")
-    nav_ts = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#tip'>Tipsport 1.30+</a><a href='#den'>Denní tiket</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a><a href='#ts'>Nabídka a budíky</a></nav>")
+    nav_ts = ("<nav><a href='#vcera'>Včera</a><a href='#kap'>Kapitál</a><a href='#kom'>Kombinátor</a><a href='#tip'>Tipsport 1.30+</a><a href='#den'>Denní tiket</a><a href='#pyrp'>Postup Pyramidy</a><a href='#pyr'>Pyramida</a><a href='#ts'>Nabídka a budíky</a></nav>")
     kpi = ("<div class='kpi'>" + "".join(f"<div><b>{n}</b><span>{t}</span></div>" for n, t in (
         (len(vd), "Value drop"), (len(fild), "Fildův tip"), (len(univ or []), "Tipsport 1.30+"), (len(jist or []), "Nejjistější dne"),
         (len({c["zapas"] for _, c in sekce if c.get("analyza")}), "rozborů zápasů"))) + "</div>")
@@ -391,7 +453,7 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
     hlava = f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}{report_prehled.TRIDENI_CSS}</style></head>"
     if cast == "uvod":
         return (hlava + f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1><p class='mut'>Vyber sázkovou kancelář.</p>"
-                f"{_rozcestnik(uceni, cfg, datum)}{vc}</div></body></html>")
+                f"{kom_b}{_rozcestnik(uceni, cfg, datum)}{vc}</div></body></html>")
     if cast in ("fortuna", "tipsport", "uceni"):
         zpet = f"<a href='{datum}.html'>⬅ Rozcestník</a> · <a href='../index.html'>Archiv</a>"
         if cast == "fortuna":
@@ -399,13 +461,13 @@ def sestav_report(datum, picks, vyrazene, vcera, celkem, zona, dopl=None, kalib=
         elif cast == "uceni":
             obsah = f"<h1>📈 Učení bota · {datum}</h1>{dalsi_u}"
         else:
-            obsah = (f"<h1>🟦 Tipsport · {datum}</h1>{nav_ts}{report_prehled.pyramida_stav(uceni)}{report_prehled.vcera(uceni, 'tipsport')}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}"
+            obsah = (f"<h1>🟦 Tipsport · {datum}</h1>{kom_b}{nav_ts}{report_prehled.pyramida_stav(uceni)}{report_prehled.vcera(uceni, 'tipsport')}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}"
                      f"<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}")
         return hlava + f"<body><div class='c'>{zpet}{obsah}</div>{report_prehled.SCRIPT}{report_prehled.TRIDENI_JS}</body></html>"
     return (f"<!DOCTYPE html><html lang='cs'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>TIPOVACI_BOT</title><style>{CSS}{report_prehled.CSS}{report_prehled.TRIDENI_CSS}</style></head>"
             f"<body><div class='c'><a href='../index.html'>⬅ Archiv</a><h1>Ranní report {datum}</h1>{_rozcestnik(uceni, cfg)}"
             f"<div class='panel on' data-k='fortuna'>{vc}{nav}{report_prehled.horni(uceni)}{report_prehled.vcera(uceni, 'fortuna')}<h2 id='fortuna'>🟧 Fortuna: tipy a učení</h2>{pr_fort}{dalsi_f}{dalsi_u}</div>"
-            f"<div class='panel' data-k='tipsport'>{nav_ts}{report_prehled.pyramida_stav(uceni)}{report_prehled.vcera(uceni, 'tipsport')}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}</div></div>"
+            f"<div class='panel' data-k='tipsport'>{kom_b}{nav_ts}{report_prehled.pyramida_stav(uceni)}{report_prehled.vcera(uceni, 'tipsport')}{kap}{pr_ts}<h2 id='pyrp'>🔺 Postup v Pyramidě</h2>{report_prehled.pyramida_postup(uceni)}<h2 id='pyr'>🔺 Pyramida: tiket pro každé kolo</h2>{_tab_pyramida(tik, zona)}{ts_sekce}</div></div>"
             f"{report_prehled.SCRIPT}{report_prehled.TRIDENI_JS}{_PANELY_JS}</body></html>")
 
 
@@ -553,11 +615,12 @@ def _wa_fortuna(fort, max_zapasu=4):
         if an.get("riziko"): r.append(f"   ⚠️ {an['riziko'][:140]}")
     return r
 
-def wa_ranni(datum, picks, vcera, url, zona, max_radku=6, dopl=None, fort=None, log_text="", univ=None, tik=None, jist=None):
+def wa_ranni(datum, picks, vcera, url, zona, max_radku=6, dopl=None, fort=None, log_text="", univ=None, tik=None, jist=None, kom=None):
     """WhatsApp: jen nadpis a odkaz na report (celý text je moc dlouhý)."""
     t = [f"🤖 *TIPOVACI_BOT | {datum}*"]
     if url: t += ["", f"📊 Dnešní report: {url}/reports/{datum}.html"]
     else: t += ["", "📊 Report je na GitHub Pages."]
+    t += _wa_kom(kom)
     return "\n".join(t)
 
 def posli_wa(text):
