@@ -180,7 +180,7 @@ def _prompt_univ(polozky):
         "- verdikt: VETO jen při potvrzeném tvrdém faktu proti sázce (klíčový hráč chybí, zápas odložen/zrušen, odstoupení, "
         "zjevně jiný zápas než v nabídce), OK když fakta sedí, NEJISTE když chybí klíčové informace.\n"
         "- 'duvera_gemini': celé číslo 1-10, jak moc ověřená fakta podporují výběr (1 = fakta proti / nic neověřeno, 10 = vše sedí).\n"
-        "- 'kontext': strukturovaně a přesně podle povolených hodnot (nic nevymýšlej, co nenajdeš, dej 'neznamo'); slouží k tomu, aby se bot později učil z výsledků.\n"
+        "- 'kontext': strukturovaně a přesně podle povolených hodnot (nic nevymýšlej; 'nikdo' u zranění smíš napsat JEN když ti zdroj výslovně uvádí soupisku či seznam absencí a nikdo z hráčů v něm nechybí, jinak vždy 'neznamo'; stejně 'ne' u zmeny_na_lavicce jen s důkazem); slouží k tomu, aby se bot později učil z výsledků.\n"
         "- 'pro' a 'proti': 2-4 konkrétní věty (max 160 znaků).\n\n"
         'Odpověz POUZE čistým JSON bez Markdownu:\n'
         '{"vysledky":[{"id":"<id>","verdikt":"OK|VETO|NEJISTE","duvod":"max 160 znaků","text":"rozbor 6-10 vět",'
