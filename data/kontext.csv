@@ -1,640 +1,746 @@
-id,datum,sport,verdikt,duvera_gemini,zraneni_vyber,zraneni_soupere,zmena_na_lavicce,motivace_vyber,motivace_soupere,pozice_vyber,pozice_soupere,zdroj
-2026-12-23|Curych - Biel|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-23,hokej,OK,8,neznamo,neznamo,ano,vysoka,vysoka,1,14,National League a klubové statistiky
-2026-12-23|Ambri - Davos|Počet gólů do rozhodnutí 4.5|Více než 4.5,2026-12-23,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,4,12,SIHF a sport.ch
-2026-12-23|Lausanne - Ajoie|Vítěz zápasu do rozhodnutí|Lausanne,2026-12-23,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,9,National League / Planete Hockey
-2026-12-23|TVB Stuttgart - Balingen Weilstetten|Výsledek zápasu bez remízy|TVB Stuttgart,2026-12-23,hazena,OK,8,neznamo,neznamo,ne,vysoka,vysoka,11,18,Daikin HBL a klubový web TVB Stuttgart
-2026-12-23|Philadelphia - Houston|Výsledek zápasu|Houston,2026-12-23,americky-fotbal,OK,8,nikdo,vice_klicovych,ne,stredni,nizka,,,Field Level Media a oficiální NFL injury report
-2026-12-23|Melsungen - RN Löwen|Výsledek zápasu bez remízy|Melsungen,2026-12-23,hazena,NEOVERENO,,,,,,,,,
-2026-12-23|Arka Gdynia - Bydgoszcz|Výsledek zápasu|Arka Gdynia,2026-12-23,basketbal,NEOVERENO,,,,,,,,,
-2026-12-23|Al Ahli Saudi - Al Nassr|Počet gólů v zápasu 4|Méně než 4,2026-12-23,fotbal,NEOVERENO,,,,,,,,,
-2026-12-23|Hiroshima - Gamba Osaka|Počet gólů v 1. poločasu 0.5|Více než 0.5,2026-12-23,fotbal,NEOVERENO,,,,,,,,,
-2026-12-23|Zamalek SC - Talaea El Gaish|Počet gólů v 1. poločasu 1.5|Méně než 1.5,2026-12-23,fotbal,NEOVERENO,,,,,,,,,
-2026-12-23|Cholet - Hapoel Holon|Vítěz zápasu (včetně prodloužení)|Cholet,2026-12-23,basketbal,NEOVERENO,,,,,,,,,
-2026-12-23|Bnei Herzliya - Joventut Badalona|Vítěz zápasu (včetně prodloužení)|Joventut Badalona,2026-12-23,basketbal,NEOVERENO,,,,,,,,,
-2026-12-23|Washington Wizards - Cleveland Cavaliers|Vítěz zápasu (včetně prodloužení)|Cleveland Cavaliers,2026-12-23,basketbal,NEOVERENO,,,,,,,,,
-2026-12-23|Alloa Athletic - East Fife|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-23,fotbal,NEOVERENO,,,,,,,,,
-2026-12-23|Joyce R. - Kumar N.|Kumar N.: počet 180 v zápasu 2.5|Méně než 2.5,2026-12-23,sipky,NEOVERENO,,,,,,,,,
-2026-12-23|Springer N. - Arihara R.|Počet 180 v zápasu 8.5|Méně než 8.5,2026-12-23,sipky,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,30,,"The Stats Zone, Sofascore Darts"
-2026-12-23|Minchanka - Omichka VK 2016|Handicap setů v zápasu -1.5|Omichka VK 2016 +1.5,2026-12-23,volejbal,NEOVERENO,,,,,,,,,
-"2026-12-23|Paul, Jake - Doumbe, Cedric|Počet kol 4.5|Více než 4.5",2026-12-23,box-1,NEOVERENO,,,,,,,,,
-2026-12-23|Woodhouse L. - Leung M.L.|Vítěz 1. setu|Woodhouse L.,2026-12-23,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,neznamo,neznamo,"PDC Darts, Flashscore"
-2026-12-23|Smith Raymond - Soutar A.|Smith Raymond: počet 180 v zápasu 3.5|Více než 3.5,2026-12-23,sipky,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,56,158,"Flashscore Darts, PDC"
-2026-12-23|Waremme - Aalst|Vítěz zápasu|Aalst,2026-12-23,volejbal,NEOVERENO,,,,,,,,,
-2026-12-23|Hodkin S. - Weir P.|Weir P.: vyhraje alespoň set|Ano,2026-12-23,tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Uni Opole - MKS Kalisz|Vítěz zápasu|Uni Opole,2026-12-23,volejbal,NEOVERENO,,,,,,,,,
-2026-12-23|Fire Flux eSports - NAVI Junior|Handicap map v zápasu|Fire Flux eSports +1.5,2026-12-23,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-23|Minden - Dormagen|Výsledek 1. poločasu bez remízy|Minden,2026-12-23,hazena,NEOVERENO,,,,,,,,,
-2026-12-23|Din.Krasnodar - Kaliningrad|Handicap setů v zápasu -1.5|Kaliningrad +1.5,2026-12-23,volejbal,NEOVERENO,,,,,,,,,
-2026-12-23|Wong I. - Baraniakova E.|Vítěz zápasu|Wong I.,2026-12-23,tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Lemgo - Bietigheim|Výsledek 2. poločasu bez remízy|Lemgo,2026-12-23,hazena,NEOVERENO,,,,,,,,,
-2026-12-23|Romanova U. - Snigireva A.|Vítěz zápasu|Snigireva A.,2026-12-23,tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Mura M. - Chetverikov R.|Vítěz zápasu|Mura M.,2026-12-23,tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Chvojka P. - Mandrysz F.|Vítěz zápasu|Chvojka P.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Strnad J. - Cernik J.|Vítěz zápasu|Cernik J.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,
-"2026-12-23|Hiruta, Mizuki - Silva, Stephanie|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-23,box-1,NEOVERENO,,,,,,,,,
-2026-12-23|Zero Tenacity - MODUS|Vítěz zápasu|MODUS,2026-12-23,esport-dota2,NEOVERENO,,,,,,,,,
-"2026-12-23|Thibeault, Tammara - Watpool, Melinda|Počet kol 8.5|Více než 8.5",2026-12-23,box-1,NEOVERENO,,,,,,,,,
-2026-12-23|Air Force Falcons - UT San Antonio Roadrunners|Výsledek 1. poločasu|Air Force Falcons,2026-12-23,americky-fotbal,NEOVERENO,,,,,,,,,
-"2026-12-23|Cameron, Chantelle - Mayer, Mikaela|Zápas|Cameron, Chantelle",2026-12-23,box-1,NEOVERENO,,,,,,,,,
-2026-12-23|Kanak Adam - Coufal O.|Vítěz zápasu|Kanak Adam,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Navedla M. - Szotek D.|Vítěz zápasu|Navedla M.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-23|LA Clippers - Golden State Warriors|Handicap (včetně prodloužení) 9.5|LA Clippers (+9.5),2026-12-23,basketbal,OK,7,vice_klicovych,vice_klicovych,ne,stredni,vysoka,14,10,Covers / theScore
-2026-12-23|Phoenix Suns - Indiana Pacers|Počet bodů (včetně prodloužení) 218.5|Více než 218.5,2026-12-23,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,11,11,Covers / TSN
-2026-12-23|Olympiakos - AEK Atheny|Zois Antonios Karargyris (nebo jeho náhradník) počet faulů|2+,2026-12-23,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,3,"Super League Greece, Futbol24, Sofascore"
-2026-12-23|München - Schwenninger|Handicap do rozhodnutí -2.5|Schwenninger (+2.5),2026-12-23,hokej,OK,7,nikdo,nikdo,ne,stredni,vysoka,10,5,Penny DEL / Flashscore
-2026-12-23|Nürnberg - Frankfurt|Počet gólů v zápasu 6|Méně než 6,2026-12-23,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,9,Penny DEL / Sofascore
-2026-12-23|Maccabi Ironi Kiryat Malakhi - Ironi Tiberias|Výsledek zápasu|Ironi Tiberias,2026-12-23,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,Sofascore / AiScore
-2026-12-23|Flensburg Handewitt - Bergischer|Bergischer počet gólů v zápasu 30.5|Méně než 30.5,2026-12-23,hazena,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,16,3,"HBL, Flashscore, Tipstop"
-2026-12-23|Caen - Cesson Rennes|Cesson Rennes počet gólů v zápasu 29.5|Více než 29.5,2026-12-23,hazena,OK,8,nikdo,nikdo,ne,vysoka,vysoka,10,8,"LNH Daikin StarLigue, Eurosport, Vitibet"
-2026-12-23|Van Gerwen M. - Barry K.|Handicap setů v zápasu|Van Gerwen M. -1.5,2026-12-23,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,3,54,"PDC Darts, Flashscore"
-2026-12-23|Suwon Hyundai Hillstate - IBK Altos|Vítěz 1. setu|IBK Altos,2026-12-23,volejbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,3,4,"KOVO V-League, Naver Sports, Flashscore"
-2026-12-23|Woodhouse L. - Leung M.L.|Bude 180 v 1. legu 1. setu|Ne,2026-12-23,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,neznamo,neznamo,"PDC Darts, Flashscore"
-2026-12-23|Luneburg - Berlin Volleys|Vítěz 1. setu|Berlin Volleys,2026-12-23,volejbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,2,"Volleyball Bundesliga, CEV, Tipstop"
-2026-12-23|Fire Flux eSports - NAVI Junior|Handicap kol v 4. mapě|Fire Flux eSports +2.5,2026-12-23,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-23|Jones R. - Robert N.|Handicap setů v zápasu -1.5|Jones R. (-1.5),2026-12-23,tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Pallegar A. - Dugardin R.|Handicap setů v zápasu 1.5|Dugardin R. (-1.5),2026-12-23,tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Rek A.M. - Prochazka M.|Vítěz zápasu|Prochazka M.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Kosacky A. - Brozek M.|Vítěz zápasu|Kosacky A.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,
-"2026-12-23|Thibeault, Tammara - Watpool, Melinda|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-23,box-1,NEOVERENO,,,,,,,,,
-2026-12-23|New Mexico Lobos - Liberty Flames|Vítěz zápasu včetně prodloužení|Liberty Flames,2026-12-23,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-23|Philadelphia - Houston|Počet bodů včetně prodloužení 40.5|Méně než 40.5,2026-12-23,americky-fotbal,OK,8,nikdo,vice_klicovych,ne,stredni,nizka,,,Field Level Media a oficiální NFL injury report
-2026-12-23|Zero Tenacity - MODUS|Počet map v zápasu 2.5|Méně než 2.5,2026-12-23,esport-dota2,NEOVERENO,,,,,,,,,
-"2026-12-23|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-23,box-1,NEOVERENO,,,,,,,,,
-2026-12-23|Adelaide Strikers - Sydney Thunder|Vítěz zápasu do rozhodnutí|Adelaide Strikers,2026-12-23,kriket,NEOVERENO,,,,,,,,,
-2026-12-23|Vodnik - Volga Ulyanovsk|Počet gólů v zápasu 7.5|Více než 7.5,2026-12-23,bandy,NEOVERENO,,,,,,,,,
-2026-12-23|Sibselmash - Yenisei|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-23,bandy,NEOVERENO,,,,,,,,,
-2026-12-23|Sacramento Kings - Dallas Mavericks|Počet bodů (včetně prodloužení) 227.5|Méně než 227.5,2026-12-23,basketbal,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,neznamo,neznamo,NBA Injury Report / NBC Sports
-2026-12-23|LA Lakers - Denver Nuggets|Počet bodů (včetně prodloužení) 232.5|Více než 232.5,2026-12-23,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,neznamo,RealGM / NBA CMS / Heavy Sports
-2026-12-23|Lausanne - Ajoie|Který tým dá 1. gól v 1. třetině|Lausanne,2026-12-23,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,9,National League / Planete Hockey
-2026-12-23|Shanghai - Dynamo Moskva|Výsledek zápasu|Dynamo Moskva,2026-12-23,hokej,OK,7,nikdo,nikdo,ne,vysoka,stredni,neznamo,neznamo,KHL.ru / Sofascore
-2026-12-23|Jacksonville State Gamecocks - Louisiana Lafayette Ragin Cajuns|Výsledek 1. poločasu|Louisiana Lafayette Ragin Cajuns,2026-12-23,americky-fotbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,stredni,neznamo,neznamo,CBS Sports / FLM Preview
-2026-12-23|Cangas - Nava|Výsledek 2. poločasu|Cangas,2026-12-23,hazena,OK,6,nikdo,nikdo,ano,vysoka,vysoka,15,16,La Voz de Galicia / Liga Asobal
-2026-12-23|Arbroath - Inverness CT|Výsledek zápasu|Inverness CT,2026-12-23,fotbal,OK,6,klicovy_chybi,neznamo,ne,vysoka,stredni,5,7,"SPFL, Football Whispers, Sofascore"
-2026-12-23|Smith Raymond - Soutar A.|Vítěz zápasu|Soutar A.,2026-12-23,sipky,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,56,158,"Flashscore Darts, PDC"
-2026-12-23|Hanam City - Chungnam Sports|Součet gólů v zápasu|Sudý,2026-12-23,hazena,OK,5,neznamo,neznamo,ne,vysoka,stredni,,,"Handball H-League Korea, AiScore"
-2026-12-23|Springer N. - Arihara R.|Počet 180 v zápasu 6.5|Více než 6.5,2026-12-23,sipky,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,30,,"The Stats Zone, Sofascore Darts"
-2026-12-23|Olympiakos - AEK Atheny|Počet gólů v 1. poločasu 1|Více než 1,2026-12-23,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,3,"Super League Greece, Futbol24, Sofascore"
-2026-12-23|Pawlak L. - Zyryanova A.|Vítěz zápasu|Zyryanova A.,2026-12-23,tenis,OK,6,nikdo,nikdo,neznamo,vysoka,vysoka,837,971,"ITF Tennis, CoreTennis, Sofascore"
-2026-12-23|Soetebier J. - Stepanov D.|Vítěz zápasu|Stepanov D.,2026-12-23,tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Melbourne Renegades - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Melbourne Renegades,2026-12-23,kriket,NEOVERENO,,,,,,,,,
-2026-12-23|Ugra Jugorsk - Iraero Irkutsk|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-23,futsal,NEOVERENO,,,,,,,,,
-2026-12-23|New Mexico Lobos - Liberty Flames|Počet bodů včetně prodloužení 43.5|Více než 43.5,2026-12-23,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-23|BKS Bydgoszcz - MKS Bedzin|Vítěz 1. setu|MKS Bedzin,2026-12-23,volejbal,NEOVERENO,,,,,,,,,
-2026-12-23|Lechia Tomaszow Mazowiecki - KPS Siedlce|Handicap setů v zápasu -1.5|Lechia Tomaszow Mazowiecki -1.5,2026-12-23,volejbal,NEOVERENO,,,,,,,,,
-2026-12-23|Cernik J. - Smesny M.|Vítěz zápasu|Smesny M.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Cupec D. - Cernik J.|Vítěz zápasu|Cernik J.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-23|Fire Flux eSports - NAVI Junior|Vítěz 1. kola v 5. mapě|Fire Flux eSports,2026-12-23,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-23|Kazan - Dyn.Moskva|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-23,bandy,NEOVERENO,,,,,,,,,
-2026-12-23|Tzms Tula - Tyumen|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-23,futsal,NEOVERENO,,,,,,,,,
-2026-12-23|Sayany Khakassia Abakan - Kuzbass|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-23,bandy,NEOVERENO,,,,,,,,,
-2026-12-23|Adelaide Strikers - Sydney Thunder|Vítěz zápasu do rozhodnutí|Sydney Thunder,2026-12-23,kriket,NEOVERENO,,,,,,,,,
-2026-12-23|Zero Tenacity - MODUS|Handicap map v zápasu|MODUS -1.5,2026-12-23,esport-dota2,NEOVERENO,,,,,,,,,
-"2026-12-23|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ne",2026-12-23,box-1,NEOVERENO,,,,,,,,,
-2026-12-23|Köln - Augsburg|Handicap do rozhodnutí -4.5|Augsburg (+4.5),2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,7,6,"Eishockey.net, haie.de"
-2026-12-23|Tenerife - Frankfurt|Vítěz zápasu (včetně prodloužení)|Tenerife,2026-12-23,basketbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,1,5,"Euroleague Media, Sofascore"
-2026-12-23|Krefeld - Wolfsburg|Handicap do rozhodnutí -3.5|Wolfsburg (+3.5),2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,12,13,"DEL.org, Tipsterio"
-2026-12-23|Bremerhaven - Ingolstadt|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-23,hokej,OK,9,nikdo,vice_klicovych,ne,vysoka,vysoka,3,7,"Sportschau, Tipstop"
-2026-12-23|Langnau - Lugano|Lugano počet gólů v zápasu 0.5|Více než 0.5,2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,8,5,"Flashscore, scltigers.ch"
-2026-12-23|Iserlohn - Eisbären Berlín|Handicap v zápasu -2.5|Eisbären Berlín (+2.5),2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,2,11,"Eisbaeren.de, iserlohn-roosters.de"
-2026-12-24|Gaziantep FK - Balikesirspor|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"Flashscore, Oddspedia"
-2026-12-24|Ceramica Cleopatra - AL Ahly SC (EGY)|Počet gólů v zápasu 1.5|Více než 1.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,4,2,"Flashscore, Forebet, FotMob"
-2026-12-24|Ironi Modiin - Hap.Ramat Gan|Počet gólů v zápasu 4|Méně než 4,2026-12-24,fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,,,Izraelský fotbalový svaz a statistiky State Cupu
-2026-12-24|Maccabi Ironi Kiryat Malakhi - Ironi Tiberias|Maccabi Ironi Kiryat Malakhi počet gólů 1.5|Méně než 1.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,stredni,vysoka,,,"Sofascore, Flashscore"
-"2026-12-24|Paul, Jake - Doumbe, Cedric|Počet kol 4.5|Více než 4.5",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog"
-2026-12-24|Magnitogorsk - Omsk|Omsk počet gólů v zápasu 1.5|Více než 1.5,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,4,2,KHL.ru zápasové statistiky a přehled H2H
-2026-12-24|Minnesota Timberwolves - Oklahoma City Thunder|Minnesota Timberwolves vyhraje oba poločasy|Ne,2026-12-24,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,6,1,"NBA.com, ESPN"
-2026-12-24|Sibirskie Snaipery U20 - JHC Molot  U20|Sibirskie Snaipery U20: počet gólů v zápasu 5.5|Méně než 5.5,2026-12-24,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,9,3,"MHL.khl.ru, EliteProspects"
-2026-12-24|Olimpiya Kirovo-Chepetsk - CSK VVS Samara|CSK VVS Samara počet gólů v zápasu 2.5|Méně než 2.5,2026-12-24,hokej,OK,7,neznamo,neznamo,ne,stredni,stredni,33,28,"VHLru.ru, Flashscore"
-2026-12-24|HC Magnitka Magnitogorsk - Dinamo Petrohrad|Počet gólů do rozhodnutí 5.5|Méně než 5.5,2026-12-24,hokej,OK,7,neznamo,neznamo,ne,vysoka,vysoka,14,9,"VHLru.ru, Flashscore"
-2026-12-24|Beijing Royal Fighters - Qingdao|Vítěz zápasu (včetně prodloužení)|Beijing Royal Fighters,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,9,"CBA League, Sofascore"
-2026-12-24|Hanam City - SK Hawks|Výsledek 1. poločasu bez remízy|SK Hawks,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore"
-2026-12-24|Philadelphia - Houston|Výsledek zápasu|Houston,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR"
-2026-12-24|Chicago - Green Bay|Počet bodů v 1. čtvrtině 6.5|Více než 6.5,2026-12-24,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-24|Seattle - LA Rams|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-24,americky-fotbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,3,2,Fox Sports / NFL.com
-2026-12-24|Denver - Buffalo|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-24,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-24|Hebei - Dalian Wenti|Vítěz zápasu (včetně prodloužení)|Hebei,2026-12-24,basketbal,NEOVERENO,,,,,,,,,
-2026-12-24|New York Knicks - San Antonio Spurs|San Antonio Spurs vyhraje oba poločasy|Ne,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP"
-2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Vítěz zápasu|Incheon Heunkung Pink,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky
-2026-12-24|Hrekh Iurii - Slozka Viktor|Handicap bodů v 1. setu|Slozka Viktor +3.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Vantuch T. - Foltynek J.|Vítěz zápasu|Vantuch T.,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Foltynek J. - Zigmund Daniel|Vítěz zápasu|Foltynek J.,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Incheon City - Doosan|Výsledek 1. poločasu bez remízy|Incheon City,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League)
-2026-12-24|Kartseva A. / Zyryanova A. - Soke D. / Turkmen D.|Vítěz zápasu|Soke D. / Turkmen D.,2026-12-24,tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Jones R. - Zick S.|Vítěz 1. setu|Jones R.,2026-12-24,tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Omarkhanov A. - Dugardin R.|Handicap setů v zápasu -1.5|Dugardin R. (+1.5),2026-12-24,tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Lipeiko Oleksandr - Karpenko Oleh|Počet bodů v 1. setu 19.5|Méně než 19.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-24|KB Star - Daejeon Bluefangs|Počet setů v zápasu 4.5|Méně než 4.5,2026-12-24,volejbal,NEOVERENO,,,,,,,,,
-2026-12-24|Zero Tenacity - Legends|Handicap map v zápasu|Legends +1.5,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-24|Sabalenka A. - Osaka N.|Vítěz zápasu|Sabalenka A.,2026-12-24,tenis,NEOVERENO,,,,,,,,,
-2026-12-24|New York Knicks - San Antonio Spurs|Vítěz zápasu (včetně prodloužení)|San Antonio Spurs,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP"
-2026-12-24|Golden State Warriors - Denver Nuggets|Počet bodů (včetně prodloužení) 242.5|Méně než 242.5,2026-12-24,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NBA.com / ESPN
-2026-12-24|Philadelphia - Houston|Výsledek 1. poločasu|Houston,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR"
-2026-12-24|Fakel Novy Urengoy - Kemerovo|Počet setů v zápasu 4.5|Méně než 4.5,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy
-2026-12-24|Young27 - LUNTIKI|Vítěz zápasu|LUNTIKI,2026-12-24,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-24|Seattle - LA Rams|Handicap v 1. poločasu|LA Rams +5.5,2026-12-24,americky-fotbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,3,2,Fox Sports / NFL.com
-2026-12-24|Mac.Netanya - Hap.Kfar Saba|Počet gólů v zápasu 4|Méně než 4,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,IFA / Flashscore
-2026-12-24|Al Ittihad Al Sakandary - Zed FC|Počet gólů v 1. poločasu 1|Méně než 1,2026-12-24,fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,5,Sofascore / Flashscore
-2026-12-24|Shanghai - Dynamo Moskva|Počet gólů do rozhodnutí 4.5|Více než 4.5,2026-12-24,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,3,KHL oficiální zápasová data a H2H statistiky
-2026-12-24|Nižněkamsk - AK Bars Kazaň|Handicap v zápasu -0.5|AK Bars Kazaň (+0.5),2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,3,Oficiální web KHL.ru a klubové soupisky
-2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Vítěz 1. setu|Incheon Heunkung Pink,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky
-2026-12-24|Neterda R. - Martin J.|Vítěz zápasu|Neterda R.,2026-12-24,stolni-tenis,OK,7,neznamo,neznamo,neznamo,stredni,stredni,,,TT Cup oficiální statistiky a H2H databáze
-2026-12-24|Fakel Novy Urengoy - Kemerovo|Vítěz zápasu|Kemerovo,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy
-2026-12-24|Derco M. - Kolek D.|Vítěz zápasu|Kolek D.,2026-12-24,stolni-tenis,OK,7,neznamo,neznamo,neznamo,stredni,stredni,,,Czech Liga Pro zápasová databáze
-2026-12-24|Garnevska V. - Snigireva A.|Vítěz zápasu|Snigireva A.,2026-12-24,tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Collignon K. - Abibsi M.A.|Vítěz zápasu|Abibsi M.A.,2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,stredni,,,ITF Monastir profily a H2H statistiky
-2026-12-24|Zero Tenacity - Legends|Vítěz zápasu|Zero Tenacity,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,
-"2026-12-24|Thibeault, Tammara - Watpool, Melinda|Počet kol 8.5|Více než 8.5",2026-12-24,box-1,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,4,"BoxRec, CBC Sports, Max Boxing"
-2026-12-24|Hanam City - SK Hawks|Poločas s nejvyšším počtem gólů|2,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore"
-2026-12-24|Incheon City - Doosan|Poločas s nejvyšším počtem gólů|2,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League)
-2026-12-24|N.Generacija - Norilsky Nickel|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,
-2026-12-24|KPRF Moskva - Kristall|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,
-"2026-12-24|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog"
-2026-12-24|Melbourne Renegades - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Melbourne Renegades,2026-12-24,kriket,NEOVERENO,,,,,,,,,
-2026-12-24|New York Knicks - San Antonio Spurs|Počet bodů (včetně prodloužení) 213.5|Více než 213.5,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP"
-2026-12-24|LA Lakers - Philadelphia 76ers|Handicap (včetně prodloužení) -4.5|Philadelphia 76ers (+4.5),2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,3,2,"NBA.com, Covers, Bet365"
-2026-12-24|UNLV Rebels - San Diego State Aztecs|Výsledek 1. poločasu|UNLV Rebels,2026-12-24,americky-fotbal,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,"OG.com Hawai'i Bowl Preview, Sportsgambler"
-2026-12-24|Philadelphia - Houston|Houston počet bodů v zápasu včetně prodloužení 21.5|Méně než 21.5,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR"
-2026-12-24|Hap.Azor - Maccabi Ironi Kiryat Gat|Každý z týmů dá gól v zápasu|Ano,2026-12-24,fotbal,NEJISTE,5,neznamo,neznamo,neznamo,vysoka,vysoka,,,"Flashscore, Sofascore, footballdatabase.eu"
-"2026-12-24|Thibeault, Tammara - Watpool, Melinda|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-24,box-1,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,4,"BoxRec, CBC Sports, Max Boxing"
-2026-12-24|Matsuda Ryuki - M Rifqi F.|Počet gamů v zápasu 21.5|Více než 21.5,2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,,,ITF Tennis & Flashscore turnajová data Bali
-2026-12-24|Collignon K. - Abibsi M.A.|Handicap gamů v zápasu 2.5|Abibsi M.A. (-2.5),2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,stredni,,,ITF Monastir profily a H2H statistiky
-2026-12-24|Ironi Modiin - Hap.Ramat Gan|Počet gólů v zápasu 3|Více než 3,2026-12-24,fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,,,Izraelský fotbalový svaz a statistiky State Cupu
-2026-12-24|Nižněkamsk - AK Bars Kazaň|Vítěz zápasu do rozhodnutí|AK Bars Kazaň,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,3,Oficiální web KHL.ru a klubové soupisky
-2026-12-24|Magnitogorsk - Omsk|Omsk: počet gólů do rozhodnutí 2.5|Více než 2.5,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,4,2,KHL.ru zápasové statistiky a přehled H2H
-2026-12-24|Incheon City - Doosan|Součet gólů v zápasu|Sudý,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League)
-2026-12-24|Hanam City - SK Hawks|Součet gólů v zápasu|Sudý,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore"
-2026-12-24|Hrekh Iurii - Slozka Viktor|Handicap bodů v zápasu|Hrekh Iurii -4.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Lipeiko Oleksandr - Karpenko Oleh|Počet bodů v 1. setu 18.5|Méně než 18.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-24|Fakel Novy Urengoy - Kemerovo|Počet bodů v zápasu 184.5|+ 184.5,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy
-2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Počet bodů v zápasu 177.5|+ 177.5,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky
-2026-12-24|Tzms Tula - Tyumen|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,
-2026-12-24|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,
-2026-12-24|Melbourne Renegades - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Hobart Hurricanes,2026-12-24,kriket,NEOVERENO,,,,,,,,,
-"2026-12-24|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ne",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog"
-2026-12-24|Zero Tenacity - Legends|Počet map v zápasu 2.5|Více než 2.5,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-24|Shanghai - Dynamo Moskva|Počet gólů do rozhodnutí 2.5|Více než 2.5,2026-12-24,hokej,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,KHL / Sofascore
-2026-12-24|Petrojet - Future|Počet gólů v zápasu 4.5|Méně než 4.5,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,Sofascore / Flashscore
-2026-12-24|Hapoel Acre FC - Mac.Ahi Nazareth|Počet gólů v zápasu 1|Více než 1,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,TotalCorner / SoccerVital
-2026-12-24|Hap.Azor - Maccabi Ironi Kiryat Gat|Počet gólů v zápasu 1|Více než 1,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,AiScore / Flashscore
-2026-12-24|Al Ittihad Al Sakandary - Zed FC|Počet gólů v 1. poločasu 2|Méně než 2,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,5,6,Flashscore / Sofascore
-2026-12-24|Ceramica Cleopatra - AL Ahly SC (EGY)|Počet gólů v zápasu 0.5|Více než 0.5,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,Flashscore / FotMob
-2026-12-25|Ipswich - Brentford|Počet gólů v zápasu 4|Méně než 4,2026-12-25,fotbal,OK,8,nikdo,nikdo,ano,vysoka,vysoka,19,6,WhoScored a tiskové zprávy Premier League
-2026-12-25|Hull - Liverpool|Počet gólů v zápasu 4|Méně než 4,2026-12-25,fotbal,OK,8,vice_klicovych,nikdo,ne,vysoka,vysoka,9,4,This Is Anfield a Sports Illustrated
-2026-12-25|Preston - Derby|Počet gólů v zápasu 1.5|Více než 1.5,2026-12-25,fotbal,OK,7,vice_klicovych,nikdo,ne,vysoka,vysoka,24,21,Forebet a EFL Championship statistiky
-2026-12-25|Cardiff - Millwall|Počet gólů v zápasu 4.5|Méně než 4.5,2026-12-25,fotbal,OK,9,nikdo,klicovy_chybi,ne,stredni,stredni,16,18,Sports Mole a EFL match preview
-2026-12-25|Carolina Hurricanes - Pittsburgh Penguins|Vítěz zápasu do rozhodnutí|Carolina Hurricanes,2026-12-25,hokej,OK,9,nikdo,nikdo,ne,vysoka,stredni,1,11,NHL.com Gamecenter oficiální statistiky
-2026-12-25|Minnesota Wild - Winnipeg Jets|Počet gólů do rozhodnutí 7.5|Méně než 7.5,2026-12-25,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,3,4,NHL.com a CBS Sports Game Recap
-2026-12-25|Montreal Canadiens - Toronto Maple Leafs|Počet gólů do rozhodnutí 7.5|Méně než 7.5,2026-12-25,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,9,16,NHL.com / CBS Sports
-2026-12-25|San Jose Sharks - Vegas Golden Knights|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-25,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,8,3,Covers.com / NHL.com
-2026-12-25|Indianapolis - Cincinnati|Výsledek zápasu|Cincinnati,2026-12-25,americky-fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NFL injury reports a PFT Week 16
-2026-12-25|Minnesota - Washington|Počet bodů v 1. čtvrtině 4.5|Více než 4.5,2026-12-25,americky-fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,6,10,NFL.com / Vikings Media
-2026-12-25|Golden State Warriors - Denver Nuggets|Handicap (včetně prodloužení) 12.5|Golden State Warriors (+12.5),2026-12-25,basketbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,8,6,"NBA Injury Report, Squawka"
-2026-12-25|Yellow Submarine - 4Pirates|Handicap map v zápasu|Yellow Submarine -1.5,2026-12-25,esport-dota2,NEJISTE,5,neznamo,neznamo,ne,stredni,stredni,1,4,DLTV / GosuGamers
-2026-12-25|Parma Perm - MBA Moscow|Vítěz zápasu (včetně prodloužení)|Parma Perm,2026-12-25,basketbal,NEOVERENO,,,,,,,,,
-2026-12-25|Rostock - Braunschweig|Výsledek 1. čtvrtiny bez remízy|Rostock,2026-12-25,basketbal,NEOVERENO,,,,,,,,,
-2026-12-25|Minnesota Timberwolves - Oklahoma City Thunder|Handicap (včetně prodloužení) -11.5|Oklahoma City Thunder (+11.5),2026-12-25,basketbal,OK,7,klicovy_chybi,vice_klicovych,ne,vysoka,vysoka,4,8,"NBA Official Injury Report, iHeart Sports"
-2026-12-25|VC Wiesbaden - USC Munster|Handicap setů v zápasu 1.5|VC Wiesbaden +1.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,
-2026-12-25|Chicago - Green Bay|Počet bodů v 1. čtvrtině 6.5|Více než 6.5,2026-12-25,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-25|Rybakina E. - Sabalenka A.|Sabalenka A.: vyhraje alespoň set|Ano,2026-12-25,tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Himeji Victorina - Kurobe Aqua Fairies|Handicap setů v zápasu 1.5|Himeji Victorina +1.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,
-2026-12-25|Lublin - Warta Zawiercie|Počet setů v zápasu 3.5|Více než 3.5,2026-12-25,volejbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,3,PlusLiga 2026/27 reporty a tisk
-2026-12-25|Seattle - LA Rams|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-25,americky-fotbal,OK,6,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,2,3,"nfl.com, foxsports.com"
-2026-12-25|Matsuda Ryuki - Boogaard T.|Vítěz zápasu|Boogaard T.,2026-12-25,tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Blue Cats - Denso Airybees|Handicap setů v zápasu 1.5|Blue Cats +1.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,
-2026-12-25|Us Danylo - Slabyshev Vadym|Handicap bodů v 1. setu|Slabyshev Vadym +2.5,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Xtreme Gaming - Team Tidebound|Vítěz zápasu|Xtreme Gaming,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-25|Krupnik J. - Veliev A.|Vítěz zápasu|Veliev A.,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Vana L. - Ruzicka Jan|Vítěz zápasu|Ruzicka Jan,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Chmelicek M. - Neterda R.|Vítěz zápasu|Neterda R.,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Ospreys - Scarlets|Výsledek zápasu bez remízy|Ospreys,2026-12-25,rugby,NEOVERENO,,,,,,,,,
-2026-12-25|Venados de Mazatlan - Algodonerose Guasave|Počet bodů včetně extra inningů 11.5|Méně než 11.5,2026-12-25,baseball,NEOVERENO,,,,,,,,,
-2026-12-25|Cloud Rising - Resilience|Vítěz zápasu|Resilience,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-25|Sale Sharks - Gloucester|Vítěz zápasu do rozhodnutí|Sale Sharks,2026-12-25,rugby,NEOVERENO,,,,,,,,,
-2026-12-25|Mayos de Navojoa - Naranjeros de Hermosillo|Počet bodů včetně extra inningů 7.5|Více než 7.5,2026-12-25,baseball,OK,6,nikdo,nikdo,ne,vysoka,stredni,10,5,"lmp.mx, worldbaseballnews.com"
-2026-12-25|Caneros de Los Mochis - Tomateros de Culiacan|Počet bodů včetně extra inningů 7.5|Více než 7.5,2026-12-25,baseball,NEOVERENO,,,,,,,,,
-2026-12-25|Dragons - Cardiff Blues|Handicap v zápasu|Dragons +6.5,2026-12-25,rugby,NEOVERENO,,,,,,,,,
-2026-12-25|Saitama Wild Knights - Toyota Verblitz|Handicap v zápasu|Saitama Wild Knights -15.5,2026-12-25,rugby,NEOVERENO,,,,,,,,,
-2026-12-25|IK Sävehof - Alingsaas|Výsledek zápasu bez remízy|IK Sävehof,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,6,5,"everysport.com, handbollsligan.se"
-2026-12-25|Chang Alexander / Sasikumar M. - Matsuda R. / Taguchi R.|Vítěz zápasu|Chang Alexander / Sasikumar M.,2026-12-25,tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Vanersborg - Gripen Trollhattan|Výsledek zápasu|Gripen Trollhattan,2026-12-25,bandy,NEOVERENO,,,,,,,,,
-2026-12-25|Perth Scorchers - Melbourne Stars|Vítěz zápasu do rozhodnutí|Perth Scorchers,2026-12-25,kriket,NEOVERENO,,,,,,,,,
-2026-12-25|Golden State Warriors - Denver Nuggets|Handicap (včetně prodloužení) 9.5|Golden State Warriors (+9.5),2026-12-25,basketbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,8,6,"NBA Injury Report, Squawka"
-2026-12-25|Minnesota Timberwolves - Oklahoma City Thunder|Počet bodů (včetně prodloužení) 217.5|Více než 217.5,2026-12-25,basketbal,OK,7,klicovy_chybi,vice_klicovych,ne,vysoka,vysoka,4,8,"NBA Official Injury Report, iHeart Sports"
-2026-12-25|Nitra - Zvolen|Výsledek zápasu|Nitra,2026-12-25,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,9,"Sportnet.sk, LiveVysledky.sk"
-2026-12-25|Djurgaardens IF - Tellus|Výsledek zápasu|Tellus,2026-12-25,bandy,NEOVERENO,,,,,,,,,
-2026-12-25|Litvínov - Sparta Praha|Handicap do rozhodnutí 1.5|Litvínov (+1.5),2026-12-25,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,11,9,"Hokej.cz, HC Verva Litvínov"
-2026-12-25|Stoke - Wrexham|Počet gólů v zápasu 1.5|Více než 1.5,2026-12-25,fotbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,4,12,"FOX Sports, Soccerway"
-2026-12-25|Hammarby - IFK Skövde|Výsledek 1. poločasu bez remízy|Hammarby,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,8,Handbollsligan 2026 tabulka a data
-2026-12-25|St.Liege - St.Gilloise|Výsledek zápasu|St.Gilloise,2026-12-25,fotbal,OK,8,nikdo,nikdo,ne,stredni,vysoka,7,1,"BetMines, Sofascore"
-2026-12-25|Baba A. - Ito M.|Vítěz zápasu|Ito M.,2026-12-25,tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Auckland Aces - Northern Knights (NZ)|Vítěz zápasu do rozhodnutí|Northern Knights (NZ),2026-12-25,kriket,NEOVERENO,,,,,,,,,
-2026-12-25|Seattle - LA Rams|LA Rams počet touchdownů včetně prodloužení 1.5|Více než 1.5,2026-12-25,americky-fotbal,OK,6,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,2,3,"nfl.com, foxsports.com"
-2026-12-25|Indianapolis - Cincinnati|Handicap v 1. čtvrtině|Indianapolis +5.5,2026-12-25,americky-fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NFL injury reports a PFT Week 16
-2026-12-25|Hammarby - IFK Skövde|Výsledek zápasu|Hammarby,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,8,Handbollsligan 2026 tabulka a data
-2026-12-25|Lublin - Warta Zawiercie|Vítěz zápasu|Lublin,2026-12-25,volejbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,3,PlusLiga 2026/27 reporty a tisk
-2026-12-25|Astemo Rivale Ibaraki - Okayama Seagulls|Počet setů v zápasu 3.5|Více než 3.5,2026-12-25,volejbal,OK,7,neznamo,neznamo,ne,stredni,vysoka,,,SV.League Women Japan data
-2026-12-25|IK Sävehof - Alingsaas|IK Sävehof počet gólů v zápasu 31.5|Méně než 31.5,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,6,5,"everysport.com, handbollsligan.se"
-2026-12-25|Baba A. - Ito M.|Vítěz 1.setu|Ito M.,2026-12-25,tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Narukerä - Akilles|Výsledek zápasu|Narukerä,2026-12-25,bandy,NEOVERENO,,,,,,,,,
-2026-12-25|Sakamoto Hiiro - Maeda T.|Vítěz zápasu|Sakamoto Hiiro,2026-12-25,tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Ruzicka Jan - Chmelicek M.|Vítěz zápasu|Ruzicka Jan,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Zahradka Z. - Kulveit J.|Vítěz zápasu|Kulveit J.,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Venados de Mazatlan - Algodonerose Guasave|Vítěz zápasu včetně extra inningů|Algodonerose Guasave,2026-12-25,baseball,NEOVERENO,,,,,,,,,
-2026-12-25|Vaxjo - Storvreta|Výsledek zápasu|Storvreta,2026-12-25,florbal,NEOVERENO,,,,,,,,,
-2026-12-25|Mayos de Navojoa - Naranjeros de Hermosillo|Vítěz zápasu včetně extra inningů|Naranjeros de Hermosillo,2026-12-25,baseball,OK,6,nikdo,nikdo,ne,vysoka,stredni,10,5,"lmp.mx, worldbaseballnews.com"
-2026-12-25|Sydney Sixers - Brisbane Heat|Vítěz zápasu do rozhodnutí|Sydney Sixers,2026-12-25,kriket,NEOVERENO,,,,,,,,,
-2026-12-25|Xtreme Gaming - Team Tidebound|Počet map v zápasu 2.5|Méně než 2.5,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-25|Central Stags - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Central Stags,2026-12-25,kriket,NEOVERENO,,,,,,,,,
-2026-12-25|Stabaek IF - Roea|Počet gólů v zápasu 13.5|Více než 13.5,2026-12-25,bandy,NEOVERENO,,,,,,,,,
-2026-12-25|Cloud Rising - Resilience|Počet map v zápasu 2.5|Méně než 2.5,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-25|Suntory Sungoliath Tokyo - Kobe Steel|Vítěz zápasu do rozhodnutí|Kobe Steel,2026-12-25,rugby,NEOVERENO,,,,,,,,,
-2026-12-25|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-25,futsal,NEOVERENO,,,,,,,,,
-2026-12-25|Dragons - Cardiff Blues|Vítěz zápasu do rozhodnutí|Cardiff Blues,2026-12-25,rugby,NEOVERENO,,,,,,,,,
-2026-12-25|Boston Celtics - Miami Heat|Handicap (včetně prodloužení) -5.5|Boston Celtics (-5.5),2026-12-25,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,2,AP News / SI
-2026-12-25|New York Knicks - San Antonio Spurs|Handicap (včetně prodloužení) 6.5|New York Knicks (+6.5),2026-12-25,basketbal,OK,7,vice_klicovych,vice_klicovych,ano,vysoka,vysoka,7,1,San Antonio Express-News / SI
-2026-12-25|Newcastle - Man.City|Výsledek zápasu|Man.City,2026-12-25,fotbal,OK,6,klicovy_chybi,klicovy_chybi,ano,vysoka,vysoka,2,8,Sky Sports / beIN Sports
-2026-12-25|Fulham - Brighton|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-25,fotbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,,,SportyTrader / Premier League
-2026-12-25|Florida Panthers - Tampa Bay Lightning|Vítěz zápasu do rozhodnutí|Florida Panthers,2026-12-25,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,NHL.com / Associated Press
-2026-12-25|Los Angeles Kings - Utah Mammoth|Počet gólů do rozhodnutí 6|Více než 6,2026-12-25,hokej,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,,,AP News / NHL.com
-2026-12-25|UCF Knights - Minnesota Golden Gophers|Výsledek 1. poločasu|UCF Knights,2026-12-25,americky-fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,,,"gophersports.com, ucfknights.com"
-2026-12-25|Seattle - LA Rams|Počet bodů včetně prodloužení 39.5|Méně než 39.5,2026-12-25,americky-fotbal,OK,6,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,2,3,"nfl.com, foxsports.com"
-2026-12-25|Venados de Mazatlan - Algodonerose Guasave|Handicap včetně extra inningů 1.5|Venados de Mazatlan +1.5,2026-12-25,baseball,NEOVERENO,,,,,,,,,
-2026-12-25|IK Sävehof - Alingsaas|Handicap v zápasu -1.5|IK Sävehof -1.5,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,6,5,"everysport.com, handbollsligan.se"
-2026-12-25|Weber A. - Strombachs R.|Handicap gamů v zápasu 2.5|Strombachs R. (-2.5),2026-12-25,tenis,OK,7,nikdo,nikdo,ne,vysoka,vysoka,389,551,"itftennis.com, tennislive.co.uk"
-2026-12-25|Mayos de Navojoa - Naranjeros de Hermosillo|Handicap včetně extra inningů 1.5|Mayos de Navojoa +1.5,2026-12-25,baseball,OK,6,nikdo,nikdo,ne,vysoka,stredni,10,5,"lmp.mx, worldbaseballnews.com"
-2026-12-25|Hammarby - IFK Skövde|Poločas s nejvyšším počtem gólů|2,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,8,Handbollsligan 2026 tabulka a data
-2026-12-25|VC Wiesbaden - USC Munster|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,
-2026-12-25|Projekt Varšava - Rzeszow|Handicap bodů v zápasu -3.5|Projekt Varšava -3.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,
-2026-12-25|Us Danylo - Slabyshev Vadym|Handicap bodů v zápasu|Us Danylo +2.5,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Kolenic T. - Briza F.|Vítěz zápasu|Kolenic T.,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Saitama Wild Knights - Toyota Verblitz|Zápas: součet bodů|Sudý,2026-12-25,rugby,NEOVERENO,,,,,,,,,
-2026-12-25|Suntory Sungoliath Tokyo - Kobe Steel|Zápas: součet bodů|Sudý,2026-12-25,rugby,NEOVERENO,,,,,,,,,
-2026-12-25|Matsuda Ryuki - Boogaard T.|Handicap setů v zápasu 1.5|Matsuda Ryuki (+1.5),2026-12-25,tenis,NEOVERENO,,,,,,,,,
-2026-12-25|Visby IBK - Warberg|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-25,florbal,NEOVERENO,,,,,,,,,
-2026-12-25|Broberg Soderhamn - Sandvikens|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-25,bandy,NEOVERENO,,,,,,,,,
-2026-12-25|WP 35 - JPS|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-25,bandy,NEOVERENO,,,,,,,,,
-2026-12-25|Vaxjo - Storvreta|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-25,florbal,NEOVERENO,,,,,,,,,
-2026-12-25|Xtreme Gaming - Team Tidebound|Handicap map v zápasu|Xtreme Gaming -1.5,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-25|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-25,futsal,NEOVERENO,,,,,,,,,
-2026-12-25|Cloud Rising - Resilience|Handicap map v zápasu|Resilience -1.5,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-25|Central Stags - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Wellington Firebirds,2026-12-25,kriket,NEOVERENO,,,,,,,,,
-2026-12-25|Dubai - Bosna Royal|Vítěz zápasu (včetně prodloužení)|Dubai,2026-12-25,basketbal,OK,9,nikdo,nikdo,ne,vysoka,stredni,1,,"ABA League, Basketnews"
-2026-12-25|Seattle - LA Rams|LA Rams počet touchdownů včetně prodloužení 3.5|Méně než 3.5,2026-12-25,americky-fotbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,,,"NFL.com, Seattle Sports"
-2026-12-25|Yokohama - Sendai 89ers|Vítěz zápasu (včetně prodloužení)|Sendai 89ers,2026-12-25,basketbal,OK,8,neznamo,neznamo,ne,vysoka,stredni,2,10,"B.League Official, Sofascore"
-2026-12-25|Nižněkamsk - AK Bars Kazaň|Počet gólů do rozhodnutí 3|Více než 3,2026-12-25,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"KHL.ru, Flashscore"
-2026-12-25|Barys - Čeljabinsk|Barys: počet gólů v zápasu 0.5|Více než 0.5,2026-12-25,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"KHL.ru, EliteProspects"
-2026-12-25|Persepolis FC - Chador Malu Yazd|Výsledek zápasu bez remízy|Persepolis FC,2026-12-25,fotbal,OK,9,neznamo,neznamo,ne,vysoka,stredni,3,7,"Flashscore, Persian Gulf Pro League"
-2026-12-25|Newcastle - Man.City|Góly v zápase: méně než 2.5|,2026-12-25,fotbal,OK,8,,,,,,,,
-2026-12-25|Newcastle - Man.City|Góly v zápase: méně než 3.5|,2026-12-25,fotbal,OK,8,,,,,,,,
-2026-12-25|Stoke - Wrexham|Oba dají gól: ANO|,2026-12-25,fotbal,NEJISTE,4,,,,,,,,
-2026-12-25|Ipswich - Brentford|Góly v zápase: méně než 2.5|,2026-12-25,fotbal,OK,7,,,,,,,,
-2026-12-25|West Ham - Norwich|Góly v zápase: více než 3.5|,2026-12-25,fotbal,OK,8,,,,,,,,
-2026-12-26|Everton - Sunderland|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-26,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"Premier League official, WhoScored, AiScore"
-2026-12-26|Crystal Palace - Arsenal|Počet gólů v zápasu 4|Méně než 4,2026-12-26,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,18,1,"Premier League official, Flashscore, Forebet"
-2026-12-26|Ipswich - Brentford|Výsledek zápasu bez remízy|Brentford,2026-12-26,fotbal,OK,7,nikdo,vice_klicovych,ano,vysoka,vysoka,19,6,"Premier League official, FootyStats, TuFutbolero"
-2026-12-26|Santa Clara - Estrela Amadora|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-26,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,4,14,"Liga Portugal, Sports Mole, Sofascore"
-2026-12-26|San Jose Sharks - Vegas Golden Knights|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-26,hokej,OK,9,neznamo,nikdo,ne,stredni,vysoka,,,"NHL.com, FOX Sports, CBS Sports"
-2026-12-26|Nitra - Zvolen|Vítěz zápasu do rozhodnutí|Nitra,2026-12-26,hokej,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,5,9,"BetArena.sk, Flashscore.sk, Vitibet"
-2026-12-26|Buffalo Sabres - New Jersey Devils|New Jersey Devils počet gólů v zápasu 4.5|Méně než 4.5,2026-12-26,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,neznamo,neznamo,NHL.com recap a statistiky
-2026-12-26|Minnesota Wild - Winnipeg Jets|Handicap v zápasu 0.5|Minnesota Wild (+0.5),2026-12-26,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,1,7,"StatMuse, FOX Sports"
-2026-12-26|Boulazac - Nanterre|Vítěz zápasu (včetně prodloužení)|Nanterre,2026-12-26,basketbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,3,12,LNB Betclic Elite tabulka
-2026-12-26|Jonkopings - AIK Innebandy|Výsledek zápasu|Jonkopings,2026-12-26,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,5,14,SSL.se a Lagsida AIK/JIK
-2026-12-26|Atlanta Hawks - Charlotte Hornets|Handicap (včetně prodloužení) -12.5|Charlotte Hornets (+12.5),2026-12-26,basketbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,vysoka,12,4,NBA Injury Report a AP preview
-2026-12-26|JL Bourg - Limoges|Vítěz zápasu (včetně prodloužení)|JL Bourg,2026-12-26,basketbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,7,13,LNB stats a oficiální web JL Bourg
-2026-12-26|Trefl Gdansk - Olsztyn|Počet setů v zápasu 3.5|Více než 3.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,
-2026-12-26|BC Roma SPQR - Cantu|Výsledek zápasu|BC Roma SPQR,2026-12-26,basketbal,NEOVERENO,,,,,,,,,
-2026-12-26|Chieri 76 - Cuneo Granda|Handicap setů v zápasu -1.5|Chieri 76 -1.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,
-2026-12-26|Minnesota - Washington|Handicap v 1. čtvrtině|Minnesota +2.5,2026-12-26,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-26|Atlanta - Tampa Bay|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-26,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-26|NY Jets - New England|NY Jets počet touchdownů včetně prodloužení 1.5|Více než 1.5,2026-12-26,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-26|Dekker C. - Doets K.|Vítěz 1. setu|Doets K.,2026-12-26,sipky,NEOVERENO,,,,,,,,,
-2026-12-26|Greaves B. - Drayton J.|Greaves B.: počet 180 v zápasu 9.5|Méně než 9.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,
-2026-12-26|Gawlas A. - Wattimena J.|Wattimena J.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,
-2026-12-26|Bergamo - Busto Arsizio|Vítěz zápasu|Bergamo,2026-12-26,volejbal,NEOVERENO,,,,,,,,,
-2026-12-26|Alanya Belediye - Sungurlu Bld|Handicap setů v zápasu -2.5|Sungurlu Bld +2.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,
-2026-12-26|Littler L. - Williams S.|Littler L.: počet 180 v zápasu 7.5|Více než 7.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,
-2026-12-26|Zverev A. - Ruud C.|Vítěz zápasu|Zverev A.,2026-12-26,tenis,OK,6,nikdo,nikdo,neznamo,stredni,stredni,18,1,"Radio Times, Tennisnerd, TennisTemple"
-2026-12-26|Shizuoka Blue Revs - Black Rams Tokyo|Vítěz zápasu do rozhodnutí|Shizuoka Blue Revs,2026-12-26,rugby,NEOVERENO,,,,,,,,,
-2026-12-26|Indianapolis - Cincinnati|Výsledek 1. poločasu bez remízy|Cincinnati,2026-12-26,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-26|Caruana F. - Bruce-Smith J.|Vítěz 1.setu|Bruce-Smith J.,2026-12-26,tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Dragons - Cardiff Blues|Handicap v 1. poločasu|Dragons +6.5,2026-12-26,rugby,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,8,11,"Dave.Sport, Rugby365, Talking Rugby Union"
-2026-12-26|IK Sävehof - Alingsaas|Výsledek zápasu bez remízy|IK Sävehof,2026-12-26,hazena,NEOVERENO,,,,,,,,,
-2026-12-26|Bath - Leicester|Výsledek zápasu|Bath,2026-12-26,rugby,NEOVERENO,,,,,,,,,
-2026-12-26|Guif - Aranäs|Výsledek zápasu bez remízy|Guif,2026-12-26,hazena,NEOVERENO,,,,,,,,,
-2026-12-26|Sirius - Hammarby|Výsledek zápasu|Sirius,2026-12-26,bandy,NEOVERENO,,,,,,,,,
-2026-12-26|Munster - Leinster|Vítěz zápasu do rozhodnutí|Leinster,2026-12-26,rugby,NEOVERENO,,,,,,,,,
-2026-12-26|Linkoping - Nykvarns IBF|Výsledek zápasu|Linkoping,2026-12-26,florbal,NEOVERENO,,,,,,,,,
-2026-12-26|Vaxjo - Storvreta|Vítěz zápasu do rozhodnutí|Storvreta,2026-12-26,florbal,NEOVERENO,,,,,,,,,
-2026-12-26|Nassjo - Tranaas BOIS|Výsledek zápasu|Nassjo,2026-12-26,bandy,NEOVERENO,,,,,,,,,
-2026-12-26|Kungalv - Molndal Bandy|Výsledek zápasu|Kungalv,2026-12-26,bandy,NEOVERENO,,,,,,,,,
-2026-12-26|Lugi HF - Malmö|Výsledek zápasu bez remízy|Malmö,2026-12-26,hazena,OK,5,neznamo,neznamo,ne,stredni,stredni,,,"Sofascore, Handbollskanalen, BetExplorer"
-2026-12-26|Kazan - Volga Ulyanovsk|Výsledek zápasu|Kazan,2026-12-26,bandy,NEOVERENO,,,,,,,,,
-2026-12-26|Winter H. - Vasiliadis E.|Vítěz zápasu|Winter H.,2026-12-26,tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Hammarby - IFK Skövde|Výsledek zápasu bez remízy|Hammarby,2026-12-26,hazena,OK,8,nikdo,nikdo,ne,vysoka,vysoka,8,3,Handbollsligan.se / Sofascore
-2026-12-26|Yellow Submarine - 4Pirates|Handicap map v zápasu|Yellow Submarine -1.5,2026-12-26,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-26|TheChampionGG - Bad Beavers|Handicap kol v 3. mapě|Bad Beavers +2.5,2026-12-26,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-26|Perth Scorchers - Melbourne Stars|Vítěz zápasu do rozhodnutí|Perth Scorchers,2026-12-26,kriket,NEOVERENO,,,,,,,,,
-2026-12-26|JAR - Indie|Vítěz zápasu do rozhodnutí|Indie,2026-12-26,kriket,NEOVERENO,,,,,,,,,
-2026-12-26|Zero Tenacity - Team Spirit Academy|Počet map v zápasu 2.5|Méně než 2.5,2026-12-26,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-26|Shibano K. - Wakamatsu T.|Vítěz zápasu|Shibano K.,2026-12-26,tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Vitasek D. - Benes R.|Vítěz zápasu|Benes R.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Kos Tomas - Zajicek J.|Vítěz zápasu|Zajicek J.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-26,futsal,NEOVERENO,,,,,,,,,
-2026-12-26|Guliak R. - Taichman I.|Vítěz zápasu|Guliak R.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Celtic - Motherwell|Camilo Andres Duran Marquez - počet střel na branku|2+,2026-12-26,fotbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,8,"FootyStats, Flashscore"
-2026-12-26|Visby IBK - Warberg|Handicap v zápasu 1.5|Visby IBK +1.5,2026-12-26,florbal,NEOVERENO,,,,,,,,,
-2026-12-26|Carolina Hurricanes - Pittsburgh Penguins|Výsledek zápasu|Carolina Hurricanes,2026-12-26,hokej,OK,8,nikdo,nikdo,ne,vysoka,stredni,1,12,"NHL.com, FOX Sports"
-2026-12-26|Lincoln - West Bromwich|Robert Nicholas Street - počet střel|2+,2026-12-26,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,19,3,"Forebet, FBref"
-2026-12-26|Minnesota Wild - Winnipeg Jets|Vítěz zápasu do rozhodnutí|Minnesota Wild,2026-12-26,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,1,7,"StatMuse, FOX Sports"
-2026-12-26|Utah Jazz - Indiana Pacers|Handicap (včetně prodloužení) 7.5|Utah Jazz (+7.5),2026-12-26,basketbal,OK,7,nikdo,klicovy_chybi,ne,stredni,vysoka,14,10,"NBA.com, ESPN"
-2026-12-26|Orlando Magic - Toronto Raptors|Počet bodů (včetně prodloužení) 209.5|Více než 209.5,2026-12-26,basketbal,OK,8,nikdo,nikdo,ne,stredni,stredni,7,11,"NBA.com, FOX Sports"
-2026-12-26|Heczko D. - Skacelik R.|Vítěz zápasu|Skacelik R.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Auckland Aces - Northern Knights (NZ)|Vítěz zápasu do rozhodnutí|Northern Knights (NZ),2026-12-26,kriket,NEOVERENO,,,,,,,,,
-2026-12-26|Miami - LA Chargers|Výsledek zápasu|LA Chargers,2026-12-26,americky-fotbal,OK,7,vice_klicovych,vice_klicovych,ne,stredni,nizka,,,NFL.com / Athlon Sports
-2026-12-26|Pittsburgh - Carolina|Handicap v 1. poločasu|Carolina +1.5,2026-12-26,americky-fotbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,,,NFL.com / TribLIVE / Chat Sports
-2026-12-26|Norwid Czestochowa - Gorzow|Vítěz 1. setu|Norwid Czestochowa,2026-12-26,volejbal,OK,7,nikdo,nikdo,ne,vysoka,stredni,,,PlusLiga / Sofascore
-2026-12-26|Macerata - Consolini Volley|Počet bodů v 1. setu 46.5|Méně než 46.5,2026-12-26,volejbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,13,8,Lega Volley Femminile / Quotidiano Sportivo
-2026-12-26|Lugi HF - Malmö|Malmö počet gólů v zápasu 32.5|Více než 32.5,2026-12-26,hazena,OK,5,neznamo,neznamo,ne,stredni,stredni,,,"Sofascore, Handbollskanalen, BetExplorer"
-2026-12-26|Hammarby - IFK Skövde|IFK Skövde počet gólů v zápasu 31.5|Méně než 31.5,2026-12-26,hazena,OK,8,nikdo,nikdo,ne,vysoka,vysoka,8,3,Handbollsligan.se / Sofascore
-2026-12-26|Vaxjo - Storvreta|Každý z týmů dá 4 a více gólů v zápasu|Ano,2026-12-26,florbal,NEOVERENO,,,,,,,,,
-2026-12-26|Dekker C. - Doets K.|Počet 180 v zápasu 10.5|Více než 10.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,
-2026-12-26|Schindler M. - Ratajski K.|Schindler M.: počet 180 v zápasu 8.5|Méně než 8.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,
-2026-12-26|Dragons - Cardiff Blues|Počet bodů v zápasu 46.5|Méně než 46.5,2026-12-26,rugby,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,8,11,"Dave.Sport, Rugby365, Talking Rugby Union"
-2026-12-26|Ospreys - Scarlets|Handicap v zápasu|Scarlets +9.5,2026-12-26,rugby,NEOVERENO,,,,,,,,,
-2026-12-26|Visby IBK - Warberg|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-26,florbal,NEOVERENO,,,,,,,,,
-2026-12-26|TheChampionGG - Bad Beavers|Vítěz zápasu|Bad Beavers,2026-12-26,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-26|Narukerä - Akilles|Výsledek zápasu|Narukerä,2026-12-26,bandy,NEOVERENO,,,,,,,,,
-2026-12-26|Zverev A. - Ruud C.|Počet gamů v 1.setu 9.5|Více než 9.5,2026-12-26,tenis,OK,6,nikdo,nikdo,neznamo,stredni,stredni,18,1,"Radio Times, Tennisnerd, TennisTemple"
-2026-12-26|Medvedev D. - Musetti L.|Počet setů v zápasu 2.5|Méně než 2.5,2026-12-26,tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Drammen Bandy - Ullern|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-26,bandy,NEOVERENO,,,,,,,,,
-2026-12-26|Holovatiuk Y. - Darin K.|Vítěz zápasu|Holovatiuk Y.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Mares E. - Medek J.|Vítěz zápasu|Medek J.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Central Stags - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Central Stags,2026-12-26,kriket,NEOVERENO,,,,,,,,,
-2026-12-26|Otago Volts - Canterbury Kings|Vítěz zápasu do rozhodnutí|Canterbury Kings,2026-12-26,kriket,NEOVERENO,,,,,,,,,
-2026-12-26|Zero Tenacity - Team Spirit Academy|Handicap map v zápasu|Zero Tenacity -1.5,2026-12-26,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-26|Perth Heat - Adelaide Giants|Handicap včetně extra inningů 3.5|Perth Heat +3.5,2026-12-26,baseball,NEOVERENO,,,,,,,,,
-2026-12-26|N.Generacija - Norilsky Nickel|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-26,futsal,NEOVERENO,,,,,,,,,
-2026-12-26|Brynäs - Timra|Výsledek zápasu|Brynäs,2026-12-26,hokej,NEOVERENO,,,,,,,,,
-2026-12-26|Utah Jazz - Indiana Pacers|Počet bodů (včetně prodloužení) 231.5|Více než 231.5,2026-12-26,basketbal,OK,7,nikdo,klicovy_chybi,ne,stredni,vysoka,14,10,"NBA.com, ESPN"
-2026-12-26|Washington Wizards - Portland Trail Blazers|Handicap (včetně prodloužení) 6.5|Washington Wizards (+6.5),2026-12-26,basketbal,NEOVERENO,,,,,,,,,
-2026-12-26|Florida Panthers - Tampa Bay Lightning|Výsledek zápasu bez remízy|Florida Panthers,2026-12-26,hokej,NEOVERENO,,,,,,,,,
-2026-12-26|La Louviere - SK Beveren|Výsledek zápasu bez remízy|SK Beveren,2026-12-26,fotbal,NEOVERENO,,,,,,,,,
-2026-12-26|Aston Villa - Leeds|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-26,fotbal,NEOVERENO,,,,,,,,,
-2026-12-26|UCF Knights - Minnesota Golden Gophers|Výsledek 1. poločasu|UCF Knights,2026-12-26,americky-fotbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,stredni,,,"ClickOrlando, 247Sports, VSiN"
-2026-12-26|Lugi HF - Malmö|Součet gólů v zápasu|Sudý,2026-12-26,hazena,OK,5,neznamo,neznamo,ne,stredni,stredni,,,"Sofascore, Handbollskanalen, BetExplorer"
-2026-12-26|IF Hallby - Skanela|Součet gólů v zápasu|Sudý,2026-12-26,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,,,"Sofascore, Everysport, Flashscore"
-2026-12-26|Dragons - Cardiff Blues|Výsledek zápasu|Cardiff Blues,2026-12-26,rugby,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,8,11,"Dave.Sport, Rugby365, Talking Rugby Union"
-2026-12-26|Zverev A. - Ruud C.|Handicap setů v zápasu -1.5|Ruud C. (+1.5),2026-12-26,tenis,OK,6,nikdo,nikdo,neznamo,stredni,stredni,18,1,"Radio Times, Tennisnerd, TennisTemple"
-2026-12-26|Falun - Lund Elit|Počet gólů v zápasu 12.5|Méně než 12.5,2026-12-26,florbal,NEOVERENO,,,,,,,,,
-2026-12-26|Cuneo Volley - Modena|Handicap bodů v zápasu 10.5|Cuneo Volley +10.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,
-2026-12-26|Projekt Varšava - Rzeszow|Handicap bodů v zápasu -4.5|Rzeszow +4.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,
-2026-12-26|Vaxjo - Storvreta|Vaxjo: počet gólů v zápasu 4.5|Více než 4.5,2026-12-26,florbal,NEOVERENO,,,,,,,,,
-2026-12-26|Ljusdals - Motala|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-26,bandy,NEOVERENO,,,,,,,,,
-2026-12-26|Rydz C. - Cross R.|Handicap 180 v zápasu|Cross R.-0.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,
-2026-12-26|Mireles E. - Budko D.|Součet gamů v zápasu|Sudý,2026-12-26,tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Solberg - Mjoendalen|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-26,bandy,NEOVERENO,,,,,,,,,
-2026-12-26|Littler L. - Williams S.|Počet 180 v zápasu 15.5|Méně než 15.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,
-2026-12-26|Bristol - Newcastle Falcons|Počet bodů v zápasu 57.5|Méně než 57.5,2026-12-26,rugby,NEOVERENO,,,,,,,,,
-2026-12-26|Mrowetz B. - Kleprlik K.|Vítěz zápasu|Mrowetz B.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-26|Krejci T. - Vintr J.|Vítěz zápasu|Vintr J.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-26|KPRF Moskva - Kristall|Počet gólů v zápasu 7.5|Více než 7.5,2026-12-26,futsal,NEOVERENO,,,,,,,,,
-2026-12-26|TheChampionGG - Bad Beavers|Vítěz 1. kola v 3. mapě|TheChampionGG,2026-12-26,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-26|Perth Heat - Adelaide Giants|Počet bodů včetně extra inningů 8.5|Více než 8.5,2026-12-26,baseball,NEOVERENO,,,,,,,,,
-2026-12-26|Sydney Thunder - Melbourne Renegades|Vítěz zápasu do rozhodnutí|Sydney Thunder,2026-12-26,kriket,NEOVERENO,,,,,,,,,
-2026-12-26|N.Generacija - Norilsky Nickel|Počet gólů v zápasu 7.5|Více než 7.5,2026-12-26,futsal,NEOVERENO,,,,,,,,,
-2026-12-26|Zero Tenacity - Team Spirit Academy|Handicap map v zápasu|Team Spirit Academy +1.5,2026-12-26,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-26|Aston Villa - Leeds|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-26,fotbal,OK,9,vice_klicovych,nikdo,ne,vysoka,vysoka,7,5,"WhoScored, Sofascore, Premier League"
-2026-12-26|Fulham - Brighton|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-26,fotbal,OK,9,vice_klicovych,klicovy_chybi,ne,vysoka,vysoka,17,3,"Premier League, WhoScored, Squawka"
-2026-12-26|Tottenham - Bournemouth|Počet gólů v zápasu 1|Více než 1,2026-12-26,fotbal,OK,9,vice_klicovych,klicovy_chybi,ne,vysoka,vysoka,11,10,"WhoScored, FotMob, Premier League"
-2026-12-26|Florida Panthers - Tampa Bay Lightning|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-26,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,4,6,"NHL.com, CBS Sports, Sportsnet"
-2026-12-26|Nashville Predators - Detroit Red Wings|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-26,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,8,12,"NHL.com, PickDawgz"
-2026-12-26|Česko U20 - Norsko U20|Výsledek zápasu|Česko U20,2026-12-26,hokej,OK,9,nikdo,nikdo,ano,vysoka,vysoka,,,"HokejZpravy.cz, BetArena.cz"
-2026-12-26|Crystal Palace - Arsenal|Góly v zápase: méně než 3.5|,2026-12-26,fotbal,OK,9,,,,,,,,
-2026-12-26|La Louviere - SK Beveren|Góly v zápase: více než 2.5|,2026-12-26,fotbal,OK,8,,,,,,,,
-2026-12-26|Stoke - Wrexham|Oba dají gól: ANO|,2026-12-26,fotbal,NEJISTE,5,,,,,,,,
-2026-12-26|Newcastle - Man.City|Góly v zápase: méně než 2.5|,2026-12-26,fotbal,NEJISTE,5,,,,,,,,
-2026-12-27|Anaheim Ducks - Colorado Avalanche|Počet gólů do rozhodnutí 8.5|Méně než 8.5,2026-12-27,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,4,2,"NHL.com, TSN"
-2026-12-27|Joventut Badalona - Manresa|Vítěz zápasu (včetně prodloužení)|Joventut Badalona,2026-12-27,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,14,10,"ACB, RealGM, Sofascore"
-2026-12-27|Boulazac - Nanterre|Vítěz zápasu (včetně prodloužení)|Nanterre,2026-12-27,basketbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,4,14,"LNB, BasketballSphere, Sportsgambler"
-2026-12-27|New Jersey Devils - Boston Bruins|Počet gólů do rozhodnutí 8.5|Méně než 8.5,2026-12-27,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NHL.com a Bleacher Nation
-2026-12-27|JL Bourg - Limoges|Vítěz zápasu (včetně prodloužení)|JL Bourg,2026-12-27,basketbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,3,11,"LNB.fr, Sportsgambler, Sofascore"
-2026-12-27|Coventry City - Chelsea|Počet gólů v zápasu 2|Více než 2,2026-12-27,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,15,4,Flashscore a Sportskeeda
-2026-12-27|NY Islanders - Ottawa Senators|NY Islanders: počet gólů v zápasu 3.5|Méně než 3.5,2026-12-27,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,Oddstrader a Sports Chat Place
-2026-12-27|Crystal Palace - Arsenal|Handicap v zápasu +2.5|Crystal Palace (+2.5),2026-12-27,fotbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,18,1,"PremierLeague.com, Evening Standard"
-2026-12-27|Mantova - Calcio Padova|Počet gólů v zápasu 2|Více než 2,2026-12-27,fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,3,16,"Flashscore, Lega B"
-2026-12-27|Jonkopings - AIK Innebandy|Výsledek zápasu|Jonkopings,2026-12-27,florbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,5,14,"Innebandy.se, Flashscore"
-2026-12-27|San Antonio Spurs - Atlanta Hawks|Handicap (včetně prodloužení) -13.5|Atlanta Hawks (+13.5),2026-12-27,basketbal,OK,7,klicovy_chybi,nikdo,ne,vysoka,vysoka,1,4,Field Level Media / AP
-2026-12-27|FC Porto - Nacional Madeira|2.poločas: Nacional Madeira počet gólů 0.5|Méně než 0.5,2026-12-27,fotbal,NEOVERENO,,,,,,,,,
-2026-12-27|Gawlas A. - Wattimena J.|Wattimena J.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,
-2026-12-27|Dallas - Jacksonville|Počet bodů v 1. poločasu 33.5|Méně než 33.5,2026-12-27,americky-fotbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,,,"NFL.com, News4JAX"
-2026-12-27|Atlanta - Tampa Bay|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-27,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-27|Kansas - San Francisco|Počet bodů v 1. poločasu 17.5|Více než 17.5,2026-12-27,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-27|NY Jets - New England|NY Jets počet touchdownů včetně prodloužení 1.5|Více než 1.5,2026-12-27,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-27|MNK Olmissum - MNK Hajduk Split|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,
-2026-12-27|Harlequin - Northampton|Výsledek zápasu|Northampton,2026-12-27,rugby,NEOVERENO,,,,,,,,,
-2026-12-27|Littler L. - Williams S.|Williams S.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,
-2026-12-27|Greaves B. - Drayton J.|Greaves B.: počet 180 v zápasu 9.5|Méně než 9.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,
-2026-12-27|Van Veen G. - Gurney D.|Van Veen G.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,
-2026-12-27|Farm R. - Graham K.|Vítěz zápasu|Farm R.,2026-12-27,tenis,NEOVERENO,,,,,,,,,
-2026-12-27|České Budějovice - Olymp Praha|Vítěz 1. setu|Olymp Praha,2026-12-27,volejbal,NEOVERENO,,,,,,,,,
-2026-12-27|Linkoping - Nykvarns IBF|Počet gólů v zápasu 8.5|Více než 8.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,
-2026-12-27|VaLePa - Hurrikaani Loimaa|Vítěz zápasu|Hurrikaani Loimaa,2026-12-27,volejbal,NEOVERENO,,,,,,,,,
-2026-12-27|Benetton Treviso - Zebre|Handicap v 1. poločasu|Benetton Treviso -1.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,
-2026-12-27|Ostrava - Chodov|Počet gólů v zápasu 12.5|Méně než 12.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,
-2026-12-27|Munster - Leinster|Vítěz zápasu do rozhodnutí|Leinster,2026-12-27,rugby,NEOVERENO,,,,,,,,,
-2026-12-27|Kazan - Dinamo Moskva|Vítěz zápasu|Dinamo Moskva,2026-12-27,volejbal,NEOVERENO,,,,,,,,,
-2026-12-27|RR Vilsbiburg - SW Erfurt|Vítěz zápasu|RR Vilsbiburg,2026-12-27,volejbal,NEOVERENO,,,,,,,,,
-2026-12-27|Jianu F.C. - Mashtakov N.|Vítěz zápasu|Jianu F.C.,2026-12-27,tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Section Paloise - Clermont|Handicap v 1. poločasu|Section Paloise -2.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,
-2026-12-27|Kladno - Vary Bohemians|Počet gólů v zápasu 15.5|Méně než 15.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,
-2026-12-27|Mireles E. - Budko D.|Budko D.: vyhraje alespoň set|Ne,2026-12-27,tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Klement M. - Pycha P.|Vítěz zápasu|Klement M.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Zverev A. - Ruud C.|Vítěz 1.setu|Zverev A.,2026-12-27,tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Pycha P. - Vejvoda V.|Vítěz zápasu|Vejvoda V.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Fiklik O. - Kosacky A.|Vítěz zápasu|Kosacky A.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Vasteras - Passion Academy|Handicap kol v 3. mapě|Vasteras +4.5,2026-12-27,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-27|Onnereds HK - IFK Kristianstad|Výsledek zápasu|IFK Kristianstad,2026-12-27,hazena,OK,9,neznamo,neznamo,ne,vysoka,vysoka,2,9,"Handbollsligan.se, Everysport"
-2026-12-27|Legends - Yellow Submarine|Počet map v zápasu 2.5|Méně než 2.5,2026-12-27,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-27|Futsal Dinamo - Rijeka|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,
-2026-12-27|MNK Osijek - Crnica|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,
-2026-12-27|Dedek Jiri - Sobisek M.|Vítěz zápasu|Sobisek M.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Helsingborg - Ystads IF|Handicap v 1. poločasu|Helsingborg +1.5,2026-12-27,hazena,NEOVERENO,,,,,,,,,
-2026-12-27|Square Dubrovnik - MNK Istra Pula|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,
-2026-12-27|Ystads IF - Helsingborg HK|Ystads IF počet gólů v zápasu 22.5|Více než 22.5,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,11,10,Handbollsligan dam oficiální tabulka
-2026-12-27|Hearts - Hibernian|Owen Elding - počet střel|2+,2026-12-27,fotbal,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,10,3,Flashscore a Daily Record
-2026-12-27|Coventry City - Chelsea|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-27,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,15,4,Flashscore a Sportskeeda
-2026-12-27|NY Islanders - Ottawa Senators|Výsledek zápasu bez remízy|Ottawa Senators,2026-12-27,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,Oddstrader a Sports Chat Place
-2026-12-27|New Jersey Devils - Boston Bruins|Vítěz zápasu do rozhodnutí|New Jersey Devils,2026-12-27,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NHL.com a Bleacher Nation
-2026-12-27|San Antonio Spurs - Atlanta Hawks|Počet bodů (včetně prodloužení) 225.5|Méně než 225.5,2026-12-27,basketbal,OK,7,klicovy_chybi,nikdo,ne,vysoka,vysoka,1,4,Field Level Media / AP
-2026-12-27|LA Clippers - Philadelphia 76ers|Handicap (včetně prodloužení) 4.5|Philadelphia 76ers (-4.5),2026-12-27,basketbal,OK,8,klicovy_chybi,vice_klicovych,ne,vysoka,nizka,2,14,Covers a SportsJaw
-2026-12-27|Metzingen - Oldenburg|Handicap v zápasu 0.5|Metzingen +0.5,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,,,HBF Bundesliga a Sofascore
-2026-12-27|Dallas - Jacksonville|Vítěz zápasu včetně prodloužení|Jacksonville,2026-12-27,americky-fotbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,,,"NFL.com, News4JAX"
-2026-12-27|Miami - LA Chargers|Výsledek zápasu|LA Chargers,2026-12-27,americky-fotbal,OK,8,neznamo,vice_klicovych,ne,stredni,nizka,15,16,"NFL.com, Covers"
-2026-12-27|Onnereds HK - IFK Kristianstad|IFK Kristianstad počet gólů v zápasu 34.5|Méně než 34.5,2026-12-27,hazena,OK,9,neznamo,neznamo,ne,vysoka,vysoka,2,9,"Handbollsligan.se, Everysport"
-2026-12-27|Dekker C. - Doets K.|Handicap setů v zápasu|Doets K. -2.5,2026-12-27,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,17,78,"PDC Darts, The Stats Zone"
-2026-12-27|Vallefoglia - Brescia|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-27,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,6,14,Lega Volley Femminile
-2026-12-27|GKS Katowice - Barkom|Počet bodů v 1. setu 46.5|Méně než 46.5,2026-12-27,volejbal,OK,7,nikdo,neznamo,ne,vysoka,vysoka,7,14,PlusLiga oficiální statistiky a tabulka
-2026-12-27|Metzingen - Oldenburg|Metzingen počet gólů v zápasu 30.5|Více než 30.5,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,,,HBF Bundesliga a Sofascore
-2026-12-27|Gawlas A. - Wattimena J.|Vítěz 1. setu|Wattimena J.,2026-12-27,sipky,NEOVERENO,,,,,,,,,
-2026-12-27|Square Dubrovnik - MNK Istra Pula|MNK Istra Pula počet gólů|+ 2.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,
-2026-12-27|MNK Osijek - Crnica|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,
-2026-12-27|Bulldogs Brno - Pardubice|Handicap v zápasu 1.5|Bulldogs Brno +1.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,
-2026-12-27|Ostrava - Chodov|Ostrava: počet gólů v zápasu 3.5|Více než 3.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,
-2026-12-27|Gupte S. - Hedgecoe D.|Vítěz 1.setu|Hedgecoe D.,2026-12-27,tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Ulster - Connacht|Handicap v zápasu|Connacht +12.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,
-2026-12-27|Battle L. - Bhagra T.|Vítěz zápasu|Bhagra T.,2026-12-27,tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Racing 92 - Stade Francais|Počet bodů v zápasu 52.5|Více než 52.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,
-2026-12-27|Vasteras - Passion Academy|Handicap kol v 1. mapě|Vasteras +3.5,2026-12-27,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-27|Vrabec M. - Strnad J.|Vítěz zápasu|Vrabec M.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Mrowetz B. - Vitasek D.|Vítěz zápasu|Mrowetz B.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Anderlecht - Truidense|Výsledek zápasu|Anderlecht,2026-12-27,fotbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,3,11,Sofascore / Sportsgambler
-2026-12-27|Perth Heat - Adelaide Giants|Handicap včetně extra inningů 4.5|Perth Heat +4.5,2026-12-27,baseball,NEOVERENO,,,,,,,,,
-2026-12-27|Catanzaro - Empoli|Výsledek zápasu|Catanzaro,2026-12-27,fotbal,OK,7,nikdo,vice_klicovych,ne,vysoka,vysoka,15,19,FotMob / Sofascore / Serie B
-2026-12-27|San Antonio Spurs - Atlanta Hawks|Počet bodů (včetně prodloužení) 220.5|Méně než 220.5,2026-12-27,basketbal,OK,7,klicovy_chybi,nikdo,ne,vysoka,vysoka,1,4,Field Level Media / AP
-2026-12-27|Cleveland Cavaliers - Washington Wizards|Handicap (včetně prodloužení) -12.5|Washington Wizards (+12.5),2026-12-27,basketbal,OK,7,nikdo,nikdo,ne,stredni,vysoka,,,FOX Sports / NBA.com
-2026-12-27|Wolfsburg - Eisbären Berlín|Výsledek zápasu|Eisbären Berlín,2026-12-27,hokej,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,,Eisbären Berlin / Penny DEL
-2026-12-27|Columbus Blue Jackets - Edmonton Oilers|Handicap v zápasu 0.5|Columbus Blue Jackets (+0.5),2026-12-27,hokej,OK,7,nikdo,nikdo,ne,vysoka,stredni,6,1,FOX Sports / NHL.com
-2026-12-27|Pittsburgh - Carolina|Výsledek 1. poločasu|Carolina,2026-12-27,americky-fotbal,OK,6,nikdo,vice_klicovych,ne,vysoka,vysoka,,,ESPN a NFL injury reports
-2026-12-27|Detroit - NY Giants|NY Giants počet touchdownů včetně prodloužení 2.5|Méně než 2.5,2026-12-27,americky-fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,NFL Game Center a team injury reports
-2026-12-27|Metzingen - Oldenburg|Součet gólů v zápasu|Sudý,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,,,HBF Bundesliga a Sofascore
-2026-12-27|Ystads IF - Helsingborg HK|Součet gólů v zápasu|Sudý,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,11,10,Handbollsligan dam oficiální tabulka
-2026-12-27|Chieri 76 - Cuneo Granda|Počet bodů v zápasu 141.5|+ 141.5,2026-12-27,volejbal,OK,7,nikdo,neznamo,ne,vysoka,vysoka,,,Lega Volley Femminile Serie A1
-2026-12-27|Narukerä - HIFK|Počet gólů v zápasu 7.5|Více než 7.5,2026-12-27,bandy,NEOVERENO,,,,,,,,,
-2026-12-27|GKS Katowice - Barkom|Handicap bodů v zápasu -9.5|GKS Katowice -9.5,2026-12-27,volejbal,OK,7,nikdo,neznamo,ne,vysoka,vysoka,7,14,PlusLiga oficiální statistiky a tabulka
-2026-12-27|MNK Osijek - Crnica|Handicap v zápasu|MNK Osijek -2.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,
-2026-12-27|Hawks Helsinki - EraViikingit|Výsledek zápasu|EraViikingit,2026-12-27,florbal,NEOVERENO,,,,,,,,,
-2026-12-27|Hattrick Brno - Vítkovice|Handicap v zápasu 3.5|Hattrick Brno +3.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,
-2026-12-27|Vasteras - Passion Academy|Handicap kol v 1. mapě|Vasteras +2.5,2026-12-27,esport-counter-strike,NEOVERENO,,,,,,,,,
-2026-12-27|Greaves B. - Drayton J.|Počet 180 v zápasu 13.5|Méně než 13.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,
-2026-12-27|Van Veen G. - Gurney D.|Počet 180 v zápasu 9.5|Více než 9.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,
-2026-12-27|Mireles E. - Budko D.|Součet gamů v zápasu|Sudý,2026-12-27,tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Morozova E. - Villegas G.|Villegas G.: vyhraje alespoň set|Ne,2026-12-27,tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Montpellier - Bayonne|Handicap v zápasu|Montpellier -20.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,
-2026-12-27|Stade Toulousain - RC Toulonnais|Počet bodů v zápasu 59.5|Více než 59.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,
-2026-12-27|Pycha P. - Stolfa J.|Vítěz zápasu|Stolfa J.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Brisbane Heat - Adelaide Strikers|Vítěz zápasu do rozhodnutí|Brisbane Heat,2026-12-27,kriket,NEOVERENO,,,,,,,,,
-2026-12-27|Barcelona - Inter FS|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,
-2026-12-27|Perth Heat - Adelaide Giants|Počet bodů včetně extra inningů 9.5|Méně než 9.5,2026-12-27,baseball,NEOVERENO,,,,,,,,,
-2026-12-27|Vranca J. - Simon M.|Vítěz zápasu|Simon M.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-27|Narukerä - HIFK|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-27,bandy,NEOVERENO,,,,,,,,,
-2026-12-27|Coventry City - Chelsea|Počet gólů v zápasu 1|Více než 1,2026-12-27,fotbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,18,4,"Premier League, Flashscore"
-2026-12-27|Anaheim Ducks - Colorado Avalanche|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,stredni,vysoka,12,3,"NHL.com, ESPN"
-2026-12-27|NY Islanders - Ottawa Senators|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,10,6,"NHL.com, Covers"
-2026-12-27|New Jersey Devils - Boston Bruins|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,4,5,"NHL.com, StatMuse"
-2026-12-27|Chicago Blackhawks - Philadelphia Flyers|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,stredni,stredni,15,11,"NHL.com, FOX Sports"
-2026-12-27|Columbus Blue Jackets - Edmonton Oilers|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,stredni,vysoka,13,2,"NHL.com, FOX Sports"
-2026-12-27|Crystal Palace - Arsenal|Góly v zápase: méně než 2.5|,2026-12-27,fotbal,OK,8,,,,,,,,
-2026-12-27|Mantova - Calcio Padova|Góly v zápase: méně než 2.5|,2026-12-27,fotbal,OK,7,,,,,,,,
-2026-12-27|Mechelen - Waregem|Góly v zápase: více než 3.5|,2026-12-27,fotbal,OK,7,,,,,,,,
-2026-12-27|Cremonese - Ascoli|Góly v zápase: méně než 2.5|,2026-12-27,fotbal,OK,8,,,,,,,,
-2026-12-27|Gil Vicente FC - FC Arouca|Góly v zápase: méně než 1.5|,2026-12-27,fotbal,OK,7,,,,,,,,
-2026-12-28|Casa Pia - FC Famalicao|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-28,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,9,8,Sofascore
-2026-12-28|Everton - Man.City|Počet gólů v zápasu 2|Více než 2,2026-12-28,fotbal,OK,7,nikdo,nikdo,ne,vysoka,stredni,,,"Premier League, FotMob, Sofascore"
-2026-12-28|Carolina Hurricanes - Tampa Bay Lightning|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-28,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,1,6,NHL.com
-2026-12-28|Millwall - Portsmouth|Handicap v zápasu 1:0|Millwall,2026-12-28,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,18,14,WhoScored
-2026-12-28|Gil Vicente FC - FC Arouca|Handicap v zápasu +0.5|Gil Vicente FC (+0.5),2026-12-28,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,11,FotMob
-2026-12-28|Plzeň - Hradec Králové|Počet gólů do rozhodnutí 6.5|Méně než 6.5,2026-12-28,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,6,5,Hokej.cz
-2026-12-28|České Budějovice - Litvínov|Handicap v zápasu -2.5|Litvínov (+2.5),2026-12-28,hokej,OK,8,klicovy_chybi,nikdo,ne,vysoka,vysoka,11,4,Tipsport extraliga a Sport.cz
-2026-12-28|Banská Bystrica - Slovan Bratislava|Handicap do rozhodnutí 2.5|Banská Bystrica (+2.5),2026-12-28,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,3,HCSlovan.sk a Flashscore
-2026-12-28|Partizan Beograd - Žalgiris Kaunas|Handicap (včetně prodloužení) -8.5|Žalgiris Kaunas (+8.5),2026-12-28,basketbal,OK,8,nikdo,neznamo,ne,vysoka,vysoka,7,13,EuroLeague.net a Sofascore
-2026-12-28|Beijing Royal Fighters - Guangdong Southern Tigers|Vítěz zápasu (včetně prodloužení)|Beijing Royal Fighters,2026-12-28,basketbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,4,8,CBA oficiální data a Polymarket/FanDuel lines
-2026-12-28|MNK Olmissum - MNK Hajduk Split|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-28,futsal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,6,SuperSport HMNL a kanál MNK Olmissum
-2026-12-28|Detroit - NY Giants|Zápas: počet touchdownů včetně prodloužení 4.5|Více než 4.5,2026-12-28,americky-fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,1,1,NFL.com / Sports Illustrated
-"2026-12-28|Fleury, Will - Škvor, Daniel|Vítěz zápasu|Fleury, Will",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,
-"2026-12-28|Vémola, Karlos - Narkun, Tomasz|Počet zahájených kol 1.5|Více než 1.5",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,
-2026-12-28|Van Veen G. - Gurney D.|Van Veen G.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,
-2026-12-28|Ostrava - Chodov|Počet gólů v zápasu 12.5|Méně než 12.5,2026-12-28,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,9,4,"Ceskyflorbal.cz, Fbcostrava.cz"
-2026-12-28|Baskonia Vitoria - Valencia|Handicap (včetně prodloužení) 12.5|Baskonia Vitoria (+12.5),2026-12-28,basketbal,NEOVERENO,,,,,,,,,
-2026-12-28|Van Gerwen M. - Joyce R.|Počet 180 v zápasu 7.5|Více než 7.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,
-2026-12-28|Littler L. - Dekker C.|Dekker C.: počet 180 v zápasu 4.5|Méně než 4.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,
-2026-12-28|Hopp M. - Chisnall D.|Počet 180 v zápasu 9.5|Více než 9.5,2026-12-28,sipky,OK,6,nikdo,nikdo,ne,vysoka,vysoka,,,PDC Darts / Flashscore
-2026-12-28|Ústí nad Labem - Karlovarsko|Vítěz 1. setu|Karlovarsko,2026-12-28,volejbal,NEOVERENO,,,,,,,,,
-2026-12-28|MODUS - Monaspa|Vítěz zápasu|MODUS,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-28|Liberec - České Budějovice|Vítěz zápasu|České Budějovice,2026-12-28,volejbal,NEOVERENO,,,,,,,,,
-2026-12-28|Uralochka-NTMK  - Tulitsa|Handicap setů v zápasu -2.5|Tulitsa +2.5,2026-12-28,volejbal,NEOVERENO,,,,,,,,,
-2026-12-28|Wagenaar L. - Van Assendelft J.|Vítěz zápasu|Wagenaar L.,2026-12-28,tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Etty E. - Hammes T.|Vítěz 1.setu|Hammes T.,2026-12-28,tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Frank R. - Leroux R.|Vítěz 1.setu|Frank R.,2026-12-28,tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Brunkow L. - Rodi C.|Brunkow L.: vyhraje alespoň set|Ano,2026-12-28,tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Legends - Ggsel|Počet map v zápasu 2.5|Méně než 2.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-28|Harlequin - Northampton|Vítěz zápasu do rozhodnutí|Northampton,2026-12-28,rugby,NEOVERENO,,,,,,,,,
-"2026-12-28|Žemla, Václav - Seiler, Simon|Počet zahájených kol 2.5|Méně než 2.5",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,
-"2026-12-28| Novák, Marco - Daud, Firas|Počet zahájených kol 2.5|Více než 2.5",2026-12-28,bojove-sporty,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,"Oktagon MMA, Sherdog"
-2026-12-28|Budva Volley - Mav Elore|Vítěz zápasu|Budva Volley,2026-12-28,volejbal,NEOVERENO,,,,,,,,,
-2026-12-28|Sydorchuk Viktor - Senyk Mykhailo|Handicap bodů v 1. setu|Senyk Mykhailo +2.5,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Kulisek M. - Vesecky D.|Vítěz zápasu|Vesecky D.,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Mladá Boleslav - Sparta Praha|Každý z týmů dá 3 a více gólů v zápasu|Ano,2026-12-28,florbal,NEOVERENO,,,,,,,,,
-2026-12-28|Yellow Submarine - Zero Tenacity|Vítěz 1. mapy|Yellow Submarine,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-28|Kucera M. - Trnka T.|Vítěz zápasu|Kucera M.,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Emets Ihor - Solomko Serhii|Handicap bodů v 1. setu|Solomko Serhii +3.5,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Kladno - Vary Bohemians|Kladno: počet gólů v zápasu 5.5|Méně než 5.5,2026-12-28,florbal,NEOVERENO,,,,,,,,,
-2026-12-28|MNK Osijek - Crnica|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-28,futsal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,7,"HNS Semafor, Sofascore"
-2026-12-28|Liberec - Česká Lípa|Vítěz zápasu do rozhodnutí|Liberec,2026-12-28,florbal,NEOVERENO,,,,,,,,,
-2026-12-28|Arizona Wildcats - Duke Blue Devils|Výsledek 1. poločasu|Arizona Wildcats,2026-12-28,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-28|Watford - Wolverhampton|Výsledek zápasu|Wolverhampton,2026-12-28,fotbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,20,"Sky Sports, Futbol24, WhoScored"
-2026-12-28|Everton - Man.City|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-28,fotbal,OK,7,nikdo,nikdo,ne,vysoka,stredni,,,"Premier League, FotMob, Sofascore"
-2026-12-28|Phoenix Suns - Golden State Warriors|Handicap (včetně prodloužení) -14.5|Golden State Warriors (+14.5),2026-12-28,basketbal,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,"NBA Official Injury Report, FOX Sports"
-2026-12-28|Vítkovice - Mladá Boleslav|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-28,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,12,13,"Hokej.cz, Tipsport ELH"
-2026-12-28|Kometa Brno - Pardubice|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-28,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,10,1,"Hokej.cz, BetArena.cz"
-2026-12-28|Piotrcovia - Start Elblag|Handicap v 1. poločasu|Start Elblag +5.5,2026-12-28,hazena,NEOVERENO,,,,,,,,,
-"2026-12-28| Novák, Marco - Daud, Firas|Způsob ukončení zápasu|Rozhodnutí",2026-12-28,bojove-sporty,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,"Oktagon MMA, Sherdog"
-2026-12-28|Detroit - NY Giants|Výsledek 1. poločasu|Detroit,2026-12-28,americky-fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,1,1,NFL.com / Sports Illustrated
-2026-12-28|Sosnica Gliwice - Radom|Radom počet gólů v zápasu 25.5|Více než 25.5,2026-12-28,hazena,NEJISTE,4,neznamo,neznamo,ne,stredni,stredni,8,9,Superliga Kobiet / Sofascore
-2026-12-28|MNK Osijek - Crnica|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-28,futsal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,7,"HNS Semafor, Sofascore"
-2026-12-28|Bulldogs Brno - Pardubice|Handicap v zápasu 1.5|Bulldogs Brno +1.5,2026-12-28,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,11,10,Ceskyflorbal.cz
-2026-12-28|Ostrava - Chodov|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-28,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,9,4,"Ceskyflorbal.cz, Fbcostrava.cz"
-2026-12-28|Zverev A. - Djokovic N.|Počet setů v zápasu 2.5|Méně než 2.5,2026-12-28,tenis,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,12,"Sky Sports, Xinhua, TennisTemple"
-2026-12-28|Chunduru P. - Hedgecoe D.|Vítěz 1.setu|Hedgecoe D.,2026-12-28,tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Sosnica Gliwice - Radom|Handicap v zápasu 0.5|Sosnica Gliwice +0.5,2026-12-28,hazena,NEJISTE,4,neznamo,neznamo,ne,stredni,stredni,8,9,Superliga Kobiet / Sofascore
-2026-12-28|Oregon Ducks - Houston Cougars|Vítěz zápasu včetně prodloužení|Oregon Ducks,2026-12-28,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-28|Van Veen G. - Gurney D.|Bude 180 v 1. legu 1. setu|Ne,2026-12-28,sipky,NEOVERENO,,,,,,,,,
-2026-12-28|VK Liberec - Lvice Praha|Lvice Praha: vyhraje alespoň set|Ano,2026-12-28,volejbal,NEOVERENO,,,,,,,,,
-2026-12-28|Trinta M. - Havel L. (1956)|Vítěz zápasu|Trinta M.,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Van Gerwen M. - Joyce R.|Počet 180 v zápasu 8.5|Více než 8.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,
-2026-12-28|Emets Ihor - Solomko Serhii|Počet bodů v 1. setu 17.5|Více než 17.5,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Warnemunde - VCO Berlin|Počet setů v zápasu 3.5|Více než 3.5,2026-12-28,volejbal,NEOVERENO,,,,,,,,,
-2026-12-28|Yellow Submarine - Zero Tenacity|Počet map v zápasu 2.5|Méně než 2.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-28|MNK Olmissum - MNK Hajduk Split|Handicap v zápasu|MNK Hajduk Split +3.5,2026-12-28,futsal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,6,SuperSport HMNL a kanál MNK Olmissum
-"2026-12-28|Jotko, Krzysztof - Muradov, Makhmud|Vítěz zápasu|Muradov, Makhmud",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,
-2026-12-28|MODUS - Monaspa|Počet map v zápasu 2.5|Méně než 2.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-28|Harlequin - Northampton|Počet bodů v zápasu 57.5|Více než 57.5,2026-12-28,rugby,NEOVERENO,,,,,,,,,
-2026-12-28|Piotrcovia - Start Elblag|Piotrcovia počet gólů v zápasu 31.5|Více než 31.5,2026-12-28,hazena,NEOVERENO,,,,,,,,,
-2026-12-28|Hobart Hurricanes - Melbourne Stars|Vítěz zápasu do rozhodnutí|Melbourne Stars,2026-12-28,kriket,NEOVERENO,,,,,,,,,
-2026-12-28|Washington Capitals - Edmonton Oilers|Počet gólů v zápasu 6|Více než 6,2026-12-28,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,"FanDuel, Winners & Whiners"
-2026-12-28|Boston Celtics - Cleveland Cavaliers|Handicap (včetně prodloužení) -9.5|Boston Celtics (-9.5),2026-12-28,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,8,"PickDawgz, Sports Today, SI"
-2026-12-28|Otago Volts - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Wellington Firebirds,2026-12-28,kriket,NEOVERENO,,,,,,,,,
-2026-12-28|Everton - Man.City|Který tým dá 1. gól v 2. poločasu|Man.City,2026-12-28,fotbal,OK,7,nikdo,nikdo,ne,vysoka,stredni,,,"Premier League, FotMob, Sofascore"
-2026-12-28|Hull - Leeds|Výsledek zápasu|Leeds,2026-12-28,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,9,"Sofascore, Sports Mole, Premier League"
-2026-12-28|Vancouver Canucks - Los Angeles Kings|Který tým dá 1. gól v 2. třetině|Los Angeles Kings,2026-12-28,hokej,OK,7,nikdo,vice_klicovych,ne,vysoka,nizka,,,"Winners & Whiners, Daily Faceoff, Hockey.com"
-2026-12-28|Detroit - NY Giants|NY Giants počet touchdownů včetně prodloužení 2.5|Méně než 2.5,2026-12-28,americky-fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,1,1,NFL.com / Sports Illustrated
-"2026-12-28|Buchinger, Ivan - Aksu, Gokhan|Vítěz zápasu|Buchinger, Ivan",2026-12-28,bojove-sporty,OK,7,nikdo,nikdo,ne,vysoka,vysoka,1,3,Oktagon MMA / Sherdog
-2026-12-28|Sosnica Gliwice - Radom|Součet gólů v zápasu|Sudý,2026-12-28,hazena,NEJISTE,4,neznamo,neznamo,ne,stredni,stredni,8,9,Superliga Kobiet / Sofascore
-2026-12-28|Kalisz - Zagl.Lubin|Počet gólů v zápasu 57.5|Více než 57.5,2026-12-28,hazena,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,1,Superliga Kobiet / Flashscore
-2026-12-28|Aaby Tjurdea - Bollnäs|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-28,bandy,NEOVERENO,,,,,,,,,
-2026-12-28|Hopp M. - Chisnall D.|Vítěz zápasu|Hopp M.,2026-12-28,sipky,OK,6,nikdo,nikdo,ne,vysoka,vysoka,,,PDC Darts / Flashscore
-2026-12-28|Brisbane Heat - Adelaide Strikers|Vítěz zápasu do rozhodnutí|Brisbane Heat,2026-12-28,kriket,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,Cricket Australia / BBL
-2026-12-28|KP Brno - Ostrava|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-28,volejbal,NEOVERENO,,,,,,,,,
-2026-12-28|Ostrava - Chodov|Handicap v zápasu 2.5|Chodov -2.5,2026-12-28,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,9,4,"Ceskyflorbal.cz, Fbcostrava.cz"
-2026-12-28|Kladno - Vary Bohemians|Handicap v zápasu 3.5|Vary Bohemians -3.5,2026-12-28,florbal,NEOVERENO,,,,,,,,,
-2026-12-28|Virginia Tech Hokies - Army Black Knights|Výsledek 1. poločasu|Army Black Knights,2026-12-28,americky-fotbal,NEOVERENO,,,,,,,,,
-2026-12-28|Liberec - České Budějovice|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-28,volejbal,NEOVERENO,,,,,,,,,
-2026-12-28|Self A. - Gilding A.|Handicap 180 v zápasu|Self A.-1.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,
-2026-12-28|Llewellyn S. - Bennetto L.|Součet gamů v zápasu|Sudý,2026-12-28,tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Quattro J. - Gupte S.|Součet gamů v zápasu|Sudý,2026-12-28,tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Sarpsborg - NTNUI|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-28,bandy,NEOVERENO,,,,,,,,,
-2026-12-28|Sydorchuk Viktor - Senyk Mykhailo|Handicap bodů v zápasu|Sydorchuk Viktor +2.5,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,
-2026-12-28|Skvrna J. - Kleprlik K.|Vítěz zápasu|Kleprlik K.,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,
-"2026-12-28|Doussis, Marc - Biernat, Pawel|Způsob ukončení zápasu|KO/TKO/DSQ",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,
-2026-12-28|Harlequin - Northampton|Počet bodů v zápasu 61.5|Více než 61.5,2026-12-28,rugby,NEOVERENO,,,,,,,,,
-2026-12-28|Yellow Submarine - Zero Tenacity|Handicap map v zápasu|Yellow Submarine -1.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-28|Aaby Tjurdea - Bollnäs|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-28,bandy,NEOVERENO,,,,,,,,,
-2026-12-28|Northern Knights (NZ) - Central Stags|Vítěz zápasu do rozhodnutí|Northern Knights (NZ),2026-12-28,kriket,NEOVERENO,,,,,,,,,
-2026-12-28|MODUS - Monaspa|Handicap map v zápasu|MODUS -1.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,
-2026-12-28|MNK Olmissum - MNK Hajduk Split|MNK Hajduk Split počet gólů|- 2.5,2026-12-28,futsal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,6,SuperSport HMNL a kanál MNK Olmissum
-2026-12-28|MNK Osijek - Crnica|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-28,futsal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,7,"HNS Semafor, Sofascore"
-2026-12-28|Maritimo Madeira - SC Braga|Počet gólů v zápasu 5|Méně než 5,2026-12-28,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,17,6,Flashscore / Liga Portugal
-2026-12-28|Spišská Nová Ves - Košice|Handicap do rozhodnutí -3.5|Košice (+3.5),2026-12-28,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,4,7,Livesport / Sportky.sk
-2026-12-28|Florida Panthers - Nashville Predators|Nashville Predators: počet gólů do rozhodnutí 5.5|Méně než 5.5,2026-12-28,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,neznamo,neznamo,NHL.com / AP News
-2026-12-28|Detroit - NY Giants|Safety v zápase|Ne,2026-12-28,americky-fotbal,OK,9,klicovy_chybi,vice_klicovych,ne,vysoka,vysoka,1,1,NFL.com / Sports Illustrated
-2026-12-28|České Budějovice - Litvínov|Počet gólů v zápasu 8.5|Méně než 8.5,2026-12-28,hokej,OK,9,nikdo,klicovy_chybi,ne,vysoka,stredni,4,12,HokejZpravy.cz / Sport.cz
-2026-12-28|Kladno - Olomouc|Handicap v zápasu -4.5|Olomouc (+4.5),2026-12-28,hokej,OK,9,nikdo,nikdo,ne,vysoka,stredni,14,8,Livesport / iSport.cz
+id,datum,sport,verdikt,duvera_gemini,zraneni_vyber,zraneni_soupere,zmena_na_lavicce,motivace_vyber,motivace_soupere,pozice_vyber,pozice_soupere,zdroj,absence
+2026-12-23|Curych - Biel|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-23,hokej,OK,8,neznamo,neznamo,ano,vysoka,vysoka,1,14,National League a klubové statistiky,
+2026-12-23|Ambri - Davos|Počet gólů do rozhodnutí 4.5|Více než 4.5,2026-12-23,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,4,12,SIHF a sport.ch,
+2026-12-23|Lausanne - Ajoie|Vítěz zápasu do rozhodnutí|Lausanne,2026-12-23,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,9,National League / Planete Hockey,
+2026-12-23|TVB Stuttgart - Balingen Weilstetten|Výsledek zápasu bez remízy|TVB Stuttgart,2026-12-23,hazena,OK,8,neznamo,neznamo,ne,vysoka,vysoka,11,18,Daikin HBL a klubový web TVB Stuttgart,
+2026-12-23|Philadelphia - Houston|Výsledek zápasu|Houston,2026-12-23,americky-fotbal,OK,8,nikdo,vice_klicovych,ne,stredni,nizka,,,Field Level Media a oficiální NFL injury report,
+2026-12-23|Melsungen - RN Löwen|Výsledek zápasu bez remízy|Melsungen,2026-12-23,hazena,NEOVERENO,,,,,,,,,,
+2026-12-23|Arka Gdynia - Bydgoszcz|Výsledek zápasu|Arka Gdynia,2026-12-23,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Al Ahli Saudi - Al Nassr|Počet gólů v zápasu 4|Méně než 4,2026-12-23,fotbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Hiroshima - Gamba Osaka|Počet gólů v 1. poločasu 0.5|Více než 0.5,2026-12-23,fotbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Zamalek SC - Talaea El Gaish|Počet gólů v 1. poločasu 1.5|Méně než 1.5,2026-12-23,fotbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Cholet - Hapoel Holon|Vítěz zápasu (včetně prodloužení)|Cholet,2026-12-23,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Bnei Herzliya - Joventut Badalona|Vítěz zápasu (včetně prodloužení)|Joventut Badalona,2026-12-23,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Washington Wizards - Cleveland Cavaliers|Vítěz zápasu (včetně prodloužení)|Cleveland Cavaliers,2026-12-23,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Alloa Athletic - East Fife|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-23,fotbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Joyce R. - Kumar N.|Kumar N.: počet 180 v zápasu 2.5|Méně než 2.5,2026-12-23,sipky,NEOVERENO,,,,,,,,,,
+2026-12-23|Springer N. - Arihara R.|Počet 180 v zápasu 8.5|Méně než 8.5,2026-12-23,sipky,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,30,,"The Stats Zone, Sofascore Darts",
+2026-12-23|Minchanka - Omichka VK 2016|Handicap setů v zápasu -1.5|Omichka VK 2016 +1.5,2026-12-23,volejbal,NEOVERENO,,,,,,,,,,
+"2026-12-23|Paul, Jake - Doumbe, Cedric|Počet kol 4.5|Více než 4.5",2026-12-23,box-1,NEOVERENO,,,,,,,,,,
+2026-12-23|Woodhouse L. - Leung M.L.|Vítěz 1. setu|Woodhouse L.,2026-12-23,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,neznamo,neznamo,"PDC Darts, Flashscore",
+2026-12-23|Smith Raymond - Soutar A.|Smith Raymond: počet 180 v zápasu 3.5|Více než 3.5,2026-12-23,sipky,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,56,158,"Flashscore Darts, PDC",
+2026-12-23|Waremme - Aalst|Vítěz zápasu|Aalst,2026-12-23,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Hodkin S. - Weir P.|Weir P.: vyhraje alespoň set|Ano,2026-12-23,tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Uni Opole - MKS Kalisz|Vítěz zápasu|Uni Opole,2026-12-23,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Fire Flux eSports - NAVI Junior|Handicap map v zápasu|Fire Flux eSports +1.5,2026-12-23,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-23|Minden - Dormagen|Výsledek 1. poločasu bez remízy|Minden,2026-12-23,hazena,NEOVERENO,,,,,,,,,,
+2026-12-23|Din.Krasnodar - Kaliningrad|Handicap setů v zápasu -1.5|Kaliningrad +1.5,2026-12-23,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Wong I. - Baraniakova E.|Vítěz zápasu|Wong I.,2026-12-23,tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Lemgo - Bietigheim|Výsledek 2. poločasu bez remízy|Lemgo,2026-12-23,hazena,NEOVERENO,,,,,,,,,,
+2026-12-23|Romanova U. - Snigireva A.|Vítěz zápasu|Snigireva A.,2026-12-23,tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Mura M. - Chetverikov R.|Vítěz zápasu|Mura M.,2026-12-23,tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Chvojka P. - Mandrysz F.|Vítěz zápasu|Chvojka P.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Strnad J. - Cernik J.|Vítěz zápasu|Cernik J.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,,
+"2026-12-23|Hiruta, Mizuki - Silva, Stephanie|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-23,box-1,NEOVERENO,,,,,,,,,,
+2026-12-23|Zero Tenacity - MODUS|Vítěz zápasu|MODUS,2026-12-23,esport-dota2,NEOVERENO,,,,,,,,,,
+"2026-12-23|Thibeault, Tammara - Watpool, Melinda|Počet kol 8.5|Více než 8.5",2026-12-23,box-1,NEOVERENO,,,,,,,,,,
+2026-12-23|Air Force Falcons - UT San Antonio Roadrunners|Výsledek 1. poločasu|Air Force Falcons,2026-12-23,americky-fotbal,NEOVERENO,,,,,,,,,,
+"2026-12-23|Cameron, Chantelle - Mayer, Mikaela|Zápas|Cameron, Chantelle",2026-12-23,box-1,NEOVERENO,,,,,,,,,,
+2026-12-23|Kanak Adam - Coufal O.|Vítěz zápasu|Kanak Adam,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Navedla M. - Szotek D.|Vítěz zápasu|Navedla M.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|LA Clippers - Golden State Warriors|Handicap (včetně prodloužení) 9.5|LA Clippers (+9.5),2026-12-23,basketbal,OK,7,vice_klicovych,vice_klicovych,ne,stredni,vysoka,14,10,Covers / theScore,
+2026-12-23|Phoenix Suns - Indiana Pacers|Počet bodů (včetně prodloužení) 218.5|Více než 218.5,2026-12-23,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,11,11,Covers / TSN,
+2026-12-23|Olympiakos - AEK Atheny|Zois Antonios Karargyris (nebo jeho náhradník) počet faulů|2+,2026-12-23,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,3,"Super League Greece, Futbol24, Sofascore",
+2026-12-23|München - Schwenninger|Handicap do rozhodnutí -2.5|Schwenninger (+2.5),2026-12-23,hokej,OK,7,nikdo,nikdo,ne,stredni,vysoka,10,5,Penny DEL / Flashscore,
+2026-12-23|Nürnberg - Frankfurt|Počet gólů v zápasu 6|Méně než 6,2026-12-23,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,9,Penny DEL / Sofascore,
+2026-12-23|Maccabi Ironi Kiryat Malakhi - Ironi Tiberias|Výsledek zápasu|Ironi Tiberias,2026-12-23,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,Sofascore / AiScore,
+2026-12-23|Flensburg Handewitt - Bergischer|Bergischer počet gólů v zápasu 30.5|Méně než 30.5,2026-12-23,hazena,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,16,3,"HBL, Flashscore, Tipstop",
+2026-12-23|Caen - Cesson Rennes|Cesson Rennes počet gólů v zápasu 29.5|Více než 29.5,2026-12-23,hazena,OK,8,nikdo,nikdo,ne,vysoka,vysoka,10,8,"LNH Daikin StarLigue, Eurosport, Vitibet",
+2026-12-23|Van Gerwen M. - Barry K.|Handicap setů v zápasu|Van Gerwen M. -1.5,2026-12-23,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,3,54,"PDC Darts, Flashscore",
+2026-12-23|Suwon Hyundai Hillstate - IBK Altos|Vítěz 1. setu|IBK Altos,2026-12-23,volejbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,3,4,"KOVO V-League, Naver Sports, Flashscore",
+2026-12-23|Woodhouse L. - Leung M.L.|Bude 180 v 1. legu 1. setu|Ne,2026-12-23,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,neznamo,neznamo,"PDC Darts, Flashscore",
+2026-12-23|Luneburg - Berlin Volleys|Vítěz 1. setu|Berlin Volleys,2026-12-23,volejbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,2,"Volleyball Bundesliga, CEV, Tipstop",
+2026-12-23|Fire Flux eSports - NAVI Junior|Handicap kol v 4. mapě|Fire Flux eSports +2.5,2026-12-23,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-23|Jones R. - Robert N.|Handicap setů v zápasu -1.5|Jones R. (-1.5),2026-12-23,tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Pallegar A. - Dugardin R.|Handicap setů v zápasu 1.5|Dugardin R. (-1.5),2026-12-23,tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Rek A.M. - Prochazka M.|Vítěz zápasu|Prochazka M.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Kosacky A. - Brozek M.|Vítěz zápasu|Kosacky A.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,,
+"2026-12-23|Thibeault, Tammara - Watpool, Melinda|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-23,box-1,NEOVERENO,,,,,,,,,,
+2026-12-23|New Mexico Lobos - Liberty Flames|Vítěz zápasu včetně prodloužení|Liberty Flames,2026-12-23,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Philadelphia - Houston|Počet bodů včetně prodloužení 40.5|Méně než 40.5,2026-12-23,americky-fotbal,OK,8,nikdo,vice_klicovych,ne,stredni,nizka,,,Field Level Media a oficiální NFL injury report,
+2026-12-23|Zero Tenacity - MODUS|Počet map v zápasu 2.5|Méně než 2.5,2026-12-23,esport-dota2,NEOVERENO,,,,,,,,,,
+"2026-12-23|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-23,box-1,NEOVERENO,,,,,,,,,,
+2026-12-23|Adelaide Strikers - Sydney Thunder|Vítěz zápasu do rozhodnutí|Adelaide Strikers,2026-12-23,kriket,NEOVERENO,,,,,,,,,,
+2026-12-23|Vodnik - Volga Ulyanovsk|Počet gólů v zápasu 7.5|Více než 7.5,2026-12-23,bandy,NEOVERENO,,,,,,,,,,
+2026-12-23|Sibselmash - Yenisei|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-23,bandy,NEOVERENO,,,,,,,,,,
+2026-12-23|Sacramento Kings - Dallas Mavericks|Počet bodů (včetně prodloužení) 227.5|Méně než 227.5,2026-12-23,basketbal,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,neznamo,neznamo,NBA Injury Report / NBC Sports,
+2026-12-23|LA Lakers - Denver Nuggets|Počet bodů (včetně prodloužení) 232.5|Více než 232.5,2026-12-23,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,neznamo,RealGM / NBA CMS / Heavy Sports,
+2026-12-23|Lausanne - Ajoie|Který tým dá 1. gól v 1. třetině|Lausanne,2026-12-23,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,9,National League / Planete Hockey,
+2026-12-23|Shanghai - Dynamo Moskva|Výsledek zápasu|Dynamo Moskva,2026-12-23,hokej,OK,7,nikdo,nikdo,ne,vysoka,stredni,neznamo,neznamo,KHL.ru / Sofascore,
+2026-12-23|Jacksonville State Gamecocks - Louisiana Lafayette Ragin Cajuns|Výsledek 1. poločasu|Louisiana Lafayette Ragin Cajuns,2026-12-23,americky-fotbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,stredni,neznamo,neznamo,CBS Sports / FLM Preview,
+2026-12-23|Cangas - Nava|Výsledek 2. poločasu|Cangas,2026-12-23,hazena,OK,6,nikdo,nikdo,ano,vysoka,vysoka,15,16,La Voz de Galicia / Liga Asobal,
+2026-12-23|Arbroath - Inverness CT|Výsledek zápasu|Inverness CT,2026-12-23,fotbal,OK,6,klicovy_chybi,neznamo,ne,vysoka,stredni,5,7,"SPFL, Football Whispers, Sofascore",
+2026-12-23|Smith Raymond - Soutar A.|Vítěz zápasu|Soutar A.,2026-12-23,sipky,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,56,158,"Flashscore Darts, PDC",
+2026-12-23|Hanam City - Chungnam Sports|Součet gólů v zápasu|Sudý,2026-12-23,hazena,OK,5,neznamo,neznamo,ne,vysoka,stredni,,,"Handball H-League Korea, AiScore",
+2026-12-23|Springer N. - Arihara R.|Počet 180 v zápasu 6.5|Více než 6.5,2026-12-23,sipky,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,30,,"The Stats Zone, Sofascore Darts",
+2026-12-23|Olympiakos - AEK Atheny|Počet gólů v 1. poločasu 1|Více než 1,2026-12-23,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,3,"Super League Greece, Futbol24, Sofascore",
+2026-12-23|Pawlak L. - Zyryanova A.|Vítěz zápasu|Zyryanova A.,2026-12-23,tenis,OK,6,nikdo,nikdo,neznamo,vysoka,vysoka,837,971,"ITF Tennis, CoreTennis, Sofascore",
+2026-12-23|Soetebier J. - Stepanov D.|Vítěz zápasu|Stepanov D.,2026-12-23,tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Melbourne Renegades - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Melbourne Renegades,2026-12-23,kriket,NEOVERENO,,,,,,,,,,
+2026-12-23|Ugra Jugorsk - Iraero Irkutsk|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-23,futsal,NEOVERENO,,,,,,,,,,
+2026-12-23|New Mexico Lobos - Liberty Flames|Počet bodů včetně prodloužení 43.5|Více než 43.5,2026-12-23,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-23|BKS Bydgoszcz - MKS Bedzin|Vítěz 1. setu|MKS Bedzin,2026-12-23,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Lechia Tomaszow Mazowiecki - KPS Siedlce|Handicap setů v zápasu -1.5|Lechia Tomaszow Mazowiecki -1.5,2026-12-23,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-23|Cernik J. - Smesny M.|Vítěz zápasu|Smesny M.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Cupec D. - Cernik J.|Vítěz zápasu|Cernik J.,2026-12-23,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-23|Fire Flux eSports - NAVI Junior|Vítěz 1. kola v 5. mapě|Fire Flux eSports,2026-12-23,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-23|Kazan - Dyn.Moskva|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-23,bandy,NEOVERENO,,,,,,,,,,
+2026-12-23|Tzms Tula - Tyumen|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-23,futsal,NEOVERENO,,,,,,,,,,
+2026-12-23|Sayany Khakassia Abakan - Kuzbass|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-23,bandy,NEOVERENO,,,,,,,,,,
+2026-12-23|Adelaide Strikers - Sydney Thunder|Vítěz zápasu do rozhodnutí|Sydney Thunder,2026-12-23,kriket,NEOVERENO,,,,,,,,,,
+2026-12-23|Zero Tenacity - MODUS|Handicap map v zápasu|MODUS -1.5,2026-12-23,esport-dota2,NEOVERENO,,,,,,,,,,
+"2026-12-23|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ne",2026-12-23,box-1,NEOVERENO,,,,,,,,,,
+2026-12-23|Köln - Augsburg|Handicap do rozhodnutí -4.5|Augsburg (+4.5),2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,7,6,"Eishockey.net, haie.de",
+2026-12-23|Tenerife - Frankfurt|Vítěz zápasu (včetně prodloužení)|Tenerife,2026-12-23,basketbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,1,5,"Euroleague Media, Sofascore",
+2026-12-23|Krefeld - Wolfsburg|Handicap do rozhodnutí -3.5|Wolfsburg (+3.5),2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,12,13,"DEL.org, Tipsterio",
+2026-12-23|Bremerhaven - Ingolstadt|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-23,hokej,OK,9,nikdo,vice_klicovych,ne,vysoka,vysoka,3,7,"Sportschau, Tipstop",
+2026-12-23|Langnau - Lugano|Lugano počet gólů v zápasu 0.5|Více než 0.5,2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,8,5,"Flashscore, scltigers.ch",
+2026-12-23|Iserlohn - Eisbären Berlín|Handicap v zápasu -2.5|Eisbären Berlín (+2.5),2026-12-23,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,2,11,"Eisbaeren.de, iserlohn-roosters.de",
+2026-12-24|Gaziantep FK - Balikesirspor|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"Flashscore, Oddspedia",
+2026-12-24|Ceramica Cleopatra - AL Ahly SC (EGY)|Počet gólů v zápasu 1.5|Více než 1.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,4,2,"Flashscore, Forebet, FotMob",
+2026-12-24|Ironi Modiin - Hap.Ramat Gan|Počet gólů v zápasu 4|Méně než 4,2026-12-24,fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,,,Izraelský fotbalový svaz a statistiky State Cupu,
+2026-12-24|Maccabi Ironi Kiryat Malakhi - Ironi Tiberias|Maccabi Ironi Kiryat Malakhi počet gólů 1.5|Méně než 1.5,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,stredni,vysoka,,,"Sofascore, Flashscore",
+"2026-12-24|Paul, Jake - Doumbe, Cedric|Počet kol 4.5|Více než 4.5",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog",
+2026-12-24|Magnitogorsk - Omsk|Omsk počet gólů v zápasu 1.5|Více než 1.5,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,4,2,KHL.ru zápasové statistiky a přehled H2H,
+2026-12-24|Minnesota Timberwolves - Oklahoma City Thunder|Minnesota Timberwolves vyhraje oba poločasy|Ne,2026-12-24,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,6,1,"NBA.com, ESPN",
+2026-12-24|Sibirskie Snaipery U20 - JHC Molot  U20|Sibirskie Snaipery U20: počet gólů v zápasu 5.5|Méně než 5.5,2026-12-24,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,9,3,"MHL.khl.ru, EliteProspects",
+2026-12-24|Olimpiya Kirovo-Chepetsk - CSK VVS Samara|CSK VVS Samara počet gólů v zápasu 2.5|Méně než 2.5,2026-12-24,hokej,OK,7,neznamo,neznamo,ne,stredni,stredni,33,28,"VHLru.ru, Flashscore",
+2026-12-24|HC Magnitka Magnitogorsk - Dinamo Petrohrad|Počet gólů do rozhodnutí 5.5|Méně než 5.5,2026-12-24,hokej,OK,7,neznamo,neznamo,ne,vysoka,vysoka,14,9,"VHLru.ru, Flashscore",
+2026-12-24|Beijing Royal Fighters - Qingdao|Vítěz zápasu (včetně prodloužení)|Beijing Royal Fighters,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,9,"CBA League, Sofascore",
+2026-12-24|Hanam City - SK Hawks|Výsledek 1. poločasu bez remízy|SK Hawks,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore",
+2026-12-24|Philadelphia - Houston|Výsledek zápasu|Houston,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR",
+2026-12-24|Chicago - Green Bay|Počet bodů v 1. čtvrtině 6.5|Více než 6.5,2026-12-24,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-24|Seattle - LA Rams|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-24,americky-fotbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,3,2,Fox Sports / NFL.com,
+2026-12-24|Denver - Buffalo|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-24,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-24|Hebei - Dalian Wenti|Vítěz zápasu (včetně prodloužení)|Hebei,2026-12-24,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-24|New York Knicks - San Antonio Spurs|San Antonio Spurs vyhraje oba poločasy|Ne,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP",
+2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Vítěz zápasu|Incheon Heunkung Pink,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky,
+2026-12-24|Hrekh Iurii - Slozka Viktor|Handicap bodů v 1. setu|Slozka Viktor +3.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Vantuch T. - Foltynek J.|Vítěz zápasu|Vantuch T.,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Foltynek J. - Zigmund Daniel|Vítěz zápasu|Foltynek J.,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Incheon City - Doosan|Výsledek 1. poločasu bez remízy|Incheon City,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League),
+2026-12-24|Kartseva A. / Zyryanova A. - Soke D. / Turkmen D.|Vítěz zápasu|Soke D. / Turkmen D.,2026-12-24,tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Jones R. - Zick S.|Vítěz 1. setu|Jones R.,2026-12-24,tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Omarkhanov A. - Dugardin R.|Handicap setů v zápasu -1.5|Dugardin R. (+1.5),2026-12-24,tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Lipeiko Oleksandr - Karpenko Oleh|Počet bodů v 1. setu 19.5|Méně než 19.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|KB Star - Daejeon Bluefangs|Počet setů v zápasu 4.5|Méně než 4.5,2026-12-24,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-24|Zero Tenacity - Legends|Handicap map v zápasu|Legends +1.5,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-24|Sabalenka A. - Osaka N.|Vítěz zápasu|Sabalenka A.,2026-12-24,tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|New York Knicks - San Antonio Spurs|Vítěz zápasu (včetně prodloužení)|San Antonio Spurs,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP",
+2026-12-24|Golden State Warriors - Denver Nuggets|Počet bodů (včetně prodloužení) 242.5|Méně než 242.5,2026-12-24,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NBA.com / ESPN,
+2026-12-24|Philadelphia - Houston|Výsledek 1. poločasu|Houston,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR",
+2026-12-24|Fakel Novy Urengoy - Kemerovo|Počet setů v zápasu 4.5|Méně než 4.5,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy,
+2026-12-24|Young27 - LUNTIKI|Vítěz zápasu|LUNTIKI,2026-12-24,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-24|Seattle - LA Rams|Handicap v 1. poločasu|LA Rams +5.5,2026-12-24,americky-fotbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,3,2,Fox Sports / NFL.com,
+2026-12-24|Mac.Netanya - Hap.Kfar Saba|Počet gólů v zápasu 4|Méně než 4,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,IFA / Flashscore,
+2026-12-24|Al Ittihad Al Sakandary - Zed FC|Počet gólů v 1. poločasu 1|Méně než 1,2026-12-24,fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,5,Sofascore / Flashscore,
+2026-12-24|Shanghai - Dynamo Moskva|Počet gólů do rozhodnutí 4.5|Více než 4.5,2026-12-24,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,3,KHL oficiální zápasová data a H2H statistiky,
+2026-12-24|Nižněkamsk - AK Bars Kazaň|Handicap v zápasu -0.5|AK Bars Kazaň (+0.5),2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,3,Oficiální web KHL.ru a klubové soupisky,
+2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Vítěz 1. setu|Incheon Heunkung Pink,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky,
+2026-12-24|Neterda R. - Martin J.|Vítěz zápasu|Neterda R.,2026-12-24,stolni-tenis,OK,7,neznamo,neznamo,neznamo,stredni,stredni,,,TT Cup oficiální statistiky a H2H databáze,
+2026-12-24|Fakel Novy Urengoy - Kemerovo|Vítěz zápasu|Kemerovo,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy,
+2026-12-24|Derco M. - Kolek D.|Vítěz zápasu|Kolek D.,2026-12-24,stolni-tenis,OK,7,neznamo,neznamo,neznamo,stredni,stredni,,,Czech Liga Pro zápasová databáze,
+2026-12-24|Garnevska V. - Snigireva A.|Vítěz zápasu|Snigireva A.,2026-12-24,tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Collignon K. - Abibsi M.A.|Vítěz zápasu|Abibsi M.A.,2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,stredni,,,ITF Monastir profily a H2H statistiky,
+2026-12-24|Zero Tenacity - Legends|Vítěz zápasu|Zero Tenacity,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,,
+"2026-12-24|Thibeault, Tammara - Watpool, Melinda|Počet kol 8.5|Více než 8.5",2026-12-24,box-1,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,4,"BoxRec, CBC Sports, Max Boxing",
+2026-12-24|Hanam City - SK Hawks|Poločas s nejvyšším počtem gólů|2,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore",
+2026-12-24|Incheon City - Doosan|Poločas s nejvyšším počtem gólů|2,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League),
+2026-12-24|N.Generacija - Norilsky Nickel|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,,
+2026-12-24|KPRF Moskva - Kristall|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,,
+"2026-12-24|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog",
+2026-12-24|Melbourne Renegades - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Melbourne Renegades,2026-12-24,kriket,NEOVERENO,,,,,,,,,,
+2026-12-24|New York Knicks - San Antonio Spurs|Počet bodů (včetně prodloužení) 213.5|Více než 213.5,2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,7,1,"NBA injury report, Covers, AP",
+2026-12-24|LA Lakers - Philadelphia 76ers|Handicap (včetně prodloužení) -4.5|Philadelphia 76ers (+4.5),2026-12-24,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,3,2,"NBA.com, Covers, Bet365",
+2026-12-24|UNLV Rebels - San Diego State Aztecs|Výsledek 1. poločasu|UNLV Rebels,2026-12-24,americky-fotbal,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,"OG.com Hawai'i Bowl Preview, Sportsgambler",
+2026-12-24|Philadelphia - Houston|Houston počet bodů v zápasu včetně prodloužení 21.5|Méně než 21.5,2026-12-24,americky-fotbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,stredni,2,4,"AP News, Fubo Sports, Philadelphia Eagles PR",
+2026-12-24|Hap.Azor - Maccabi Ironi Kiryat Gat|Každý z týmů dá gól v zápasu|Ano,2026-12-24,fotbal,NEJISTE,5,neznamo,neznamo,neznamo,vysoka,vysoka,,,"Flashscore, Sofascore, footballdatabase.eu",
+"2026-12-24|Thibeault, Tammara - Watpool, Melinda|Zápas skončí na body nebo technickým rozhodnutím|Ano",2026-12-24,box-1,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,4,"BoxRec, CBC Sports, Max Boxing",
+2026-12-24|Matsuda Ryuki - M Rifqi F.|Počet gamů v zápasu 21.5|Více než 21.5,2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,vysoka,,,ITF Tennis & Flashscore turnajová data Bali,
+2026-12-24|Collignon K. - Abibsi M.A.|Handicap gamů v zápasu 2.5|Abibsi M.A. (-2.5),2026-12-24,tenis,OK,7,nikdo,nikdo,neznamo,vysoka,stredni,,,ITF Monastir profily a H2H statistiky,
+2026-12-24|Ironi Modiin - Hap.Ramat Gan|Počet gólů v zápasu 3|Více než 3,2026-12-24,fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,,,Izraelský fotbalový svaz a statistiky State Cupu,
+2026-12-24|Nižněkamsk - AK Bars Kazaň|Vítěz zápasu do rozhodnutí|AK Bars Kazaň,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,8,3,Oficiální web KHL.ru a klubové soupisky,
+2026-12-24|Magnitogorsk - Omsk|Omsk: počet gólů do rozhodnutí 2.5|Více než 2.5,2026-12-24,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,4,2,KHL.ru zápasové statistiky a přehled H2H,
+2026-12-24|Incheon City - Doosan|Součet gólů v zápasu|Sudý,2026-12-24,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,1,4,Korejská házenkářská federace (Handball Korea League),
+2026-12-24|Hanam City - SK Hawks|Součet gólů v zápasu|Sudý,2026-12-24,hazena,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,5,"Korea Handball Federation, AiScore",
+2026-12-24|Hrekh Iurii - Slozka Viktor|Handicap bodů v zápasu|Hrekh Iurii -4.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Lipeiko Oleksandr - Karpenko Oleh|Počet bodů v 1. setu 18.5|Méně než 18.5,2026-12-24,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-24|Fakel Novy Urengoy - Kemerovo|Počet bodů v zápasu 184.5|+ 184.5,2026-12-24,volejbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,7,10,Ruská volejbalová federace a statistiky Superligy,
+2026-12-24|Incheon Heunkung Pink - Gwangju Soopers|Počet bodů v zápasu 177.5|+ 177.5,2026-12-24,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,1,7,KOVO V-League oficiální statistiky,
+2026-12-24|Tzms Tula - Tyumen|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,,
+2026-12-24|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-24,futsal,NEOVERENO,,,,,,,,,,
+2026-12-24|Melbourne Renegades - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Hobart Hurricanes,2026-12-24,kriket,NEOVERENO,,,,,,,,,,
+"2026-12-24|Paul, Jake - Doumbe, Cedric|Zápas skončí na body nebo technickým rozhodnutím|Ne",2026-12-24,box-1,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"DAZN, Sky Sports, Sherdog",
+2026-12-24|Zero Tenacity - Legends|Počet map v zápasu 2.5|Více než 2.5,2026-12-24,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-24|Shanghai - Dynamo Moskva|Počet gólů do rozhodnutí 2.5|Více než 2.5,2026-12-24,hokej,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,KHL / Sofascore,
+2026-12-24|Petrojet - Future|Počet gólů v zápasu 4.5|Méně než 4.5,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,Sofascore / Flashscore,
+2026-12-24|Hapoel Acre FC - Mac.Ahi Nazareth|Počet gólů v zápasu 1|Více než 1,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,TotalCorner / SoccerVital,
+2026-12-24|Hap.Azor - Maccabi Ironi Kiryat Gat|Počet gólů v zápasu 1|Více než 1,2026-12-24,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,AiScore / Flashscore,
+2026-12-24|Al Ittihad Al Sakandary - Zed FC|Počet gólů v 1. poločasu 2|Méně než 2,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,5,6,Flashscore / Sofascore,
+2026-12-24|Ceramica Cleopatra - AL Ahly SC (EGY)|Počet gólů v zápasu 0.5|Více než 0.5,2026-12-24,fotbal,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,Flashscore / FotMob,
+2026-12-25|Ipswich - Brentford|Počet gólů v zápasu 4|Méně než 4,2026-12-25,fotbal,OK,8,nikdo,nikdo,ano,vysoka,vysoka,19,6,WhoScored a tiskové zprávy Premier League,
+2026-12-25|Hull - Liverpool|Počet gólů v zápasu 4|Méně než 4,2026-12-25,fotbal,OK,8,vice_klicovych,nikdo,ne,vysoka,vysoka,9,4,This Is Anfield a Sports Illustrated,
+2026-12-25|Preston - Derby|Počet gólů v zápasu 1.5|Více než 1.5,2026-12-25,fotbal,OK,7,vice_klicovych,nikdo,ne,vysoka,vysoka,24,21,Forebet a EFL Championship statistiky,
+2026-12-25|Cardiff - Millwall|Počet gólů v zápasu 4.5|Méně než 4.5,2026-12-25,fotbal,OK,9,nikdo,klicovy_chybi,ne,stredni,stredni,16,18,Sports Mole a EFL match preview,
+2026-12-25|Carolina Hurricanes - Pittsburgh Penguins|Vítěz zápasu do rozhodnutí|Carolina Hurricanes,2026-12-25,hokej,OK,9,nikdo,nikdo,ne,vysoka,stredni,1,11,NHL.com Gamecenter oficiální statistiky,
+2026-12-25|Minnesota Wild - Winnipeg Jets|Počet gólů do rozhodnutí 7.5|Méně než 7.5,2026-12-25,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,3,4,NHL.com a CBS Sports Game Recap,
+2026-12-25|Montreal Canadiens - Toronto Maple Leafs|Počet gólů do rozhodnutí 7.5|Méně než 7.5,2026-12-25,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,9,16,NHL.com / CBS Sports,
+2026-12-25|San Jose Sharks - Vegas Golden Knights|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-25,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,8,3,Covers.com / NHL.com,
+2026-12-25|Indianapolis - Cincinnati|Výsledek zápasu|Cincinnati,2026-12-25,americky-fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NFL injury reports a PFT Week 16,
+2026-12-25|Minnesota - Washington|Počet bodů v 1. čtvrtině 4.5|Více než 4.5,2026-12-25,americky-fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,6,10,NFL.com / Vikings Media,
+2026-12-25|Golden State Warriors - Denver Nuggets|Handicap (včetně prodloužení) 12.5|Golden State Warriors (+12.5),2026-12-25,basketbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,8,6,"NBA Injury Report, Squawka",
+2026-12-25|Yellow Submarine - 4Pirates|Handicap map v zápasu|Yellow Submarine -1.5,2026-12-25,esport-dota2,NEJISTE,5,neznamo,neznamo,ne,stredni,stredni,1,4,DLTV / GosuGamers,
+2026-12-25|Parma Perm - MBA Moscow|Vítěz zápasu (včetně prodloužení)|Parma Perm,2026-12-25,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Rostock - Braunschweig|Výsledek 1. čtvrtiny bez remízy|Rostock,2026-12-25,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Minnesota Timberwolves - Oklahoma City Thunder|Handicap (včetně prodloužení) -11.5|Oklahoma City Thunder (+11.5),2026-12-25,basketbal,OK,7,klicovy_chybi,vice_klicovych,ne,vysoka,vysoka,4,8,"NBA Official Injury Report, iHeart Sports",
+2026-12-25|VC Wiesbaden - USC Munster|Handicap setů v zápasu 1.5|VC Wiesbaden +1.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Chicago - Green Bay|Počet bodů v 1. čtvrtině 6.5|Více než 6.5,2026-12-25,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Rybakina E. - Sabalenka A.|Sabalenka A.: vyhraje alespoň set|Ano,2026-12-25,tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Himeji Victorina - Kurobe Aqua Fairies|Handicap setů v zápasu 1.5|Himeji Victorina +1.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Lublin - Warta Zawiercie|Počet setů v zápasu 3.5|Více než 3.5,2026-12-25,volejbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,3,PlusLiga 2026/27 reporty a tisk,
+2026-12-25|Seattle - LA Rams|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-25,americky-fotbal,OK,6,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,2,3,"nfl.com, foxsports.com",
+2026-12-25|Matsuda Ryuki - Boogaard T.|Vítěz zápasu|Boogaard T.,2026-12-25,tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Blue Cats - Denso Airybees|Handicap setů v zápasu 1.5|Blue Cats +1.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Us Danylo - Slabyshev Vadym|Handicap bodů v 1. setu|Slabyshev Vadym +2.5,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Xtreme Gaming - Team Tidebound|Vítěz zápasu|Xtreme Gaming,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-25|Krupnik J. - Veliev A.|Vítěz zápasu|Veliev A.,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Vana L. - Ruzicka Jan|Vítěz zápasu|Ruzicka Jan,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Chmelicek M. - Neterda R.|Vítěz zápasu|Neterda R.,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Ospreys - Scarlets|Výsledek zápasu bez remízy|Ospreys,2026-12-25,rugby,NEOVERENO,,,,,,,,,,
+2026-12-25|Venados de Mazatlan - Algodonerose Guasave|Počet bodů včetně extra inningů 11.5|Méně než 11.5,2026-12-25,baseball,NEOVERENO,,,,,,,,,,
+2026-12-25|Cloud Rising - Resilience|Vítěz zápasu|Resilience,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-25|Sale Sharks - Gloucester|Vítěz zápasu do rozhodnutí|Sale Sharks,2026-12-25,rugby,NEOVERENO,,,,,,,,,,
+2026-12-25|Mayos de Navojoa - Naranjeros de Hermosillo|Počet bodů včetně extra inningů 7.5|Více než 7.5,2026-12-25,baseball,OK,6,nikdo,nikdo,ne,vysoka,stredni,10,5,"lmp.mx, worldbaseballnews.com",
+2026-12-25|Caneros de Los Mochis - Tomateros de Culiacan|Počet bodů včetně extra inningů 7.5|Více než 7.5,2026-12-25,baseball,NEOVERENO,,,,,,,,,,
+2026-12-25|Dragons - Cardiff Blues|Handicap v zápasu|Dragons +6.5,2026-12-25,rugby,NEOVERENO,,,,,,,,,,
+2026-12-25|Saitama Wild Knights - Toyota Verblitz|Handicap v zápasu|Saitama Wild Knights -15.5,2026-12-25,rugby,NEOVERENO,,,,,,,,,,
+2026-12-25|IK Sävehof - Alingsaas|Výsledek zápasu bez remízy|IK Sävehof,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,6,5,"everysport.com, handbollsligan.se",
+2026-12-25|Chang Alexander / Sasikumar M. - Matsuda R. / Taguchi R.|Vítěz zápasu|Chang Alexander / Sasikumar M.,2026-12-25,tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Vanersborg - Gripen Trollhattan|Výsledek zápasu|Gripen Trollhattan,2026-12-25,bandy,NEOVERENO,,,,,,,,,,
+2026-12-25|Perth Scorchers - Melbourne Stars|Vítěz zápasu do rozhodnutí|Perth Scorchers,2026-12-25,kriket,NEOVERENO,,,,,,,,,,
+2026-12-25|Golden State Warriors - Denver Nuggets|Handicap (včetně prodloužení) 9.5|Golden State Warriors (+9.5),2026-12-25,basketbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,8,6,"NBA Injury Report, Squawka",
+2026-12-25|Minnesota Timberwolves - Oklahoma City Thunder|Počet bodů (včetně prodloužení) 217.5|Více než 217.5,2026-12-25,basketbal,OK,7,klicovy_chybi,vice_klicovych,ne,vysoka,vysoka,4,8,"NBA Official Injury Report, iHeart Sports",
+2026-12-25|Nitra - Zvolen|Výsledek zápasu|Nitra,2026-12-25,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,9,"Sportnet.sk, LiveVysledky.sk",
+2026-12-25|Djurgaardens IF - Tellus|Výsledek zápasu|Tellus,2026-12-25,bandy,NEOVERENO,,,,,,,,,,
+2026-12-25|Litvínov - Sparta Praha|Handicap do rozhodnutí 1.5|Litvínov (+1.5),2026-12-25,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,11,9,"Hokej.cz, HC Verva Litvínov",
+2026-12-25|Stoke - Wrexham|Počet gólů v zápasu 1.5|Více než 1.5,2026-12-25,fotbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,4,12,"FOX Sports, Soccerway",
+2026-12-25|Hammarby - IFK Skövde|Výsledek 1. poločasu bez remízy|Hammarby,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,8,Handbollsligan 2026 tabulka a data,
+2026-12-25|St.Liege - St.Gilloise|Výsledek zápasu|St.Gilloise,2026-12-25,fotbal,OK,8,nikdo,nikdo,ne,stredni,vysoka,7,1,"BetMines, Sofascore",
+2026-12-25|Baba A. - Ito M.|Vítěz zápasu|Ito M.,2026-12-25,tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Auckland Aces - Northern Knights (NZ)|Vítěz zápasu do rozhodnutí|Northern Knights (NZ),2026-12-25,kriket,NEOVERENO,,,,,,,,,,
+2026-12-25|Seattle - LA Rams|LA Rams počet touchdownů včetně prodloužení 1.5|Více než 1.5,2026-12-25,americky-fotbal,OK,6,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,2,3,"nfl.com, foxsports.com",
+2026-12-25|Indianapolis - Cincinnati|Handicap v 1. čtvrtině|Indianapolis +5.5,2026-12-25,americky-fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NFL injury reports a PFT Week 16,
+2026-12-25|Hammarby - IFK Skövde|Výsledek zápasu|Hammarby,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,8,Handbollsligan 2026 tabulka a data,
+2026-12-25|Lublin - Warta Zawiercie|Vítěz zápasu|Lublin,2026-12-25,volejbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,3,PlusLiga 2026/27 reporty a tisk,
+2026-12-25|Astemo Rivale Ibaraki - Okayama Seagulls|Počet setů v zápasu 3.5|Více než 3.5,2026-12-25,volejbal,OK,7,neznamo,neznamo,ne,stredni,vysoka,,,SV.League Women Japan data,
+2026-12-25|IK Sävehof - Alingsaas|IK Sävehof počet gólů v zápasu 31.5|Méně než 31.5,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,6,5,"everysport.com, handbollsligan.se",
+2026-12-25|Baba A. - Ito M.|Vítěz 1.setu|Ito M.,2026-12-25,tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Narukerä - Akilles|Výsledek zápasu|Narukerä,2026-12-25,bandy,NEOVERENO,,,,,,,,,,
+2026-12-25|Sakamoto Hiiro - Maeda T.|Vítěz zápasu|Sakamoto Hiiro,2026-12-25,tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Ruzicka Jan - Chmelicek M.|Vítěz zápasu|Ruzicka Jan,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Zahradka Z. - Kulveit J.|Vítěz zápasu|Kulveit J.,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Venados de Mazatlan - Algodonerose Guasave|Vítěz zápasu včetně extra inningů|Algodonerose Guasave,2026-12-25,baseball,NEOVERENO,,,,,,,,,,
+2026-12-25|Vaxjo - Storvreta|Výsledek zápasu|Storvreta,2026-12-25,florbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Mayos de Navojoa - Naranjeros de Hermosillo|Vítěz zápasu včetně extra inningů|Naranjeros de Hermosillo,2026-12-25,baseball,OK,6,nikdo,nikdo,ne,vysoka,stredni,10,5,"lmp.mx, worldbaseballnews.com",
+2026-12-25|Sydney Sixers - Brisbane Heat|Vítěz zápasu do rozhodnutí|Sydney Sixers,2026-12-25,kriket,NEOVERENO,,,,,,,,,,
+2026-12-25|Xtreme Gaming - Team Tidebound|Počet map v zápasu 2.5|Méně než 2.5,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-25|Central Stags - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Central Stags,2026-12-25,kriket,NEOVERENO,,,,,,,,,,
+2026-12-25|Stabaek IF - Roea|Počet gólů v zápasu 13.5|Více než 13.5,2026-12-25,bandy,NEOVERENO,,,,,,,,,,
+2026-12-25|Cloud Rising - Resilience|Počet map v zápasu 2.5|Méně než 2.5,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-25|Suntory Sungoliath Tokyo - Kobe Steel|Vítěz zápasu do rozhodnutí|Kobe Steel,2026-12-25,rugby,NEOVERENO,,,,,,,,,,
+2026-12-25|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-25,futsal,NEOVERENO,,,,,,,,,,
+2026-12-25|Dragons - Cardiff Blues|Vítěz zápasu do rozhodnutí|Cardiff Blues,2026-12-25,rugby,NEOVERENO,,,,,,,,,,
+2026-12-25|Boston Celtics - Miami Heat|Handicap (včetně prodloužení) -5.5|Boston Celtics (-5.5),2026-12-25,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,2,AP News / SI,
+2026-12-25|New York Knicks - San Antonio Spurs|Handicap (včetně prodloužení) 6.5|New York Knicks (+6.5),2026-12-25,basketbal,OK,7,vice_klicovych,vice_klicovych,ano,vysoka,vysoka,7,1,San Antonio Express-News / SI,
+2026-12-25|Newcastle - Man.City|Výsledek zápasu|Man.City,2026-12-25,fotbal,OK,6,klicovy_chybi,klicovy_chybi,ano,vysoka,vysoka,2,8,Sky Sports / beIN Sports,
+2026-12-25|Fulham - Brighton|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-25,fotbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,,,SportyTrader / Premier League,
+2026-12-25|Florida Panthers - Tampa Bay Lightning|Vítěz zápasu do rozhodnutí|Florida Panthers,2026-12-25,hokej,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,NHL.com / Associated Press,
+2026-12-25|Los Angeles Kings - Utah Mammoth|Počet gólů do rozhodnutí 6|Více než 6,2026-12-25,hokej,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,,,AP News / NHL.com,
+2026-12-25|UCF Knights - Minnesota Golden Gophers|Výsledek 1. poločasu|UCF Knights,2026-12-25,americky-fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,,,"gophersports.com, ucfknights.com",
+2026-12-25|Seattle - LA Rams|Počet bodů včetně prodloužení 39.5|Méně než 39.5,2026-12-25,americky-fotbal,OK,6,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,2,3,"nfl.com, foxsports.com",
+2026-12-25|Venados de Mazatlan - Algodonerose Guasave|Handicap včetně extra inningů 1.5|Venados de Mazatlan +1.5,2026-12-25,baseball,NEOVERENO,,,,,,,,,,
+2026-12-25|IK Sävehof - Alingsaas|Handicap v zápasu -1.5|IK Sävehof -1.5,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,6,5,"everysport.com, handbollsligan.se",
+2026-12-25|Weber A. - Strombachs R.|Handicap gamů v zápasu 2.5|Strombachs R. (-2.5),2026-12-25,tenis,OK,7,nikdo,nikdo,ne,vysoka,vysoka,389,551,"itftennis.com, tennislive.co.uk",
+2026-12-25|Mayos de Navojoa - Naranjeros de Hermosillo|Handicap včetně extra inningů 1.5|Mayos de Navojoa +1.5,2026-12-25,baseball,OK,6,nikdo,nikdo,ne,vysoka,stredni,10,5,"lmp.mx, worldbaseballnews.com",
+2026-12-25|Hammarby - IFK Skövde|Poločas s nejvyšším počtem gólů|2,2026-12-25,hazena,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,8,Handbollsligan 2026 tabulka a data,
+2026-12-25|VC Wiesbaden - USC Munster|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Projekt Varšava - Rzeszow|Handicap bodů v zápasu -3.5|Projekt Varšava -3.5,2026-12-25,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Us Danylo - Slabyshev Vadym|Handicap bodů v zápasu|Us Danylo +2.5,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Kolenic T. - Briza F.|Vítěz zápasu|Kolenic T.,2026-12-25,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Saitama Wild Knights - Toyota Verblitz|Zápas: součet bodů|Sudý,2026-12-25,rugby,NEOVERENO,,,,,,,,,,
+2026-12-25|Suntory Sungoliath Tokyo - Kobe Steel|Zápas: součet bodů|Sudý,2026-12-25,rugby,NEOVERENO,,,,,,,,,,
+2026-12-25|Matsuda Ryuki - Boogaard T.|Handicap setů v zápasu 1.5|Matsuda Ryuki (+1.5),2026-12-25,tenis,NEOVERENO,,,,,,,,,,
+2026-12-25|Visby IBK - Warberg|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-25,florbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Broberg Soderhamn - Sandvikens|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-25,bandy,NEOVERENO,,,,,,,,,,
+2026-12-25|WP 35 - JPS|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-25,bandy,NEOVERENO,,,,,,,,,,
+2026-12-25|Vaxjo - Storvreta|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-25,florbal,NEOVERENO,,,,,,,,,,
+2026-12-25|Xtreme Gaming - Team Tidebound|Handicap map v zápasu|Xtreme Gaming -1.5,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-25|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 6.5|Více než 6.5,2026-12-25,futsal,NEOVERENO,,,,,,,,,,
+2026-12-25|Cloud Rising - Resilience|Handicap map v zápasu|Resilience -1.5,2026-12-25,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-25|Central Stags - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Wellington Firebirds,2026-12-25,kriket,NEOVERENO,,,,,,,,,,
+2026-12-25|Dubai - Bosna Royal|Vítěz zápasu (včetně prodloužení)|Dubai,2026-12-25,basketbal,OK,9,nikdo,nikdo,ne,vysoka,stredni,1,,"ABA League, Basketnews",
+2026-12-25|Seattle - LA Rams|LA Rams počet touchdownů včetně prodloužení 3.5|Méně než 3.5,2026-12-25,americky-fotbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,,,"NFL.com, Seattle Sports",
+2026-12-25|Yokohama - Sendai 89ers|Vítěz zápasu (včetně prodloužení)|Sendai 89ers,2026-12-25,basketbal,OK,8,neznamo,neznamo,ne,vysoka,stredni,2,10,"B.League Official, Sofascore",
+2026-12-25|Nižněkamsk - AK Bars Kazaň|Počet gólů do rozhodnutí 3|Více než 3,2026-12-25,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"KHL.ru, Flashscore",
+2026-12-25|Barys - Čeljabinsk|Barys: počet gólů v zápasu 0.5|Více než 0.5,2026-12-25,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"KHL.ru, EliteProspects",
+2026-12-25|Persepolis FC - Chador Malu Yazd|Výsledek zápasu bez remízy|Persepolis FC,2026-12-25,fotbal,OK,9,neznamo,neznamo,ne,vysoka,stredni,3,7,"Flashscore, Persian Gulf Pro League",
+2026-12-25|Newcastle - Man.City|Góly v zápase: méně než 2.5|,2026-12-25,fotbal,OK,8,,,,,,,,,
+2026-12-25|Newcastle - Man.City|Góly v zápase: méně než 3.5|,2026-12-25,fotbal,OK,8,,,,,,,,,
+2026-12-25|Stoke - Wrexham|Oba dají gól: ANO|,2026-12-25,fotbal,NEJISTE,4,,,,,,,,,
+2026-12-25|Ipswich - Brentford|Góly v zápase: méně než 2.5|,2026-12-25,fotbal,OK,7,,,,,,,,,
+2026-12-25|West Ham - Norwich|Góly v zápase: více než 3.5|,2026-12-25,fotbal,OK,8,,,,,,,,,
+2026-12-26|Everton - Sunderland|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-26,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"Premier League official, WhoScored, AiScore",
+2026-12-26|Crystal Palace - Arsenal|Počet gólů v zápasu 4|Méně než 4,2026-12-26,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,18,1,"Premier League official, Flashscore, Forebet",
+2026-12-26|Ipswich - Brentford|Výsledek zápasu bez remízy|Brentford,2026-12-26,fotbal,OK,7,nikdo,vice_klicovych,ano,vysoka,vysoka,19,6,"Premier League official, FootyStats, TuFutbolero",
+2026-12-26|Santa Clara - Estrela Amadora|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-26,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,4,14,"Liga Portugal, Sports Mole, Sofascore",
+2026-12-26|San Jose Sharks - Vegas Golden Knights|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-26,hokej,OK,9,neznamo,nikdo,ne,stredni,vysoka,,,"NHL.com, FOX Sports, CBS Sports",
+2026-12-26|Nitra - Zvolen|Vítěz zápasu do rozhodnutí|Nitra,2026-12-26,hokej,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,5,9,"BetArena.sk, Flashscore.sk, Vitibet",
+2026-12-26|Buffalo Sabres - New Jersey Devils|New Jersey Devils počet gólů v zápasu 4.5|Méně než 4.5,2026-12-26,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,neznamo,neznamo,NHL.com recap a statistiky,
+2026-12-26|Minnesota Wild - Winnipeg Jets|Handicap v zápasu 0.5|Minnesota Wild (+0.5),2026-12-26,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,1,7,"StatMuse, FOX Sports",
+2026-12-26|Boulazac - Nanterre|Vítěz zápasu (včetně prodloužení)|Nanterre,2026-12-26,basketbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,3,12,LNB Betclic Elite tabulka,
+2026-12-26|Jonkopings - AIK Innebandy|Výsledek zápasu|Jonkopings,2026-12-26,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,5,14,SSL.se a Lagsida AIK/JIK,
+2026-12-26|Atlanta Hawks - Charlotte Hornets|Handicap (včetně prodloužení) -12.5|Charlotte Hornets (+12.5),2026-12-26,basketbal,OK,8,vice_klicovych,vice_klicovych,ne,stredni,vysoka,12,4,NBA Injury Report a AP preview,
+2026-12-26|JL Bourg - Limoges|Vítěz zápasu (včetně prodloužení)|JL Bourg,2026-12-26,basketbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,7,13,LNB stats a oficiální web JL Bourg,
+2026-12-26|Trefl Gdansk - Olsztyn|Počet setů v zápasu 3.5|Více než 3.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-26|BC Roma SPQR - Cantu|Výsledek zápasu|BC Roma SPQR,2026-12-26,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Chieri 76 - Cuneo Granda|Handicap setů v zápasu -1.5|Chieri 76 -1.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Minnesota - Washington|Handicap v 1. čtvrtině|Minnesota +2.5,2026-12-26,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Atlanta - Tampa Bay|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-26,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-26|NY Jets - New England|NY Jets počet touchdownů včetně prodloužení 1.5|Více než 1.5,2026-12-26,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Dekker C. - Doets K.|Vítěz 1. setu|Doets K.,2026-12-26,sipky,NEOVERENO,,,,,,,,,,
+2026-12-26|Greaves B. - Drayton J.|Greaves B.: počet 180 v zápasu 9.5|Méně než 9.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,,
+2026-12-26|Gawlas A. - Wattimena J.|Wattimena J.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,,
+2026-12-26|Bergamo - Busto Arsizio|Vítěz zápasu|Bergamo,2026-12-26,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Alanya Belediye - Sungurlu Bld|Handicap setů v zápasu -2.5|Sungurlu Bld +2.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Littler L. - Williams S.|Littler L.: počet 180 v zápasu 7.5|Více než 7.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,,
+2026-12-26|Zverev A. - Ruud C.|Vítěz zápasu|Zverev A.,2026-12-26,tenis,OK,6,nikdo,nikdo,neznamo,stredni,stredni,18,1,"Radio Times, Tennisnerd, TennisTemple",
+2026-12-26|Shizuoka Blue Revs - Black Rams Tokyo|Vítěz zápasu do rozhodnutí|Shizuoka Blue Revs,2026-12-26,rugby,NEOVERENO,,,,,,,,,,
+2026-12-26|Indianapolis - Cincinnati|Výsledek 1. poločasu bez remízy|Cincinnati,2026-12-26,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Caruana F. - Bruce-Smith J.|Vítěz 1.setu|Bruce-Smith J.,2026-12-26,tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Dragons - Cardiff Blues|Handicap v 1. poločasu|Dragons +6.5,2026-12-26,rugby,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,8,11,"Dave.Sport, Rugby365, Talking Rugby Union",
+2026-12-26|IK Sävehof - Alingsaas|Výsledek zápasu bez remízy|IK Sävehof,2026-12-26,hazena,NEOVERENO,,,,,,,,,,
+2026-12-26|Bath - Leicester|Výsledek zápasu|Bath,2026-12-26,rugby,NEOVERENO,,,,,,,,,,
+2026-12-26|Guif - Aranäs|Výsledek zápasu bez remízy|Guif,2026-12-26,hazena,NEOVERENO,,,,,,,,,,
+2026-12-26|Sirius - Hammarby|Výsledek zápasu|Sirius,2026-12-26,bandy,NEOVERENO,,,,,,,,,,
+2026-12-26|Munster - Leinster|Vítěz zápasu do rozhodnutí|Leinster,2026-12-26,rugby,NEOVERENO,,,,,,,,,,
+2026-12-26|Linkoping - Nykvarns IBF|Výsledek zápasu|Linkoping,2026-12-26,florbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Vaxjo - Storvreta|Vítěz zápasu do rozhodnutí|Storvreta,2026-12-26,florbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Nassjo - Tranaas BOIS|Výsledek zápasu|Nassjo,2026-12-26,bandy,NEOVERENO,,,,,,,,,,
+2026-12-26|Kungalv - Molndal Bandy|Výsledek zápasu|Kungalv,2026-12-26,bandy,NEOVERENO,,,,,,,,,,
+2026-12-26|Lugi HF - Malmö|Výsledek zápasu bez remízy|Malmö,2026-12-26,hazena,OK,5,neznamo,neznamo,ne,stredni,stredni,,,"Sofascore, Handbollskanalen, BetExplorer",
+2026-12-26|Kazan - Volga Ulyanovsk|Výsledek zápasu|Kazan,2026-12-26,bandy,NEOVERENO,,,,,,,,,,
+2026-12-26|Winter H. - Vasiliadis E.|Vítěz zápasu|Winter H.,2026-12-26,tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Hammarby - IFK Skövde|Výsledek zápasu bez remízy|Hammarby,2026-12-26,hazena,OK,8,nikdo,nikdo,ne,vysoka,vysoka,8,3,Handbollsligan.se / Sofascore,
+2026-12-26|Yellow Submarine - 4Pirates|Handicap map v zápasu|Yellow Submarine -1.5,2026-12-26,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-26|TheChampionGG - Bad Beavers|Handicap kol v 3. mapě|Bad Beavers +2.5,2026-12-26,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-26|Perth Scorchers - Melbourne Stars|Vítěz zápasu do rozhodnutí|Perth Scorchers,2026-12-26,kriket,NEOVERENO,,,,,,,,,,
+2026-12-26|JAR - Indie|Vítěz zápasu do rozhodnutí|Indie,2026-12-26,kriket,NEOVERENO,,,,,,,,,,
+2026-12-26|Zero Tenacity - Team Spirit Academy|Počet map v zápasu 2.5|Méně než 2.5,2026-12-26,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-26|Shibano K. - Wakamatsu T.|Vítěz zápasu|Shibano K.,2026-12-26,tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Vitasek D. - Benes R.|Vítěz zápasu|Benes R.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Kos Tomas - Zajicek J.|Vítěz zápasu|Zajicek J.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Torpedo N.Novgorod - Sibiryak|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-26,futsal,NEOVERENO,,,,,,,,,,
+2026-12-26|Guliak R. - Taichman I.|Vítěz zápasu|Guliak R.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Celtic - Motherwell|Camilo Andres Duran Marquez - počet střel na branku|2+,2026-12-26,fotbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,8,"FootyStats, Flashscore",
+2026-12-26|Visby IBK - Warberg|Handicap v zápasu 1.5|Visby IBK +1.5,2026-12-26,florbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Carolina Hurricanes - Pittsburgh Penguins|Výsledek zápasu|Carolina Hurricanes,2026-12-26,hokej,OK,8,nikdo,nikdo,ne,vysoka,stredni,1,12,"NHL.com, FOX Sports",
+2026-12-26|Lincoln - West Bromwich|Robert Nicholas Street - počet střel|2+,2026-12-26,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,19,3,"Forebet, FBref",
+2026-12-26|Minnesota Wild - Winnipeg Jets|Vítěz zápasu do rozhodnutí|Minnesota Wild,2026-12-26,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,1,7,"StatMuse, FOX Sports",
+2026-12-26|Utah Jazz - Indiana Pacers|Handicap (včetně prodloužení) 7.5|Utah Jazz (+7.5),2026-12-26,basketbal,OK,7,nikdo,klicovy_chybi,ne,stredni,vysoka,14,10,"NBA.com, ESPN",
+2026-12-26|Orlando Magic - Toronto Raptors|Počet bodů (včetně prodloužení) 209.5|Více než 209.5,2026-12-26,basketbal,OK,8,nikdo,nikdo,ne,stredni,stredni,7,11,"NBA.com, FOX Sports",
+2026-12-26|Heczko D. - Skacelik R.|Vítěz zápasu|Skacelik R.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Auckland Aces - Northern Knights (NZ)|Vítěz zápasu do rozhodnutí|Northern Knights (NZ),2026-12-26,kriket,NEOVERENO,,,,,,,,,,
+2026-12-26|Miami - LA Chargers|Výsledek zápasu|LA Chargers,2026-12-26,americky-fotbal,OK,7,vice_klicovych,vice_klicovych,ne,stredni,nizka,,,NFL.com / Athlon Sports,
+2026-12-26|Pittsburgh - Carolina|Handicap v 1. poločasu|Carolina +1.5,2026-12-26,americky-fotbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,,,NFL.com / TribLIVE / Chat Sports,
+2026-12-26|Norwid Czestochowa - Gorzow|Vítěz 1. setu|Norwid Czestochowa,2026-12-26,volejbal,OK,7,nikdo,nikdo,ne,vysoka,stredni,,,PlusLiga / Sofascore,
+2026-12-26|Macerata - Consolini Volley|Počet bodů v 1. setu 46.5|Méně než 46.5,2026-12-26,volejbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,13,8,Lega Volley Femminile / Quotidiano Sportivo,
+2026-12-26|Lugi HF - Malmö|Malmö počet gólů v zápasu 32.5|Více než 32.5,2026-12-26,hazena,OK,5,neznamo,neznamo,ne,stredni,stredni,,,"Sofascore, Handbollskanalen, BetExplorer",
+2026-12-26|Hammarby - IFK Skövde|IFK Skövde počet gólů v zápasu 31.5|Méně než 31.5,2026-12-26,hazena,OK,8,nikdo,nikdo,ne,vysoka,vysoka,8,3,Handbollsligan.se / Sofascore,
+2026-12-26|Vaxjo - Storvreta|Každý z týmů dá 4 a více gólů v zápasu|Ano,2026-12-26,florbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Dekker C. - Doets K.|Počet 180 v zápasu 10.5|Více než 10.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,,
+2026-12-26|Schindler M. - Ratajski K.|Schindler M.: počet 180 v zápasu 8.5|Méně než 8.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,,
+2026-12-26|Dragons - Cardiff Blues|Počet bodů v zápasu 46.5|Méně než 46.5,2026-12-26,rugby,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,8,11,"Dave.Sport, Rugby365, Talking Rugby Union",
+2026-12-26|Ospreys - Scarlets|Handicap v zápasu|Scarlets +9.5,2026-12-26,rugby,NEOVERENO,,,,,,,,,,
+2026-12-26|Visby IBK - Warberg|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-26,florbal,NEOVERENO,,,,,,,,,,
+2026-12-26|TheChampionGG - Bad Beavers|Vítěz zápasu|Bad Beavers,2026-12-26,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-26|Narukerä - Akilles|Výsledek zápasu|Narukerä,2026-12-26,bandy,NEOVERENO,,,,,,,,,,
+2026-12-26|Zverev A. - Ruud C.|Počet gamů v 1.setu 9.5|Více než 9.5,2026-12-26,tenis,OK,6,nikdo,nikdo,neznamo,stredni,stredni,18,1,"Radio Times, Tennisnerd, TennisTemple",
+2026-12-26|Medvedev D. - Musetti L.|Počet setů v zápasu 2.5|Méně než 2.5,2026-12-26,tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Drammen Bandy - Ullern|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-26,bandy,NEOVERENO,,,,,,,,,,
+2026-12-26|Holovatiuk Y. - Darin K.|Vítěz zápasu|Holovatiuk Y.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Mares E. - Medek J.|Vítěz zápasu|Medek J.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Central Stags - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Central Stags,2026-12-26,kriket,NEOVERENO,,,,,,,,,,
+2026-12-26|Otago Volts - Canterbury Kings|Vítěz zápasu do rozhodnutí|Canterbury Kings,2026-12-26,kriket,NEOVERENO,,,,,,,,,,
+2026-12-26|Zero Tenacity - Team Spirit Academy|Handicap map v zápasu|Zero Tenacity -1.5,2026-12-26,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-26|Perth Heat - Adelaide Giants|Handicap včetně extra inningů 3.5|Perth Heat +3.5,2026-12-26,baseball,NEOVERENO,,,,,,,,,,
+2026-12-26|N.Generacija - Norilsky Nickel|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-26,futsal,NEOVERENO,,,,,,,,,,
+2026-12-26|Brynäs - Timra|Výsledek zápasu|Brynäs,2026-12-26,hokej,NEOVERENO,,,,,,,,,,
+2026-12-26|Utah Jazz - Indiana Pacers|Počet bodů (včetně prodloužení) 231.5|Více než 231.5,2026-12-26,basketbal,OK,7,nikdo,klicovy_chybi,ne,stredni,vysoka,14,10,"NBA.com, ESPN",
+2026-12-26|Washington Wizards - Portland Trail Blazers|Handicap (včetně prodloužení) 6.5|Washington Wizards (+6.5),2026-12-26,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Florida Panthers - Tampa Bay Lightning|Výsledek zápasu bez remízy|Florida Panthers,2026-12-26,hokej,NEOVERENO,,,,,,,,,,
+2026-12-26|La Louviere - SK Beveren|Výsledek zápasu bez remízy|SK Beveren,2026-12-26,fotbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Aston Villa - Leeds|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-26,fotbal,NEOVERENO,,,,,,,,,,
+2026-12-26|UCF Knights - Minnesota Golden Gophers|Výsledek 1. poločasu|UCF Knights,2026-12-26,americky-fotbal,OK,8,nikdo,klicovy_chybi,ne,vysoka,stredni,,,"ClickOrlando, 247Sports, VSiN",
+2026-12-26|Lugi HF - Malmö|Součet gólů v zápasu|Sudý,2026-12-26,hazena,OK,5,neznamo,neznamo,ne,stredni,stredni,,,"Sofascore, Handbollskanalen, BetExplorer",
+2026-12-26|IF Hallby - Skanela|Součet gólů v zápasu|Sudý,2026-12-26,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,,,"Sofascore, Everysport, Flashscore",
+2026-12-26|Dragons - Cardiff Blues|Výsledek zápasu|Cardiff Blues,2026-12-26,rugby,OK,8,nikdo,klicovy_chybi,ne,vysoka,vysoka,8,11,"Dave.Sport, Rugby365, Talking Rugby Union",
+2026-12-26|Zverev A. - Ruud C.|Handicap setů v zápasu -1.5|Ruud C. (+1.5),2026-12-26,tenis,OK,6,nikdo,nikdo,neznamo,stredni,stredni,18,1,"Radio Times, Tennisnerd, TennisTemple",
+2026-12-26|Falun - Lund Elit|Počet gólů v zápasu 12.5|Méně než 12.5,2026-12-26,florbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Cuneo Volley - Modena|Handicap bodů v zápasu 10.5|Cuneo Volley +10.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Projekt Varšava - Rzeszow|Handicap bodů v zápasu -4.5|Rzeszow +4.5,2026-12-26,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Vaxjo - Storvreta|Vaxjo: počet gólů v zápasu 4.5|Více než 4.5,2026-12-26,florbal,NEOVERENO,,,,,,,,,,
+2026-12-26|Ljusdals - Motala|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-26,bandy,NEOVERENO,,,,,,,,,,
+2026-12-26|Rydz C. - Cross R.|Handicap 180 v zápasu|Cross R.-0.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,,
+2026-12-26|Mireles E. - Budko D.|Součet gamů v zápasu|Sudý,2026-12-26,tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Solberg - Mjoendalen|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-26,bandy,NEOVERENO,,,,,,,,,,
+2026-12-26|Littler L. - Williams S.|Počet 180 v zápasu 15.5|Méně než 15.5,2026-12-26,sipky,NEOVERENO,,,,,,,,,,
+2026-12-26|Bristol - Newcastle Falcons|Počet bodů v zápasu 57.5|Méně než 57.5,2026-12-26,rugby,NEOVERENO,,,,,,,,,,
+2026-12-26|Mrowetz B. - Kleprlik K.|Vítěz zápasu|Mrowetz B.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|Krejci T. - Vintr J.|Vítěz zápasu|Vintr J.,2026-12-26,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-26|KPRF Moskva - Kristall|Počet gólů v zápasu 7.5|Více než 7.5,2026-12-26,futsal,NEOVERENO,,,,,,,,,,
+2026-12-26|TheChampionGG - Bad Beavers|Vítěz 1. kola v 3. mapě|TheChampionGG,2026-12-26,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-26|Perth Heat - Adelaide Giants|Počet bodů včetně extra inningů 8.5|Více než 8.5,2026-12-26,baseball,NEOVERENO,,,,,,,,,,
+2026-12-26|Sydney Thunder - Melbourne Renegades|Vítěz zápasu do rozhodnutí|Sydney Thunder,2026-12-26,kriket,NEOVERENO,,,,,,,,,,
+2026-12-26|N.Generacija - Norilsky Nickel|Počet gólů v zápasu 7.5|Více než 7.5,2026-12-26,futsal,NEOVERENO,,,,,,,,,,
+2026-12-26|Zero Tenacity - Team Spirit Academy|Handicap map v zápasu|Team Spirit Academy +1.5,2026-12-26,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-26|Aston Villa - Leeds|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-26,fotbal,OK,9,vice_klicovych,nikdo,ne,vysoka,vysoka,7,5,"WhoScored, Sofascore, Premier League",
+2026-12-26|Fulham - Brighton|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-26,fotbal,OK,9,vice_klicovych,klicovy_chybi,ne,vysoka,vysoka,17,3,"Premier League, WhoScored, Squawka",
+2026-12-26|Tottenham - Bournemouth|Počet gólů v zápasu 1|Více než 1,2026-12-26,fotbal,OK,9,vice_klicovych,klicovy_chybi,ne,vysoka,vysoka,11,10,"WhoScored, FotMob, Premier League",
+2026-12-26|Florida Panthers - Tampa Bay Lightning|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-26,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,4,6,"NHL.com, CBS Sports, Sportsnet",
+2026-12-26|Nashville Predators - Detroit Red Wings|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-26,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,8,12,"NHL.com, PickDawgz",
+2026-12-26|Česko U20 - Norsko U20|Výsledek zápasu|Česko U20,2026-12-26,hokej,OK,9,nikdo,nikdo,ano,vysoka,vysoka,,,"HokejZpravy.cz, BetArena.cz",
+2026-12-26|Crystal Palace - Arsenal|Góly v zápase: méně než 3.5|,2026-12-26,fotbal,OK,9,,,,,,,,,
+2026-12-26|La Louviere - SK Beveren|Góly v zápase: více než 2.5|,2026-12-26,fotbal,OK,8,,,,,,,,,
+2026-12-26|Stoke - Wrexham|Oba dají gól: ANO|,2026-12-26,fotbal,NEJISTE,5,,,,,,,,,
+2026-12-26|Newcastle - Man.City|Góly v zápase: méně než 2.5|,2026-12-26,fotbal,NEJISTE,5,,,,,,,,,
+2026-12-27|Anaheim Ducks - Colorado Avalanche|Počet gólů do rozhodnutí 8.5|Méně než 8.5,2026-12-27,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,4,2,"NHL.com, TSN",
+2026-12-27|Joventut Badalona - Manresa|Vítěz zápasu (včetně prodloužení)|Joventut Badalona,2026-12-27,basketbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,14,10,"ACB, RealGM, Sofascore",
+2026-12-27|Boulazac - Nanterre|Vítěz zápasu (včetně prodloužení)|Nanterre,2026-12-27,basketbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,4,14,"LNB, BasketballSphere, Sportsgambler",
+2026-12-27|New Jersey Devils - Boston Bruins|Počet gólů do rozhodnutí 8.5|Méně než 8.5,2026-12-27,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NHL.com a Bleacher Nation,
+2026-12-27|JL Bourg - Limoges|Vítěz zápasu (včetně prodloužení)|JL Bourg,2026-12-27,basketbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,3,11,"LNB.fr, Sportsgambler, Sofascore",
+2026-12-27|Coventry City - Chelsea|Počet gólů v zápasu 2|Více než 2,2026-12-27,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,15,4,Flashscore a Sportskeeda,
+2026-12-27|NY Islanders - Ottawa Senators|NY Islanders: počet gólů v zápasu 3.5|Méně než 3.5,2026-12-27,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,Oddstrader a Sports Chat Place,
+2026-12-27|Crystal Palace - Arsenal|Handicap v zápasu +2.5|Crystal Palace (+2.5),2026-12-27,fotbal,OK,8,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,18,1,"PremierLeague.com, Evening Standard",
+2026-12-27|Mantova - Calcio Padova|Počet gólů v zápasu 2|Více než 2,2026-12-27,fotbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,3,16,"Flashscore, Lega B",
+2026-12-27|Jonkopings - AIK Innebandy|Výsledek zápasu|Jonkopings,2026-12-27,florbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,5,14,"Innebandy.se, Flashscore",
+2026-12-27|San Antonio Spurs - Atlanta Hawks|Handicap (včetně prodloužení) -13.5|Atlanta Hawks (+13.5),2026-12-27,basketbal,OK,7,klicovy_chybi,nikdo,ne,vysoka,vysoka,1,4,Field Level Media / AP,
+2026-12-27|FC Porto - Nacional Madeira|2.poločas: Nacional Madeira počet gólů 0.5|Méně než 0.5,2026-12-27,fotbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Gawlas A. - Wattimena J.|Wattimena J.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,,
+2026-12-27|Dallas - Jacksonville|Počet bodů v 1. poločasu 33.5|Méně než 33.5,2026-12-27,americky-fotbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,,,"NFL.com, News4JAX",
+2026-12-27|Atlanta - Tampa Bay|Zápas: počet field golů včetně prodloužení 2.5|Více než 2.5,2026-12-27,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Kansas - San Francisco|Počet bodů v 1. poločasu 17.5|Více než 17.5,2026-12-27,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-27|NY Jets - New England|NY Jets počet touchdownů včetně prodloužení 1.5|Více než 1.5,2026-12-27,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-27|MNK Olmissum - MNK Hajduk Split|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,,
+2026-12-27|Harlequin - Northampton|Výsledek zápasu|Northampton,2026-12-27,rugby,NEOVERENO,,,,,,,,,,
+2026-12-27|Littler L. - Williams S.|Williams S.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,,
+2026-12-27|Greaves B. - Drayton J.|Greaves B.: počet 180 v zápasu 9.5|Méně než 9.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,,
+2026-12-27|Van Veen G. - Gurney D.|Van Veen G.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,,
+2026-12-27|Farm R. - Graham K.|Vítěz zápasu|Farm R.,2026-12-27,tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|České Budějovice - Olymp Praha|Vítěz 1. setu|Olymp Praha,2026-12-27,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Linkoping - Nykvarns IBF|Počet gólů v zápasu 8.5|Více než 8.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,,
+2026-12-27|VaLePa - Hurrikaani Loimaa|Vítěz zápasu|Hurrikaani Loimaa,2026-12-27,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Benetton Treviso - Zebre|Handicap v 1. poločasu|Benetton Treviso -1.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,,
+2026-12-27|Ostrava - Chodov|Počet gólů v zápasu 12.5|Méně než 12.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Munster - Leinster|Vítěz zápasu do rozhodnutí|Leinster,2026-12-27,rugby,NEOVERENO,,,,,,,,,,
+2026-12-27|Kazan - Dinamo Moskva|Vítěz zápasu|Dinamo Moskva,2026-12-27,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-27|RR Vilsbiburg - SW Erfurt|Vítěz zápasu|RR Vilsbiburg,2026-12-27,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Jianu F.C. - Mashtakov N.|Vítěz zápasu|Jianu F.C.,2026-12-27,tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Section Paloise - Clermont|Handicap v 1. poločasu|Section Paloise -2.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,,
+2026-12-27|Kladno - Vary Bohemians|Počet gólů v zápasu 15.5|Méně než 15.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Mireles E. - Budko D.|Budko D.: vyhraje alespoň set|Ne,2026-12-27,tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Klement M. - Pycha P.|Vítěz zápasu|Klement M.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Zverev A. - Ruud C.|Vítěz 1.setu|Zverev A.,2026-12-27,tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Pycha P. - Vejvoda V.|Vítěz zápasu|Vejvoda V.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Fiklik O. - Kosacky A.|Vítěz zápasu|Kosacky A.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Vasteras - Passion Academy|Handicap kol v 3. mapě|Vasteras +4.5,2026-12-27,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-27|Onnereds HK - IFK Kristianstad|Výsledek zápasu|IFK Kristianstad,2026-12-27,hazena,OK,9,neznamo,neznamo,ne,vysoka,vysoka,2,9,"Handbollsligan.se, Everysport",
+2026-12-27|Legends - Yellow Submarine|Počet map v zápasu 2.5|Méně než 2.5,2026-12-27,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-27|Futsal Dinamo - Rijeka|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,,
+2026-12-27|MNK Osijek - Crnica|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,,
+2026-12-27|Dedek Jiri - Sobisek M.|Vítěz zápasu|Sobisek M.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Helsingborg - Ystads IF|Handicap v 1. poločasu|Helsingborg +1.5,2026-12-27,hazena,NEOVERENO,,,,,,,,,,
+2026-12-27|Square Dubrovnik - MNK Istra Pula|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,,
+2026-12-27|Ystads IF - Helsingborg HK|Ystads IF počet gólů v zápasu 22.5|Více než 22.5,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,11,10,Handbollsligan dam oficiální tabulka,
+2026-12-27|Hearts - Hibernian|Owen Elding - počet střel|2+,2026-12-27,fotbal,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,10,3,Flashscore a Daily Record,
+2026-12-27|Coventry City - Chelsea|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-27,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,15,4,Flashscore a Sportskeeda,
+2026-12-27|NY Islanders - Ottawa Senators|Výsledek zápasu bez remízy|Ottawa Senators,2026-12-27,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,Oddstrader a Sports Chat Place,
+2026-12-27|New Jersey Devils - Boston Bruins|Vítěz zápasu do rozhodnutí|New Jersey Devils,2026-12-27,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,NHL.com a Bleacher Nation,
+2026-12-27|San Antonio Spurs - Atlanta Hawks|Počet bodů (včetně prodloužení) 225.5|Méně než 225.5,2026-12-27,basketbal,OK,7,klicovy_chybi,nikdo,ne,vysoka,vysoka,1,4,Field Level Media / AP,
+2026-12-27|LA Clippers - Philadelphia 76ers|Handicap (včetně prodloužení) 4.5|Philadelphia 76ers (-4.5),2026-12-27,basketbal,OK,8,klicovy_chybi,vice_klicovych,ne,vysoka,nizka,2,14,Covers a SportsJaw,
+2026-12-27|Metzingen - Oldenburg|Handicap v zápasu 0.5|Metzingen +0.5,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,,,HBF Bundesliga a Sofascore,
+2026-12-27|Dallas - Jacksonville|Vítěz zápasu včetně prodloužení|Jacksonville,2026-12-27,americky-fotbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,,,"NFL.com, News4JAX",
+2026-12-27|Miami - LA Chargers|Výsledek zápasu|LA Chargers,2026-12-27,americky-fotbal,OK,8,neznamo,vice_klicovych,ne,stredni,nizka,15,16,"NFL.com, Covers",
+2026-12-27|Onnereds HK - IFK Kristianstad|IFK Kristianstad počet gólů v zápasu 34.5|Méně než 34.5,2026-12-27,hazena,OK,9,neznamo,neznamo,ne,vysoka,vysoka,2,9,"Handbollsligan.se, Everysport",
+2026-12-27|Dekker C. - Doets K.|Handicap setů v zápasu|Doets K. -2.5,2026-12-27,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,17,78,"PDC Darts, The Stats Zone",
+2026-12-27|Vallefoglia - Brescia|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-27,volejbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,6,14,Lega Volley Femminile,
+2026-12-27|GKS Katowice - Barkom|Počet bodů v 1. setu 46.5|Méně než 46.5,2026-12-27,volejbal,OK,7,nikdo,neznamo,ne,vysoka,vysoka,7,14,PlusLiga oficiální statistiky a tabulka,
+2026-12-27|Metzingen - Oldenburg|Metzingen počet gólů v zápasu 30.5|Více než 30.5,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,,,HBF Bundesliga a Sofascore,
+2026-12-27|Gawlas A. - Wattimena J.|Vítěz 1. setu|Wattimena J.,2026-12-27,sipky,NEOVERENO,,,,,,,,,,
+2026-12-27|Square Dubrovnik - MNK Istra Pula|MNK Istra Pula počet gólů|+ 2.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,,
+2026-12-27|MNK Osijek - Crnica|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,,
+2026-12-27|Bulldogs Brno - Pardubice|Handicap v zápasu 1.5|Bulldogs Brno +1.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Ostrava - Chodov|Ostrava: počet gólů v zápasu 3.5|Více než 3.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Gupte S. - Hedgecoe D.|Vítěz 1.setu|Hedgecoe D.,2026-12-27,tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Ulster - Connacht|Handicap v zápasu|Connacht +12.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,,
+2026-12-27|Battle L. - Bhagra T.|Vítěz zápasu|Bhagra T.,2026-12-27,tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Racing 92 - Stade Francais|Počet bodů v zápasu 52.5|Více než 52.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,,
+2026-12-27|Vasteras - Passion Academy|Handicap kol v 1. mapě|Vasteras +3.5,2026-12-27,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-27|Vrabec M. - Strnad J.|Vítěz zápasu|Vrabec M.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Mrowetz B. - Vitasek D.|Vítěz zápasu|Mrowetz B.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Anderlecht - Truidense|Výsledek zápasu|Anderlecht,2026-12-27,fotbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,3,11,Sofascore / Sportsgambler,
+2026-12-27|Perth Heat - Adelaide Giants|Handicap včetně extra inningů 4.5|Perth Heat +4.5,2026-12-27,baseball,NEOVERENO,,,,,,,,,,
+2026-12-27|Catanzaro - Empoli|Výsledek zápasu|Catanzaro,2026-12-27,fotbal,OK,7,nikdo,vice_klicovych,ne,vysoka,vysoka,15,19,FotMob / Sofascore / Serie B,
+2026-12-27|San Antonio Spurs - Atlanta Hawks|Počet bodů (včetně prodloužení) 220.5|Méně než 220.5,2026-12-27,basketbal,OK,7,klicovy_chybi,nikdo,ne,vysoka,vysoka,1,4,Field Level Media / AP,
+2026-12-27|Cleveland Cavaliers - Washington Wizards|Handicap (včetně prodloužení) -12.5|Washington Wizards (+12.5),2026-12-27,basketbal,OK,7,nikdo,nikdo,ne,stredni,vysoka,,,FOX Sports / NBA.com,
+2026-12-27|Wolfsburg - Eisbären Berlín|Výsledek zápasu|Eisbären Berlín,2026-12-27,hokej,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,,Eisbären Berlin / Penny DEL,
+2026-12-27|Columbus Blue Jackets - Edmonton Oilers|Handicap v zápasu 0.5|Columbus Blue Jackets (+0.5),2026-12-27,hokej,OK,7,nikdo,nikdo,ne,vysoka,stredni,6,1,FOX Sports / NHL.com,
+2026-12-27|Pittsburgh - Carolina|Výsledek 1. poločasu|Carolina,2026-12-27,americky-fotbal,OK,6,nikdo,vice_klicovych,ne,vysoka,vysoka,,,ESPN a NFL injury reports,
+2026-12-27|Detroit - NY Giants|NY Giants počet touchdownů včetně prodloužení 2.5|Méně než 2.5,2026-12-27,americky-fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,NFL Game Center a team injury reports,
+2026-12-27|Metzingen - Oldenburg|Součet gólů v zápasu|Sudý,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,,,HBF Bundesliga a Sofascore,
+2026-12-27|Ystads IF - Helsingborg HK|Součet gólů v zápasu|Sudý,2026-12-27,hazena,OK,5,neznamo,neznamo,ne,vysoka,vysoka,11,10,Handbollsligan dam oficiální tabulka,
+2026-12-27|Chieri 76 - Cuneo Granda|Počet bodů v zápasu 141.5|+ 141.5,2026-12-27,volejbal,OK,7,nikdo,neznamo,ne,vysoka,vysoka,,,Lega Volley Femminile Serie A1,
+2026-12-27|Narukerä - HIFK|Počet gólů v zápasu 7.5|Více než 7.5,2026-12-27,bandy,NEOVERENO,,,,,,,,,,
+2026-12-27|GKS Katowice - Barkom|Handicap bodů v zápasu -9.5|GKS Katowice -9.5,2026-12-27,volejbal,OK,7,nikdo,neznamo,ne,vysoka,vysoka,7,14,PlusLiga oficiální statistiky a tabulka,
+2026-12-27|MNK Osijek - Crnica|Handicap v zápasu|MNK Osijek -2.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,,
+2026-12-27|Hawks Helsinki - EraViikingit|Výsledek zápasu|EraViikingit,2026-12-27,florbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Hattrick Brno - Vítkovice|Handicap v zápasu 3.5|Hattrick Brno +3.5,2026-12-27,florbal,NEOVERENO,,,,,,,,,,
+2026-12-27|Vasteras - Passion Academy|Handicap kol v 1. mapě|Vasteras +2.5,2026-12-27,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2026-12-27|Greaves B. - Drayton J.|Počet 180 v zápasu 13.5|Méně než 13.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,,
+2026-12-27|Van Veen G. - Gurney D.|Počet 180 v zápasu 9.5|Více než 9.5,2026-12-27,sipky,NEOVERENO,,,,,,,,,,
+2026-12-27|Mireles E. - Budko D.|Součet gamů v zápasu|Sudý,2026-12-27,tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Morozova E. - Villegas G.|Villegas G.: vyhraje alespoň set|Ne,2026-12-27,tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Montpellier - Bayonne|Handicap v zápasu|Montpellier -20.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,,
+2026-12-27|Stade Toulousain - RC Toulonnais|Počet bodů v zápasu 59.5|Více než 59.5,2026-12-27,rugby,NEOVERENO,,,,,,,,,,
+2026-12-27|Pycha P. - Stolfa J.|Vítěz zápasu|Stolfa J.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Brisbane Heat - Adelaide Strikers|Vítěz zápasu do rozhodnutí|Brisbane Heat,2026-12-27,kriket,NEOVERENO,,,,,,,,,,
+2026-12-27|Barcelona - Inter FS|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-27,futsal,NEOVERENO,,,,,,,,,,
+2026-12-27|Perth Heat - Adelaide Giants|Počet bodů včetně extra inningů 9.5|Méně než 9.5,2026-12-27,baseball,NEOVERENO,,,,,,,,,,
+2026-12-27|Vranca J. - Simon M.|Vítěz zápasu|Simon M.,2026-12-27,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-27|Narukerä - HIFK|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-27,bandy,NEOVERENO,,,,,,,,,,
+2026-12-27|Coventry City - Chelsea|Počet gólů v zápasu 1|Více než 1,2026-12-27,fotbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,18,4,"Premier League, Flashscore",
+2026-12-27|Anaheim Ducks - Colorado Avalanche|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,stredni,vysoka,12,3,"NHL.com, ESPN",
+2026-12-27|NY Islanders - Ottawa Senators|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,10,6,"NHL.com, Covers",
+2026-12-27|New Jersey Devils - Boston Bruins|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,4,5,"NHL.com, StatMuse",
+2026-12-27|Chicago Blackhawks - Philadelphia Flyers|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,stredni,stredni,15,11,"NHL.com, FOX Sports",
+2026-12-27|Columbus Blue Jackets - Edmonton Oilers|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-27,hokej,OK,9,nikdo,nikdo,ne,stredni,vysoka,13,2,"NHL.com, FOX Sports",
+2026-12-27|Crystal Palace - Arsenal|Góly v zápase: méně než 2.5|,2026-12-27,fotbal,OK,8,,,,,,,,,
+2026-12-27|Mantova - Calcio Padova|Góly v zápase: méně než 2.5|,2026-12-27,fotbal,OK,7,,,,,,,,,
+2026-12-27|Mechelen - Waregem|Góly v zápase: více než 3.5|,2026-12-27,fotbal,OK,7,,,,,,,,,
+2026-12-27|Cremonese - Ascoli|Góly v zápase: méně než 2.5|,2026-12-27,fotbal,OK,8,,,,,,,,,
+2026-12-27|Gil Vicente FC - FC Arouca|Góly v zápase: méně než 1.5|,2026-12-27,fotbal,OK,7,,,,,,,,,
+2026-12-28|Casa Pia - FC Famalicao|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-28,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,9,8,Sofascore,
+2026-12-28|Everton - Man.City|Počet gólů v zápasu 2|Více než 2,2026-12-28,fotbal,OK,7,nikdo,nikdo,ne,vysoka,stredni,,,"Premier League, FotMob, Sofascore",
+2026-12-28|Carolina Hurricanes - Tampa Bay Lightning|Počet gólů v zápasu 7.5|Méně než 7.5,2026-12-28,hokej,OK,8,nikdo,vice_klicovych,ne,vysoka,vysoka,1,6,NHL.com,
+2026-12-28|Millwall - Portsmouth|Handicap v zápasu 1:0|Millwall,2026-12-28,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,18,14,WhoScored,
+2026-12-28|Gil Vicente FC - FC Arouca|Handicap v zápasu +0.5|Gil Vicente FC (+0.5),2026-12-28,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,11,FotMob,
+2026-12-28|Plzeň - Hradec Králové|Počet gólů do rozhodnutí 6.5|Méně než 6.5,2026-12-28,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,6,5,Hokej.cz,
+2026-12-28|České Budějovice - Litvínov|Handicap v zápasu -2.5|Litvínov (+2.5),2026-12-28,hokej,OK,8,klicovy_chybi,nikdo,ne,vysoka,vysoka,11,4,Tipsport extraliga a Sport.cz,
+2026-12-28|Banská Bystrica - Slovan Bratislava|Handicap do rozhodnutí 2.5|Banská Bystrica (+2.5),2026-12-28,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,3,HCSlovan.sk a Flashscore,
+2026-12-28|Partizan Beograd - Žalgiris Kaunas|Handicap (včetně prodloužení) -8.5|Žalgiris Kaunas (+8.5),2026-12-28,basketbal,OK,8,nikdo,neznamo,ne,vysoka,vysoka,7,13,EuroLeague.net a Sofascore,
+2026-12-28|Beijing Royal Fighters - Guangdong Southern Tigers|Vítěz zápasu (včetně prodloužení)|Beijing Royal Fighters,2026-12-28,basketbal,OK,8,nikdo,neznamo,ne,vysoka,stredni,4,8,CBA oficiální data a Polymarket/FanDuel lines,
+2026-12-28|MNK Olmissum - MNK Hajduk Split|Počet gólů v zápasu 5.5|Více než 5.5,2026-12-28,futsal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,6,SuperSport HMNL a kanál MNK Olmissum,
+2026-12-28|Detroit - NY Giants|Zápas: počet touchdownů včetně prodloužení 4.5|Více než 4.5,2026-12-28,americky-fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,1,1,NFL.com / Sports Illustrated,
+"2026-12-28|Fleury, Will - Škvor, Daniel|Vítěz zápasu|Fleury, Will",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,,
+"2026-12-28|Vémola, Karlos - Narkun, Tomasz|Počet zahájených kol 1.5|Více než 1.5",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,,
+2026-12-28|Van Veen G. - Gurney D.|Van Veen G.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,,
+2026-12-28|Ostrava - Chodov|Počet gólů v zápasu 12.5|Méně než 12.5,2026-12-28,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,9,4,"Ceskyflorbal.cz, Fbcostrava.cz",
+2026-12-28|Baskonia Vitoria - Valencia|Handicap (včetně prodloužení) 12.5|Baskonia Vitoria (+12.5),2026-12-28,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Van Gerwen M. - Joyce R.|Počet 180 v zápasu 7.5|Více než 7.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,,
+2026-12-28|Littler L. - Dekker C.|Dekker C.: počet 180 v zápasu 4.5|Méně než 4.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,,
+2026-12-28|Hopp M. - Chisnall D.|Počet 180 v zápasu 9.5|Více než 9.5,2026-12-28,sipky,OK,6,nikdo,nikdo,ne,vysoka,vysoka,,,PDC Darts / Flashscore,
+2026-12-28|Ústí nad Labem - Karlovarsko|Vítěz 1. setu|Karlovarsko,2026-12-28,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-28|MODUS - Monaspa|Vítěz zápasu|MODUS,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-28|Liberec - České Budějovice|Vítěz zápasu|České Budějovice,2026-12-28,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Uralochka-NTMK  - Tulitsa|Handicap setů v zápasu -2.5|Tulitsa +2.5,2026-12-28,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Wagenaar L. - Van Assendelft J.|Vítěz zápasu|Wagenaar L.,2026-12-28,tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Etty E. - Hammes T.|Vítěz 1.setu|Hammes T.,2026-12-28,tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Frank R. - Leroux R.|Vítěz 1.setu|Frank R.,2026-12-28,tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Brunkow L. - Rodi C.|Brunkow L.: vyhraje alespoň set|Ano,2026-12-28,tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Legends - Ggsel|Počet map v zápasu 2.5|Méně než 2.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-28|Harlequin - Northampton|Vítěz zápasu do rozhodnutí|Northampton,2026-12-28,rugby,NEOVERENO,,,,,,,,,,
+"2026-12-28|Žemla, Václav - Seiler, Simon|Počet zahájených kol 2.5|Méně než 2.5",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,,
+"2026-12-28| Novák, Marco - Daud, Firas|Počet zahájených kol 2.5|Více než 2.5",2026-12-28,bojove-sporty,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,"Oktagon MMA, Sherdog",
+2026-12-28|Budva Volley - Mav Elore|Vítěz zápasu|Budva Volley,2026-12-28,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Sydorchuk Viktor - Senyk Mykhailo|Handicap bodů v 1. setu|Senyk Mykhailo +2.5,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Kulisek M. - Vesecky D.|Vítěz zápasu|Vesecky D.,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Mladá Boleslav - Sparta Praha|Každý z týmů dá 3 a více gólů v zápasu|Ano,2026-12-28,florbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Yellow Submarine - Zero Tenacity|Vítěz 1. mapy|Yellow Submarine,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-28|Kucera M. - Trnka T.|Vítěz zápasu|Kucera M.,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Emets Ihor - Solomko Serhii|Handicap bodů v 1. setu|Solomko Serhii +3.5,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Kladno - Vary Bohemians|Kladno: počet gólů v zápasu 5.5|Méně než 5.5,2026-12-28,florbal,NEOVERENO,,,,,,,,,,
+2026-12-28|MNK Osijek - Crnica|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-28,futsal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,7,"HNS Semafor, Sofascore",
+2026-12-28|Liberec - Česká Lípa|Vítěz zápasu do rozhodnutí|Liberec,2026-12-28,florbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Arizona Wildcats - Duke Blue Devils|Výsledek 1. poločasu|Arizona Wildcats,2026-12-28,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Watford - Wolverhampton|Výsledek zápasu|Wolverhampton,2026-12-28,fotbal,OK,8,nikdo,nikdo,ne,vysoka,stredni,2,20,"Sky Sports, Futbol24, WhoScored",
+2026-12-28|Everton - Man.City|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-28,fotbal,OK,7,nikdo,nikdo,ne,vysoka,stredni,,,"Premier League, FotMob, Sofascore",
+2026-12-28|Phoenix Suns - Golden State Warriors|Handicap (včetně prodloužení) -14.5|Golden State Warriors (+14.5),2026-12-28,basketbal,OK,8,nikdo,vice_klicovych,ne,vysoka,stredni,,,"NBA Official Injury Report, FOX Sports",
+2026-12-28|Vítkovice - Mladá Boleslav|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-28,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,12,13,"Hokej.cz, Tipsport ELH",
+2026-12-28|Kometa Brno - Pardubice|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-28,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,10,1,"Hokej.cz, BetArena.cz",
+2026-12-28|Piotrcovia - Start Elblag|Handicap v 1. poločasu|Start Elblag +5.5,2026-12-28,hazena,NEOVERENO,,,,,,,,,,
+"2026-12-28| Novák, Marco - Daud, Firas|Způsob ukončení zápasu|Rozhodnutí",2026-12-28,bojove-sporty,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,"Oktagon MMA, Sherdog",
+2026-12-28|Detroit - NY Giants|Výsledek 1. poločasu|Detroit,2026-12-28,americky-fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,1,1,NFL.com / Sports Illustrated,
+2026-12-28|Sosnica Gliwice - Radom|Radom počet gólů v zápasu 25.5|Více než 25.5,2026-12-28,hazena,NEJISTE,4,neznamo,neznamo,ne,stredni,stredni,8,9,Superliga Kobiet / Sofascore,
+2026-12-28|MNK Osijek - Crnica|Počet gólů v zápasu 6.5|Méně než 6.5,2026-12-28,futsal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,7,"HNS Semafor, Sofascore",
+2026-12-28|Bulldogs Brno - Pardubice|Handicap v zápasu 1.5|Bulldogs Brno +1.5,2026-12-28,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,11,10,Ceskyflorbal.cz,
+2026-12-28|Ostrava - Chodov|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-28,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,9,4,"Ceskyflorbal.cz, Fbcostrava.cz",
+2026-12-28|Zverev A. - Djokovic N.|Počet setů v zápasu 2.5|Méně než 2.5,2026-12-28,tenis,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,12,"Sky Sports, Xinhua, TennisTemple",
+2026-12-28|Chunduru P. - Hedgecoe D.|Vítěz 1.setu|Hedgecoe D.,2026-12-28,tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Sosnica Gliwice - Radom|Handicap v zápasu 0.5|Sosnica Gliwice +0.5,2026-12-28,hazena,NEJISTE,4,neznamo,neznamo,ne,stredni,stredni,8,9,Superliga Kobiet / Sofascore,
+2026-12-28|Oregon Ducks - Houston Cougars|Vítěz zápasu včetně prodloužení|Oregon Ducks,2026-12-28,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Van Veen G. - Gurney D.|Bude 180 v 1. legu 1. setu|Ne,2026-12-28,sipky,NEOVERENO,,,,,,,,,,
+2026-12-28|VK Liberec - Lvice Praha|Lvice Praha: vyhraje alespoň set|Ano,2026-12-28,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Trinta M. - Havel L. (1956)|Vítěz zápasu|Trinta M.,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Van Gerwen M. - Joyce R.|Počet 180 v zápasu 8.5|Více než 8.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,,
+2026-12-28|Emets Ihor - Solomko Serhii|Počet bodů v 1. setu 17.5|Více než 17.5,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Warnemunde - VCO Berlin|Počet setů v zápasu 3.5|Více než 3.5,2026-12-28,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Yellow Submarine - Zero Tenacity|Počet map v zápasu 2.5|Méně než 2.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-28|MNK Olmissum - MNK Hajduk Split|Handicap v zápasu|MNK Hajduk Split +3.5,2026-12-28,futsal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,6,SuperSport HMNL a kanál MNK Olmissum,
+"2026-12-28|Jotko, Krzysztof - Muradov, Makhmud|Vítěz zápasu|Muradov, Makhmud",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,,
+2026-12-28|MODUS - Monaspa|Počet map v zápasu 2.5|Méně než 2.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-28|Harlequin - Northampton|Počet bodů v zápasu 57.5|Více než 57.5,2026-12-28,rugby,NEOVERENO,,,,,,,,,,
+2026-12-28|Piotrcovia - Start Elblag|Piotrcovia počet gólů v zápasu 31.5|Více než 31.5,2026-12-28,hazena,NEOVERENO,,,,,,,,,,
+2026-12-28|Hobart Hurricanes - Melbourne Stars|Vítěz zápasu do rozhodnutí|Melbourne Stars,2026-12-28,kriket,NEOVERENO,,,,,,,,,,
+2026-12-28|Washington Capitals - Edmonton Oilers|Počet gólů v zápasu 6|Více než 6,2026-12-28,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,"FanDuel, Winners & Whiners",
+2026-12-28|Boston Celtics - Cleveland Cavaliers|Handicap (včetně prodloužení) -9.5|Boston Celtics (-9.5),2026-12-28,basketbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,8,"PickDawgz, Sports Today, SI",
+2026-12-28|Otago Volts - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Wellington Firebirds,2026-12-28,kriket,NEOVERENO,,,,,,,,,,
+2026-12-28|Everton - Man.City|Který tým dá 1. gól v 2. poločasu|Man.City,2026-12-28,fotbal,OK,7,nikdo,nikdo,ne,vysoka,stredni,,,"Premier League, FotMob, Sofascore",
+2026-12-28|Hull - Leeds|Výsledek zápasu|Leeds,2026-12-28,fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,5,9,"Sofascore, Sports Mole, Premier League",
+2026-12-28|Vancouver Canucks - Los Angeles Kings|Který tým dá 1. gól v 2. třetině|Los Angeles Kings,2026-12-28,hokej,OK,7,nikdo,vice_klicovych,ne,vysoka,nizka,,,"Winners & Whiners, Daily Faceoff, Hockey.com",
+2026-12-28|Detroit - NY Giants|NY Giants počet touchdownů včetně prodloužení 2.5|Méně než 2.5,2026-12-28,americky-fotbal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,1,1,NFL.com / Sports Illustrated,
+"2026-12-28|Buchinger, Ivan - Aksu, Gokhan|Vítěz zápasu|Buchinger, Ivan",2026-12-28,bojove-sporty,OK,7,nikdo,nikdo,ne,vysoka,vysoka,1,3,Oktagon MMA / Sherdog,
+2026-12-28|Sosnica Gliwice - Radom|Součet gólů v zápasu|Sudý,2026-12-28,hazena,NEJISTE,4,neznamo,neznamo,ne,stredni,stredni,8,9,Superliga Kobiet / Sofascore,
+2026-12-28|Kalisz - Zagl.Lubin|Počet gólů v zápasu 57.5|Více než 57.5,2026-12-28,hazena,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,1,Superliga Kobiet / Flashscore,
+2026-12-28|Aaby Tjurdea - Bollnäs|Počet gólů v zápasu 10.5|Méně než 10.5,2026-12-28,bandy,NEOVERENO,,,,,,,,,,
+2026-12-28|Hopp M. - Chisnall D.|Vítěz zápasu|Hopp M.,2026-12-28,sipky,OK,6,nikdo,nikdo,ne,vysoka,vysoka,,,PDC Darts / Flashscore,
+2026-12-28|Brisbane Heat - Adelaide Strikers|Vítěz zápasu do rozhodnutí|Brisbane Heat,2026-12-28,kriket,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,Cricket Australia / BBL,
+2026-12-28|KP Brno - Ostrava|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-28,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Ostrava - Chodov|Handicap v zápasu 2.5|Chodov -2.5,2026-12-28,florbal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,9,4,"Ceskyflorbal.cz, Fbcostrava.cz",
+2026-12-28|Kladno - Vary Bohemians|Handicap v zápasu 3.5|Vary Bohemians -3.5,2026-12-28,florbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Virginia Tech Hokies - Army Black Knights|Výsledek 1. poločasu|Army Black Knights,2026-12-28,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Liberec - České Budějovice|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-28,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-28|Self A. - Gilding A.|Handicap 180 v zápasu|Self A.-1.5,2026-12-28,sipky,NEOVERENO,,,,,,,,,,
+2026-12-28|Llewellyn S. - Bennetto L.|Součet gamů v zápasu|Sudý,2026-12-28,tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Quattro J. - Gupte S.|Součet gamů v zápasu|Sudý,2026-12-28,tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Sarpsborg - NTNUI|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-28,bandy,NEOVERENO,,,,,,,,,,
+2026-12-28|Sydorchuk Viktor - Senyk Mykhailo|Handicap bodů v zápasu|Sydorchuk Viktor +2.5,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-28|Skvrna J. - Kleprlik K.|Vítěz zápasu|Kleprlik K.,2026-12-28,stolni-tenis,NEOVERENO,,,,,,,,,,
+"2026-12-28|Doussis, Marc - Biernat, Pawel|Způsob ukončení zápasu|KO/TKO/DSQ",2026-12-28,bojove-sporty,NEOVERENO,,,,,,,,,,
+2026-12-28|Harlequin - Northampton|Počet bodů v zápasu 61.5|Více než 61.5,2026-12-28,rugby,NEOVERENO,,,,,,,,,,
+2026-12-28|Yellow Submarine - Zero Tenacity|Handicap map v zápasu|Yellow Submarine -1.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-28|Aaby Tjurdea - Bollnäs|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-28,bandy,NEOVERENO,,,,,,,,,,
+2026-12-28|Northern Knights (NZ) - Central Stags|Vítěz zápasu do rozhodnutí|Northern Knights (NZ),2026-12-28,kriket,NEOVERENO,,,,,,,,,,
+2026-12-28|MODUS - Monaspa|Handicap map v zápasu|MODUS -1.5,2026-12-28,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-28|MNK Olmissum - MNK Hajduk Split|MNK Hajduk Split počet gólů|- 2.5,2026-12-28,futsal,OK,8,nikdo,nikdo,ne,vysoka,vysoka,2,6,SuperSport HMNL a kanál MNK Olmissum,
+2026-12-28|MNK Osijek - Crnica|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-28,futsal,OK,7,nikdo,nikdo,ne,vysoka,vysoka,2,7,"HNS Semafor, Sofascore",
+2026-12-28|Maritimo Madeira - SC Braga|Počet gólů v zápasu 5|Méně než 5,2026-12-28,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,17,6,Flashscore / Liga Portugal,
+2026-12-28|Spišská Nová Ves - Košice|Handicap do rozhodnutí -3.5|Košice (+3.5),2026-12-28,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,4,7,Livesport / Sportky.sk,
+2026-12-28|Florida Panthers - Nashville Predators|Nashville Predators: počet gólů do rozhodnutí 5.5|Méně než 5.5,2026-12-28,hokej,OK,9,nikdo,nikdo,ne,vysoka,vysoka,neznamo,neznamo,NHL.com / AP News,
+2026-12-28|Detroit - NY Giants|Safety v zápase|Ne,2026-12-28,americky-fotbal,OK,9,klicovy_chybi,vice_klicovych,ne,vysoka,vysoka,1,1,NFL.com / Sports Illustrated,
+2026-12-28|České Budějovice - Litvínov|Počet gólů v zápasu 8.5|Méně než 8.5,2026-12-28,hokej,OK,9,nikdo,klicovy_chybi,ne,vysoka,stredni,4,12,HokejZpravy.cz / Sport.cz,
+2026-12-28|Kladno - Olomouc|Handicap v zápasu -4.5|Olomouc (+4.5),2026-12-28,hokej,OK,9,nikdo,nikdo,ne,vysoka,stredni,14,8,Livesport / iSport.cz,
+2026-12-29|Everton - Man.City|Počet gólů v zápasu 4|Méně než 4,2026-12-29,fotbal,OK,6,klicovy_chybi,nikdo,ne,vysoka,vysoka,14,2,"PremierLeague.com, Sports Mole",Grealish – Everton – trest (podmínky hostování z City) | Nørgaard – Everton – zranění (achilovka) | Kovačić – Man City – zranění
+2026-12-29|Pittsburgh Penguins - Carolina Hurricanes|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-29,hokej,OK,9,neznamo,neznamo,ne,stredni,vysoka,8,1,"NHL.com, Bleacher Nation",neznamo
+2026-12-29|Crystal Palace - Bournemouth|Počet gólů v zápasu 2|Více než 2,2026-12-29,fotbal,OK,5,klicovy_chybi,vice_klicovych,ne,vysoka,stredni,19,12,"WhoScored, Sports Mole",Mateta – Crystal Palace – zranění hamstringu | Chilwell – Crystal Palace – zranění lýtka | Timber – Crystal Palace – zranění kotníku | Truffert – Bournemouth – disciplinární trest | Sanchez – Bournemouth – zranění kotníku | Tóth – Bournemouth – zranění hamstringu
+2026-12-29|Chicago Blackhawks - Vegas Golden Knights|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-29,hokej,OK,8,neznamo,neznamo,ne,stredni,vysoka,15,3,"NHL.com, PickDawgz",neznamo
+2026-12-29|Baskonia Vitoria - Valencia|Handicap (včetně prodloužení) 11.5|Baskonia Vitoria (+11.5),2026-12-29,basketbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,16,4,"EuroLeague.net, Tipstop",neznamo
+2026-12-29|Birmingham - Cardiff|Handicap v zápasu 1:0|Birmingham,2026-12-29,fotbal,OK,5,nikdo,vice_klicovych,ne,vysoka,vysoka,5,16,"EFL Championship, Tipstop, Flashscore",Laird – Birmingham – zranění | Fish – Cardiff – zranění svalu | Lawlor – Cardiff – zranění hamstringu | Chambers – Cardiff – zranění kolene | Ng – Cardiff – nejistý start | Robinson – Cardiff – nejistý start
+2026-12-29|Southampton - West Ham|Počet gólů v zápasu 4|Méně než 4,2026-12-29,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,7,8,"Sky Sports, Sofascore",neznamo
+2026-12-29|Anaheim Ducks - Toronto Maple Leafs|Anaheim Ducks: počet gólů do rozhodnutí 4.5|Méně než 4.5,2026-12-29,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,3,,"NHL.com, Sports Reference",neznamo
+2026-12-29|Tampa Bay Lightning - Nashville Predators|Nashville Predators počet gólů v zápasu 1.5|Více než 1.5,2026-12-29,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,3,4,"NHL.com, Covers.com",Hagel – Tampa Bay – zranění v dolní části těla (návrat po 12
+2026-12-29|Virtus Bologna - Olimpia Milano|Handicap (včetně prodloužení) -8.5|Olimpia Milano (+8.5),2026-12-29,basketbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"EuroLeague Basketball, Sofascore",neznamo
+2026-12-29|Oklahoma City Thunder - Milwaukee Bucks|První dosáhne 50 bodů v zápasu včetně prodloužení|Oklahoma City Thunder,2026-12-29,basketbal,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,nizka,,,"NBA CMS Injury Report, Covers",Holmgren – Oklahoma City – zranění kolene | Williams Jalen – Oklahoma City – zranění kotníku | Wallace – Oklahoma City – zranění ramene | Turner – Milwaukee – zranění kolene | Kuzma – Milwaukee – zranění břišního svalu | Jaquez Jr. – Milwaukee – zranění kotníku
+2026-12-29|Portland Trail Blazers - Brooklyn Nets|Handicap (včetně prodloužení) -13.5|Brooklyn Nets (+13.5),2026-12-29,basketbal,OK,5,neznamo,vice_klicovych,ne,vysoka,stredni,,,"NBA CMS, Covers.com, Heavy Sports",Sharpe – Portland – koleno (Out) | Krejci – Portland – kotník (Out) | Clingan – Portland – výron kotníku (Questionable) | Lillard – Portland – lýtko / kondiční panel (Questionable) | Traore – Brooklyn – hamstring (Out)
+2026-12-29|Battle L. - Pinho T.|Vítěz zápasu|Pinho T.,2026-12-29,tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Freiburg - Netzhoppers|Handicap setů v zápasu 1.5|Freiburg +1.5,2026-12-29,volejbal,NEOVERENO,,,,,,,,,,
+"2026-12-29|Taza, Oliver - Couch, Jacob|Vítěz zápasu|Taza, Oliver",2026-12-29,bojove-sporty,NEOVERENO,,,,,,,,,,
+"2026-12-29|Vémola, Karlos - Narkun, Tomasz|Počet zahájených kol 1.5|Více než 1.5",2026-12-29,bojove-sporty,NEOVERENO,,,,,,,,,,
+2026-12-29|Lidkopings - Kungalv|Výsledek zápasu|Kungalv,2026-12-29,bandy,NEOVERENO,,,,,,,,,,
+2026-12-29|Bosse P. - Eichenseher D.|Vítěz zápasu|Eichenseher D.,2026-12-29,tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Van Gerwen M. - Joyce R.|Počet 180 v zápasu 7.5|Více než 7.5,2026-12-29,sipky,NEOVERENO,,,,,,,,,,
+2026-12-29|Frank R. - Navarro Maria|Navarro Maria: vyhraje alespoň set|Ano,2026-12-29,tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Narbonne - Toulouse|Vítěz zápasu|Toulouse,2026-12-29,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Stuttgart - Dresdner SC|Vítěz zápasu|Stuttgart,2026-12-29,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Viesti - Arctic Volley|Vítěz zápasu|Viesti,2026-12-29,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Bunting S. - Van Barneveld R.|Počet 180 v zápasu 13.5|Méně než 13.5,2026-12-29,sipky,NEOVERENO,,,,,,,,,,
+2026-12-29|Hopp M. - Chisnall D.|Hopp M.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-29,sipky,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,"PDC, The Stats Zone, Mastercaller",
+2026-12-29|Nekrasov M. - Brunkow L.|Vítěz 1.setu|Brunkow L.,2026-12-29,tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Hruska Vaclav - Havrda L.|Vítěz zápasu|Hruska Vaclav,2026-12-29,stolni-tenis,NEOVERENO,,,,,,,,,,
+"2026-12-29|Žemla, Václav - Seiler, Simon|Počet zahájených kol 2.5|Méně než 2.5",2026-12-29,bojove-sporty,NEOVERENO,,,,,,,,,,
+"2026-12-29| Novák, Marco - Daud, Firas|Počet zahájených kol 2.5|Více než 2.5",2026-12-29,bojove-sporty,OK,8,neznamo,neznamo,neznamo,vysoka,vysoka,,,"Oktagon MMA, Sherdog, Tapology",
+2026-12-29|Soucek L. - Vorisek T.|Vítěz zápasu|Vorisek T.,2026-12-29,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Greaves B. - Cross R.|Greaves B.: počet 180 v zápasu 10.5|Méně než 10.5,2026-12-29,sipky,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"PDC Darts, Flashscore, DartScores",
+2026-12-29|Fiklik O. - Kocab J.|Vítěz zápasu|Kocab J.,2026-12-29,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Kocab J. - Brozek M.|Vítěz zápasu|Kocab J.,2026-12-29,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|IFK Skövde - Lugi HF|Výsledek zápasu|IFK Skövde,2026-12-29,hazena,NEOVERENO,,,,,,,,,,
+2026-12-29|Skanela - Amo HK|Výsledek zápasu bez remízy|Amo HK,2026-12-29,hazena,NEOVERENO,,,,,,,,,,
+2026-12-29|Auburn Tigers - Louisville Cardinals|Výsledek 1. poločasu|Auburn Tigers,2026-12-29,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Zero Tenacity - Legends|Vítěz zápasu|Zero Tenacity,2026-12-29,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-29|Tranaas BOIS - Orebro|Výsledek zápasu|Tranaas BOIS,2026-12-29,bandy,NEOVERENO,,,,,,,,,,
+2026-12-29|Chorvatsko - Itálie|Výsledek zápasu bez remízy|Chorvatsko,2026-12-29,hazena,NEOVERENO,,,,,,,,,,
+2026-12-29|Kentucky Wildcats - Penn State Nittany Lions|Vítěz zápasu včetně prodloužení|Kentucky Wildcats,2026-12-29,americky-fotbal,OK,5,nikdo,vice_klicovych,ne,vysoka,stredni,24,,"KSR, StateCollege.com, ESPN",Rojas – Penn State – opt-out (NFL draft) | Collins – Penn State – opt-out (NFL draft) | Rappleyea – Penn State – opt-out (NFL draft) | Riker – Penn State – po operaci | Cousins – Penn State – po operaci a transferový portál | Bacon – Penn State – zranění | Howard – Penn State – zranění
+"2026-12-29|Fleury, Will - Škvor, Daniel|Způsob ukončení zápasu|KO/TKO/DSQ",2026-12-29,bojove-sporty,OK,7,neznamo,neznamo,neznamo,vysoka,vysoka,,,"Oktagon MMA, Sherdog, Fight Odds",neznamo
+2026-12-29|Casa Pia - FC Famalicao|Cassiano - počet střel|2+,2026-12-29,fotbal,OK,8,neznamo,neznamo,ne,vysoka,stredni,10,16,Liga Portugal / Soccerway,
+2026-12-29|Crystal Palace - Bournemouth|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-29,fotbal,OK,5,klicovy_chybi,vice_klicovych,ne,vysoka,stredni,19,12,"WhoScored, Sports Mole",Mateta – Crystal Palace – zranění hamstringu | Chilwell – Crystal Palace – zranění lýtka | Timber – Crystal Palace – zranění kotníku | Truffert – Bournemouth – disciplinární trest | Sanchez – Bournemouth – zranění kotníku | Tóth – Bournemouth – zranění hamstringu
+2026-12-29|NY Rangers - Detroit Red Wings|Počet gólů v zápasu 5|Více než 5,2026-12-29,hokej,NEJISTE,5,vice_klicovych,klicovy_chybi,ne,vysoka,stredni,,,"NHL.com, Sports Illustrated",Shesterkin – NY Rangers – zranění kolene | Veleno – NY Rangers – zranění dolní části těla | Bjorkstrand – NY Rangers – zranění horní části těla | Montembeault – Detroit – zranění dolní části těla | Appleton – Detroit – nespecifikováno
+2026-12-29|Ottawa Senators - Dallas Stars|Počet gólů do rozhodnutí 6.5|Méně než 6.5,2026-12-29,hokej,OK,5,neznamo,vice_klicovych,ne,vysoka,vysoka,1,4,NHL.com / Fantasy Roundup,Robertson – Dallas – zranění dolní části těla | Rantanen – Dallas – zlomený prst | Eklund – Ottawa – zranění kotníku | Foegele – Ottawa – zranění čelisti
+2026-12-29|Oklahoma City Thunder - Milwaukee Bucks|Počet bodů (včetně prodloužení) 218.5|Více než 218.5,2026-12-29,basketbal,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,nizka,,,"NBA CMS Injury Report, Covers",Holmgren – Oklahoma City – zranění kolene | Williams Jalen – Oklahoma City – zranění kotníku | Wallace – Oklahoma City – zranění ramene | Turner – Milwaukee – zranění kolene | Kuzma – Milwaukee – zranění břišního svalu | Jaquez Jr. – Milwaukee – zranění kotníku
+2026-12-29|LA Lakers - Houston Rockets|Handicap (včetně prodloužení) -3.5|Houston Rockets (+3.5),2026-12-29,basketbal,OK,6,nikdo,klicovy_chybi,ne,vysoka,vysoka,3,2,"NBA Injury Report, Fox Sports, SI",Dončić – Lakers – zranění stehna (questionable) | Carr – Lakers – zranění (out)
+2026-12-29|Lublin - Gniezno|Handicap v 1. poločasu|Lublin -2.5,2026-12-29,hazena,NEOVERENO,,,,,,,,,,
+"2026-12-29| Novák, Marco - Daud, Firas|Způsob ukončení zápasu|Rozhodnutí",2026-12-29,bojove-sporty,OK,8,neznamo,neznamo,neznamo,vysoka,vysoka,,,"Oktagon MMA, Sherdog, Tapology",
+2026-12-29|Perth Scorchers - Sydney Thunder|Vítěz zápasu do rozhodnutí|Perth Scorchers,2026-12-29,kriket,NEOVERENO,,,,,,,,,,
+2026-12-29|Kentucky Wildcats - Penn State Nittany Lions|Výsledek zápasu|Kentucky Wildcats,2026-12-29,americky-fotbal,OK,5,nikdo,vice_klicovych,ne,vysoka,stredni,24,,"KSR, StateCollege.com, ESPN",Rojas – Penn State – opt-out (NFL draft) | Collins – Penn State – opt-out (NFL draft) | Rappleyea – Penn State – opt-out (NFL draft) | Riker – Penn State – po operaci | Cousins – Penn State – po operaci a transferový portál | Bacon – Penn State – zranění | Howard – Penn State – zranění
+2026-12-29|Classic Tampere - LaSB|Počet gólů v zápasu 18.5|Méně než 18.5,2026-12-29,florbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Greaves B. - Cross R.|Vítěz zápasu|Cross R.,2026-12-29,sipky,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,,,"PDC Darts, Flashscore, DartScores",
+2026-12-29|Kristianstad HK - Hallby|Kristianstad HK počet gólů v zápasu 23.5|Více než 23.5,2026-12-29,hazena,OK,8,neznamo,neznamo,ne,vysoka,vysoka,10,9,"Handbollskanalen, Everysport, Sportbladet",
+2026-12-29|Hopp M. - Chisnall D.|Handicap setů v zápasu|Chisnall D. +1.5,2026-12-29,sipky,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,"PDC, The Stats Zone, Mastercaller",
+2026-12-29|Bielen S. - Beduhn A.|Vítěz zápasu|Bielen S.,2026-12-29,tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|IFK Skövde - Lugi HF|Handicap v 1. poločasu|IFK Skövde -0.5,2026-12-29,hazena,NEOVERENO,,,,,,,,,,
+2026-12-29|Oregon Ducks - Houston Cougars|Vítěz zápasu včetně prodloužení|Oregon Ducks,2026-12-29,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Erickson K. - Farm R.|Farm R.: vyhraje alespoň set|Ano,2026-12-29,tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Paris Volley - Plessis Robinson|Vítěz 1. setu|Paris Volley,2026-12-29,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Tours - Stade Poitevin Poitiers|Vítěz zápasu|Tours,2026-12-29,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Classic Tampere - LaSB|Počet gólů v 1. třetině 5.5|Méně než 5.5,2026-12-29,florbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Stepien M. - Molka B.|Vítěz zápasu|Stepien M.,2026-12-29,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Gripen Trollhattan - Sirius|Výsledek zápasu|Sirius,2026-12-29,bandy,NEOVERENO,,,,,,,,,,
+2026-12-29|Zika T. - Dzida J.|Vítěz zápasu|Dzida J.,2026-12-29,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Zero Tenacity - Legends|Handicap map v zápasu|Legends +1.5,2026-12-29,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-29|Sandvikens - Villa Lidkoping|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-29,bandy,NEOVERENO,,,,,,,,,,
+2026-12-29|Hobart Hurricanes - Melbourne Stars|Vítěz zápasu do rozhodnutí|Hobart Hurricanes,2026-12-29,kriket,NEOVERENO,,,,,,,,,,
+2026-12-29|Northern Knights (NZ) - Central Stags|Vítěz zápasu do rozhodnutí|Central Stags,2026-12-29,kriket,NEOVERENO,,,,,,,,,,
+2026-12-29|Fenerbahce - Panathinaikos|Počet bodů (včetně prodloužení) 163.5|Méně než 163.5,2026-12-29,basketbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,2,3,EuroLeague.net / RealGM,
+2026-12-29|Finsko U20 - USA U20|Výsledek zápasu|USA U20,2026-12-29,hokej,OK,7,neznamo,neznamo,ne,vysoka,vysoka,2,1,IIHF / Hockey Canada,
+2026-12-29|Hull - Leeds|Výsledek zápasu|Leeds,2026-12-29,fotbal,OK,5,nikdo,vice_klicovych,ne,vysoka,vysoka,6,9,PremierLeague.com / WhoScored,McBurnie – Hull – zranění stehna | Coyle – Hull – otřes mozku | Giles – Hull – zranění lýtka | Targett – Hull – zranění kotníku | Norton-Cuffy – Hull – trest za karty | Matazo – Hull – vazy v koleni | Morita – Hull – zranění třísla | Iroegbunam – Hull – zranění kolene
+2026-12-29|Ottawa Senators - Dallas Stars|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-29,hokej,OK,5,neznamo,vice_klicovych,ne,vysoka,vysoka,1,4,NHL.com / Fantasy Roundup,Robertson – Dallas – zranění dolní části těla | Rantanen – Dallas – zlomený prst | Eklund – Ottawa – zranění kotníku | Foegele – Ottawa – zranění čelisti
+2026-12-29|Casa Pia - FC Famalicao|Výsledek zápasu bez remízy|FC Famalicao,2026-12-29,fotbal,OK,8,neznamo,neznamo,ne,vysoka,stredni,10,16,Liga Portugal / Soccerway,
+"2026-12-29|Chaloupka, Robin - Holzer, Jan|Způsob ukončení zápasu|Submise",2026-12-29,bojove-sporty,OK,6,neznamo,neznamo,neznamo,vysoka,vysoka,,,"Sherdog, Oktagon MMA",neznamo
+2026-12-29|Hopp M. - Chisnall D.|Vítěz zápasu|Hopp M.,2026-12-29,sipky,OK,7,nikdo,nikdo,ne,vysoka,vysoka,,,"PDC, The Stats Zone, Mastercaller",
+2026-12-29|Clemson Tigers - Oklahoma State Cowboys|Výsledek 1. poločasu|Clemson Tigers,2026-12-29,americky-fotbal,NEJISTE,5,vice_klicovych,klicovy_chybi,ne,vysoka,stredni,,,"Post and Courier, ESPN, Pistols Firing",Mestemaker – Oklahoma State – opt-out draft NFL | Hampton – Clemson – opt-out draft NFL | Heldt – Clemson – opt-out draft NFL
+"2026-12-29|Fleury, Will - Škvor, Daniel|Počet zahájených kol 1.5|Více než 1.5",2026-12-29,bojove-sporty,OK,7,neznamo,neznamo,neznamo,vysoka,vysoka,,,"Oktagon MMA, Sherdog, Fight Odds",neznamo
+2026-12-29|Granollers - Porrino|Součet gólů v zápasu|Sudý,2026-12-29,hazena,NEJISTE,5,neznamo,neznamo,ne,vysoka,vysoka,11,12,"LVScore, balonmano.info, Flashscore",neznamo
+2026-12-29|Crabtree C. - Leung M.L.|Počet 180 v zápasu 8.5|Více než 8.5,2026-12-29,sipky,OK,8,nikdo,nikdo,ne,vysoka,vysoka,,,"PDC, Oddschecker, The Stats Zone",
+2026-12-29|Alingsaas - Hammarby|Počet gólů v zápasu 59.5|Méně než 59.5,2026-12-29,hazena,NEOVERENO,,,,,,,,,,
+2026-12-29|Delage P. - Chang A.|Vítěz zápasu|Chang A.,2026-12-29,tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Clarke J. / Smiej Y. - Ferrari F. / Valle F.|Vítěz zápasu|Clarke J. / Smiej Y.,2026-12-29,tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|AS Cannes - Nice|Počet bodů v 1. setu 45.5|Více než 45.5,2026-12-29,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Trentino - Verona|Počet bodů v 1. setu 45.5|Méně než 45.5,2026-12-29,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Oregon Ducks - Houston Cougars|Počet bodů včetně prodloužení 59.5|Více než 59.5,2026-12-29,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Otago Volts - Wellington Firebirds|Vítěz zápasu do rozhodnutí|Wellington Firebirds,2026-12-29,kriket,NEOVERENO,,,,,,,,,,
+2026-12-29|Cichocki A. - Hetnar K.|Vítěz zápasu|Cichocki A.,2026-12-29,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Kanak Adam - Moravec M.|Vítěz zápasu|Kanak Adam,2026-12-29,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-29|Tellus - Boltic|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-29,bandy,NEOVERENO,,,,,,,,,,
+2026-12-29|Aaby Tjurdea - Bollnäs|Počet gólů v zápasu 10.5|Více než 10.5,2026-12-29,bandy,NEOVERENO,,,,,,,,,,
+2026-12-29|Canterbury Kings - Auckland Aces|Vítěz zápasu do rozhodnutí|Auckland Aces,2026-12-29,kriket,NEOVERENO,,,,,,,,,,
+2026-12-29|Classic Tampere - LaSB|Počet gólů v zápasu 17.5|Více než 17.5,2026-12-29,florbal,NEOVERENO,,,,,,,,,,
+2026-12-29|Zero Tenacity - Legends|Počet map v zápasu 2.5|Více než 2.5,2026-12-29,esport-dota2,NEOVERENO,,,,,,,,,,
+2026-12-29|Montreal Canadiens - Columbus Blue Jackets|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-29,hokej,OK,6,neznamo,klicovy_chybi,ne,vysoka,vysoka,,,"NHL.com, Covers, Daily Faceoff",Slafkovsky – Montreal – zranění dolní části těla | Harvey-Pinard – Montreal – zranění dolní části těla | Demidov – Montreal – zranění
+2026-12-29|Tottenham - Brighton|Počet gólů v zápasu 5.5|Méně než 5.5,2026-12-29,fotbal,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,vysoka,11,3,"Sports Mole, Footboom, PremierLeague.com",Simons – Tottenham – zranění kolene | Odobert – Tottenham – zranění kolene | Mudryk – Tottenham – svalové zranění | Adarabioyo – Tottenham – zranění lýtka | Mitoma – Brighton – svalové zranění | Ferguson – Brighton – zranění kotníku | Dunk – Brighton – svalové zranění | Yalcouye – Brighton – zranění kolene
+2026-12-29|NY Rangers - Detroit Red Wings|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-29,hokej,OK,9,neznamo,neznamo,ne,vysoka,vysoka,4,7,"NHL.com, Covers, Oddstrader",Larkin – Detroit – zranění (nejistý start)
+2026-12-29|Tampa Bay Lightning - Nashville Predators|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-29,hokej,OK,9,neznamo,nikdo,ne,vysoka,vysoka,,,"NHL.com, Fantasy Roundup, Daily Faceoff",Geekie – Tampa Bay – dlouhodobé zranění | Lilleberg – Tampa Bay – zranění
+2026-12-29|Anioly Torun - Projekt Varšava|Vítěz zápasu|Projekt Varšava,2026-12-29,volejbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,3,2,"Polsat Sport, Siatkarsko.pl, Volleybox",
+2026-12-29|West Bromwich - Preston|Počet gólů v zápasu 1|Více než 1,2026-12-29,fotbal,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,vysoka,3,23,"Sports Mole, Tefzon, Squawka",Johnston – West Brom – únavová zlomenina | Townsend – West Brom – svalové zranění | Collyer – West Brom – zranění hamstringu | Pereira – West Brom – zranění hamstringu | Lindsay – Preston – otřes mozku | Clarke – Preston – zranění kotníku | Gibbs – Preston – svalové zranění | Kenny – Preston – zranění kolene
+2026-12-29|Everton - Man.City|Góly v zápase: méně než 2.5|,2026-12-29,fotbal,OK,8,,,,,,,,,
+2026-12-29|Coventry City - Brentford|Góly v zápase: méně než 2.5|,2026-12-29,fotbal,OK,8,,,,,,,,,
+2026-12-29|Everton - Man.City|Góly v zápase: méně než 3.5|,2026-12-29,fotbal,OK,8,,,,,,,,,
+2026-12-29|Fulham - Arsenal|Góly v zápase: méně než 2.5|,2026-12-29,fotbal,OK,8,,,,,,,,,
+2026-12-29|Coventry City - Brentford|Góly v zápase: méně než 3.5|,2026-12-29,fotbal,OK,8,,,,,,,,,
+2026-12-29|Aston Villa - Liverpool|Rohy: méně než 10.5|,2026-12-29,fotbal,OK,8,,,,,,,,,

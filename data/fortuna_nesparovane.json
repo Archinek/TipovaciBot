@@ -1,15 +1,6 @@
 [
  {
   "turnaj": "1. Portugalsko",
-  "home": "Maritimo Madeira",
-  "away": "SC Braga",
-  "kod_ligy": "P1",
-  "chybi": [
-   "SC Braga"
-  ]
- },
- {
-  "turnaj": "1. Portugalsko",
   "home": "SL Benfica",
   "away": "Sporting CP",
   "kod_ligy": "P1",
@@ -33,6 +24,15 @@
   "kod_ligy": "E1",
   "chybi": [
    "Wolverhampton"
+  ]
+ },
+ {
+  "turnaj": "1. Anglie",
+  "home": "Newcastle",
+  "away": "Nottingham",
+  "kod_ligy": "E0",
+  "chybi": [
+   "Nottingham"
   ]
  }
 ]
