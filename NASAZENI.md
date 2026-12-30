@@ -109,3 +109,6 @@ Shrnutí celé relace na domácím PC (HP EliteBook 840 G5).
 - **Vyhodnocení**: `kombinator.vyhodnot()` při ranním běhu doplní výsledek navržených tiketů z `data/nohy.csv` (počet chyb, výplata, návratnost). Sázku vkládá uživatel sám.
 - [ ] Po ~30 vyhodnocených návrzích porovnat skutečnou návratnost s očekávanou a podle toho upravit prahy (`min_ev`, `min_p_navrat`) a odhad `tipsport_srazka`.
 - [ ] Volitelně: konstanty (jistá noha opakovaná ve všech kombinacích), nelineární rozdělení vkladů mezi typy kombinací.
+
+## Evidence pokusů (30. 12. 2026)
+`data/pokusy_claude.csv` – ručně zapsané tikety, které uživatel vsadil podle návrhu Clauda (Tipsport nemá unikátní ID tiketu, identifikace podle zápasů a času). První záznam: 29. 12. 2026, KOM 4 skupiny, vklad 15 Kč, výhra 25,75 Kč (+10,75 Kč). Jeden výsledek nic nedokazuje (pst všech 4 tipů ≈ 32 %); vyhodnocovat až po ≥ 30 záznamech. Bot tento soubor zatím nečte.
