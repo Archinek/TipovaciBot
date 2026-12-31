@@ -1,0 +1,45 @@
+name: Ověř tiket
+
+on:
+  workflow_dispatch:
+    inputs:
+      nohy:
+        description: "Nohy: zápas|sázka|kurz[|sport[|start]] oddělené středníkem"
+        type: string
+        required: true
+      vklad:
+        description: "Vklad v Kč (nepovinné)"
+        type: string
+        default: ""
+      cashout:
+        description: "Cashout v Kč (nepovinné)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  overit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ověřit tiket
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TZ: Europe/Prague
+          NOHY: ${{ github.event.inputs.nohy }}
+          VKLAD: ${{ github.event.inputs.vklad }}
+          CASHOUT: ${{ github.event.inputs.cashout }}
+        run: |
+          args=()
+          [ -n "$VKLAD" ] && args+=(--vklad "$VKLAD")
+          [ -n "$CASHOUT" ] && args+=(--cashout "$CASHOUT")
+          python -m bot.overit_tiket "$NOHY" "${args[@]}"
