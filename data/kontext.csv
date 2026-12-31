@@ -852,3 +852,85 @@ id,datum,sport,verdikt,duvera_gemini,zraneni_vyber,zraneni_soupere,zmena_na_lavi
 2026-12-30|Coventry City - Brentford|Góly v zápase: méně než 2.5|,2026-12-30,fotbal,OK,7,,,,,,,,,
 2026-12-30|Coventry City - Brentford|Góly v zápase: méně než 3.5|,2026-12-30,fotbal,OK,7,,,,,,,,,
 2026-12-30|Estoril Praia - Alverca|Góly domácích: méně než 1.5|,2026-12-30,fotbal,OK,8,,,,,,,,,
+2026-12-31|Detroit Red Wings - Carolina Hurricanes|Výsledek zápasu bez remízy|Carolina Hurricanes,2026-12-31,hokej,OK,9,neznamo,neznamo,ne,vysoka,stredni,1,12,"AP, NHL.com",neznamo
+2026-12-31|Vegas Golden Knights - St. Louis Blues|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-31,hokej,OK,9,neznamo,neznamo,ne,vysoka,vysoka,5,8,"AP, NHL.com",neznamo
+2026-12-31|Ottawa Senators - Pittsburgh Penguins|Pittsburgh Penguins počet gólů v zápasu 3.5|Méně než 3.5,2026-12-31,hokej,OK,7,neznamo,neznamo,ne,vysoka,stredni,4,13,NHL.com Gamecenter / FOX Sports,Crosby – Pittsburgh – startuje v 1. lajně
+2026-12-31|Swansea - Charlton|Počet gólů v zápasu 2|Více než 2,2026-12-31,fotbal,OK,6,klicovy_chybi,klicovy_chybi,ne,vysoka,vysoka,7,18,"WhoScored, Forebet",Burgess – Swansea – zranění achilovky | Idah – Swansea – zranění kotníku | Mitchell – Charlton – operace kolene
+2026-12-31|Finsko U20 - Slovensko U20|Výsledek zápasu|Finsko U20,2026-12-31,hokej,OK,9,neznamo,neznamo,ne,vysoka,vysoka,2,4,"EliteProspects, IIHF",neznamo
+2026-12-31|Colchester - Rotherham|Počet gólů v zápasu 3.5|Méně než 3.5,2026-12-31,fotbal,OK,6,klicovy_chybi,neznamo,ne,vysoka,vysoka,19,24,"SkySports, Forebet, Footlive",Chiwome – Colchester – zranění hamstringu
+2026-12-31|Walsall - Cheltenham|Počet gólů v zápasu 4|Méně než 4,2026-12-31,fotbal,OK,8,neznamo,neznamo,ne,vysoka,stredni,4,15,EFL / Sky Sports / Forebet,
+2026-12-31|York - Salford|Počet gólů v zápasu 4|Méně než 4,2026-12-31,fotbal,OK,8,neznamo,neznamo,ne,stredni,vysoka,11,2,EFL League Two / Sportsgambler,
+2026-12-31|Georgia State Panthers - Southern Miss Golden Eagles|Vítěz zápasu (včetně prodloužení)|Georgia State Panthers,2026-12-31,basketbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,,,Sun Belt Conference / Southern Miss Athletics,
+2026-12-31|Cincinnati - Baltimore|Zápas: počet field golů včetně prodloužení 4.5|Méně než 4.5,2026-12-31,americky-fotbal,OK,5,nikdo,vice_klicovych,ne,vysoka,nizka,1,4,AP News / NFL Injury Report,Hamilton – Baltimore Ravens – zranění (koleno) | Humphrey – Baltimore Ravens – zranění | Awuzie – Baltimore Ravens – zranění | Stanley – Baltimore Ravens – zranění
+2026-12-31|Cobolli F. - Rune H.|Rune H.: vyhraje alespoň set|Ano,2026-12-31,tenis,OK,6,nikdo,nikdo,ne,vysoka,vysoka,322,7,"ATP Tour, Statz AI, Sofascore",nikdo
+2026-12-31|Admiraal A. - Jacquemin G.|Vítěz 1.setu|Admiraal A.,2026-12-31,tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Littler L. - Cross R.|Littler L.: počet 180 v zápasu 11.5|Více než 11.5,2026-12-31,sipky,OK,6,nikdo,nikdo,ne,vysoka,vysoka,1,8,"PDC, The Stats Zone, LiveDarts",nikdo
+2026-12-31|Soutar A. - Joyce R.|Soutar A.: počet 180 v zápasu 11.5|Méně než 11.5,2026-12-31,sipky,NEOVERENO,,,,,,,,,,
+2026-12-31|Queens Royals - Austin Peay State Governors|Vítěz zápasu (včetně prodloužení)|Queens Royals,2026-12-31,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Elon Phoenix - North Carolina AT Aggies|Vítěz zápasu (včetně prodloužení)|Elon Phoenix,2026-12-31,basketbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Cocciaretto E. - Tauson C.|Tauson C.: počet gamů 11.5|Více než 11.5,2026-12-31,tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Prizmic D. - Shevchenko A.|Počet gamů v zápasu 19.5|Více než 19.5,2026-12-31,tenis,OK,7,neznamo,neznamo,neznamo,vysoka,vysoka,88,102,"ATP Tour, United Cup oficiální rozpis a H2H statistiky",
+2026-12-31|Gloucester - Bristol|Vítěz zápasu do rozhodnutí|Gloucester,2026-12-31,rugby,NEOVERENO,,,,,,,,,,
+2026-12-31|Madle L. - Tkachenko Andrii|Vítěz zápasu|Madle L.,2026-12-31,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Anderson G. - Smith Ross|Zavření 170|Ne,2026-12-31,sipky,NEOVERENO,,,,,,,,,,
+2026-12-31|Suwon Hyundai Hillstate - Gimcheon Expressway|Vítěz zápasu|Gimcheon Expressway,2026-12-31,volejbal,OK,6,neznamo,klicovy_chybi,ne,vysoka,vysoka,,,"KOVO V-League, oficiální klubové zprávy, Tribunnews",Megawati Hangestri Pertiwi – Suwon Hyundai Hillstate – zlome
+2026-12-31|Humphries L. - Gilding A.|Gilding A.: počet 180 v zápasu 4.5|Více než 4.5,2026-12-31,sipky,OK,8,neznamo,neznamo,neznamo,vysoka,vysoka,4,28,"PDC World Darts Championship, Got the Odds, Flashscore",
+2026-12-31|Hammarby - Västeras|Výsledek zápasu|Västeras,2026-12-31,bandy,NEOVERENO,,,,,,,,,,
+2026-12-31|Sideltsev Segii - Simchuk Viacheslav|Handicap bodů v 1. setu|Simchuk Viacheslav +2.5,2026-12-31,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Ziakun Oleksandr - Prylepa Dmytro|Handicap bodů v 1. setu|Ziakun Oleksandr +2.5,2026-12-31,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Kanak Adam - Kindl T.|Vítěz zápasu|Kanak Adam,2026-12-31,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Notre Dame Fighting Irish - Iowa Hawkeyes|Výsledek 1. poločasu|Notre Dame Fighting Irish,2026-12-31,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-31|UCLA Bruins - SMU Mustangs|Výsledek 1. poločasu|UCLA Bruins,2026-12-31,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Motala - Djurgaardens IF|Výsledek zápasu|Motala,2026-12-31,bandy,OK,7,neznamo,neznamo,ne,vysoka,vysoka,8,13,"Bandyallsvenskan.se, Everysport, Flashscore",neznamo
+2026-12-31|Seoul Woori - Cheonan Skywalker|Počet setů v zápasu 4.5|Méně než 4.5,2026-12-31,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Al Kholood - Al Hazem FC|Abdulaziz bin Sulaiman bin Mohammed Al Dhuwayhi (nebo jeho náhradník) počet střel|2+,2026-12-31,fotbal,OK,7,neznamo,neznamo,ne,vysoka,stredni,14,8,"FotMob, SofaScore, Soccerway",
+2026-12-31|Lotyšsko U20 - Švýcarsko U20|Výsledek zápasu|Švýcarsko U20,2026-12-31,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,3,5,"IIHF, Flashscore, Elite Prospects",
+2026-12-31|Phoenix Suns - New York Knicks|Počet bodů (včetně prodloužení) 207.5|Více než 207.5,2026-12-31,basketbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,10,7,"FOX Sports, AP, NBA Injury CMS",Williams – Phoenix Suns – zranění ramene | Brooks – Phoenix Suns – zranění kolene | Peat – Phoenix Suns – zranění kotníku | Diawara – New York Knicks – zranění lýtka
+2026-12-31|Minnesota Timberwolves - Denver Nuggets|Handicap (včetně prodloužení) -3.5|Denver Nuggets (+3.5),2026-12-31,basketbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,1,2,NBA.com / FOX Sports Matchup,Murray – Denver – startuje (klíčový střelec)
+2026-12-31|Al Ittihad Jeddah - Al Taawoun|Výsledek zápasu|Al Ittihad Jeddah,2026-12-31,fotbal,OK,8,neznamo,neznamo,ne,vysoka,stredni,3,15,"FotMob, SofaScore, Xscores",
+2026-12-31|Tampa Bay Lightning - Montreal Canadiens|Počet gólů v zápasu 4.5|Více než 4.5,2026-12-31,hokej,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,stredni,5,12,"NHL.com projected lineups, FOX Sports",Kucherov – Tampa Bay Lightning – suspendace klubem | Guentzel – Tampa Bay Lightning – zranění | Slafkovský – Montreal Canadiens – zranění dolní části těla | Larkin – Montreal Canadiens – zranění dolní části těla | Demidov – Montreal Canadiens – operace kotníku | Guhle – Montreal Canadiens – zranění horní části těla
+2026-12-31|Prizmic D. - Shevchenko A.|Vítěz zápasu|Prizmic D.,2026-12-31,tenis,OK,7,neznamo,neznamo,neznamo,vysoka,vysoka,88,102,"ATP Tour, United Cup oficiální rozpis a H2H statistiky",
+2026-12-31|Fils A. - Fery A.|Tiebreak v zápasu|Ne,2026-12-31,tenis,OK,7,neznamo,neznamo,neznamo,vysoka,vysoka,6,34,"United Cup rozpis utkání, ATP Tour statistiky",
+2026-12-31|Suwon Hyundai Hillstate - Gimcheon Expressway|Vítěz 1. setu|Gimcheon Expressway,2026-12-31,volejbal,OK,6,neznamo,klicovy_chybi,ne,vysoka,vysoka,,,"KOVO V-League, oficiální klubové zprávy, Tribunnews",Megawati Hangestri Pertiwi – Suwon Hyundai Hillstate – zlome
+2026-12-31|Littler L. - Cross R.|Cross R.: počet 180 v zápasu 9.5|Méně než 9.5,2026-12-31,sipky,OK,6,nikdo,nikdo,ne,vysoka,vysoka,1,8,"PDC, The Stats Zone, LiveDarts",nikdo
+2026-12-31|Humphries L. - Gilding A.|Humphries L.: počet 180 v zápasu 7.5|Více než 7.5,2026-12-31,sipky,OK,8,neznamo,neznamo,neznamo,vysoka,vysoka,4,28,"PDC World Darts Championship, Got the Odds, Flashscore",
+2026-12-31|Fisera M. - Trinta M.|Vítěz zápasu|Fisera M.,2026-12-31,stolni-tenis,OK,7,neznamo,neznamo,neznamo,stredni,stredni,,,Czech Liga Pro oficiální výsledky a H2H statistiky,
+2026-12-31|Dohnal J. - Vintr J.|Vítěz zápasu|Dohnal J.,2026-12-31,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Ole Miss Rebels - USC Trojans|Vítěz zápasu včetně prodloužení|Ole Miss Rebels,2026-12-31,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Wake Forest Demon Deacons - Texas Longhorns|Vítěz zápasu včetně prodloužení|Texas Longhorns,2026-12-31,americky-fotbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Seoul Woori - Cheonan Skywalker|Součet bodů v 1. setu|Sudý,2026-12-31,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Wellington Firebirds - Otago Volts|Vítěz zápasu do rozhodnutí|Wellington Firebirds,2026-12-31,kriket,NEOVERENO,,,,,,,,,,
+2026-12-31|Northern Knights (NZ) - Auckland Aces|Vítěz zápasu do rozhodnutí|Northern Knights (NZ),2026-12-31,kriket,NEOVERENO,,,,,,,,,,
+2026-12-31|Sydney Blue Sox - Brisbane Bandits|Vítěz zápasu včetně extra inningů|Brisbane Bandits,2026-12-31,baseball,NEOVERENO,,,,,,,,,,
+2026-12-31|Hammarby - Västeras|Počet gólů v zápasu 9.5|Více než 9.5,2026-12-31,bandy,NEOVERENO,,,,,,,,,,
+2026-12-31|Köln - Bremerhaven|Výsledek zápasu|Köln,2026-12-31,hokej,OK,6,neznamo,neznamo,ano,vysoka,vysoka,5,4,Hockeyweb / Lanxess Arena oficiální zprávy,Berglund – Köln – odvolaný asistent trenéra | Stridh – Köln – odvolaný asistent trenéra
+2026-12-31|Minnesota Timberwolves - Denver Nuggets|Počet bodů (včetně prodloužení) 229.5|Více než 229.5,2026-12-31,basketbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,1,2,NBA.com / FOX Sports Matchup,Murray – Denver – startuje (klíčový střelec)
+2026-12-31|Sacramento Kings - Brooklyn Nets|Počet bodů (včetně prodloužení) 226.5|Méně než 226.5,2026-12-31,basketbal,NEJISTE,5,vice_klicovych,klicovy_chybi,ne,nizka,stredni,15,13,AP News / Sportradar injury report,Murray K. – Sacramento – kotník (Out) | Simmons B. – Sacramento – achilovka (Out na sezónu) | Traore N. – Brooklyn – hamstring (Out) | Vincent G. – Sacramento – koleno (Questionable) | Black L. – Sacramento – kotník (Questionable)
+2026-12-31|Ottawa Senators - Pittsburgh Penguins|Ottawa Senators: počet gólů do rozhodnutí 3.5|Více než 3.5,2026-12-31,hokej,OK,7,neznamo,neznamo,ne,vysoka,stredni,4,13,NHL.com Gamecenter / FOX Sports,Crosby – Pittsburgh – startuje v 1. lajně
+2026-12-31|Watford - Q.P.R.|Počet gólů v zápasu 2.5|Více než 2.5,2026-12-31,fotbal,OK,7,neznamo,neznamo,ne,vysoka,stredni,20,12,365Scores / Sky Sports Championship preview,Bravo – Watford – k dispozici (nejlepší střelec) | Kone – QPR – k dispozici (klíčový útočník)
+2026-12-31|Reading - Milton Keynes|Výsledek zápasu|Reading,2026-12-31,fotbal,NEJISTE,5,neznamo,neznamo,ne,vysoka,vysoka,9,10,Fixtured / Flashscore League One,
+2026-12-31|Nebraska Cornhuskers - Florida Gators|Výsledek zápasu|Florida Gators,2026-12-31,americky-fotbal,OK,6,klicovy_chybi,neznamo,ano,stredni,stredni,,,"PFN, HuskerOnline, KETV",Baugh – Florida Gators – zranění/opt-out | Holgorsen – Nebraska Cornhuskers – odvolaný trenér útoku
+2026-12-31|Missouri Tigers - Baylor Bears|Handicap včetně prodloužení|Missouri Tigers -2.5,2026-12-31,americky-fotbal,OK,5,klicovy_chybi,vice_klicovych,ano,vysoka,stredni,,,"PFN, Sports Illustrated, Gametracker",Simmons – Missouri Tigers – opt-out (NFL Draft) | Lagway – Baylor Bears – transfer portal | Spavital – Baylor Bears – odchod do Arkansasu | Aranda – Baylor Bears – odvolaný hlavní trenér
+2026-12-31|Parry D. - Raducanu E.|Handicap gamů v zápasu 3.5|Parry D. (+3.5),2026-12-31,tenis,OK,6,nikdo,klicovy_chybi,ne,vysoka,stredni,34,107,"The Guardian, WTA, Sofascore",Raducanu – Velká Británie – dlouhá pauza po únavové zlomenin
+2026-12-31|Cobolli F. - Rune H.|Handicap gamů v zápasu 0.5|Rune H. (-0.5),2026-12-31,tenis,OK,6,nikdo,nikdo,ne,vysoka,vysoka,322,7,"ATP Tour, Statz AI, Sofascore",nikdo
+2026-12-31|Gloucester - Bristol|Handicap v zápasu|Gloucester -6.5,2026-12-31,rugby,NEOVERENO,,,,,,,,,,
+2026-12-31|Motala - Djurgaardens IF|Počet gólů v zápasu 8.5|Méně než 8.5,2026-12-31,bandy,OK,7,neznamo,neznamo,ne,vysoka,vysoka,8,13,"Bandyallsvenskan.se, Everysport, Flashscore",neznamo
+2026-12-31|Littler L. - Cross R.|Počet 180 v zápasu 22.5|Méně než 22.5,2026-12-31,sipky,OK,6,nikdo,nikdo,ne,vysoka,vysoka,1,8,"PDC, The Stats Zone, LiveDarts",nikdo
+2026-12-31|Soutar A. - Joyce R.|Vítěz 1. setu|Joyce R.,2026-12-31,sipky,NEOVERENO,,,,,,,,,,
+2026-12-31|Seoul Woori - Cheonan Skywalker|Počet bodů v zápasu 186.5|Méně než 186.5,2026-12-31,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Sideltsev Segii - Simchuk Viacheslav|Počet bodů v zápasu 77.5|Méně než 77.5,2026-12-31,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Kilian Vit - Cuba Milan|Počet bodů v 1. setu 18.5|Více než 18.5,2026-12-31,stolni-tenis,NEOVERENO,,,,,,,,,,
+2026-12-31|Central Stags - Canterbury Kings|Vítěz zápasu do rozhodnutí|Central Stags,2026-12-31,kriket,NEOVERENO,,,,,,,,,,
+2026-12-31|Legion pro - Enerdzhi pro|Vítěz 1. setu|Legion pro,2026-12-31,volejbal,NEOVERENO,,,,,,,,,,
+2026-12-31|Gloucester - Bristol|Zápas: součet bodů|Sudý,2026-12-31,rugby,NEOVERENO,,,,,,,,,,
+2026-12-31|Adelaide Giants - Perth Heat|Handicap včetně extra inningů -2.5|Adelaide Giants -2.5,2026-12-31,baseball,NEOVERENO,,,,,,,,,,
+2026-12-31|Sydney Blue Sox - Brisbane Bandits|Handicap včetně extra inningů 1.5|Brisbane Bandits -1.5,2026-12-31,baseball,NEOVERENO,,,,,,,,,,
+2026-12-31|Hammarby - Västeras|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-31,bandy,NEOVERENO,,,,,,,,,,
+2026-12-31|Brisbane Heat - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Hobart Hurricanes,2026-12-31,kriket,NEOVERENO,,,,,,,,,,
+2026-12-31|Dallas Stars - NY Rangers|Počet gólů v zápasu 9.5|Méně než 9.5,2026-12-31,hokej,NEJISTE,5,vice_klicovych,neznamo,ne,vysoka,vysoka,4,4,"nhl.com, sportschatplace.com, covers.com",Robertson – Dallas – zranění | Seguin – Dallas – zranění | Rantanen – Dallas – zranění
+2026-12-31|Tampa Bay Lightning - Montreal Canadiens|Handicap v zápasu 3.5|Tampa Bay Lightning (+3.5),2026-12-31,hokej,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,vysoka,,,nhl.com,Kucherov – Tampa Bay – trest | Guentzel – Tampa Bay – zranění | Larkin – Montreal – zranění | Slafkovsky – Montreal – zranění | Demidov – Montreal – zranění | Guhle – Montreal – zranění
+2026-12-31|Detroit Red Wings - Carolina Hurricanes|Carolina Hurricanes počet gólů v zápasu 6.5|Méně než 6.5,2026-12-31,hokej,OK,5,nikdo,vice_klicovych,ne,vysoka,vysoka,1,7,"nhl.com, pickswise.com",Montembeault – Detroit – zranění | Arvidsson – Detroit – zranění | Appleton – Detroit – zranění
+2026-12-31|Calgary Flames - Winnipeg Jets|Calgary Flames: počet gólů v zápasu 5.5|Méně než 5.5,2026-12-31,hokej,OK,9,neznamo,neznamo,ne,vysoka,vysoka,27,18,"sportsgambler.com, nhl.com, fanduel.com",
+2026-12-31|Vegas Golden Knights - St. Louis Blues|St. Louis Blues počet gólů v zápasu 5.5|Méně než 5.5,2026-12-31,hokej,OK,6,klicovy_chybi,neznamo,ne,vysoka,vysoka,,,"nhl.com, pickswise.com",Dube – St. Louis – zranění
+2026-12-31|Sam Houston State Bearkats - Missouri State Bears|Vítěz zápasu (včetně prodloužení)|Sam Houston State Bearkats,2026-12-31,basketbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,8,9,"sportsgambler.com, fanduel.com, dratings.com",
+2026-12-31|Bristol City - West Ham|Oba dají gól: ANO|,2026-12-31,fotbal,OK,7,,,,,,,,,

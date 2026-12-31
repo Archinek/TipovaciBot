@@ -1,11 +1,20 @@
 [
  {
-  "turnaj": "1. Anglie",
-  "home": "Newcastle",
-  "away": "Nottingham",
-  "kod_ligy": "E0",
+  "turnaj": "2. Anglie",
+  "home": "Watford",
+  "away": "Q.P.R.",
+  "kod_ligy": "E1",
   "chybi": [
-   "Nottingham"
+   "Q.P.R."
+  ]
+ },
+ {
+  "turnaj": "2. Anglie",
+  "home": "Millwall",
+  "away": "Wolverhampton",
+  "kod_ligy": "E1",
+  "chybi": [
+   "Wolverhampton"
   ]
  }
 ]
