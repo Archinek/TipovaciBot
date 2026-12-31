@@ -113,3 +113,6 @@ Shrnutí celé relace na domácím PC (HP EliteBook 840 G5).
 ## Evidence pokusů (30. 12. 2026)
 `data/pokusy_claude.csv` – ručně zapsané tikety, které uživatel vsadil podle návrhu Clauda (Tipsport nemá unikátní ID tiketu, identifikace podle zápasů a času). První záznam: 29. 12. 2026, KOM 4 skupiny, vklad 15 Kč, výhra 25,75 Kč (+10,75 Kč). Jeden výsledek nic nedokazuje (pst všech 4 tipů ≈ 32 %); vyhodnocovat až po ≥ 30 záznamech. Bot tento soubor zatím nečte.
 - Dodatek: Southampton–West Ham (méně než 4 góly) uživatel nevsadil, protože zápas už byl live; tip by vyšel (0:3), tedy všech 5 navržených tipů vyšlo.
+
+## Ověř tiket (31. 12. 2026)
+Nasazeno: workflow `Ověř tiket` (.github/workflows/overit_tiket.yml) + bot/overit_tiket.py (commit 5cfb0a6). Vstup: nohy `zápas|sázka|kurz[|sport[|start]]` oddělené `;`, volitelně vklad a cashout. Čísla počítá kód z kurzů (marže 4,5 
