@@ -934,3 +934,115 @@ id,datum,sport,verdikt,duvera_gemini,zraneni_vyber,zraneni_soupere,zmena_na_lavi
 2026-12-31|Vegas Golden Knights - St. Louis Blues|St. Louis Blues počet gólů v zápasu 5.5|Méně než 5.5,2026-12-31,hokej,OK,6,klicovy_chybi,neznamo,ne,vysoka,vysoka,,,"nhl.com, pickswise.com",Dube – St. Louis – zranění
 2026-12-31|Sam Houston State Bearkats - Missouri State Bears|Vítěz zápasu (včetně prodloužení)|Sam Houston State Bearkats,2026-12-31,basketbal,OK,9,nikdo,nikdo,ne,vysoka,vysoka,8,9,"sportsgambler.com, fanduel.com, dratings.com",
 2026-12-31|Bristol City - West Ham|Oba dají gól: ANO|,2026-12-31,fotbal,OK,7,,,,,,,,,
+2027-01-01|Fiorentina - Lazio|Počet gólů v zápasu 4|Méně než 4,2027-01-01,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,17,1,"Serie A, Sofascore, OneFootball",neznamo
+2027-01-01|Brest - Marseille|Počet gólů v zápasu 2|Více než 2,2027-01-01,fotbal,NEJISTE,5,vice_klicovych,klicovy_chybi,ne,vysoka,vysoka,9,2,"Ligue 1, Sports Mole, Doc's Sports",Mboup – Brest – trest | Diambou – Brest – zranění stehenního svalu | Le Guen – Brest – fraktura lýtkové kosti | Cornelius – Marseille – zranění kyčle | Garcia – Marseille – zranění třísel
+2027-01-01|AS Roma - Frosinone|Počet gólů v zápasu 5.5|Méně než 5.5,2027-01-01,fotbal,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,vysoka,4,7,"Serie A, TuFutbolero, All Football",Mancini – AS Roma – poranění lýtka | Hermoso – AS Roma – svalové zranění | Molina – AS Roma – zadní stehenní sval | Wesley – AS Roma – poranění třísel | Oyono – Frosinone – výron kotníku | Monterisi – Frosinone – karetní trest | Fayed – Frosinone – svalové zranění
+2027-01-01|Brentford - Crystal Palace|Počet gólů v zápasu 4|Méně než 4,2027-01-01,fotbal,OK,8,neznamo,neznamo,ne,vysoka,vysoka,6,19,"Premier League, Ladbrokes Preview, Betimate",neznamo
+2027-01-01|Nashville Predators - Florida Panthers|Počet gólů do rozhodnutí 7.5|Méně než 7.5,2027-01-01,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,1,"NHL.com, CBS Sports",Bourque – Nashville – zranění v horní části těla | Gadjovich – Florida – zranění krku | Colton – Nashville – horní část těla (day-to-day)
+2027-01-01|Pittsburgh Penguins - Minnesota Wild|Handicap v zápasu -0.5|Minnesota Wild (+0.5),2027-01-01,hokej,OK,8,neznamo,neznamo,ne,vysoka,stredni,1,8,"NHL.com, Covers.com, Fox Sports",neznamo
+2027-01-01|Anaheim Ducks - New Jersey Devils|Handicap v zápasu 2.5|Anaheim Ducks (+2.5),2027-01-01,hokej,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,stredni,3,22,NHL.com / Inside The Rink,Silaev – Devils – zranění (otřes mozku) | Pesce – Devils – zranění (krk) | Husso – Ducks – zranění (dolní část těla) | Terry – Ducks – zranění (dolní část těla) | Washe – Ducks – zranění (hamstring) | Malott – Ducks – zranění (dolní část těla)
+2027-01-01|Cobolli F. - Rune H.|Rune H.: vyhraje alespoň set|Ano,2027-01-01,tenis,OK,8,nikdo,nikdo,neznamo,vysoka,vysoka,322,7,"ATP Tour, Sportskeeda, United Cup",nikdo
+2027-01-01|Jacksonville - Washington|Vítěz zápasu včetně prodloužení|Jacksonville,2027-01-01,americky-fotbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,1. v divizi (AFC South),2. v divizi (NFC East),"NFL.com, Jaguars.com",
+2027-01-01|Česko U20 - Švédsko U20|Handicap do rozhodnutí -1.5|Švédsko U20 (+1.5),2027-01-01,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,,"IIHF, Livesport, Hokej.cz",neznamo
+2027-01-01|Classic Tampere - SSRA|Výsledek zápasu|Classic Tampere,2027-01-01,florbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,1,4,"Fliiga.com, SC Classic, Flashscore",neznamo
+2027-01-01|Houston Rockets - Dallas Mavericks|První dosáhne 30 bodů v zápasu včetně prodloužení|Houston Rockets,2027-01-01,basketbal,NEOVERENO,,,,,,,,,,
+2027-01-01|LA Chargers - Kansas|Výsledek zápasu|Kansas,2027-01-01,americky-fotbal,OK,5,neznamo,vice_klicovych,ne,vysoka,nizka,5,15,NFL.com / Chargers.com / Covers,Henley – Chargers – zranění (koleno) | World – Chargers – zranění (koleno) | Harris – Chargers – zranění (záda - nejistý start)
+2027-01-01|Chwalinska M. - Bencic B.|Bencic B.: počet gamů 11.5|Více než 11.5,2027-01-01,tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|Nosková L. - Sakkari M.|Počet gamů v zápasu 18.5|Více než 18.5,2027-01-01,tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|Parry D. - Raducanu E.|Počet gamů v zápasu 18.5|Více než 18.5,2027-01-01,tenis,OK,6,nikdo,nikdo,neznamo,vysoka,stredni,107,34,"WTA, United Cup, Sportskeeda",
+2027-01-01|Soutar A. - Joyce R.|Joyce R.: počet 180 v zápasu 3.5|Více než 3.5,2027-01-01,sipky,OK,6,neznamo,neznamo,ne,vysoka,vysoka,56,27,Flashscore / Darts Nerd / Betfair,
+2027-01-01|Fenerbahce - Galatasaray|Výsledek zápasu|Fenerbahce,2027-01-01,basketbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Utah Jazz - Boston Celtics|Utah Jazz povede o 12 bodů v zápasu|Ne,2027-01-01,basketbal,NEJISTE,5,vice_klicovych,nikdo,ne,nizka,vysoka,12,1,"Associated Press, NBA.com",Green – Utah – zranění kotníku | Peterson – Utah – zranění třísel | Nurkic – Utah – poranění chodidla (day-to-day) | Hayes – Utah – poranění kolene (day-to-day) | Carter – Boston – poranění zápěstí (day-to-day)
+2027-01-01|Cardiff Blues - Ospreys|Vítěz zápasu do rozhodnutí|Cardiff Blues,2027-01-01,rugby,NEOVERENO,,,,,,,,,,
+2027-01-01|TYLOO - madlikewizards|Handicap map v zápasu|TYLOO -1.5,2027-01-01,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2027-01-01|Dohnal J. - Kubat P.|Vítěz zápasu|Dohnal J.,2027-01-01,stolni-tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|RGC 1404 - Ebbw Vale|Výsledek zápasu bez remízy|RGC 1404,2027-01-01,rugby,NEOVERENO,,,,,,,,,,
+2027-01-01|JDA Dijon - Plan de Cuques|Výsledek 1. poločasu bez remízy|JDA Dijon,2027-01-01,hazena,NEOVERENO,,,,,,,,,,
+2027-01-01|Anderson G. - Smith Ross|Zavření 170|Ne,2027-01-01,sipky,NEOVERENO,,,,,,,,,,
+2027-01-01|KOI - Inner Circle|Handicap kol v 3. mapě|Inner Circle +3.5,2027-01-01,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2027-01-01|DENDELE - FAKEDOI|Počet map v zápasu 2.5|Méně než 2.5,2027-01-01,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2027-01-01|Humphries L. - Gilding A.|Gilding A.: počet 180 v zápasu 4.5|Více než 4.5,2027-01-01,sipky,NEOVERENO,,,,,,,,,,
+2027-01-01|LSU Tigers - Iowa State Cyclones|Vítěz zápasu včetně prodloužení|LSU Tigers,2027-01-01,americky-fotbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Virtus.pro - LUNTIKI|Vítěz zápasu|Virtus.pro,2027-01-01,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2027-01-01|Gloucester - Bristol|Výsledek zápasu bez remízy|Gloucester,2027-01-01,rugby,NEOVERENO,,,,,,,,,,
+2027-01-01|Zahradka Z. - Melichar J.|Vítěz zápasu|Melichar J.,2027-01-01,stolni-tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|Bayonne - Stade Toulousain|Handicap v zápasu|Bayonne +3.5,2027-01-01,rugby,NEOVERENO,,,,,,,,,,
+2027-01-01|Martin J. - Pesout P.|Vítěz zápasu|Martin J.,2027-01-01,stolni-tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|Littler L. - Cross R.|Littler L.: počet 180 v zápasu 16.5|Méně než 16.5,2027-01-01,sipky,NEOVERENO,,,,,,,,,,
+2027-01-01|Louisiana Tech Bulldogs - Memphis Tigers|Výsledek 1. poločasu|Memphis Tigers,2027-01-01,americky-fotbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Jancak R. - Przybyla J.|Vítěz zápasu|Przybyla J.,2027-01-01,stolni-tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|Hovslatts IK - Sundsvall|Výsledek zápasu|Hovslatts IK,2027-01-01,florbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Rijeka - MNK Olmissum|Handicap v zápasu|Rijeka +1.5,2027-01-01,futsal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,4,2,"CROfutsal, HNS Semafor",
+2027-01-01|MNK Istra Pula - MNK Osijek|Počet gólů v zápasu 4.5|Více než 4.5,2027-01-01,futsal,NEOVERENO,,,,,,,,,,
+2027-01-01|Southampton - Cardiff|Výsledek zápasu bez remízy|Southampton,2027-01-01,fotbal,OK,7,neznamo,neznamo,ne,vysoka,stredni,10,15,"FotMob, Sports Mole, FansNetwork",Wood – Southampton – zranění | Jander – Southampton – nejistý start po trestu
+2027-01-01|Nottingham - Fulham|Počet gólů v zápasu 2|Více než 2,2027-01-01,fotbal,OK,8,neznamo,neznamo,ne,stredni,vysoka,13,18,"Sports Mole, AiScore, Premier League",
+2027-01-01|Parry D. - Raducanu E.|Vítěz zápasu|Raducanu E.,2027-01-01,tenis,OK,6,nikdo,nikdo,neznamo,vysoka,stredni,107,34,"WTA, United Cup, Sportskeeda",
+2027-01-01|Washington Wizards - San Antonio Spurs|Počet bodů (včetně prodloužení) 211.5|Více než 211.5,2027-01-01,basketbal,OK,7,neznamo,neznamo,ne,stredni,vysoka,14,1,"NBA.com, FOX Sports, StatMuse",neznamo
+2027-01-01|Utah Jazz - Boston Celtics|Počet bodů (včetně prodloužení) 231.5|Méně než 231.5,2027-01-01,basketbal,NEJISTE,5,vice_klicovych,nikdo,ne,nizka,vysoka,12,1,"Associated Press, NBA.com",Green – Utah – zranění kotníku | Peterson – Utah – zranění třísel | Nurkic – Utah – poranění chodidla (day-to-day) | Hayes – Utah – poranění kolene (day-to-day) | Carter – Boston – poranění zápěstí (day-to-day)
+2027-01-01|Nashville Predators - Florida Panthers|Florida Panthers: počet gólů do rozhodnutí 2.5|Více než 2.5,2027-01-01,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,1,"NHL.com, CBS Sports",Bourque – Nashville – zranění v horní části těla | Gadjovich – Florida – zranění krku | Colton – Nashville – horní část těla (day-to-day)
+2027-01-01|USA U20 - Lotyšsko U20|Handicap do rozhodnutí -3.5|USA U20 (-3.5),2027-01-01,hokej,OK,8,nikdo,nikdo,ne,vysoka,vysoka,1,4,"IIHF, Flashscore",
+2027-01-01|Jacksonville - Washington|Výsledek 1. poločasu|Jacksonville,2027-01-01,americky-fotbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,1. v divizi (AFC South),2. v divizi (NFC East),"NFL.com, Jaguars.com",
+2027-01-01|Vaxjo IBK - Storvreta IBK|Výsledek zápasu|Storvreta IBK,2027-01-01,florbal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,8,11,"Innebandy.se, Sportstatistik.nu",
+2027-01-01|Jones Emerson - Bucsa C.|Handicap setů v zápasu -1.5|Bucsa C. (+1.5),2027-01-01,tenis,OK,8,nikdo,nikdo,ne,vysoka,vysoka,65,147,"WTA Tour, Flashscore",
+2027-01-01|Soutar A. - Joyce R.|Počet 180 v zápasu 15.5|Méně než 15.5,2027-01-01,sipky,OK,6,neznamo,neznamo,ne,vysoka,vysoka,56,27,Flashscore / Darts Nerd / Betfair,
+2027-01-01|Rijeka - MNK Olmissum|Počet gólů v zápasu 6.5|Méně než 6.5,2027-01-01,futsal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,4,2,"CROfutsal, HNS Semafor",
+2027-01-01|MNK Istra Pula - MNK Osijek|Počet gólů v zápasu 6.5|Méně než 6.5,2027-01-01,futsal,NEOVERENO,,,,,,,,,,
+2027-01-01|Humphries L. - Gilding A.|Humphries L.: počet 180 v zápasu 9.5|Méně než 9.5,2027-01-01,sipky,NEOVERENO,,,,,,,,,,
+2027-01-01|LA Chargers - Kansas|Handicap v 1. poločasu|Kansas -1.5,2027-01-01,americky-fotbal,OK,5,neznamo,vice_klicovych,ne,vysoka,nizka,5,15,NFL.com / Chargers.com / Covers,Henley – Chargers – zranění (koleno) | World – Chargers – zranění (koleno) | Harris – Chargers – zranění (záda - nejistý start)
+2027-01-01|Paris 92 - Saint Amand|Výsledek 1. poločasu bez remízy|Saint Amand,2027-01-01,hazena,NEOVERENO,,,,,,,,,,
+2027-01-01|DENDELE - FAKEDOI|Handicap kol v 1. mapě|DENDELE -3.5,2027-01-01,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2027-01-01|Kubat P. - Rein T.|Vítěz zápasu|Rein T.,2027-01-01,stolni-tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|Morningstar - NEXVOID|Handicap kol v 2. mapě|Morningstar +3.5,2027-01-01,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2027-01-01|Langer D. - Machander D.|Vítěz zápasu|Langer D.,2027-01-01,stolni-tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|Zebre - Glasgow|Handicap v zápasu|Glasgow -9.5,2027-01-01,rugby,NEOVERENO,,,,,,,,,,
+2027-01-01|LKS Lodž - Budowlani Lodz|Vítěz zápasu|LKS Lodž,2027-01-01,volejbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Gloucester - Bristol|Počet bodů v zápasu 62.5|Méně než 62.5,2027-01-01,rugby,NEOVERENO,,,,,,,,,,
+2027-01-01|Sydney Thunder - Perth Scorchers|Vítěz zápasu do rozhodnutí|Perth Scorchers,2027-01-01,kriket,NEOVERENO,,,,,,,,,,
+2027-01-01|Wellington Firebirds - Otago Volts|Vítěz zápasu do rozhodnutí|Wellington Firebirds,2027-01-01,kriket,NEOVERENO,,,,,,,,,,
+2027-01-01|Palac Bydgoszcz - Stal Mielec|Vítěz zápasu|Palac Bydgoszcz,2027-01-01,volejbal,NEOVERENO,,,,,,,,,,
+2027-01-01|JDA Dijon - Plan de Cuques|Počet gólů v zápasu 54.5|Více než 54.5,2027-01-01,hazena,NEOVERENO,,,,,,,,,,
+2027-01-01|Djurgaardens IF - Molndal Bandy|Počet gólů v zápasu 9.5|Více než 9.5,2027-01-01,bandy,NEOVERENO,,,,,,,,,,
+2027-01-01|Akilles - HIFK|Počet gólů v zápasu 7.5|Méně než 7.5,2027-01-01,bandy,NEOVERENO,,,,,,,,,,
+2027-01-01|Warberg - Mullsjo|Počet gólů v zápasu 9.5|Více než 9.5,2027-01-01,florbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Monza - AC Milan|Počet gólů v zápasu 2.5|Více než 2.5,2027-01-01,fotbal,OK,5,neznamo,vice_klicovych,ne,vysoka,vysoka,12,3,"Tuttosport, FotMob, Sky Sports",Birindelli – Monza – zranění kotníku | Ngonge – Monza – svalové zranění | Rabiot – AC Milan – svalové zranění | Gila – AC Milan – přetržená patelární šlacha | Gabbia – AC Milan – zranění hamstringu | Estupiñán – AC Milan – zranění kolene | Saelemaekers – AC Milan – operace kotníku | Chukwueze – AC Milan – zranění kyčle
+2027-01-01|Cagliari - Genoa|Počet gólů v zápasu 2|Více než 2,2027-01-01,fotbal,NEJISTE,5,vice_klicovych,klicovy_chybi,ne,vysoka,vysoka,13,14,"FotMob, Sports Mole, Starting11",Mina – Cagliari – zranění stehna | Kofler – Cagliari – zranění kolene | Felici – Cagliari – zranění vazu kolene | Liteta – Cagliari – zranění kolene | Carlos – Cagliari – svalové zranění | Colombo – Genoa – zranění kotníku
+2027-01-01|Utah Jazz - Boston Celtics|Počet bodů (včetně prodloužení) 226.5|Méně než 226.5,2027-01-01,basketbal,NEJISTE,5,vice_klicovych,nikdo,ne,nizka,vysoka,12,1,"Associated Press, NBA.com",Green – Utah – zranění kotníku | Peterson – Utah – zranění třísel | Nurkic – Utah – poranění chodidla (day-to-day) | Hayes – Utah – poranění kolene (day-to-day) | Carter – Boston – poranění zápěstí (day-to-day)
+2027-01-01|Nashville Predators - Florida Panthers|Počet gólů v zápasu 6|Méně než 6,2027-01-01,hokej,OK,8,neznamo,neznamo,ne,vysoka,vysoka,,1,"NHL.com, CBS Sports",Bourque – Nashville – zranění v horní části těla | Gadjovich – Florida – zranění krku | Colton – Nashville – horní část těla (day-to-day)
+2027-01-01|Trefl Gdansk - Belchatow|Vítěz zápasu|Belchatow,2027-01-01,volejbal,OK,7,neznamo,neznamo,ne,stredni,vysoka,8,7,"PlusLiga.pl, Volleybox, Sofascore",neznamo
+2027-01-01|Washington Wizards - San Antonio Spurs|Handicap (včetně prodloužení) 13.5|Washington Wizards (+13.5),2027-01-01,basketbal,OK,7,neznamo,neznamo,ne,stredni,vysoka,14,1,"NBA.com, FOX Sports, StatMuse",neznamo
+2027-01-01|Anaheim Ducks - New Jersey Devils|New Jersey Devils počet gólů v zápasu 3.5|Méně než 3.5,2027-01-01,hokej,NEJISTE,5,vice_klicovych,vice_klicovych,ne,vysoka,stredni,3,22,NHL.com / Inside The Rink,Silaev – Devils – zranění (otřes mozku) | Pesce – Devils – zranění (krk) | Husso – Ducks – zranění (dolní část těla) | Terry – Ducks – zranění (dolní část těla) | Washe – Ducks – zranění (hamstring) | Malott – Ducks – zranění (dolní část těla)
+2027-01-01|Humbert U. - Buse I.|Součet gamů v zápasu|Lichý,2027-01-01,tenis,OK,5,neznamo,neznamo,ne,vysoka,vysoka,25,135,ATP Tour / Flashscore,
+2027-01-01|Soutar A. - Joyce R.|Vítěz zápasu|Soutar A.,2027-01-01,sipky,OK,6,neznamo,neznamo,ne,vysoka,vysoka,56,27,Flashscore / Darts Nerd / Betfair,
+2027-01-01|LA Chargers - Kansas|Výsledek 1. čtvrtiny|Kansas,2027-01-01,americky-fotbal,OK,5,neznamo,vice_klicovych,ne,vysoka,nizka,5,15,NFL.com / Chargers.com / Covers,Henley – Chargers – zranění (koleno) | World – Chargers – zranění (koleno) | Harris – Chargers – zranění (záda - nejistý start)
+2027-01-01|Dhamne M. - Strombachs R.|Počet gamů v zápasu 21.5|Více než 21.5,2027-01-01,tenis,OK,6,neznamo,neznamo,ne,vysoka,vysoka,410,389,ITF Tennis / Matchstat / Tennis Abstract,
+2027-01-01|Notre Dame Fighting Irish - Iowa Hawkeyes|Počet bodů včetně prodloužení 43.5|Více než 43.5,2027-01-01,americky-fotbal,OK,6,neznamo,neznamo,ne,vysoka,vysoka,3,11,College Football Playoff / RotoWire / On3,
+2027-01-01|Littler L. - Cross R.|Handicap 180 v zápasu|Cross R.+6.5,2027-01-01,sipky,NEOVERENO,,,,,,,,,,
+2027-01-01|OGC Nice - Toulon|Počet gólů v zápasu 57.5|Více než 57.5,2027-01-01,hazena,NEOVERENO,,,,,,,,,,
+2027-01-01|JDA Dijon - Plan de Cuques|Handicap v zápasu -3.5|JDA Dijon -3.5,2027-01-01,hazena,NEOVERENO,,,,,,,,,,
+2027-01-01|Shinden - tao toma|Handicap kol v 2. mapě|tao toma +3.5,2027-01-01,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2027-01-01|Imperial - Dkr eSports|Handicap kol v 2. mapě|Dkr eSports +6.5,2027-01-01,esport-counter-strike,NEOVERENO,,,,,,,,,,
+2027-01-01|Adelaide Giants - Perth Heat|Počet bodů včetně extra inningů 8.5|Méně než 8.5,2027-01-01,baseball,NEOVERENO,,,,,,,,,,
+2027-01-01|Clermont - Rugby Club Vannes|Handicap v zápasu|Rugby Club Vannes +16.5,2027-01-01,rugby,NEOVERENO,,,,,,,,,,
+2027-01-01|Bordeaux - USA Perpignan|Handicap v zápasu|USA Perpignan +27.5,2027-01-01,rugby,NEOVERENO,,,,,,,,,,
+2027-01-01|FBC Loisto - SB Pro|Výsledek zápasu|FBC Loisto,2027-01-01,florbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Tornado pro - Payp pro|Vítěz 1. setu|Tornado pro,2027-01-01,volejbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Nykvarns IBF - Vaxjo|Výsledek zápasu|Vaxjo,2027-01-01,florbal,NEOVERENO,,,,,,,,,,
+2027-01-01|Dvorak J. - Zahradka Z.|Vítěz zápasu|Zahradka Z.,2027-01-01,stolni-tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|Zahradka Z. - Dvorak J.|Vítěz zápasu|Zahradka Z.,2027-01-01,stolni-tenis,NEOVERENO,,,,,,,,,,
+2027-01-01|OLS - Kampparit|Počet gólů v zápasu 10.5|Méně než 10.5,2027-01-01,bandy,NEOVERENO,,,,,,,,,,
+2027-01-01|Central Stags - Canterbury Kings|Vítěz zápasu do rozhodnutí|Canterbury Kings,2027-01-01,kriket,NEOVERENO,,,,,,,,,,
+2027-01-01|Rattvik - Tranaas BOIS|Počet gólů v zápasu 9.5|Méně než 9.5,2027-01-01,bandy,NEOVERENO,,,,,,,,,,
+2027-01-01|Rijeka - MNK Olmissum|Počet gólů v zápasu 5.5|Méně než 5.5,2027-01-01,futsal,OK,7,neznamo,neznamo,ne,vysoka,vysoka,4,2,"CROfutsal, HNS Semafor",
+2027-01-01|MNK Istra Pula - MNK Osijek|Počet gólů v zápasu 5.5|Méně než 5.5,2027-01-01,futsal,NEOVERENO,,,,,,,,,,
+2027-01-01|Brisbane Heat - Hobart Hurricanes|Vítěz zápasu do rozhodnutí|Hobart Hurricanes,2027-01-01,kriket,NEOVERENO,,,,,,,,,,
+2027-01-01|Nashville Predators - Florida Panthers|Počet gólů v zápasu 2.5|Více než 2.5,2027-01-01,hokej,OK,9,neznamo,neznamo,ne,vysoka,vysoka,,,"NHL.com, CBS Sports, Flashscore",
+2027-01-01|Norwich - Lincoln|Počet gólů v zápasu 5.5|Méně než 5.5,2027-01-01,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,8,20,"Soccerway, Flashscore, Sofascore",
+2027-01-01|Pittsburgh Penguins - Minnesota Wild|Minnesota Wild: počet gólů do rozhodnutí 6.5|Méně než 6.5,2027-01-01,hokej,OK,9,neznamo,neznamo,ne,stredni,vysoka,15,1,"NHL.com, FOX Sports, Bleacher Nation",
+2027-01-01|Chicago Blackhawks - Boston Bruins|Chicago Blackhawks: počet gólů v zápasu 5.5|Méně než 5.5,2027-01-01,hokej,OK,9,neznamo,neznamo,ne,stredni,vysoka,,,"NHL.com, WJOX-FM, Flashscore",
+2027-01-01|Reading - Milton Keynes|Počet gólů v zápasu 1|Více než 1,2027-01-01,fotbal,OK,9,neznamo,neznamo,ne,vysoka,vysoka,6,7,"Flashscore, Soccerway, Sky Sports",
+2027-01-01|Sheffield Wed. - Huddersfield|Počet gólů v zápasu 1|Více než 1,2027-01-01,fotbal,OK,9,neznamo,neznamo,ano,vysoka,vysoka,,,"Flashscore, Soccerway, BetExplorer",Barry – Sheffield Wed – v pořádku (hlavní střelec hraje)
+2027-01-01|Bournemouth - Aston Villa|Góly v zápase: méně než 2.5|,2027-01-01,fotbal,OK,8,,,,,,,,,
+2027-01-01|Espanyol - Barcelona|Góly v zápase: méně než 3.5|,2027-01-01,fotbal,OK,7,,,,,,,,,
+2027-01-01|Brighton - Man.United|Góly v zápase: méně než 2.5|,2027-01-01,fotbal,OK,8,,,,,,,,,
+2027-01-01|Cagliari - Genoa|Góly v zápase: více než 2.5|,2027-01-01,fotbal,OK,7,,,,,,,,,
+2027-01-01|Southampton - Cardiff|Oba dají gól: NE|,2027-01-01,fotbal,OK,7,,,,,,,,,
