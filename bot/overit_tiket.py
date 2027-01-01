@@ -15,7 +15,7 @@ import os
 import re
 import sys
 
-from . import config, kriteria
+from . import config, kriteria, rozhodci
 
 MARZE = 0.045            # odhad marže na jednu nohu; skutečná marže se mezi trhy liší (2cestné ~3-5 %, 3cestné a handicapy víc)
 VERDIKTY = ("OK", "NEJISTE", "VETO")
@@ -62,6 +62,23 @@ def cisla(nohy, vklad=None, cashout=None, marze=MARZE):
     return out
 
 
+def linie_trestu(vyber):
+    """Z textu sázky vytáhne linii trestů ('>5.5 dvouminutových trestů' -> 5.5), jinak None."""
+    t = (vyber or "").lower()
+    m = re.search(r"(\d+[.,]5)\D{0,25}trest", t) or re.search(r"trest\w*\D{0,14}(\d+[.,]5)", t)
+    return float(m.group(1).replace(",", ".")) if m else None
+
+
+def doplni_rozhodci(nohy, stahovac=None):
+    """U hokejových noh zkusí dohledat rozhodčí (Scouting The Refs). Selhání nevadí, noha prostě zůstane bez nich."""
+    for n in nohy:
+        if n["sport"].lower() not in ("hokej", "nhl", "?"):
+            continue
+        r = rozhodci.rozhodci_pro_zapas(n["zapas"]) if stahovac is None else rozhodci.rozhodci_pro_zapas(n["zapas"], stahovac=stahovac)
+        if r:
+            n["rozhodci"] = rozhodci.radek(r, linie_trestu(n["vyber"]))
+
+
 def _prompt(nohy):
     polozky = []
     for n in nohy:
@@ -70,7 +87,7 @@ def _prompt(nohy):
         except Exception:
             veto_k, kontext_k = [], []
         polozky.append({"id": n["id"], "zapas": n["zapas"], "sazka": n["vyber"], "kurz": n["kurz"], "sport": n["sport"],
-                        "start": n["start"], "veto_kontroly": veto_k, "kontext_navic": kontext_k})
+                        "start": n["start"], "rozhodci_z_tabulky": n.get("rozhodci", ""), "veto_kontroly": veto_k, "kontext_navic": kontext_k})
     return (
         "Jsi striktní faktický auditor rizik před sportovní sázkou. Tiket složil člověk ručně. Čísla (pravděpodobnost, očekávaná "
         "hodnota) už spočítal kód z kurzů, NEPŘEPOČÍTÁVEJ je a neodhaduj pravděpodobnosti. "
@@ -129,6 +146,9 @@ def zprava(nohy, c, vysl, celkem):
     for n in nohy:
         v = vysl[n["id"]]
         r.append(f"- **{n['zapas']}** ({v['verdikt']}): {v['duvod']} {v['kontext']}".rstrip())
+    if any(n.get("rozhodci") for n in nohy):
+        r += ["", "## Rozhodčí (Scouting The Refs, počítá kód)"]
+        r += [f"- **{n['zapas']}**: {n['rozhodci']}" for n in nohy if n.get("rozhodci")]
     if celkem:
         r += ["", f"**Souvislosti a hlavní riziko:** {celkem}"]
     r += ["", "## Čísla (počítá kód z kurzů, ne Gemini)",
@@ -151,6 +171,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     nohy = parsuj(a.nohy)
     c = cisla(nohy, a.vklad, a.cashout, a.marze)
+    doplni_rozhodci(nohy)
     vysl, celkem = over_gemini(nohy)
     text = zprava(nohy, c, vysl, celkem)
     print(text)

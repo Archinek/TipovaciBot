@@ -116,3 +116,7 @@ Shrnutí celé relace na domácím PC (HP EliteBook 840 G5).
 
 ## Ověř tiket (31. 12. 2026)
 Nasazeno: workflow `Ověř tiket` (.github/workflows/overit_tiket.yml) + bot/overit_tiket.py (commit 5cfb0a6). Vstup: nohy `zápas|sázka|kurz[|sport[|start]]` oddělené `;`, volitelně vklad a cashout. Čísla počítá kód z kurzů (marže 4,5 
+## Rozhodčí NHL v „ověř tiket“ (1. 1. 2027)
+- Nový modul `bot/rozhodci.py`: z veřejných stránek Scouting The Refs (tabulka statistik + denní příspěvek s obsazením) zjistí dvojici rozhodčích u zápasu, očekávané menší tresty (průměr dvojice stažený k ligovému průměru, ±rozptyl 1,3) a šanci na „víc než X.5“ trestů.
+- Napojeno jen do `bot/overit_tiket.py` (sekce „Rozhodčí“ ve zprávě + pole pro Gemini). Hokejové nohy; při selhání stahování se nic nerozbije.
+- NENÍ součástí tipovacího modelu: bot hokej netipuje přes tresty a chybí historie výsledků k ověření vlivu. Další krok až po sběru výsledků a trestů.
