@@ -1,23 +1,5 @@
 [
  {
-  "turnaj": "2. Anglie",
-  "home": "Watford",
-  "away": "Q.P.R.",
-  "kod_ligy": "E1",
-  "chybi": [
-   "Q.P.R."
-  ]
- },
- {
-  "turnaj": "2. Anglie",
-  "home": "Millwall",
-  "away": "Wolverhampton",
-  "kod_ligy": "E1",
-  "chybi": [
-   "Wolverhampton"
-  ]
- },
- {
   "turnaj": "1. Portugalsko",
   "home": "Sporting CP",
   "away": "Santa Clara",
@@ -33,6 +15,33 @@
   "kod_ligy": "E0",
   "chybi": [
    "Nottingham"
+  ]
+ },
+ {
+  "turnaj": "1. Španělsko",
+  "home": "Santander",
+  "away": "Bilbao",
+  "kod_ligy": "SP1",
+  "chybi": [
+   "Bilbao"
+  ]
+ },
+ {
+  "turnaj": "1. Francie",
+  "home": "Lens",
+  "away": "PSG",
+  "kod_ligy": "F1",
+  "chybi": [
+   "PSG"
+  ]
+ },
+ {
+  "turnaj": "2. Španělsko",
+  "home": "Mallorca",
+  "away": "Sporting Gijón",
+  "kod_ligy": "SP2",
+  "chybi": [
+   "Sporting Gijón"
   ]
  }
 ]
